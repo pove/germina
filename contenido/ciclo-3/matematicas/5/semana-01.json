@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s01",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 1,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Hasta el millón",
+    "va": "Fins al milió",
+    "en": "All the way to a million",
+    "fr": "Jusqu'au million",
+    "ar": "حتى المليون"
+  },
+  "objetivo": {
+    "es": "Esta semana leen, escriben y comparan números hasta el millón, como la gente que vive en una ciudad o las visitas de un vídeo, y explican cuánto vale cada cifra según su sitio.",
+    "va": "Aquesta setmana lligen, escriuen i comparen nombres fins al milió (millón), com la gent que viu en una ciutat o les visites d'un vídeo, i expliquen quant val cada xifra (cifra) segons el seu lloc.",
+    "en": "This week they read, write and compare numbers up to a million (millón), such as the people living in a city or the views of a video, and explain what each digit (cifra) is worth depending on its place.",
+    "fr": "Cette semaine, on lit, on écrit et on compare des nombres jusqu'au million (millón), comme les habitants d'une ville ou les vues d'une vidéo, et on explique ce que vaut chaque chiffre (cifra) selon sa place.",
+    "ar": "هذا الأسبوع يقرؤون الأعداد حتى المليون (millón) ويكتبونها ويقارنونها، مثل عدد سكان مدينة أو مشاهدات فيديو، ويشرحون قيمة كل رقم (cifra) حسب مكانه."
+  },
+  "comoAyudar": {
+    "es": "Dejad que explique su idea hasta el final antes de contar la vuestra. Si se lía con un número largo, preguntad «¿cuántos miles hay?».",
+    "va": "Deixeu que explique la seua idea fins al final abans de contar la vostra. Si s'embolica amb un nombre llarg, pregunteu «quants milers hi ha?».",
+    "en": "Let them explain their idea to the end before you share yours. If a long number gets confusing, ask “How many thousands are there?”.",
+    "fr": "Laissez votre enfant expliquer son idée jusqu'au bout avant de donner la vôtre. Si un long nombre l'embrouille, demandez « combien de milliers y a-t-il ? ».",
+    "ar": "دعوهم يشرحون فكرتهم حتى النهاية قبل أن تقولوا فكرتكم. وإذا التبس عليهم عدد طويل، اسألوا: «كم ألفًا فيه؟»."
+  },
+  "saberes": [
+    "matematicas.numeros.millar",
+    "matematicas.numeros.usos-sociales"
+  ],
+  "criterios": [
+    "matematicas.c3.5.1",
+    "matematicas.c3.6.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Las seis casillas",
+      "va": "Les sis caselles",
+      "en": "The six boxes",
+      "fr": "Les six cases",
+      "ar": "الخانات الست"
+    },
+    "material": [
+      {
+        "es": "10 papelitos",
+        "va": "10 paperets",
+        "en": "10 small pieces of paper",
+        "fr": "10 petits papiers",
+        "ar": "10 أوراق صغيرة"
+      },
+      {
+        "es": "Papel y lápiz para cada persona",
+        "va": "Paper i llapis per a cada persona",
+        "en": "Paper and a pencil for each person",
+        "fr": "Du papier et un crayon par personne",
+        "ar": "ورقة وقلم رصاص لكل شخص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "tarjetas",
+        "texto": {
+          "es": "Escribid en cada papelito una cifra, del 0 al 9. Mezcladlos y dejadlos boca abajo.",
+          "va": "Escriviu en cada paperet una xifra, del 0 al 9. Mescleu-los i deixeu-los cap per avall.",
+          "en": "Write one digit on each piece of paper, from 0 to 9. Mix them up and leave them face down.",
+          "fr": "Écrivez un chiffre sur chaque petit papier, de 0 à 9. Mélangez-les et posez-les face cachée.",
+          "ar": "اكتبوا على كل ورقة صغيرة رقمًا واحدًا، من 0 إلى 9. اخلطوها واتركوها مقلوبة."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Cada persona dibuja seis casillas en fila. De izquierda a derecha son: centenas, decenas y unidades de millar; y centenas, decenas y unidades.",
+          "va": "Cada persona dibuixa sis caselles en fila. D'esquerra a dreta són: centenes, desenes i unitats de miler; i centenes, desenes i unitats.",
+          "en": "Each person draws six boxes in a row. From left to right they are: hundred thousands, ten thousands and thousands; then hundreds, tens and ones.",
+          "fr": "Chaque personne dessine six cases à la suite. De gauche à droite : centaines, dizaines et unités de mille ; puis centaines, dizaines et unités.",
+          "ar": "يرسم كل شخص ست خانات في صف واحد. من اليسار إلى اليمين: مئات الألوف وعشرات الألوف والألوف، ثم المئات والعشرات والآحاد."
+        }
+      },
+      {
+        "pictograma": "cartas",
+        "texto": {
+          "es": "Sacad un papelito. Cada persona escribe esa cifra en una de sus casillas, y ahí se queda. Solo entonces se saca el siguiente, hasta llenar las seis.",
+          "va": "Traieu un paperet. Cada persona escriu eixa xifra en una de les seues caselles, i ahí es queda. Només llavors es trau el següent, fins a omplir les sis.",
+          "en": "Draw a piece of paper. Each person writes that digit in one of their boxes, and there it stays. Only then draw the next one, until all six are full.",
+          "fr": "Tirez un papier. Chaque personne écrit ce chiffre dans une de ses cases, et il y reste. Alors seulement, on tire le suivant, jusqu'à remplir les six.",
+          "ar": "اسحبوا ورقة صغيرة. يكتب كل شخص هذا الرقم في إحدى خاناته، ويبقى فيها. عندها فقط تُسحب الورقة التالية، حتى تمتلئ الخانات الست."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Leed los números en voz alta: gana la ronda el más grande. ¿En qué casilla os la habéis jugado? ¿Qué cambiaríais?",
+          "va": "Llegiu els nombres en veu alta: guanya la ronda el més gran. En quina casella heu arriscat més? Què canviaríeu?",
+          "en": "Read the numbers out loud: the biggest one wins the round. Which box was your riskiest choice? What would you change?",
+          "fr": "Lisez les nombres à voix haute : le plus grand gagne la manche. Dans quelle case avez-vous pris le plus de risques ? Que changeriez-vous ?",
+          "ar": "اقرؤوا الأعداد بصوت عالٍ: يفوز بالجولة العدد الأكبر. في أي خانة خاطرتم أكثر؟ وماذا كنتم ستغيّرون؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad con cuatro casillas, o dejad que al final cada persona cambie dos cifras de sitio.",
+      "va": "Jugueu amb quatre caselles, o deixeu que al final cada persona canvie dos xifres de lloc.",
+      "en": "Play with four boxes, or let each person swap two digits at the end.",
+      "fr": "Jouez avec quatre cases, ou laissez chaque personne échanger deux chiffres à la fin.",
+      "ar": "العبوا بأربع خانات، أو اسمحوا لكل شخص في النهاية بتبديل مكان رقمين."
+    },
+    "masDificil": {
+      "es": "Ahora gana quien se acerque más a 500 000, por arriba o por abajo. ¿Qué cifras conviene poner delante?",
+      "va": "Ara guanya qui s'acoste més a 500 000, per dalt o per baix. Quines xifres convé posar davant?",
+      "en": "Now the number closest to 500 000 wins, above or below. Which digits are best at the front?",
+      "fr": "Cette fois, le nombre le plus proche de 500 000 gagne, au-dessus ou en dessous. Quels chiffres vaut-il mieux mettre devant ?",
+      "ar": "الآن يفوز العدد الأقرب إلى 500 000، أكبر منه أو أصغر. ما الأرقام التي يحسُن وضعها في البداية؟"
+    },
+    "paraQueSirve": {
+      "es": "Decidir dónde va un 7 obliga a pensar cuánto vale cada sitio. Es lo mismo que hace falta para leer, comparar y redondear números grandes.",
+      "va": "Decidir on va un 7 fa pensar quant val cada lloc. Això és el que servix per a llegir, comparar i arrodonir nombres grans.",
+      "en": "Deciding where a 7 goes makes them think about what each place is worth. That is just what is needed to read, compare and round large numbers.",
+      "fr": "Décider où placer un 7 fait réfléchir à ce que vaut chaque place. C'est justement ce qui sert à lire, comparer et arrondir de grands nombres.",
+      "ar": "اختيار مكان الرقم 7 يجعلنا نفكّر في قيمة كل خانة. وهذا ما نحتاج إليه لقراءة الأعداد الكبيرة ومقارنتها وتقريبها."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "En Castelló de la Plana viven unas 180 000 personas y en Elche, unas 240 000. ¿Cuántas personas más viven en Elche, más o menos?",
+        "va": "A Castelló de la Plana viuen unes 180 000 persones i a Elx, unes 240 000. Quantes persones més viuen a Elx, més o menys?",
+        "en": "About 180 000 people live in Castelló de la Plana and about 240 000 in Elche. Roughly how many more people live in Elche?",
+        "fr": "Environ 180 000 personnes vivent à Castelló de la Plana et environ 240 000 à Elche. Combien de personnes de plus vivent à Elche, à peu près ?",
+        "ar": "يعيش في مدينة كاستيو دي لا بلانا نحو 180 000 شخص، وفي مدينة إلتشي نحو 240 000. كم شخصًا أكثر يعيش في إلتشي تقريبًا؟"
+      },
+      "pista": {
+        "es": "Piensa en miles: ¿cuánto va de 180 mil a 200 mil? ¿Y de 200 mil a 240 mil?",
+        "va": "Pensa en milers: quant va de 180 mil a 200 mil? I de 200 mil a 240 mil?",
+        "en": "Think in thousands (millares): how far is it from 180 thousand to 200 thousand? And from 200 thousand to 240 thousand?",
+        "fr": "Pense en milliers (millares) : combien de 180 mille à 200 mille ? Et de 200 mille à 240 mille ?",
+        "ar": "لنفكّر بالآلاف (millares): كم من 180 ألفًا إلى 200 ألف؟ وكم من 200 ألف إلى 240 ألفًا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "240000 - 180000",
+        "resultado": 60000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unas 60 000 personas más.",
+          "va": "Unes 60 000 persones més.",
+          "en": "About 60 000 more people.",
+          "fr": "Environ 60 000 personnes de plus.",
+          "ar": "نحو 60 000 شخص أكثر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos ciudades o pueblos: imagina cuánta gente vive en cada sitio.",
+        "va": "Inventa'n tu una amb dos ciutats o pobles: imagina quanta gent viu en cada lloc.",
+        "en": "Make one up with two cities or villages: imagine how many people live in each place.",
+        "fr": "Invente une question avec deux villes ou villages : imagine combien de personnes y vivent.",
+        "ar": "لنخترع مسألة عن مدينتين أو قريتين: لنتخيّل كم شخصًا يعيش في كل مكان."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Marwa ha formado un número con 3 centenas de millar, 5 millares y 4 decenas. ¿Qué número es?",
+        "va": "Marwa ha format un nombre amb 3 centenes de miler (centenas de millar), 5 milers (millares) i 4 desenes (decenas). Quin nombre és?",
+        "en": "Marwa has made a number with 3 hundred thousands (centenas de millar), 5 thousands and 4 tens (decenas). What number is it?",
+        "fr": "Marwa a formé un nombre avec 3 centaines de mille (centenas de millar), 5 milliers et 4 dizaines (decenas). Quel est ce nombre ?",
+        "ar": "كوّنت مروة عددًا من 3 مئات ألوف (centenas de millar) و5 آلاف و4 عشرات (decenas). ما هو هذا العدد؟"
+      },
+      "pista": {
+        "es": "Imagina las seis casillas y pon cada cifra en la suya. ¿Qué escribes en las que quedan vacías?",
+        "va": "Imagina les sis caselles i posa cada xifra en la seua. Què escrius en les que queden buides?",
+        "en": "Picture the six boxes and put each digit in its own. What do you write in the empty ones?",
+        "fr": "Imagine les six cases et mets chaque chiffre dans la sienne. Que mets-tu dans celles qui restent vides ?",
+        "ar": "لنتخيّل الخانات الست ونضع كل رقم في خانته. ماذا نكتب في الخانات الفارغة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "300000 + 5000 + 40",
+        "resultado": 305040,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Es el 305 040: trescientos cinco mil cuarenta.",
+          "va": "És el 305 040: tres-cents cinc mil quaranta.",
+          "en": "It is 305 040: three hundred and five thousand and forty.",
+          "fr": "C'est 305 040 : trois cent cinq mille quarante.",
+          "ar": "هو العدد 305 040: ثلاثمئة وخمسة آلاف وأربعون."
+        }
+      },
+      "inventala": {
+        "es": "Piensa un número de seis cifras con algún cero en medio y díselo por partes a otra persona, para que lo adivine.",
+        "va": "Pensa un nombre de sis xifres amb algun zero enmig i dis-li'l per parts a una altra persona, perquè l'endevine.",
+        "en": "Think of a six-digit number with a zero somewhere in the middle and say it in parts to someone else, so they can guess it.",
+        "fr": "Pense à un nombre de six chiffres avec un zéro quelque part au milieu et dis-le par morceaux à quelqu'un, pour qu'il ou elle le devine.",
+        "ar": "لنفكّر في عدد من ستة أرقام فيه صفر في الوسط، ونقوله على أجزاء لشخص آخر ليحزره."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Un vídeo de cocina tiene 98 700 visitas y uno de magia, 102 300. ¿Cuál tiene más? ¿Cuántas más?",
+        "va": "Un vídeo de cuina té 98 700 visites i un de màgia, 102 300. Quin en té més? Quantes més?",
+        "en": "A cooking video has 98 700 views and a magic video has 102 300. Which has more? How many more?",
+        "fr": "Une vidéo de cuisine a 98 700 vues et une vidéo de magie, 102 300. Laquelle en a le plus ? Combien de plus ?",
+        "ar": "لفيديو طبخ 98 700 مشاهدة، ولفيديو ألعاب سحرية 102 300. أيهما له مشاهدات أكثر؟ وبكم؟"
+      },
+      "pista": {
+        "es": "Mira primero cuántas cifras tiene cada número. Después cuenta hacia arriba: de 98 700 a 100 000, y de ahí a 102 300.",
+        "va": "Mira primer quantes xifres té cada nombre. Després compta cap amunt: de 98 700 a 100 000, i d'ahí a 102 300.",
+        "en": "First look at how many digits each number has. Then count up: from 98 700 to 100 000, and from there to 102 300.",
+        "fr": "Regarde d'abord combien de chiffres a chaque nombre. Ensuite, compte en montant : de 98 700 à 100 000, puis jusqu'à 102 300.",
+        "ar": "لننظر أولًا كم رقمًا في كل عدد. ثم نعدّ صعودًا: من 98 700 إلى 100 000، ومن هناك إلى 102 300."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "102300 - 98700",
+        "resultado": 3600,
+        "unidad": "unidades",
+        "texto": {
+          "es": "El de magia: tiene 3600 visitas más.",
+          "va": "El de màgia: té 3600 visites més.",
+          "en": "The magic one: it has 3600 more views.",
+          "fr": "Celle de magie : elle a 3600 vues de plus.",
+          "ar": "فيديو الألعاب السحرية: له 3600 مشاهدة أكثر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos números que estén uno a cada lado de 100 000.",
+        "va": "Inventa'n tu una amb dos nombres que estiguen un a cada costat de 100 000.",
+        "en": "Make one up with two numbers, one on each side of 100 000.",
+        "fr": "Invente une question avec deux nombres, un de chaque côté de 100 000.",
+        "ar": "لنخترع مسألة بعددين، واحد أصغر من 100 000 وآخر أكبر منه."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 0,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar lo de 4.º: Dani y cuatro personas más se reparten 135 cromos a partes iguales. ¿Cuántos le tocan a cada una?",
+        "va": "Per a recordar el de 4t: Dani i quatre persones més es repartixen 135 cromos a parts iguals. Quants en toquen a cada una?",
+        "en": "Let's remember 4th year: Dani and four other people share out 135 stickers equally. How many does each one get?",
+        "fr": "Pour se souvenir de la 4e année : Dani et quatre autres personnes se partagent 135 images en parts égales. Combien chaque personne en reçoit-elle ?",
+        "ar": "لنتذكّر ما تعلّمناه في الصف الرابع: يتقاسم داني وأربعة أشخاص آخرون 135 ملصقًا بالتساوي. كم ملصقًا لكل شخص؟"
+      },
+      "pista": {
+        "es": "¿Cuántas personas son en total? Reparte primero 100 y después los 35 que quedan.",
+        "va": "Quantes persones són en total? Repartix primer 100 i després els 35 que queden.",
+        "en": "How many people are there altogether? Share out 100 first and then the 35 that are left.",
+        "fr": "Combien de personnes y a-t-il en tout ? Partage d'abord 100, puis les 35 qui restent.",
+        "ar": "كم عدد الأشخاص جميعًا؟ لنوزّع أولًا 100، ثم 35 الباقية."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "135 : 5",
+        "resultado": 27,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Le tocan 27 cromos a cada persona.",
+          "va": "Toquen 27 cromos a cada persona.",
+          "en": "Each person gets 27 stickers.",
+          "fr": "Chaque personne reçoit 27 images.",
+          "ar": "لكل شخص 27 ملصقًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de repartir en la que quien reparte también se lleve su parte.",
+        "va": "Inventa'n tu una de repartir en què qui repartix també s'emporte la seua part.",
+        "en": "Make one up about sharing where the person sharing out gets a part too.",
+        "fr": "Invente une question de partage où la personne qui partage reçoit aussi sa part.",
+        "ar": "لنخترع مسألة توزيع يأخذ فيها الموزّع نصيبه أيضًا."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "99 999 está lleno de nueves y 100 000 casi todo son ceros. ¿Por qué es mayor 100 000? Explícamelo como si nunca lo hubiera pensado.",
+        "va": "99 999 està ple de nous i 100 000 quasi tot són zeros. Per què és major 100 000? Explica-m'ho com si no ho haguera pensat mai.",
+        "en": "99 999 is full of nines and 100 000 is nearly all zeros. Why is 100 000 greater? Explain it to me as if I had never thought about it.",
+        "fr": "99 999 est plein de neuf et 100 000 n'a presque que des zéros. Pourquoi 100 000 est-il plus grand ? Explique-le-moi comme si je n'y avais jamais pensé.",
+        "ar": "العدد 99 999 مليء بالتسعات، والعدد 100 000 كله أصفار تقريبًا. لماذا 100 000 أكبر؟ اشرحوا لي كأنني لم أفكّر في ذلك قط."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, escribid los dos números uno debajo del otro, con las unidades en la misma columna.",
+        "va": "Si no sap per on començar, escriviu els dos nombres un davall de l'altre, amb les unitats en la mateixa columna.",
+        "en": "If they don't know where to start, write the two numbers one under the other, with the ones in the same column.",
+        "fr": "Si votre enfant ne sait pas par où commencer, écrivez les deux nombres l'un sous l'autre, avec les unités dans la même colonne.",
+        "ar": "إذا صعُبت البداية، اكتبوا العددين أحدهما تحت الآخر، بحيث تكون الآحاد في العمود نفسه."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No busquéis una frase exacta. Vale si cuenta que el 1 ocupa un sitio al que el otro número no llega. Podéis seguir con: «¿Qué número va justo después de 99 999?».",
+          "va": "No busqueu una frase exacta. Val si conta que l'1 ocupa un lloc on l'altre nombre no arriba. Podeu continuar amb: «Quin nombre va just després de 99 999?».",
+          "en": "Don't look for exact words. It works if they say that the 1 sits in a place the other number does not reach. You can carry on with: “Which number comes right after 99 999?”.",
+          "fr": "Ne cherchez pas une phrase exacte. L'idée y est si votre enfant dit que le 1 occupe une place que l'autre nombre n'atteint pas. Vous pouvez continuer avec : « Quel nombre vient juste après 99 999 ? ».",
+          "ar": "لا تبحثوا عن جملة محددة. يكفي أن يقال إن الرقم 1 في خانة لا يصل إليها العدد الآخر. ويمكنكم المتابعة بسؤال: «ما العدد الذي يأتي مباشرة بعد 99 999؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "c7d8bc295f70"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "c7d8bc295f70"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "c7d8bc295f70"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "c7d8bc295f70"
+      }
+    }
+  }
+}

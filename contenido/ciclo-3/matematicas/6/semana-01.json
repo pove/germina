@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s01",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 1,
+  "tipo": "tema",
+  "titulo": {
+    "es": "¡Un millón de granos!",
+    "va": "Un milió de grans!",
+    "en": "A million grains!",
+    "fr": "Un million de grains !",
+    "ar": "مليون حبة!"
+  },
+  "objetivo": {
+    "es": "Esta semana se hacen una idea de cómo de grande es un millón, y hasta mil millones: cuentan un poco, calculan el resto de cabeza y piensan si un número grande tiene sentido.",
+    "va": "Aquesta setmana es fan una idea de com és de gran un milió (millón), i fins a mil milions (mil millones): compten un poc, calculen la resta de cap i pensen si un nombre gran té sentit.",
+    "en": "This week they get a feel for how big a million (millón) is, and even a billion (mil millones): they count a little, work out the rest in their heads and think about whether a large number makes sense.",
+    "fr": "Cette semaine, on se fait une idée de la grandeur d'un million (millón), et même d'un milliard (mil millones) : on compte un peu, on calcule le reste de tête et on se demande si un grand nombre a du sens.",
+    "ar": "هذا الأسبوع يكوّنون فكرة عن مقدار المليون (millón)، وحتى المليار (mil millones): يعدّون القليل، ويحسبون الباقي ذهنيًا، ويفكّرون هل العدد الكبير معقول."
+  },
+  "comoAyudar": {
+    "es": "No hace falta que sepáis la respuesta: preguntad «¿cómo podríamos averiguarlo?» y dejad que decida qué contar y qué calcular.",
+    "va": "No cal que sapieu la resposta: pregunteu «com podríem esbrinar-ho?» i deixeu que decidisca què comptar i què calcular.",
+    "en": "You don't need to know the answer: ask “How could we find out?” and let them decide what to count and what to work out.",
+    "fr": "Vous n'avez pas besoin de connaître la réponse : demandez « comment pourrait-on le savoir ? » et laissez votre enfant décider quoi compter et quoi calculer.",
+    "ar": "لا يلزم أن تعرفوا الجواب: اسألوا «كيف يمكننا أن نعرف؟» ودعوهم يقرّرون ماذا نعدّ وماذا نحسب."
+  },
+  "saberes": [
+    "matematicas.numeros.millar",
+    "matematicas.numeros.usos-sociales",
+    "matematicas.operaciones.calculo-mental"
+  ],
+  "criterios": [
+    "matematicas.c3.5.1",
+    "matematicas.c3.3.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "¿Cuántas cucharitas son un millón?",
+      "va": "Quantes culleretes són un milió?",
+      "en": "How many teaspoons make a million?",
+      "fr": "Combien de petites cuillères pour un million ?",
+      "ar": "كم ملعقة صغيرة في المليون؟"
+    },
+    "material": [
+      {
+        "es": "Un poco de arroz crudo",
+        "va": "Un poc d'arròs cru",
+        "en": "A little uncooked rice",
+        "fr": "Un peu de riz cru",
+        "ar": "قليل من الأرز غير المطبوخ"
+      },
+      {
+        "es": "Una cucharita",
+        "va": "Una cullereta",
+        "en": "A teaspoon",
+        "fr": "Une petite cuillère",
+        "ar": "ملعقة صغيرة"
+      },
+      {
+        "es": "Un plato",
+        "va": "Un plat",
+        "en": "A plate",
+        "fr": "Une assiette",
+        "ar": "صحن"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Llenad una cucharita de arroz, sin montaña. Antes de contar, cada persona dice cuántos granos cree que hay.",
+          "va": "Ompliu una cullereta d'arròs, sense muntanya. Abans de comptar, cada persona diu quants grans creu que hi ha.",
+          "en": "Fill a teaspoon with rice, level with the edge. Before counting, each person says how many grains they think there are.",
+          "fr": "Remplissez une petite cuillère de riz, à ras bord. Avant de compter, chaque personne dit combien de grains il y a, à son avis.",
+          "ar": "املؤوا ملعقة صغيرة بالأرز حتى الحافة فقط. قبل العدّ، يقول كل شخص كم حبة يظن أن فيها."
+        }
+      },
+      {
+        "pictograma": "plato",
+        "texto": {
+          "es": "Volcadla en el plato y contad los granos en montones de 10. Redondead el total a un número fácil para calcular, por ejemplo 200.",
+          "va": "Aboqueu-la en el plat i compteu els grans en munts de 10. Arrodoniu el total a un nombre fàcil per a calcular, per exemple 200.",
+          "en": "Tip it onto the plate and count the grains in piles of 10. Round the total to a number that is easy to work with, for example 200.",
+          "fr": "Versez-la dans l'assiette et comptez les grains par tas de 10. Arrondissez le total à un nombre facile pour calculer, par exemple 200.",
+          "ar": "أفرغوها في الصحن وعدّوا الحبات في أكوام من 10. قرّبوا المجموع إلى عدد يسهل الحساب به، مثل 200."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "¿Cuántas cucharitas harían falta para un millón de granos? Con 200 en cada una: {{1 000 000 : 200 = 5000}}. Haced la cuenta con vuestro número.",
+          "va": "Quantes culleretes farien falta per a un milió de grans? Amb 200 en cada una: {{1 000 000 : 200 = 5000}}. Feu el compte amb el vostre nombre.",
+          "en": "How many teaspoons would you need for a million grains? With 200 in each: {{1 000 000 : 200 = 5000}}. Work it out with your own number.",
+          "fr": "Combien de petites cuillères faudrait-il pour un million de grains ? Avec 200 dans chacune : {{1 000 000 : 200 = 5000}}. Faites le calcul avec votre nombre.",
+          "ar": "كم ملعقة صغيرة نحتاج لمليون حبة؟ إذا كان في كل واحدة 200: {{1 000 000 : 200 = 5000}}. احسبوا بعددكم أنتم."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "En una cucharita caben unos 5 ml, así que 5000 cucharitas son {{5000 × 5 = 25 000}} ml: 25 litros. ¿Dónde cabría vuestro millón: en una mochila, en la nevera, en la bañera?",
+          "va": "En una cullereta caben uns 5 ml, així que 5000 culleretes són {{5000 × 5 = 25 000}} ml: 25 litres. On cabria el vostre milió: en una motxilla, en la nevera, en la banyera?",
+          "en": "A teaspoon holds about 5 ml, so 5000 teaspoons are {{5000 × 5 = 25 000}} ml: 25 litres. Where would your million fit: in a backpack, in the fridge, in the bath?",
+          "fr": "Une petite cuillère contient environ 5 ml, donc 5000 cuillères font {{5000 × 5 = 25 000}} ml : 25 litres. Où tiendrait votre million : dans un sac à dos, dans le frigo, dans la baignoire ?",
+          "ar": "تتسع الملعقة الصغيرة لنحو 5 مل، إذن 5000 ملعقة هي {{5000 × 5 = 25 000}} مل: 25 لترًا. أين يتسع مليونكم: في حقيبة ظهر، أم في الثلاجة، أم في حوض الاستحمام؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Buscad mil granos en vez de un millón: ¿cuántas cucharitas son? Después pensad cuántas veces cabe mil en un millón.",
+      "va": "Busqueu mil grans en compte d'un milió: quantes culleretes són? Després penseu quantes vegades cap mil en un milió.",
+      "en": "Look for a thousand grains instead of a million: how many teaspoons is that? Then think how many times a thousand fits into a million.",
+      "fr": "Cherchez mille grains au lieu d'un million : combien de petites cuillères ? Puis demandez-vous combien de fois mille tient dans un million.",
+      "ar": "ابحثوا عن ألف حبة بدل مليون: كم ملعقة صغيرة هي؟ ثم فكّروا كم مرة يدخل الألف في المليون."
+    },
+    "masDificil": {
+      "es": "¿Y mil millones de granos? Decid cuántos litros serían sin volver a empezar la cuenta. ¿Cabrían en vuestra casa?",
+      "va": "I mil milions de grans? Digueu quants litres serien sense tornar a començar el compte. Cabrien en la vostra casa?",
+      "en": "And a billion grains? Say how many litres that would be without starting all over again. Would they fit in your home?",
+      "fr": "Et un milliard de grains ? Dites combien de litres cela ferait sans recommencer le calcul. Est-ce que cela tiendrait chez vous ?",
+      "ar": "وماذا عن مليار حبة؟ قولوا كم لترًا تكون دون إعادة الحساب من البداية. هل يتسع لها بيتكم؟"
+    },
+    "paraQueSirve": {
+      "es": "Un millón se escribe en un segundo y cuesta mucho imaginarlo. Contar un poco y multiplicar ayuda a ver si un número de una noticia es mucho o poco.",
+      "va": "Un milió s'escriu en un segon i costa molt d'imaginar. Comptar un poc i multiplicar ajuda a veure si un nombre d'una notícia és molt o poc.",
+      "en": "A million takes a second to write and is very hard to picture. Counting a little and multiplying helps to see whether a number in the news is a lot or a little.",
+      "fr": "Un million s'écrit en une seconde et il est très difficile à imaginer. Compter un peu puis multiplier aide à voir si un nombre dans une information est grand ou petit.",
+      "ar": "يُكتب المليون في ثانية ويصعب جدًا تخيّله. عدّ القليل ثم الضرب يساعدان على معرفة هل العدد في خبر ما كبير أم صغير."
+    },
+    "aviso": {
+      "es": "Los granos son pequeños: guardadlos lejos de hermanos o hermanas pequeños.",
+      "va": "Els grans són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "The grains are small: keep them away from younger brothers and sisters.",
+      "fr": "Les grains sont petits : gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "الحبات صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Un paquete trae 500 folios. ¿Cuántos paquetes hacen falta para juntar un millón de folios?",
+        "va": "Un paquet porta 500 fulls. Quants paquets fan falta per a ajuntar un milió de fulls?",
+        "en": "A pack has 500 sheets of paper. How many packs does it take to get a million sheets?",
+        "fr": "Un paquet contient 500 feuilles. Combien de paquets faut-il pour réunir un million de feuilles ?",
+        "ar": "في كل رزمة 500 ورقة. كم رزمة نحتاج لنجمع مليون ورقة؟"
+      },
+      "pista": {
+        "es": "Con 2 paquetes ya tienes 1000 folios. ¿Cuántas veces cabe 1000 en un millón?",
+        "va": "Amb 2 paquets ja tens 1000 fulls. Quantes vegades cap 1000 en un milió?",
+        "en": "With 2 packs you already have 1000 sheets. How many times does 1000 fit into a million?",
+        "fr": "Avec 2 paquets, tu as déjà 1000 feuilles. Combien de fois 1000 tient-il dans un million ?",
+        "ar": "برزمتين يصبح عندنا 1000 ورقة. كم مرة يدخل 1000 في المليون؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1000000 : 500",
+        "resultado": 2000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hacen falta 2000 paquetes.",
+          "va": "Fan falta 2000 paquets.",
+          "en": "It takes 2000 packs.",
+          "fr": "On arrive au million avec 2000 paquets.",
+          "ar": "نحتاج إلى 2000 رزمة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de «¿cuántos hacen falta para un millón?» con algo que se venda en cajas.",
+        "va": "Inventa'n tu una de «quants en fan falta per a un milió?» amb alguna cosa que es venga en caixes.",
+        "en": "Make up a “how many do you need for a million?” one with something sold in boxes.",
+        "fr": "Invente une question « combien en faut-il pour un million ? » avec quelque chose qui se vend en boîtes.",
+        "ar": "لنخترع مسألة «كم نحتاج لنصل إلى مليون؟» عن شيء يُباع في علب."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "En la ciudad de València viven unas 840 000 personas. ¿Cuántas faltan para llegar al millón, más o menos?",
+        "va": "A la ciutat de València viuen unes 840 000 persones. Quantes en falten per a arribar al milió, més o menys?",
+        "en": "About 840 000 people live in the city of València. Roughly how many more would make a million?",
+        "fr": "Environ 840 000 personnes vivent dans la ville de València. Combien en manque-t-il pour arriver au million, à peu près ?",
+        "ar": "يعيش في مدينة بلنسية نحو 840 000 شخص. كم شخصًا ينقص تقريبًا للوصول إلى المليون؟"
+      },
+      "pista": {
+        "es": "Un millón son mil miles. ¿Cuánto falta de 840 a 1000?",
+        "va": "Un milió són mil milers. Quant falta de 840 a 1000?",
+        "en": "A million is a thousand thousands (millares). How far is it from 840 to 1000?",
+        "fr": "Un million, c'est mille milliers (millares). Combien de 840 à 1000 ?",
+        "ar": "المليون هو ألف ألف. كم من 840 إلى 1000؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1000000 - 840000",
+        "resultado": 160000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Faltan unas 160 000 personas.",
+          "va": "Falten unes 160 000 persones.",
+          "en": "About 160 000 more people.",
+          "fr": "Il manque environ 160 000 personnes.",
+          "ar": "ينقص نحو 160 000 شخص."
+        }
+      },
+      "inventala": {
+        "es": "Busca o imagina un número de una noticia que pase de cien mil y pregunta cuánto le falta, o le sobra, para el millón.",
+        "va": "Busca o imagina un nombre d'una notícia que passe de cent mil i pregunta quant li falta, o li sobra, per al milió.",
+        "en": "Find or imagine a number in the news that is over a hundred thousand and ask how far it is from a million.",
+        "fr": "Cherche ou imagine un nombre d'une information qui dépasse cent mille et demande combien il lui manque, ou combien il a de trop, pour faire un million.",
+        "ar": "لنبحث عن عدد في خبر يتجاوز مئة ألف، أو نتخيّله، ونسأل كم ينقصه أو يزيد عليه للوصول إلى المليون."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "tiempo",
+      "texto": {
+        "es": "Un millón de segundos son unos 12 días. ¿Cuántos días son, más o menos, mil millones de segundos? ¿Crees que has vivido tanto?",
+        "va": "Un milió de segons són uns 12 dies. Quants dies són, més o menys, mil milions de segons? Creus que has viscut tant?",
+        "en": "A million seconds is about 12 days. Roughly how many days is a billion seconds? Do you think you have lived that long?",
+        "fr": "Un million de secondes, c'est environ 12 jours. Combien de jours font, à peu près, un milliard de secondes ? Crois-tu avoir vécu aussi longtemps ?",
+        "ar": "مليون ثانية هي نحو 12 يومًا. كم يومًا تقريبًا هي مليار ثانية؟ هل تظنون أنكم عشتم كل هذا الوقت؟"
+      },
+      "pista": {
+        "es": "Mil millones es mil veces un millón. Y para saber si has vivido tanto, piensa que 10 años son unos 3650 días.",
+        "va": "Mil milions és mil vegades un milió. I per a saber si has viscut tant, pensa que 10 anys són uns 3650 dies.",
+        "en": "A billion is a thousand times a million. And to know if you have lived that long, remember that 10 years is about 3650 days.",
+        "fr": "Un milliard, c'est mille fois un million. Et pour savoir si tu as vécu aussi longtemps, pense que 10 ans font environ 3650 jours.",
+        "ar": "المليار هو ألف مرة مليون. ولنعرف هل عشنا كل هذا الوقت، لنتذكّر أن 10 سنوات هي نحو 3650 يومًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12 × 1000",
+        "resultado": 12000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unos 12 000 días, ¡más de 30 años!",
+          "va": "Uns 12 000 dies, més de 30 anys!",
+          "en": "About 12 000 days: more than 30 years!",
+          "fr": "Environ 12 000 jours : plus de 30 ans !",
+          "ar": "نحو 12 000 يوم: أكثر من 30 سنة!"
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un millón de pasos: ¿cuántos días tardarías en darlos?",
+        "va": "Inventa'n tu una amb un milió de passos: quants dies tardaries a fer-los?",
+        "en": "Make one up about a million steps: how many days would it take you?",
+        "fr": "Invente une question avec un million de pas : combien de jours te faudrait-il ?",
+        "ar": "لنخترع مسألة عن مليون خطوة: كم يومًا نحتاج لنمشيها؟"
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 0,
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Para recordar lo de 5.º: en una clase de 24 niños y niñas, {{3/4}} van andando al cole. ¿Cuántas personas son?",
+        "va": "Per a recordar el de 5é: en una classe de 24 xiquets i xiquetes, {{3/4}} van caminant a l'escola. Quantes persones són?",
+        "en": "Let's remember 5th year: in a class of 24 children, {{3/4}} walk to school. How many children is that?",
+        "fr": "Pour se souvenir de la 5e année : dans une classe de 24 enfants, {{3/4}} vont à l'école à pied. Combien d'enfants est-ce ?",
+        "ar": "لنتذكّر ما تعلّمناه في الصف الخامس: في قسم فيه 24 طفلًا وطفلة، {{3/4}} منهم يذهبون إلى المدرسة مشيًا. كم عددهم؟"
+      },
+      "pista": {
+        "es": "Haz primero 4 grupos iguales. ¿Cuántas personas hay en uno? ¿Y en 3?",
+        "va": "Fes primer 4 grups iguals. Quantes persones hi ha en un? I en 3?",
+        "en": "First make 4 equal groups. How many children are there in one? And in 3?",
+        "fr": "Fais d'abord 4 groupes égaux. Combien d'enfants y a-t-il dans un groupe ? Et dans 3 ?",
+        "ar": "لنكوّن أولًا 4 مجموعات متساوية. كم طفلًا في مجموعة واحدة؟ وفي 3 مجموعات؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "24 : 4 × 3",
+        "resultado": 18,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Van andando 18.",
+          "va": "Van caminant 18.",
+          "en": "18 children walk to school.",
+          "fr": "18 enfants y vont à pied.",
+          "ar": "يذهب 18 منهم مشيًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tu clase o tu familia y una fracción que salga justa.",
+        "va": "Inventa'n tu una amb la teua classe o la teua família i una fracció que isca justa.",
+        "en": "Make one up with your class or your family and a fraction (fracción) that comes out exactly.",
+        "fr": "Invente une question avec ta classe ou ta famille et une fraction (fracción) qui tombe juste.",
+        "ar": "لنخترع مسألة عن القسم أو العائلة بكسر (fracción) يعطي عددًا صحيحًا."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Cómo le explicarías a alguien más pequeño lo grande que es un millón? Usa algo que tengamos en casa.",
+        "va": "Com li explicaries a algú més menut com és de gran un milió? Usa alguna cosa que tinguem a casa.",
+        "en": "How would you explain to someone younger how big a million is? Use something we have at home.",
+        "fr": "Comment expliquerais-tu à quelqu'un de plus jeune la grandeur d'un million ? Sers-toi de quelque chose qu'on a à la maison.",
+        "ar": "كيف نشرح لمن هو أصغر سنًا كم هو كبير المليون؟ لنستعمل شيئًا موجودًا في البيت."
+      },
+      "pista": {
+        "es": "Si no se le ocurre nada, empezad por mil: ¿de qué podría haber mil en casa? ¿Y mil veces eso?",
+        "va": "Si no se li ocorre res, comenceu per mil: de què en podria haver mil a casa? I mil vegades això?",
+        "en": "If nothing comes to mind, start with a thousand: what could there be a thousand of at home? And a thousand times that?",
+        "fr": "Si aucune idée ne vient, commencez par mille : de quoi pourrait-il y avoir mille à la maison ? Et mille fois cela ?",
+        "ar": "إذا لم تخطر أي فكرة، ابدؤوا بالألف: ما الشيء الذي قد يكون في البيت ألف منه؟ وماذا عن ألف مرة من ذلك؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Escuchad hasta el final. Lo que importa es que se vea que un millón son mil veces mil. Podéis preguntar: «¿Cómo sabes que eso llega al millón?».",
+          "va": "Escolteu fins al final. El que importa és que es veja que un milió són mil vegades mil. Podeu preguntar: «Com saps que això arriba al milió?».",
+          "en": "Listen to the end. What matters is seeing that a million is a thousand times a thousand. You can ask: “How do you know that reaches a million?”.",
+          "fr": "Écoutez jusqu'au bout. L'important est de voir qu'un million, c'est mille fois mille. Vous pouvez demander : « Comment sais-tu que cela fait un million ? ».",
+          "ar": "استمعوا حتى النهاية. المهم أن يظهر أن المليون هو ألف مرة ألف. ويمكنكم أن تسألوا: «كيف عرفنا أن هذا يصل إلى المليون؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "87c07e2cd4ea"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "87c07e2cd4ea"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "87c07e2cd4ea"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "87c07e2cd4ea"
+      }
+    }
+  }
+}
