@@ -35,7 +35,49 @@ describe('evaluar', () => {
   });
 });
 
+describe('lo que se escribe en el 3.er ciclo', () => {
+  it.each([
+    ['3/4 + 1/4', '1'],
+    ['1/2 + 1/4', '0,75'],
+    ['2 × 3/4', '1,5'],
+    ['12 : 3/4', '16'], // la fracción ata más que «:»
+    ['25 % × 80', '20'],
+    ['100% - 25%', '0,75'],
+    ['5²', '25'],
+    ['2 × 3²', '18'],
+    ['(2 + 1)³', '27'],
+    ['10⁶', '1000000'],
+    ['1 250 000 + 1', '1250001'],
+    ['12\u00a0500,5 × 2', '25001'],
+    ['−3', '-3'],
+    ['−3 + 5', '2'],
+    ['2 × (−3 + 5)', '4'],
+  ])('%s = %s', (t, r) => expect(calcula(t)).toBe(r));
+
+  it.each(['3/0', '1/2/3', '1,5/2', '(1 + 2)/3', '3/', '/4', '2 + −3', '10⁹⁹', '% 5', '12 50', 'π × 2'])('rechaza «%s»', (t) => {
+    expect(() => evaluar(t, { decimales: true })).toThrow(ErrorOperacion);
+  });
+
+  it.each(['3/4', '25%', '5²'])('sin decimales, tampoco «%s»', (t) => {
+    expect(() => evaluar(t, { soloEnteros: true })).toThrow(ErrorOperacion);
+  });
+});
+
 describe('comprobarIgualdad', () => {
+  it('comparaciones y redondeos', () => {
+    expect(comprobarIgualdad('1/4 < 1/2 < 3/4').estado).toBe('cuadra');
+    expect(comprobarIgualdad('−3 > 2').estado).toBe('no-cuadra');
+    expect(comprobarIgualdad('6/8 = 3/4 > 1/2').estado).toBe('cuadra');
+    expect(comprobarIgualdad('25 % = 25/100 = 0,25').estado).toBe('cuadra');
+    expect(comprobarIgualdad('2,4 ≈ 2').estado).toBe('cuadra');
+    expect(comprobarIgualdad('1580 ≈ 2000').estado).toBe('cuadra');
+    expect(comprobarIgualdad('2,6 ≈ 2').estado).toBe('no-cuadra');
+    expect(comprobarIgualdad('49 × 21 ≈ 50 × 20').estado).toBe('cuadra');
+    expect(comprobarIgualdad('49 × 21 ≈ 50 × 30').estado).toBe('no-cuadra');
+    expect(comprobarIgualdad('π × 10 ≈ 31,4').estado).toBe('cuadra');
+    expect(comprobarIgualdad('π × 10 = 31,4').estado).toBe('no-evaluable');
+  });
+
   it('cuadra, no cuadra y cadenas', () => {
     expect(comprobarIgualdad('42 − 17 = 25').estado).toBe('cuadra');
     expect(comprobarIgualdad('42 − 17 = 24').estado).toBe('no-cuadra');
