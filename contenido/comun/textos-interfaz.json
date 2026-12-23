@@ -87,11 +87,14 @@
   "curso.2": { "es": "2.º", "va": "2n", "en": "2nd year", "fr": "2e année", "ar": "الصف الثاني" },
   "curso.3": { "es": "3.º", "va": "3r", "en": "3rd year", "fr": "3e année", "ar": "الصف الثالث" },
   "curso.4": { "es": "4.º", "va": "4t", "en": "4th year", "fr": "4e année", "ar": "الصف الرابع" },
+  "curso.5": { "es": "5.º", "va": "5é", "en": "5th year", "fr": "5e année", "ar": "الصف الخامس" },
+  "curso.6": { "es": "6.º", "va": "6é", "en": "6th year", "fr": "6e année", "ar": "الصف السادس" },
   "banda.vuestros": { "es": "Vuestros cursos", "va": "Els vostres cursos", "en": "Your years", "fr": "Vos années", "ar": "صفوفكم" },
   "banda.otros": { "es": "Otros cursos", "va": "Altres cursos", "en": "Other years", "fr": "Autres années", "ar": "صفوف أخرى" },
   "curso.etiqueta": { "es": "Curso", "va": "Curs", "en": "Year", "fr": "Année", "ar": "الصف" },
   "ciclo.1": { "es": "1.er ciclo", "va": "1r cicle", "en": "1st cycle", "fr": "1er cycle", "ar": "الحلقة الأولى" },
   "ciclo.2": { "es": "2.º ciclo", "va": "2n cicle", "en": "2nd cycle", "fr": "2e cycle", "ar": "الحلقة الثانية" },
+  "ciclo.3": { "es": "3.er ciclo", "va": "3r cicle", "en": "3rd cycle", "fr": "3e cycle", "ar": "الحلقة الثالثة" },
 
   "cambio_curso.pregunta": {
     "es": "¿Vuestro hijo o hija ha pasado a {curso}?",
@@ -103,11 +106,11 @@
   "cambio_curso.si": { "es": "Sí, ya está en {curso}", "va": "Sí, ja està en {curso}", "en": "Yes, now in {curso}", "fr": "Oui, maintenant en {curso}", "ar": "نعم، الآن في {curso}" },
   "cambio_curso.no": { "es": "No, sigue en el mismo curso", "va": "No, continua en el mateix curs", "en": "No, still in the same year", "fr": "Non, toujours dans la même année", "ar": "لا، في الصف نفسه" },
   "cambio_curso.fin_ciclo": {
-    "es": "¡Ha terminado el 2.º ciclo! Si os apetece, podéis seguir con los retos de verano.",
-    "va": "Ha acabat el 2n cicle! Si us abellix, podeu continuar amb els reptes d'estiu.",
-    "en": "The 2nd cycle is finished! If you like, you can carry on with the summer challenges.",
-    "fr": "Le 2e cycle est terminé ! Si vous en avez envie, vous pouvez continuer avec les défis de l'été.",
-    "ar": "انتهت الحلقة الثانية! إن أحببتم، يمكنكم متابعة تحديات الصيف."
+    "es": "¡Ha terminado la Primaria! Gracias por todos estos ratos de matemáticas en compañía. Si os apetece, podéis seguir con los retos de verano.",
+    "va": "Ha acabat la Primària! Gràcies per totes estes estones de matemàtiques en companyia. Si us abellix, podeu continuar amb els reptes d'estiu.",
+    "en": "Primary school is finished! Thank you for all this maths time together. If you like, you can carry on with the summer challenges.",
+    "fr": "L'école primaire est terminée ! Merci pour tous ces moments de maths ensemble. Si vous en avez envie, vous pouvez continuer avec les défis de l'été.",
+    "ar": "انتهت المرحلة الابتدائية! شكرًا على كل هذه الأوقات مع الرياضيات معًا. إن أحببتم، يمكنكم متابعة تحديات الصيف."
   },
   "cambio_curso.seguir": { "es": "Seguir", "va": "Continuar", "en": "Carry on", "fr": "Continuer", "ar": "تابعوا" },
   "cambio_curso.ver_verano": { "es": "Ver los retos de verano", "va": "Veure els reptes d'estiu", "en": "See the summer challenges", "fr": "Voir les défis de l'été", "ar": "شاهدوا تحديات الصيف" },
@@ -225,6 +228,7 @@
   "aprenden.trimestre": { "es": "Trimestre {n}", "va": "Trimestre {n}", "en": "Term {n}", "fr": "Trimestre {n}", "ar": "الفصل {n}" },
   "aprenden.ciclo_titulo.1": { "es": "Lo que se trabaja en 1.º y 2.º", "va": "El que es treballa en 1r i 2n", "en": "What is covered in the 1st and 2nd years", "fr": "Ce qu'on travaille en 1re et 2e année", "ar": "ما يُعمل عليه في الصفّين الأول والثاني" },
   "aprenden.ciclo_titulo.2": { "es": "Lo que se trabaja en 3.º y 4.º", "va": "El que es treballa en 3r i 4t", "en": "What is covered in the 3rd and 4th years", "fr": "Ce qu'on travaille en 3e et 4e année", "ar": "ما يُعمل عليه في الصفّين الثالث والرابع" },
+  "aprenden.ciclo_titulo.3": { "es": "Lo que se trabaja en 5.º y 6.º", "va": "El que es treballa en 5é i 6é", "en": "What is covered in the 5th and 6th years", "fr": "Ce qu'on travaille en 5e et 6e année", "ar": "ما يُعمل عليه في الصفّين الخامس والسادس" },
 
   "buscar.titulo": { "es": "Buscar en las semillas", "va": "Cercar en les llavors", "en": "Search the seeds", "fr": "Rechercher dans les graines", "ar": "البحث في البذور" },
   "buscar.etiqueta": { "es": "¿Qué queréis buscar?", "va": "Què voleu cercar?", "en": "What would you like to find?", "fr": "Que voulez-vous chercher ?", "ar": "عمّ تريدون البحث؟" },
