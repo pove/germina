@@ -592,8 +592,8 @@ describe('pictogramas', () => {
   const ruta = (n) => `src/assets/pictos/${n}.svg`;
   const esquema = JSON.parse(readFileSync(join(RAIZ, 'config/esquemas/semilla.schema.json'), 'utf8'));
 
-  it('los 56 de la lista del esquema existen y están bien hechos', () => {
-    expect(esquema.$defs.pictograma.enum).toHaveLength(56);
+  it('los 61 de la lista del esquema existen y están bien hechos', () => {
+    expect(esquema.$defs.pictograma.enum).toHaveLength(61);
     expect(validarContenido().errores.filter((e) => e.archivo.startsWith('src/assets/pictos'))).toEqual([]);
   });
 
