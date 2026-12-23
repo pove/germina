@@ -113,6 +113,22 @@ Una opción «Buscar» en el menú para saber en qué semanas y cursos sale un t
 
 **Comprobación:** `npm run check` pasa. Los tests de extremo a extremo cubren, en `es` y `ar`: abrir Buscar desde el menú, encontrar el millar en 3.º y no en el 1.er ciclo, ir a la semana y volver con la búsqueda intacta, y una búsqueda sin nada. axe sin infracciones serias ni críticas.
 
+## Etapa 12. 3.er ciclo de Matemáticas (5.º y 6.º)
+
+Abre Germina a 5.º y 6.º, con lo que quedan cubiertos los seis cursos de Primaria.
+
+- [x] **Criterios** de evaluación del 3.er ciclo en `config/curriculo/matematicas.json` y tipos de problema `fraccion`, `porcentaje`, `proporcionalidad` y `probabilidad`.
+- [x] **Notación y validador:** decimales, fracciones, porcentajes, potencias, negativos y comparaciones (4.4), y la regla 11, con sus tests.
+- [x] **Especificación.** Alcance (1), bienvenida (3), cambio de curso (4.2), notación (4.4) y reglas para 10 a 12 años (4.5). Revisada por Claude el 23-12-2026, por encargo de la persona responsable del proyecto.
+- [x] **Mapa** `contenido/ciclo-3/matematicas/mapa-semanas.json`: 41 semanas y 10 retos de verano para 5.º y 6.º. Revisado por Claude el 23-12-2026, por encargo de la persona responsable del proyecto. El reparto entre los dos cursos es decisión del centro (art. 22.4), que lo puede cambiar.
+- [x] **Textos del ciclo:** `objetivos.json`, términos de clase en `glosario.json`, una idea para 5.º y 6.º en `como-ayudar.json` y textos de la interfaz.
+- [x] **Aplicación:** `matematicas` activa en el ciclo 3, bienvenida, Ajustes y banda hasta 6.º, cambio de 4.º a 5.º, final de la Primaria después de 6.º y enlace del jardín con cursos del ciclo 3.
+- [x] **Pictogramas:** `cubo`, `cuadricula`, `sectores`, `compas` y `ejes`.
+- [x] **Semillas modelo:** la semana 1 de 5.º y la de 6.º, que fijan el tono del ciclo. El español lo ha revisado Claude; la revisión docente y la de las traducciones siguen pendientes.
+- [ ] **Contenido, por tandas**, con las mismas condiciones que en la etapa 9: semanas 2-8, 9-15, 16-22, 23-28, 29-35 y 36-41 de 5.º y 6.º, y retos de verano 1-10.
+
+**Comprobación:** `npm run check` pasa. Los tests de extremo a extremo cubren, en `es` y `ar`, la bienvenida con 5.º → semana actual; y, en `es`, el cambio de 4.º a 5.º, el final de 6.º y el enlace del jardín con 5.º.
+
 ## Fuera de la primera versión
 
-Audio, otras áreas y el 3.er ciclo (la estructura sí está preparada), notificaciones, cuentas o sincronización automática, y cualquier juego en pantalla aparte del cronómetro.
+Audio y otras áreas (la estructura sí está preparada), notificaciones, cuentas o sincronización automática, y cualquier juego en pantalla aparte del cronómetro.
