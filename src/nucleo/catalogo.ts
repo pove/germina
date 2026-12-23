@@ -22,7 +22,7 @@ export function nombreDeArea(area: string, idioma: Idioma, catalogo: Catalogo): 
 
 /**
  * El curso siguiente en la misma área, si está en Germina: dentro del ciclo (1.º → 2.º)
- * o en el ciclo siguiente si el área está activa en él (2.º → 3.º). Después de 4.º, hoy, `null`.
+ * o en el ciclo siguiente si el área está activa en él (2.º → 3.º, 4.º → 5.º). Después de 6.º termina la Primaria: `null`.
  */
 export function cursoSiguiente(curso: Curso, catalogo: Catalogo): Curso | null {
   if (!catalogo.ciclos.some((c) => c.ciclo === curso.ciclo && c.cursos.includes(curso.curso))) return null;
