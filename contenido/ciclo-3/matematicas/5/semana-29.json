@@ -316,11 +316,11 @@
       "rol": "explicamelo",
       "tipoProblema": "abierta",
       "texto": {
-        "es": "Alguien dice: «2,5 × 10 es 2,50, porque al multiplicar por 10 se añade un cero». ¿Qué le dirías?",
-        "va": "Algú diu: «2,5 × 10 és 2,50, perquè en multiplicar per 10 s'afig un zero». Què li diries?",
-        "en": "Someone says: “2,5 × 10 is 2,50, because multiplying by 10 adds a zero”. What would you tell them?",
-        "fr": "Quelqu'un dit : « 2,5 × 10 font 2,50, car pour multiplier par 10 on ajoute un zéro ». Que lui répondrais-tu ?",
-        "ar": "يقول أحدهم: «2,5 × 10 يساوي 2,50، لأن الضرب في 10 يضيف صفرًا». ماذا تقولون له؟"
+        "es": "Alguien dice: «{{2,5 × 10}} es 2,50, porque al multiplicar por 10 se añade un cero». ¿Qué le dirías?",
+        "va": "Algú diu: «{{2,5 × 10}} és 2,50, perquè en multiplicar per 10 s'afig un zero». Què li diries?",
+        "en": "Someone says: “{{2,5 × 10}} is 2,50, because multiplying by 10 adds a zero”. What would you tell them?",
+        "fr": "Quelqu'un dit : « {{2,5 × 10}} font 2,50, car pour multiplier par 10 on ajoute un zéro ». Que lui répondrais-tu ?",
+        "ar": "يقول أحدهم: «{{2,5 × 10}} يساوي 2,50، لأن الضرب في 10 يضيف صفرًا». ماذا تقولون له؟"
       },
       "pista": {
         "es": "Si no sabe por dónde empezar, proponed pensar en dinero: ¿cuánto son 10 veces 2,50 €?",
@@ -348,19 +348,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "8074ef03159e"
+        "huella": "c8b597f72fa6"
       },
       "en": {
         "estado": "automatica",
-        "huella": "8074ef03159e"
+        "huella": "c8b597f72fa6"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "8074ef03159e"
+        "huella": "c8b597f72fa6"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "8074ef03159e"
+        "huella": "c8b597f72fa6"
       }
     }
   }

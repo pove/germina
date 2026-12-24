@@ -53,11 +53,11 @@
         "ar": "10 بطاقات عليها الأعداد من 1 إلى 10"
       },
       {
-        "es": "3 tarjetas que digan «cuadrado», «doble» y «× 25»",
-        "va": "3 targetes que diguen «quadrat», «doble» i «× 25»",
-        "en": "3 cards saying “square”, “double” and “× 25”",
-        "fr": "3 cartes marquées « carré », « double » et « × 25 »",
-        "ar": "3 بطاقات مكتوب عليها «مربّع» و«ضعف» و«× 25»"
+        "es": "3 tarjetas que digan «cuadrado», «doble» y «{{× 25}}»",
+        "va": "3 targetes que diguen «quadrat», «doble» i «{{× 25}}»",
+        "en": "3 cards saying “square”, “double” and “{{× 25}}”",
+        "fr": "3 cartes marquées « carré », « double » et « {{× 25}} »",
+        "ar": "3 بطاقات مكتوب عليها «مربّع» و«ضعف» و«{{× 25}}»"
       },
       {
         "es": "Un reloj o un cronómetro",
@@ -79,11 +79,11 @@
       {
         "pictograma": "tarjetas",
         "texto": {
-          "es": "Haced las tarjetas y ponedlas en dos montones boca abajo: el de los números y el de «cuadrado», «doble» y «× 25».",
-          "va": "Feu les targetes i poseu-les en dos munts cap per avall: el dels nombres i el de «quadrat», «doble» i «× 25».",
-          "en": "Make the cards and put them face down in two piles: the numbers, and “square”, “double” and “× 25”.",
-          "fr": "Préparez les cartes et faites deux tas face cachée : les nombres d'un côté, « carré », « double » et « × 25 » de l'autre.",
-          "ar": "أعدّوا البطاقات وضعوها مقلوبة في كومتين: كومة الأعداد، وكومة «مربّع» و«ضعف» و«× 25»."
+          "es": "Haced las tarjetas y ponedlas en dos montones boca abajo: el de los números y el de «cuadrado», «doble» y «{{× 25}}».",
+          "va": "Feu les targetes i poseu-les en dos munts cap per avall: el dels nombres i el de «quadrat», «doble» i «{{× 25}}».",
+          "en": "Make the cards and put them face down in two piles: the numbers, and “square”, “double” and “{{× 25}}”.",
+          "fr": "Préparez les cartes et faites deux tas face cachée : les nombres d'un côté, « carré », « double » et « {{× 25}} » de l'autre.",
+          "ar": "أعدّوا البطاقات وضعوها مقلوبة في كومتين: كومة الأعداد، وكومة «مربّع» و«ضعف» و«{{× 25}}»."
         }
       },
       {
@@ -118,11 +118,11 @@
       }
     ],
     "masFacil": {
-      "es": "Jugad solo con «doble» y con «× 10».",
-      "va": "Jugueu només amb «doble» i amb «× 10».",
-      "en": "Play only with “double” and “× 10”.",
-      "fr": "Jouez seulement avec « double » et « × 10 ».",
-      "ar": "العبوا ببطاقتي «ضعف» و«× 10» فقط."
+      "es": "Jugad solo con «doble» y con «{{× 10}}».",
+      "va": "Jugueu només amb «doble» i amb «{{× 10}}».",
+      "en": "Play only with “double” and “{{× 10}}”.",
+      "fr": "Jouez seulement avec « double » et « {{× 10}} ».",
+      "ar": "العبوا ببطاقتي «ضعف» و«{{× 10}}» فقط."
     },
     "masDificil": {
       "es": "Sacad dos números y decid el cuadrado de uno más el doble del otro.",
@@ -148,11 +148,11 @@
       "rol": "tema",
       "tipoProblema": "suma-repetida",
       "texto": {
-        "es": "Yasmin saca un 8 y le toca «× 25». ¿Qué número dice? Piensa primero cuántos 25 caben en 100.",
-        "va": "Yasmin trau un 8 i li toca «× 25». Quin nombre diu? Pensa primer quants 25 caben en 100.",
-        "en": "Yasmin draws an 8 and gets “× 25”. What number should she say? Think first how many 25s fit into 100.",
-        "fr": "Yasmin tire un 8 et tombe sur « × 25 ». Quel nombre dit-elle ? Réfléchis d'abord : combien de fois 25 entre-t-il dans 100 ?",
-        "ar": "تسحب ياسمين العدد 8 وتظهر لها «× 25». ما العدد الذي تقوله؟ لنفكّر أولًا: كم 25 في 100؟"
+        "es": "Yasmin saca un 8 y le toca «{{× 25}}». ¿Qué número dice? Piensa primero cuántos 25 caben en 100.",
+        "va": "Yasmin trau un 8 i li toca «{{× 25}}». Quin nombre diu? Pensa primer quants 25 caben en 100.",
+        "en": "Yasmin draws an 8 and gets “{{× 25}}”. What number should she say? Think first how many 25s fit into 100.",
+        "fr": "Yasmin tire un 8 et tombe sur « {{× 25}} ». Quel nombre dit-elle ? Réfléchis d'abord : combien de fois 25 entre-t-il dans 100 ?",
+        "ar": "تسحب ياسمين العدد 8 وتظهر لها «{{× 25}}». ما العدد الذي تقوله؟ لنفكّر أولًا: كم 25 في 100؟"
       },
       "pista": {
         "es": "Cuatro veces 25 es 100. ¿Cuántos grupos de cuatro hay en 8?",
@@ -175,11 +175,11 @@
         }
       },
       "inventala": {
-        "es": "Inventa tú otra carta de «× 25» y di el resultado sin escribir.",
-        "va": "Inventa tu una altra carta de «× 25» i digues el resultat sense escriure.",
-        "en": "Make up another “× 25” card and say the answer without writing.",
-        "fr": "Invente une autre carte « × 25 » et donne le résultat sans écrire.",
-        "ar": "لنخترع بطاقة «× 25» أخرى ونقول النتيجة دون كتابة."
+        "es": "Inventa tú otra carta de «{{× 25}}» y di el resultado sin escribir.",
+        "va": "Inventa tu una altra carta de «{{× 25}}» i digues el resultat sense escriure.",
+        "en": "Make up another “{{× 25}}” card and say the answer without writing.",
+        "fr": "Invente une autre carte « {{× 25}} » et donne le résultat sans écrire.",
+        "ar": "لنخترع بطاقة «{{× 25}}» أخرى ونقول النتيجة دون كتابة."
       }
     },
     {
@@ -337,19 +337,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "39396ebe1f88"
+        "huella": "ef9a84a69632"
       },
       "en": {
         "estado": "automatica",
-        "huella": "39396ebe1f88"
+        "huella": "ef9a84a69632"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "39396ebe1f88"
+        "huella": "ef9a84a69632"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "39396ebe1f88"
+        "huella": "ef9a84a69632"
       }
     }
   }
