@@ -83,4 +83,10 @@ describe('partirOperacion', () => {
     expect(partirOperacion('1 250 000 + 25 %')).toEqual([{ tipo: 'texto', valor: '1\u00a0250\u00a0000 + 25\u00a0%' }]);
     expect(partirOperacion('3 × 100')).toEqual([{ tipo: 'texto', valor: '3 × 100' }]);
   });
+
+  it('las coordenadas no se cortan; las operaciones largas, sí', () => {
+    expect(partirOperacion('(−4, −3)')).toEqual([{ tipo: 'texto', valor: '(−4,\u00a0−3)' }]);
+    expect(partirOperacion('(0, 0)')).toEqual([{ tipo: 'texto', valor: '(0,\u00a00)' }]);
+    expect(partirOperacion('(3 + 4) : 7 = 1')).toEqual([{ tipo: 'texto', valor: '(3 + 4) : 7 = 1' }]);
+  });
 });

@@ -38,10 +38,13 @@ export type Trozo = { tipo: 'texto'; valor: string } | { tipo: 'fraccion'; numer
 
 /**
  * Parte una operación en texto y fracciones («3/4»), que se pintan una cifra sobre otra, como en el cuaderno.
- * Los espacios de los números grandes (1 250 000) y de los porcentajes (25 %) no se cortan al final de una línea.
+ * Los espacios de los números grandes (1 250 000), de los porcentajes (25 %) y de las coordenadas ((−4, 3)) no se
+ * cortan al final de una línea.
  */
 export function partirOperacion(operacion: string): Trozo[] {
-  const junta = operacion.replace(/(\d) (?=\d{3}(?!\d)|%)/g, '$1\u00a0');
+  const junta = operacion
+    .replace(/(\d) (?=\d{3}(?!\d)|%)/g, '$1\u00a0')
+    .replace(/(\(−?[\d,]+,) (?=−?[\d,]+\))/g, '$1\u00a0');
   const trozos: Trozo[] = [];
   let i = 0;
   for (const m of junta.matchAll(/(\d+)\/(\d+)/g)) {
