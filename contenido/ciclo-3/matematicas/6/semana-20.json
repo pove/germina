@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s20",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 20,
+  "tipo": "tema",
+  "titulo": {
+    "es": "De uno en uno",
+    "va": "D'un en un",
+    "en": "One at a time",
+    "fr": "D'un en un",
+    "ar": "واحدًا واحدًا"
+  },
+  "objetivo": {
+    "es": "Esta semana trabajan la proporcionalidad: con una mezcla y una tabla, buscan cuánto es para uno y de ahí pasan a cualquier cantidad.",
+    "va": "Aquesta setmana treballen la proporcionalitat (proporcionalidad): amb una mescla i una taula, busquen quant és per a un i d'ahí passen a qualsevol quantitat.",
+    "en": "This week they work on direct proportion (proporcionalidad directa): with a mixture and a table, they find how much it is for one and go from there to any amount.",
+    "fr": "Cette semaine, on travaille la proportionnalité (proporcionalidad) : avec un mélange et un tableau, on cherche la quantité pour un, puis on passe à n'importe quelle quantité.",
+    "ar": "هذا الأسبوع يشتغلون على التناسب (proporcionalidad): بخليط وجدول، يبحثون عن المقدار اللازم لواحد، ثم ينتقلون منه إلى أي كمية."
+  },
+  "comoAyudar": {
+    "es": "Cuando dé un número para la jarra, preguntad «¿por qué?». Si ha sumado lo mismo a todo, no se lo digáis: mezclad y probadlo.",
+    "va": "Quan done un nombre per a la gerra, pregunteu «per què?». Si ha sumat el mateix a tot, no li ho digueu: mescleu i tasteu-ho.",
+    "en": "When they give a number for the jug, ask “Why?”. If they have added the same to everything, don't point it out: mix it and taste.",
+    "fr": "Quand votre enfant donne un nombre pour le pichet, demandez « pourquoi ? ». S'il a ajouté la même chose partout, ne le reprenez pas : mélangez et goûtez.",
+    "ar": "عندما يعطون عددًا للإبريق، اسألوا: «لماذا؟». وإذا أضافوا المقدار نفسه إلى الكل، لا تنبّهوهم: اخلطوا وتذوّقوا."
+  },
+  "saberes": [
+    "matematicas.fracciones.proporcionalidad",
+    "matematicas.operaciones.producto-cociente"
+  ],
+  "criterios": [
+    "matematicas.c3.3.2",
+    "matematicas.c3.3.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La mezcla perfecta",
+      "va": "La mescla perfecta",
+      "en": "The perfect mix",
+      "fr": "Le mélange parfait",
+      "ar": "الخليط المثالي"
+    },
+    "material": [
+      {
+        "es": "Zumo y agua",
+        "va": "Suc i aigua",
+        "en": "Juice and water",
+        "fr": "Du jus et de l'eau",
+        "ar": "عصير وماء"
+      },
+      {
+        "es": "Un vasito pequeño para medir",
+        "va": "Un got menut per a mesurar",
+        "en": "A small cup for measuring",
+        "fr": "Un petit gobelet pour mesurer",
+        "ar": "كأس صغيرة للقياس"
+      },
+      {
+        "es": "Tres vasos y una jarra",
+        "va": "Tres gots i una gerra",
+        "en": "Three glasses and a jug",
+        "fr": "Trois verres et un pichet",
+        "ar": "ثلاثة أكواب وإبريق"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "vaso",
+        "texto": {
+          "es": "En un vaso, poned 1 vasito de zumo y 2 de agua. Probadlo: esta es la mezcla de la casa.",
+          "va": "En un got, poseu 1 gotet de suc i 2 d'aigua. Tasteu-lo: esta és la mescla de la casa.",
+          "en": "In a glass, put 1 small cup of juice and 2 of water. Taste it: this is the house mix.",
+          "fr": "Dans un verre, mettez 1 gobelet de jus et 2 d'eau. Goûtez : c'est le mélange de la maison.",
+          "ar": "في كوب، ضعوا كأسًا صغيرة من العصير وكأسين من الماء. تذوّقوه: هذا هو خليط البيت."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced una tabla con zumo, agua y total para 1 vaso, para 3 vasos y para una jarra de 5 vasos. Decid cada número antes de escribirlo.",
+          "va": "Feu una taula amb suc, aigua i total per a 1 got, per a 3 gots i per a una gerra de 5 gots. Digueu cada nombre abans d'escriure'l.",
+          "en": "Make a table with juice, water and total for 1 glass, for 3 glasses and for a jug of 5 glasses. Say each number before writing it.",
+          "fr": "Faites un tableau avec jus, eau et total pour 1 verre, pour 3 verres et pour un pichet de 5 verres. Dites chaque nombre avant de l'écrire.",
+          "ar": "اعملوا جدولًا للعصير والماء والمجموع لكوب واحد، ولثلاثة أكواب، ولإبريق من 5 أكواب. قولوا كل عدد قبل كتابته."
+        }
+      },
+      {
+        "pictograma": "botella",
+        "texto": {
+          "es": "Preparad la jarra con lo que dice la tabla y comparad su sabor con el del primer vaso.",
+          "va": "Prepareu la gerra amb el que diu la taula i compareu-ne el sabor amb el del primer got.",
+          "en": "Make the jug following the table and compare its taste with the first glass.",
+          "fr": "Préparez le pichet d'après le tableau et comparez son goût à celui du premier verre.",
+          "ar": "حضّروا الإبريق حسب الجدول وقارنوا طعمه بطعم الكوب الأول."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Alguien propone añadir 1 vasito de zumo y 1 de agua a un vaso. Decid si sabrá igual, explicad por qué y, si queréis, probadlo.",
+          "va": "Algú proposa afegir 1 gotet de suc i 1 d'aigua a un got. Digueu si tindrà el mateix sabor, expliqueu per què i, si voleu, tasteu-ho.",
+          "en": "Someone suggests adding 1 cup of juice and 1 of water to a glass. Say whether it will taste the same, explain why and, if you like, try it.",
+          "fr": "Quelqu'un propose d'ajouter 1 gobelet de jus et 1 d'eau à un verre. Dites si le goût sera le même, expliquez pourquoi et, si vous voulez, essayez.",
+          "ar": "يقترح أحدهم إضافة كأس عصير وكأس ماء إلى كوب. قولوا هل سيبقى الطعم نفسه، واشرحوا السبب، وإن شئتم جرّبوا."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced la tabla solo para 1, 2 y 4 vasos, doblando cada vez.",
+      "va": "Feu la taula només per a 1, 2 i 4 gots, doblant cada vegada.",
+      "en": "Make the table only for 1, 2 and 4 glasses, doubling each time.",
+      "fr": "Faites le tableau pour 1, 2 et 4 verres seulement, en doublant à chaque fois.",
+      "ar": "اعملوا الجدول لكوب وكوبين و4 أكواب فقط، بالمضاعفة كل مرة."
+    },
+    "masDificil": {
+      "es": "Para 2 vasitos de zumo usáis 4 de agua. ¿Cuántos vasitos de agua y de zumo hay en 24 vasitos de mezcla?",
+      "va": "Per a 2 gotets de suc useu 4 d'aigua. Quants gotets d'aigua i de suc hi ha en 24 gotets de mescla?",
+      "en": "For 2 cups of juice you use 4 of water. How many cups of water and of juice are there in 24 cups of mix?",
+      "fr": "Pour 2 gobelets de jus, on met 4 d'eau. Combien de gobelets d'eau et de jus y a-t-il dans 24 gobelets de mélange ?",
+      "ar": "لكل كأسين من العصير 4 كؤوس ماء. كم كأس ماء وكم كأس عصير في 24 كأسًا من الخليط؟"
+    },
+    "paraQueSirve": {
+      "es": "El sabor hace visible la proporción: si cambia, algo no ha crecido igual que lo demás. Es la base de recetas, mapas y precios.",
+      "va": "El sabor fa visible la proporció: si canvia, alguna cosa no ha crescut igual que la resta. És la base de receptes, mapes i preus.",
+      "en": "Taste makes proportion visible: if it changes, something has not grown like the rest. It is the basis of recipes, maps and prices.",
+      "fr": "Le goût rend la proportion visible : s'il change, quelque chose n'a pas grandi comme le reste. C'est la base des recettes, des cartes et des prix.",
+      "ar": "الطعم يجعل التناسب محسوسًا: إذا تغيّر، فشيء ما لم يكبر مثل الباقي. وهذا أساس الوصفات والخرائط والأسعار."
+    },
+    "aviso": {
+      "es": "En la cocina y con líquidos, con una persona adulta cerca.",
+      "va": "A la cuina i amb líquids, amb una persona adulta prop.",
+      "en": "In the kitchen and with liquids, have an adult nearby.",
+      "fr": "Dans la cuisine et avec des liquides, avec un adulte à proximité.",
+      "ar": "في المطبخ ومع السوائل، بوجود شخص بالغ قريب."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "4 cuadernos iguales cuestan 6 €. ¿Cuánto cuestan 10?",
+        "va": "4 quaderns iguals costen 6 €. Quant en costen 10?",
+        "en": "4 identical notebooks cost 6 €. How much do 10 cost?",
+        "fr": "4 cahiers identiques coûtent 6 €. Combien coûtent 10 cahiers ?",
+        "ar": "4 دفاتر متماثلة ثمنها 6 €. كم ثمن 10 دفاتر؟"
+      },
+      "pista": {
+        "es": "¿Cuánto cuesta uno solo? O busca antes cuánto cuestan 2.",
+        "va": "Quant costa un de sol? O busca abans quant en costen 2.",
+        "en": "What does just one cost? Or find the price of 2 first.",
+        "fr": "Combien coûte un seul cahier ? Ou cherche d'abord le prix de 2.",
+        "ar": "كم ثمن دفتر واحد؟ أو لنبحث أولًا عن ثمن دفترين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 : 4 × 10",
+        "resultado": 15,
+        "unidad": "euros",
+        "texto": {
+          "es": "Cuestan 15 €.",
+          "va": "Costen 15 €.",
+          "en": "They cost 15 €.",
+          "fr": "Ils coûtent 15 €.",
+          "ar": "ثمنها 15 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un precio de varias cosas iguales.",
+        "va": "Inventa'n tu una amb un preu de diverses coses iguals.",
+        "en": "Make one up with the price of several identical things.",
+        "fr": "Invente une question avec le prix de plusieurs objets identiques.",
+        "ar": "لنخترع مسألة عن ثمن عدة أشياء متماثلة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Para 3 personas, la receta del abuelo de Iker lleva 240 g de arroz. ¿Cuántos gramos hacen falta para 5 personas?",
+        "va": "Per a 3 persones, la recepta del iaio d'Iker porta 240 g d'arròs. Quants grams fan falta per a 5 persones?",
+        "en": "For 3 people, Iker's grandad's recipe uses 240 g of rice. How many grams are needed for 5 people?",
+        "fr": "Pour 3 personnes, la recette du grand-père d'Iker demande 240 g de riz. Combien de grammes de riz pour 5 personnes ?",
+        "ar": "تحتاج وصفة جدّ إيكر إلى 240 g من الأرز لثلاثة أشخاص. كم غرامًا تلزم لخمسة أشخاص؟"
+      },
+      "pista": {
+        "es": "Busca primero cuánto arroz toca a una persona.",
+        "va": "Busca primer quant d'arròs toca a una persona.",
+        "en": "First find how much rice there is for one person.",
+        "fr": "Cherche d'abord combien de riz il y a pour une personne.",
+        "ar": "لنبحث أولًا عن مقدار الأرز لشخص واحد."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "240 : 3 × 5",
+        "resultado": 400,
+        "unidad": "g",
+        "texto": {
+          "es": "Hacen falta 400 g.",
+          "va": "Fan falta 400 g.",
+          "en": "You need 400 g.",
+          "fr": "Cela fait 400 g de riz.",
+          "ar": "تلزم 400 g."
+        }
+      },
+      "inventala": {
+        "es": "Coge una receta de casa y pregunta para otro número de personas.",
+        "va": "Agafa una recepta de casa i pregunta per a un altre nombre de persones.",
+        "en": "Take a family recipe and ask about a different number of people.",
+        "fr": "Prends une recette de la maison et pose la question pour un autre nombre de personnes.",
+        "ar": "لنأخذ وصفة من البيت ونسأل عن عدد آخر من الأشخاص."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Una impresora saca 36 páginas en 3 minutos, siempre al mismo ritmo. ¿Cuántas páginas saca en 10 minutos?",
+        "va": "Una impressora trau 36 pàgines en 3 minuts, sempre al mateix ritme. Quantes pàgines trau en 10 minuts?",
+        "en": "A printer produces 36 pages in 3 minutes, always at the same rate. How many pages does it produce in 10 minutes?",
+        "fr": "Une imprimante sort 36 pages en 3 minutes, toujours au même rythme. Combien de pages sort-elle en 10 minutes ?",
+        "ar": "تطبع طابعة 36 صفحة في 3 دقائق بالوتيرة نفسها دائمًا. كم صفحة تطبع في 10 دقائق؟"
+      },
+      "pista": {
+        "es": "Haz una tabla: 3 minutos, 1 minuto, 10 minutos.",
+        "va": "Fes una taula: 3 minuts, 1 minut, 10 minuts.",
+        "en": "Make a table: 3 minutes, 1 minute, 10 minutes.",
+        "fr": "Fais un tableau : 3 minutes, 1 minute, 10 minutes.",
+        "ar": "لنعمل جدولًا: 3 دقائق، دقيقة واحدة، 10 دقائق."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "36 : 3 × 10",
+        "resultado": 120,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Saca 120 páginas.",
+          "va": "Trau 120 pàgines.",
+          "en": "It produces 120 pages.",
+          "fr": "Elle sort 120 pages.",
+          "ar": "تطبع 120 صفحة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo que vaya siempre al mismo ritmo.",
+        "va": "Inventa'n tu una amb alguna cosa que vaja sempre al mateix ritme.",
+        "en": "Make one up about something that always goes at the same rate.",
+        "fr": "Invente une question sur quelque chose qui va toujours au même rythme.",
+        "ar": "لنخترع مسألة عن شيء يسير دائمًا بالوتيرة نفسها."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 5,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar los múltiplos comunes: un autobús pasa cada 12 minutos y otro, cada 18. Acaban de salir juntos. ¿Dentro de cuántos minutos volverán a coincidir?",
+        "va": "Per a recordar els múltiples comuns: un autobús passa cada 12 minuts i un altre, cada 18. Acaben d'eixir junts. D'ací a quants minuts tornaran a coincidir?",
+        "en": "Let's remember common multiples (múltiplos comunes): one bus runs every 12 minutes and another every 18. They have just left together. In how many minutes will they meet again?",
+        "fr": "Pour se souvenir des multiples communs (múltiplos comunes) : un bus passe toutes les 12 minutes, un autre toutes les 18. Ils viennent de partir ensemble. Dans combien de minutes repartiront-ils ensemble ?",
+        "ar": "لنتذكّر المضاعفات المشتركة (múltiplos comunes): تمرّ حافلة كل 12 دقيقة وأخرى كل 18. انطلقتا معًا للتوّ. بعد كم دقيقة تنطلقان معًا من جديد؟"
+      },
+      "pista": {
+        "es": "Escribe los minutos en que sale cada autobús y busca el primero que se repite.",
+        "va": "Escriu els minuts en què ix cada autobús i busca el primer que es repetix.",
+        "en": "Write the minutes when each bus leaves and find the first one they share.",
+        "fr": "Écris les minutes de départ de chaque bus et cherche la première qui se répète.",
+        "ar": "لنكتب دقائق انطلاق كل حافلة ونبحث عن أول دقيقة تتكرّر."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12 × 3",
+        "resultado": 36,
+        "unidad": "min",
+        "texto": {
+          "es": "Vuelven a coincidir a los 36 minutos.",
+          "va": "Tornen a coincidir als 36 minuts.",
+          "en": "They meet again after 36 minutes.",
+          "fr": "Ils repartent ensemble au bout de 36 minutes.",
+          "ar": "تنطلقان معًا من جديد بعد 36 دقيقة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos cosas que se repitan cada cierto tiempo.",
+        "va": "Inventa'n tu una amb dos coses que es repetisquen cada cert temps.",
+        "en": "Make one up with two things that repeat every so often.",
+        "fr": "Invente une question avec deux choses qui se répètent à intervalles réguliers.",
+        "ar": "لنخترع مسألة عن شيئين يتكرّر كل منهما بعد مدة ثابتة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Para pasar una receta de 4 personas a 10, Noa suma 6 a todas las cantidades. ¿Por qué no funciona? Convénceme.",
+        "va": "Per a passar una recepta de 4 persones a 10, Noa suma 6 a totes les quantitats. Per què no funciona? Convenç-me.",
+        "en": "To change a recipe for 4 people into one for 10, Noa adds 6 to every amount. Why does that not work? Convince me.",
+        "fr": "Pour passer une recette de 4 à 10 personnes, Noa ajoute 6 à toutes les quantités. Pourquoi est-ce que ça ne marche pas ? Convaincs-moi.",
+        "ar": "لتحويل وصفة لأربعة أشخاص إلى عشرة، تضيف نوا 6 إلى كل المقادير. لماذا لا تنجح هذه الطريقة؟ أقنعوني."
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, proponed una receta con 2 huevos y 200 g de harina.",
+        "va": "Si no sap com començar, proposeu una recepta amb 2 ous i 200 g de farina.",
+        "en": "If they don't know how to start, suggest a recipe with 2 eggs and 200 g of flour.",
+        "fr": "Si votre enfant ne sait pas comment commencer, proposez une recette avec 2 œufs et 200 g de farine.",
+        "ar": "إذا صعُبت البداية، اقترحوا وصفة فيها بيضتان و200 g من الدقيق."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si muestra que 2 huevos pasarían a 8 y 200 g de harina a 206: no crecen igual. Podéis preguntar: «¿Cuánto sería para 2 personas?».",
+          "va": "Val si mostra que 2 ous passarien a 8 i 200 g de farina a 206: no creixen igual. Podeu preguntar: «Quant seria per a 2 persones?».",
+          "en": "It works if they show that 2 eggs would become 8 and 200 g of flour 206: they do not grow in the same way. You can ask: “How much would it be for 2 people?”.",
+          "fr": "L'idée y est si votre enfant montre que 2 œufs deviendraient 8 et 200 g de farine 206 : ils ne grandissent pas pareil. Vous pouvez demander : « Combien pour 2 personnes ? ».",
+          "ar": "يكفي أن يُبيَّن أن البيضتين تصيران 8 والدقيق من 200 g إلى 206: لا يكبران بالطريقة نفسها. ويمكنكم أن تسألوا: «كم يلزم لشخصين؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "4503ff0a70ba"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "4503ff0a70ba"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "4503ff0a70ba"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "4503ff0a70ba"
+      }
+    }
+  }
+}

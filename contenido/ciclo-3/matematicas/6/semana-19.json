@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s19",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 19,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Rebajas y subidas",
+    "va": "Rebaixes i pujades",
+    "en": "Sales and price rises",
+    "fr": "Réductions et hausses",
+    "ar": "تخفيضات وزيادات"
+  },
+  "objetivo": {
+    "es": "Esta semana calculan cuánto se paga con un descuento o un aumento, comparan ofertas y descubren por qué subir y bajar lo mismo no deja el precio igual.",
+    "va": "Aquesta setmana calculen quant es paga amb un descompte (descuento) o un augment (aumento), comparen ofertes i descobrixen per què pujar i baixar el mateix no deixa el preu igual.",
+    "en": "This week they work out what you pay after a discount (descuento) or an increase (aumento), compare offers and find out why going up and down by the same amount does not leave the price unchanged.",
+    "fr": "Cette semaine, on calcule ce qu'on paie après une réduction (descuento) ou une augmentation (aumento), on compare des offres et on découvre pourquoi monter puis baisser d'autant ne redonne pas le même prix.",
+    "ar": "هذا الأسبوع يحسبون ما يُدفع بعد تخفيض (descuento) أو زيادة (aumento)، ويقارنون العروض، ويكتشفون لماذا لا تعيد الزيادة ثم التخفيض بالمقدار نفسه السعرَ كما كان."
+  },
+  "comoAyudar": {
+    "es": "Delante de una oferta de verdad, preguntad «¿cuánto crees que pagaríamos?» antes de mirar el precio final, y «¿cómo lo sabes?» después.",
+    "va": "Davant d'una oferta de veritat, pregunteu «quant creus que pagaríem?» abans de mirar el preu final, i «com ho saps?» després.",
+    "en": "Faced with a real offer, ask “What do you think we would pay?” before looking at the final price, and “How do you know?” afterwards.",
+    "fr": "Devant une vraie offre, demandez « à ton avis, combien paierait-on ? » avant de regarder le prix final, et « comment le sais-tu ? » après.",
+    "ar": "أمام عرض حقيقي، اسألوا: «كم تظنّون أننا سندفع؟» قبل رؤية السعر النهائي، ثم «كيف عرفتم؟» بعده."
+  },
+  "saberes": [
+    "matematicas.fracciones.porcentajes",
+    "matematicas.fracciones.utilidad"
+  ],
+  "criterios": [
+    "matematicas.c3.3.1",
+    "matematicas.c3.1.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La tienda de las rebajas",
+      "va": "La tenda de les rebaixes",
+      "en": "The sales shop",
+      "fr": "La boutique des soldes",
+      "ar": "متجر التخفيضات"
+    },
+    "material": [
+      {
+        "es": "5 objetos de casa",
+        "va": "5 objectes de casa",
+        "en": "5 things from around the house",
+        "fr": "5 objets de la maison",
+        "ar": "5 أشياء من البيت"
+      },
+      {
+        "es": "Papelitos para las etiquetas",
+        "va": "Paperets per a les etiquetes",
+        "en": "Small pieces of paper for price tags",
+        "fr": "Des petits papiers pour les étiquettes",
+        "ar": "أوراق صغيرة لبطاقات الأسعار"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tarjetas",
+        "texto": {
+          "es": "Montad la tienda: a cada objeto, una etiqueta con un precio inventado y redondo, como 20 € o 60 €, y un descuento del {{10 %}}, {{25 %}} o {{50 %}}.",
+          "va": "Munteu la tenda: a cada objecte, una etiqueta amb un preu inventat i redó, com 20 € o 60 €, i un descompte del {{10 %}}, {{25 %}} o {{50 %}}.",
+          "en": "Set up the shop: give each thing a tag with a made-up round price, such as 20 € or 60 €, and a discount of {{10 %}}, {{25 %}} or {{50 %}}.",
+          "fr": "Montez la boutique : à chaque objet, une étiquette avec un prix inventé et rond, comme 20 € ou 60 €, et une réduction de {{10 %}}, {{25 %}} ou {{50 %}}.",
+          "ar": "جهّزوا المتجر: لكل شيء بطاقة بسعر من خيالكم وسهل، مثل 20 € أو 60 €، وتخفيض {{10 %}} أو {{25 %}} أو {{50 %}}."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Antes de calcular, cada persona señala en qué objeto cree que se ahorran más euros y lo apunta.",
+          "va": "Abans de calcular, cada persona assenyala en quin objecte creu que s'estalvien més euros i ho apunta.",
+          "en": "Before working anything out, each person points to the thing they think saves the most euros and writes it down.",
+          "fr": "Avant de calculer, chaque personne désigne l'objet qui fait, à son avis, économiser le plus d'euros et le note.",
+          "ar": "قبل الحساب، يشير كل شخص إلى الشيء الذي يظنّ أنه يوفّر أكبر عدد من اليوروهات ويكتبه."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Calculad el precio final de cada uno. Unas personas restan el descuento y otras buscan qué porcentaje se paga. ¿Sale lo mismo?",
+          "va": "Calculeu el preu final de cada un. Unes persones resten el descompte i altres busquen quin percentatge es paga. Ix el mateix?",
+          "en": "Work out each final price. Some people subtract the discount and others find what percentage is paid. Do they match?",
+          "fr": "Calculez le prix final de chaque objet. Les uns soustraient la réduction, les autres cherchent le pourcentage qu'on paie. Trouvez-vous pareil ?",
+          "ar": "احسبوا السعر النهائي لكل شيء. بعضكم يطرح التخفيض، وبعضكم يبحث عن النسبة التي تُدفع. هل النتيجة واحدة؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Última etiqueta: 100 € que suben un {{10 %}} y después bajan un {{10 %}}. Decid a ojo cuánto quedará, calculadlo y explicad lo que ha pasado.",
+          "va": "Última etiqueta: 100 € que pugen un {{10 %}} i després baixen un {{10 %}}. Digueu a ull quant quedarà, calculeu-ho i expliqueu què ha passat.",
+          "en": "Last tag: 100 € goes up by {{10 %}} and then down by {{10 %}}. Guess what it will be, work it out and explain what happened.",
+          "fr": "Dernière étiquette : 100 € augmentent de {{10 %}}, puis baissent de {{10 %}}. Estimez le résultat, calculez-le et expliquez ce qui s'est passé.",
+          "ar": "البطاقة الأخيرة: 100 € تزيد {{10 %}} ثم تنقص {{10 %}}. قدّروا كم ستصبح، ثم احسبوا واشرحوا ما حدث."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad solo descuentos del {{50 %}} y del {{10 %}}.",
+      "va": "Useu només descomptes del {{50 %}} i del {{10 %}}.",
+      "en": "Use only {{50 %}} and {{10 %}} discounts.",
+      "fr": "N'utilisez que des réductions de {{50 %}} et de {{10 %}}.",
+      "ar": "استعملوا تخفيضَي {{50 %}} و{{10 %}} فقط."
+    },
+    "masDificil": {
+      "es": "¿Sale igual dos descuentos seguidos del {{10 %}} que uno del {{20 %}}? Probad con 100 €.",
+      "va": "Ix igual dos descomptes seguits del {{10 %}} que un del {{20 %}}? Proveu amb 100 €.",
+      "en": "Is two {{10 %}} discounts in a row the same as one of {{20 %}}? Try it with 100 €.",
+      "fr": "Deux réductions de {{10 %}} à la suite, est-ce pareil qu'une de {{20 %}} ? Essayez avec 100 €.",
+      "ar": "هل تخفيضان متتاليان بـ{{10 %}} يساويان تخفيضًا واحدًا بـ{{20 %}}؟ جرّبوا مع 100 €."
+    },
+    "paraQueSirve": {
+      "es": "En las rebajas lo que importa es lo que se paga, no lo grande que sea el cartel. Saber calcularlo ayuda a decidir con calma.",
+      "va": "En les rebaixes el que importa és el que es paga, no com de gran siga el cartell. Saber calcular-ho ajuda a decidir amb calma.",
+      "en": "In a sale what matters is what you pay, not how big the sign is. Knowing how to work it out helps you decide calmly.",
+      "fr": "Pendant les soldes, ce qui compte, c'est ce qu'on paie, pas la taille de l'affiche. Savoir le calculer aide à décider tranquillement.",
+      "ar": "في التخفيضات المهم هو ما ندفعه، لا حجم اللافتة. ومعرفة حسابه تساعد على اتخاذ القرار بهدوء."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Unos patines de 40 € tienen un {{25 %}} de descuento. ¿Cuánto se paga?",
+        "va": "Uns patins de 40 € tenen un {{25 %}} de descompte. Quant es paga?",
+        "en": "A pair of skates costing 40 € has a {{25 %}} discount. How much do you pay?",
+        "fr": "Des patins à 40 € ont une réduction de {{25 %}}. Combien paie-t-on ?",
+        "ar": "زلّاجتان سعرهما 40 € عليهما تخفيض {{25 %}}. كم ندفع؟"
+      },
+      "pista": {
+        "es": "El {{25 %}} es una de cada cuatro partes. ¿Cuántas partes pagas?",
+        "va": "El {{25 %}} és una de cada quatre parts. Quantes parts pagues?",
+        "en": "{{25 %}} is one part in every four. How many parts do you pay?",
+        "fr": "{{25 %}}, c'est une part sur quatre. Combien de parts paies-tu ?",
+        "ar": "{{25 %}} هي جزء من كل أربعة أجزاء. كم جزءًا ندفع؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "40 - 25 % × 40",
+        "resultado": 30,
+        "unidad": "euros",
+        "texto": {
+          "es": "Se pagan 30 €.",
+          "va": "Es paguen 30 €.",
+          "en": "You pay 30 €.",
+          "fr": "On paie 30 €.",
+          "ar": "ندفع 30 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo que te gustaría comprar y un descuento.",
+        "va": "Inventa'n tu una amb alguna cosa que t'agradaria comprar i un descompte.",
+        "en": "Make one up with something you would like to buy and a discount.",
+        "fr": "Invente une question avec quelque chose que tu aimerais acheter et une réduction.",
+        "ar": "لنخترع مسألة عن شيء نودّ شراءه وعليه تخفيض."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "La cuota mensual de una piscina era de 30 € y sube un {{10 %}}. ¿Cuánto es ahora?",
+        "va": "La quota mensual d'una piscina era de 30 € i puja un {{10 %}}. Quant és ara?",
+        "en": "A swimming pool's monthly fee was 30 € and goes up by {{10 %}}. How much is it now?",
+        "fr": "L'abonnement mensuel d'une piscine était de 30 € et augmente de {{10 %}}. Combien coûte-t-il maintenant ?",
+        "ar": "كان اشتراك المسبح الشهري 30 € وزاد {{10 %}}. كم أصبح الآن؟"
+      },
+      "pista": {
+        "es": "Calcula cuánto es el {{10 %}}. ¿Se quita o se añade?",
+        "va": "Calcula quant és el {{10 %}}. Es lleva o s'afig?",
+        "en": "Work out what {{10 %}} is. Do you take it away or add it?",
+        "fr": "Calcule ce que valent {{10 %}}. Les enlève-t-on ou les ajoute-t-on ?",
+        "ar": "لنحسب كم تساوي {{10 %}}. هل نطرحها أم نضيفها؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "30 + 10 % × 30",
+        "resultado": 33,
+        "unidad": "euros",
+        "texto": {
+          "es": "Ahora son 33 €.",
+          "va": "Ara són 33 €.",
+          "en": "It is now 33 €.",
+          "fr": "Il coûte maintenant 33 €.",
+          "ar": "أصبح 33 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa un precio que suba y di cuánto se pagará.",
+        "va": "Inventa un preu que puge i digues quant es pagarà.",
+        "en": "Make up a price that goes up and say what will be paid.",
+        "fr": "Invente un prix qui augmente et dis combien on paiera.",
+        "ar": "لنخترع سعرًا يرتفع ونقول كم سندفع."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Unos auriculares de 60 € tienen un {{15 %}} de descuento. En otra tienda, los mismos cuestan 50 €. ¿Dónde salen más baratos?",
+        "va": "Uns auriculars de 60 € tenen un {{15 %}} de descompte. En una altra tenda, els mateixos costen 50 €. On ixen més barats?",
+        "en": "Headphones priced at 60 € have a {{15 %}} discount. In another shop the same pair costs 50 €. Where are they cheaper?",
+        "fr": "Un casque à 60 € a une réduction de {{15 %}}. Dans un autre magasin, le même coûte 50 €. Où est-il le moins cher ?",
+        "ar": "سمّاعات سعرها 60 € عليها تخفيض {{15 %}}. وفي متجر آخر سعر السمّاعات نفسها 50 €. أين هي أرخص؟"
+      },
+      "pista": {
+        "es": "Calcula el descuento con un {{10 %}} y un {{5 %}}, y después compara lo que se paga.",
+        "va": "Calcula el descompte amb un {{10 %}} i un {{5 %}}, i després compara el que es paga.",
+        "en": "Work out the discount with {{10 %}} and {{5 %}}, then compare what you would pay.",
+        "fr": "Calcule la réduction avec {{10 %}} et {{5 %}}, puis compare ce qu'on paie.",
+        "ar": "لنحسب التخفيض بـ{{10 %}} و{{5 %}}، ثم نقارن ما ندفعه."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "60 - 15 % × 60",
+        "resultado": 51,
+        "unidad": "euros",
+        "texto": {
+          "es": "En la otra tienda: 50 € frente a 51 €.",
+          "va": "En l'altra tenda: 50 € davant de 51 €.",
+          "en": "In the other shop: 50 € against 51 €.",
+          "fr": "Dans l'autre magasin : 50 € contre 51 €.",
+          "ar": "في المتجر الآخر: 50 € مقابل 51 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa dos ofertas en las que no gane la que tiene el descuento.",
+        "va": "Inventa dos ofertes en què no guanye la que té el descompte.",
+        "en": "Make up two offers where the one with the discount is not the best.",
+        "fr": "Invente deux offres où celle avec la réduction n'est pas la meilleure.",
+        "ar": "لنخترع عرضين لا يكون فيهما العرض ذو التخفيض هو الأفضل."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 7,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para recordar los negativos: un cangrejo está a {{−4}} metros, bajo el agua, y una gaviota vuela a 9 metros de altura, justo encima. ¿Cuántos metros los separan?",
+        "va": "Per a recordar els negatius: un cranc està a {{−4}} metres, davall de l'aigua, i una gavina vola a 9 metres d'altura, just damunt. Quants metres els separen?",
+        "en": "Let's remember negative numbers (números negativos): a crab is at {{−4}} metres, under the water, and a seagull is flying 9 metres up, right above it. How many metres apart are they?",
+        "fr": "Pour se souvenir des nombres négatifs (números negativos) : un crabe est à {{−4}} mètres, sous l'eau, et une mouette vole à 9 mètres de haut, juste au-dessus. Combien de mètres les séparent ?",
+        "ar": "لنتذكّر الأعداد السالبة (números negativos): سلطعون على {{−4}} أمتار، تحت الماء، ونورس يطير على ارتفاع 9 أمتار فوقه مباشرة. كم مترًا يفصل بينهما؟"
+      },
+      "pista": {
+        "es": "Cuenta en la recta: primero hasta el 0 y después hasta el 9.",
+        "va": "Compta en la recta: primer fins al 0 i després fins al 9.",
+        "en": "Count on the number line: first up to 0, then up to 9.",
+        "fr": "Compte sur la droite : d'abord jusqu'à 0, puis jusqu'à 9.",
+        "ar": "لنعدّ على الخط: أولًا حتى 0 ثم حتى 9."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 + 9",
+        "resultado": 13,
+        "unidad": "m",
+        "texto": {
+          "es": "Los separan 13 metros.",
+          "va": "Els separen 13 metres.",
+          "en": "They are 13 metres apart.",
+          "fr": "Ils sont à 13 mètres l'un de l'autre.",
+          "ar": "يفصل بينهما 13 مترًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una temperatura que baje hasta quedar bajo cero.",
+        "va": "Inventa'n tu una amb una temperatura que baixe fins a quedar sota zero.",
+        "en": "Make one up with a temperature that drops below zero.",
+        "fr": "Invente une question avec une température qui descend en dessous de zéro.",
+        "ar": "لنخترع مسألة عن حرارة تنخفض حتى تصير تحت الصفر."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Una entrada sube un {{10 %}} y un mes después baja un {{10 %}}. ¿Vuelve a costar lo mismo? Convénceme con un ejemplo.",
+        "va": "Una entrada puja un {{10 %}} i un mes després baixa un {{10 %}}. Torna a costar el mateix? Convenç-me amb un exemple.",
+        "en": "A ticket goes up by {{10 %}} and a month later goes down by {{10 %}}. Does it cost the same again? Convince me with an example.",
+        "fr": "Un billet d'entrée augmente de {{10 %}} et, un mois plus tard, baisse de {{10 %}}. Coûte-t-il de nouveau pareil ? Convaincs-moi avec un exemple.",
+        "ar": "ارتفع سعر تذكرة {{10 %}} وبعد شهر انخفض {{10 %}}. هل عاد كما كان؟ أقنعوني بمثال."
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, preguntad: «¿De qué cantidad es el segundo {{10 %}}?».",
+        "va": "Si no sap com començar, pregunteu: «De quina quantitat és el segon {{10 %}}?».",
+        "en": "If they don't know how to start, ask: “What amount is the second {{10 %}} taken from?”.",
+        "fr": "Si votre enfant ne sait pas comment commencer, demandez : « Le deuxième {{10 %}}, c'est de quelle somme ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «من أي مبلغ تُحسب {{10 %}} الثانية؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No: con 100 € sube a 110 € y baja a 99 €. Vale si ve que el segundo porcentaje es de una cantidad mayor. Podéis preguntar: «¿Y si primero baja?».",
+          "va": "No: amb 100 € puja a 110 € i baixa a 99 €. Val si veu que el segon percentatge és d'una quantitat major. Podeu preguntar: «I si primer baixa?».",
+          "en": "No: starting at 100 €, it goes up to 110 € and down to 99 €. It works if they see that the second percentage is of a bigger amount. You can ask: “What if it drops first?”.",
+          "fr": "Non : à partir de 100 €, il monte à 110 € puis descend à 99 €. L'idée y est si votre enfant voit que le second pourcentage porte sur une somme plus grande. Vous pouvez demander : « Et s'il baisse d'abord ? ».",
+          "ar": "لا: من 100 € يصير 110 € ثم ينخفض إلى 99 €. يكفي أن يُلاحَظ أن النسبة الثانية تُحسب من مبلغ أكبر. ويمكنكم أن تسألوا: «وماذا لو انخفض أولًا؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "4327f6bc9e3e"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "4327f6bc9e3e"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "4327f6bc9e3e"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "4327f6bc9e3e"
+      }
+    }
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s16",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 16,
+  "tipo": "recordar",
+  "titulo": {
+    "es": "Semana de recordar: juegos en familia",
+    "va": "Setmana de recordar: jocs en família",
+    "en": "Remembering week: family games",
+    "fr": "Semaine de rappel : jeux en famille",
+    "ar": "أسبوع التذكّر: ألعاب في العائلة"
+  },
+  "objetivo": {
+    "es": "Esta semana juegan a un recorrido en el que se ganan y se pierden puntos, a veces por debajo de cero, y vuelven de paso a las fracciones y los decimales.",
+    "va": "Aquesta setmana juguen a un recorregut en què es guanyen i es perden punts, a vegades sota zero (bajo cero), i tornen de pas a les fraccions (fracciones) i als decimals.",
+    "en": "This week they play a track game where points are won and lost, sometimes going below zero (bajo cero), and revisit fractions (fracciones) and decimals (decimales) along the way.",
+    "fr": "Cette semaine, on joue à un parcours où l'on gagne et perd des points, parfois en dessous de zéro (bajo cero), et on revient au passage aux fractions (fracciones) et aux nombres décimaux (decimales).",
+    "ar": "هذا الأسبوع يلعبون لعبة مسار تُكسب فيها النقاط وتُخسر، وأحيانًا تنزل تحت الصفر (bajo cero)، ويعودون معها إلى الكسور (fracciones) والأعداد العشرية (decimales)."
+  },
+  "comoAyudar": {
+    "es": "Si al bajar de cero se lía, no hagáis la cuenta: preguntad «¿lo vemos saltando en la recta?» y dejad que mueva el botón.",
+    "va": "Si en baixar de zero s'embolica, no feu el compte: pregunteu «ho veiem saltant en la recta?» i deixeu que moga el botó.",
+    "en": "If going below zero gets confusing, don't do the sum for them: ask “Shall we jump along the line and see?” and let them move the button.",
+    "fr": "Si le passage sous zéro l'embrouille, ne faites pas le calcul : demandez « on le regarde en sautant sur la droite ? » et laissez votre enfant déplacer le bouton.",
+    "ar": "إذا التبس عليهم النزول تحت الصفر، لا تحسبوا عنهم: اسألوا «هل نراه بالقفز على الخط؟» ودعوهم يحرّكون الزرّ."
+  },
+  "saberes": [
+    "matematicas.fracciones.decimales",
+    "matematicas.fracciones.comparar",
+    "matematicas.numeros.negativos"
+  ],
+  "criterios": [
+    "matematicas.c3.4.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El camino que suma y quita",
+      "va": "El camí que suma i lleva",
+      "en": "The track that gives and takes",
+      "fr": "Le chemin qui donne et reprend",
+      "ar": "المسار الذي يعطي ويأخذ"
+    },
+    "material": [
+      {
+        "es": "Una hoja de papel grande y rotuladores",
+        "va": "Un full de paper gran i retoladors",
+        "en": "A large sheet of paper and markers",
+        "fr": "Une grande feuille de papier et des feutres",
+        "ar": "ورقة كبيرة وأقلام تلوين"
+      },
+      {
+        "es": "Un dado",
+        "va": "Un dau",
+        "en": "A die",
+        "fr": "Un dé",
+        "ar": "حجر نرد"
+      },
+      {
+        "es": "Dos botones o tapones de un color por persona",
+        "va": "Dos botons o taps d'un color per persona",
+        "en": "Two buttons or caps of one colour for each player",
+        "fr": "Deux boutons ou bouchons de la même couleur par personne",
+        "ar": "زرّان أو غطاءان من لون واحد لكل شخص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "recta",
+        "texto": {
+          "es": "Dibujad un camino de 25 casillas y tachad 10 con una raya roja. Al lado, una recta del {{−15}} al 30 para los puntos, con un botón de cada persona en el 0.",
+          "va": "Dibuixeu un camí de 25 caselles i marqueu-ne 10 amb una ratlla roja. Al costat, una recta del {{−15}} al 30 per als punts, amb un botó de cada persona en el 0.",
+          "en": "Draw a track of 25 squares and mark 10 of them with a red line. Next to it, draw a number line (recta numérica) from {{−15}} to 30 for points, with one button per player on 0.",
+          "fr": "Dessinez un chemin de 25 cases et barrez-en 10 d'un trait rouge. À côté, une droite numérique (recta numérica) de {{−15}} à 30 pour les points, avec un bouton par personne sur 0.",
+          "ar": "ارسموا مسارًا من 25 خانة وعلّموا 10 منها بخط أحمر. وبجانبه خط أعداد (recta numérica) من {{−15}} إلى 30 للنقاط، وعليه زرّ لكل شخص عند 0."
+        }
+      },
+      {
+        "pictograma": "dado",
+        "texto": {
+          "es": "Por turnos, tirad el dado y avanzad por el camino. En casilla blanca sumáis lo que marca el dado; en casilla roja, lo quitáis. Moved el botón de la recta contando los saltos.",
+          "va": "Per torns, tireu el dau i avanceu pel camí. En casella blanca sumeu el que marca el dau; en casella roja, ho lleveu. Moveu el botó de la recta comptant els salts.",
+          "en": "Take turns to roll and move along the track. On a white square you add the number on the die; on a red one you take it away. Move your button on the line, counting the jumps.",
+          "fr": "À tour de rôle, lancez le dé et avancez sur le chemin. Sur une case blanche, ajoutez le nombre du dé ; sur une case rouge, enlevez-le. Déplacez le bouton sur la droite en comptant les sauts.",
+          "ar": "بالتناوب، ارموا النرد وتقدّموا في المسار. على الخانة البيضاء تضيفون ما يظهر على النرد، وعلى الحمراء تنقصونه. حرّكوا الزرّ على الخط مع عدّ القفزات."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "A mitad de camino, cada persona dice en qué número cree que acabará. Si alguien se sale de la recta, alargadla.",
+          "va": "A meitat de camí, cada persona diu en quin nombre creu que acabarà. Si algú s'ix de la recta, allargueu-la.",
+          "en": "Halfway along, each person says which number they think they will finish on. If anyone goes off the line, make it longer.",
+          "fr": "À mi-parcours, chaque personne dit sur quel nombre elle pense finir. Si quelqu'un sort de la droite, prolongez-la.",
+          "ar": "في منتصف الطريق، يقول كل شخص على أي عدد يظنّ أنه سينتهي. وإذا خرج أحد عن الخط، مدّدوه."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Al llegar al final, ¿quién ha quedado más arriba y a cuántos saltos de los demás? ¿Os habíais acercado al adivinar?",
+          "va": "En arribar al final, qui ha quedat més amunt i a quants salts dels altres? Vos havíeu acostat en endevinar?",
+          "en": "At the end, who is highest, and how many jumps ahead of the others? Was your guess close?",
+          "fr": "À l'arrivée, qui est le plus haut, et à combien de sauts des autres ? Aviez-vous deviné à peu près juste ?",
+          "ar": "في النهاية، من وصل إلى أعلى عدد؟ وبكم قفزة عن الآخرين؟ وهل كان تخمينكم قريبًا؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad solo 4 casillas rojas y una recta del {{−10}} al 30.",
+      "va": "Useu només 4 caselles roges i una recta del {{−10}} al 30.",
+      "en": "Use only 4 red squares and a line from {{−10}} to 30.",
+      "fr": "Utilisez seulement 4 cases rouges et une droite de {{−10}} à 30.",
+      "ar": "استعملوا 4 خانات حمراء فقط وخطًّا من {{−10}} إلى 30."
+    },
+    "masDificil": {
+      "es": "Cada punto del dado vale 0,5. Marcad los medios en la recta.",
+      "va": "Cada punt del dau val 0,5. Marqueu les meitats en la recta.",
+      "en": "Each dot on the die is worth 0,5. Mark the halves on the line.",
+      "fr": "Chaque point du dé vaut 0,5. Marquez les moitiés sur la droite.",
+      "ar": "كل نقطة على النرد تساوي 0,5. علّموا الأنصاف على الخط."
+    },
+    "paraQueSirve": {
+      "es": "Saltar por la recta de un lado a otro del cero ayuda a ver que {{−2}} está por encima de {{−6}} antes de ninguna regla.",
+      "va": "Saltar per la recta d'un costat a l'altre del zero ajuda a veure que {{−2}} està per damunt de {{−6}} abans de cap regla.",
+      "en": "Jumping along the line from one side of zero to the other helps them see that {{−2}} is above {{−6}} before any rule.",
+      "fr": "Sauter sur la droite d'un côté à l'autre du zéro aide à voir que {{−2}} est au-dessus de {{−6}}, avant toute règle.",
+      "ar": "القفز على الخط من جهة الصفر إلى الأخرى يساعدهم على رؤية أن {{−2}} أعلى من {{−6}} قبل أي قاعدة."
+    },
+    "aviso": {
+      "es": "Los botones y tapones son pequeños: guardadlos lejos de hermanos o hermanas pequeños.",
+      "va": "Els botons i els taps són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "Buttons and caps are small: keep them away from younger brothers or sisters.",
+      "fr": "Les boutons et les bouchons sont petits : rangez-les loin des petits frères et sœurs.",
+      "ar": "الأزرار وأغطية القوارير صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "detraccion",
+      "texto": {
+        "es": "Tienes 3 puntos y caes en una casilla que quita 5. Imagina la recta: ¿en qué número acabas?",
+        "va": "Tens 3 punts i caus en una casella que en lleva 5. Imagina la recta: en quin nombre acabes?",
+        "en": "You have 3 points and land on a square that takes away 5. Picture the line: which number do you end on?",
+        "fr": "Tu as 3 points et tu tombes sur une case qui en enlève 5. Imagine la droite : sur quel nombre arrives-tu ?",
+        "ar": "لدينا 3 نقاط ونقع على خانة تنقص 5. لنتخيّل الخط: على أي عدد ننتهي؟"
+      },
+      "pista": {
+        "es": "Salta hacia atrás de uno en uno. ¿Cuántos saltos das hasta el 0? ¿Cuántos te quedan?",
+        "va": "Salta cap arrere d'un en un. Quants salts fas fins al 0? Quants te'n queden?",
+        "en": "Jump back one at a time. How many jumps to reach 0? How many are left?",
+        "fr": "Saute en arrière un par un. Combien de sauts jusqu'à 0 ? Combien t'en reste-t-il ?",
+        "ar": "لنقفز إلى الخلف قفزة قفزة. كم قفزة حتى 0؟ وكم قفزة تبقى؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 - 5",
+        "resultado": -2,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Acabas en {{−2}}: 3 saltos hasta el 0 y 2 más hacia atrás.",
+          "va": "Acabes en {{−2}}: 3 salts fins al 0 i 2 més cap arrere.",
+          "en": "You end on {{−2}}: 3 jumps back to 0 and 2 more.",
+          "fr": "Tu arrives sur {{−2}} : 3 sauts jusqu'à 0 et 2 de plus en arrière.",
+          "ar": "ننتهي على {{−2}}: 3 قفزات حتى 0 وقفزتان أخريان إلى الخلف."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que se empiece por debajo de cero y se gane.",
+        "va": "Inventa'n tu una en què es comence sota zero i es guanye.",
+        "en": "Make one up where you start below zero and win points.",
+        "fr": "Invente une question où l'on part d'en dessous de zéro et où l'on gagne.",
+        "ar": "لنخترع مسألة نبدأ فيها تحت الصفر ونكسب نقاطًا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Ona tiene {{−4}} puntos y su padre, 3. ¿Quién va delante y cuántos saltos hay entre los dos en la recta?",
+        "va": "Ona té {{−4}} punts i son pare, 3. Qui va davant i quants salts hi ha entre els dos en la recta?",
+        "en": "Ona has {{−4}} points and her dad has 3. Who is ahead, and how many jumps are there between them on the line?",
+        "fr": "Ona a {{−4}} points et son père, 3. Qui est devant, et combien de sauts les séparent sur la droite ?",
+        "ar": "لدى أونا {{−4}} نقاط ولدى أبيها 3. من المتقدّم؟ وكم قفزة بينهما على الخط؟"
+      },
+      "pista": {
+        "es": "Cuenta los saltos en dos trozos: primero hasta el 0 y después desde el 0.",
+        "va": "Compta els salts en dos trossos: primer fins al 0 i després des del 0.",
+        "en": "Count the jumps in two parts: first up to 0, then from 0 onwards.",
+        "fr": "Compte les sauts en deux morceaux : d'abord jusqu'à 0, puis à partir de 0.",
+        "ar": "لنعدّ القفزات على جزأين: أولًا حتى 0، ثم من 0 فما بعده."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 + 3",
+        "resultado": 7,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Va delante su padre, y hay 7 saltos.",
+          "va": "Va davant son pare, i hi ha 7 salts.",
+          "en": "Her dad is ahead, by 7 jumps.",
+          "fr": "Son père est devant, et il y a 7 sauts.",
+          "ar": "الأب هو المتقدّم، وبينهما 7 قفزات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa dos marcadores, los dos por debajo de cero, y pregunta quién va delante.",
+        "va": "Inventa dos marcadors, els dos sota zero, i pregunta qui va davant.",
+        "en": "Make up two scores, both below zero, and ask who is ahead.",
+        "fr": "Invente deux scores, tous deux sous zéro, et demande qui est devant.",
+        "ar": "لنخترع نتيجتين تحت الصفر ونسأل من المتقدّم."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En un mazo de 20 cartas, {{1/4}} quitan puntos y {{2/5}} dan puntos extra. ¿De qué clase hay más? ¿Cuántas cartas más?",
+        "va": "En un munt de 20 cartes, {{1/4}} lleven punts i {{2/5}} donen punts extra. De quina classe n'hi ha més? Quantes cartes més?",
+        "en": "In a deck of 20 cards, {{1/4}} take points away and {{2/5}} give extra points. Which kind are there more of? How many more?",
+        "fr": "Dans un paquet de 20 cartes, {{1/4}} enlèvent des points et {{2/5}} en donnent en plus. De quelle sorte y en a-t-il le plus ? Combien de cartes de plus ?",
+        "ar": "في رزمة من 20 ورقة، {{1/4}} من الأوراق تنقص النقاط و{{2/5}} منها تمنح نقاطًا إضافية. أي النوعين أكثر؟ وبكم ورقة؟"
+      },
+      "pista": {
+        "es": "Pon las dos fracciones en veinteavos, o reparte las 20 cartas: ¿cuántas son de cada clase?",
+        "va": "Posa les dos fraccions en vintens, o repartix les 20 cartes: quantes són de cada classe?",
+        "en": "Turn both fractions into twentieths, or share out the 20 cards: how many are there of each kind?",
+        "fr": "Mets les deux fractions en vingtièmes, ou partage les 20 cartes : combien y en a-t-il de chaque sorte ?",
+        "ar": "لنحوّل الكسرين إلى أجزاء من عشرين، أو نوزّع الأوراق العشرين: كم ورقة من كل نوع؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2/5 × 20 - 1/4 × 20",
+        "resultado": 3,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay más de las que dan puntos: 8 frente a 5, es decir, 3 más.",
+          "va": "N'hi ha més de les que donen punts: 8 davant de 5, és a dir, 3 més.",
+          "en": "There are more that give points: 8 against 5, that is, 3 more.",
+          "fr": "Il y a plus de cartes qui donnent des points : 8 contre 5, soit 3 de plus.",
+          "ar": "الأوراق التي تمنح النقاط أكثر: 8 مقابل 5، أي بزيادة 3 أوراق."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú otro mazo con dos fracciones distintas y pregunta de qué clase hay más.",
+        "va": "Inventa tu un altre munt amb dos fraccions diferents i pregunta de quina classe n'hi ha més.",
+        "en": "Make up another deck with two different fractions and ask which kind there are more of.",
+        "fr": "Invente un autre paquet avec deux fractions différentes et demande quelle sorte est la plus nombreuse.",
+        "ar": "لنخترع رزمة أخرى بكسرين مختلفين ونسأل أي النوعين أكثر."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 13,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar la multiplicación con decimales: un tablero de juego mide 0,6 m de largo y 0,5 m de ancho. ¿Cuántos metros cuadrados ocupa?",
+        "va": "Per a recordar la multiplicació amb decimals: un tauler de joc fa 0,6 m de llarg i 0,5 m d'ample. Quants metres quadrats ocupa?",
+        "en": "Let's remember multiplying decimals: a game board is 0,6 m long and 0,5 m wide. How many square metres (metros cuadrados) does it cover?",
+        "fr": "Pour se souvenir de la multiplication des décimaux : un plateau de jeu mesure 0,6 m de long et 0,5 m de large. Combien de mètres carrés (metros cuadrados) occupe-t-il ?",
+        "ar": "لنتذكّر ضرب الأعداد العشرية: لوحة لعب طولها 0,6 m وعرضها 0,5 m. كم مترًا مربّعًا (metros cuadrados) تشغل؟"
+      },
+      "pista": {
+        "es": "Dibuja un cuadrado de 1 m de lado partido en 10 tiras por cada lado. ¿Cuántos cuadraditos coge el tablero?",
+        "va": "Dibuixa un quadrat d'1 m de costat partit en 10 tires per cada costat. Quants quadradets agafa el tauler?",
+        "en": "Draw a 1 m square split into 10 strips each way. How many little squares does the board cover?",
+        "fr": "Dessine un carré de 1 m de côté partagé en 10 bandes dans chaque sens. Combien de petits carrés le plateau prend-il ?",
+        "ar": "لنرسم مربّعًا طول ضلعه 1 m مقسومًا إلى 10 أشرطة في كل اتجاه. كم مربّعًا صغيرًا تغطّي اللوحة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "0,6 × 0,5",
+        "resultado": "0,3",
+        "unidad": "m2",
+        "texto": {
+          "es": "Ocupa 0,3 m², es decir, {{30/100}} de metro cuadrado.",
+          "va": "Ocupa 0,3 m², és a dir, {{30/100}} de metre quadrat.",
+          "en": "It covers 0,3 m², that is, {{30/100}} of a square metre.",
+          "fr": "Il occupe 0,3 m², c'est-à-dire {{30/100}} de mètre carré.",
+          "ar": "تشغل 0,3 m²، أي {{30/100}} من المتر المربّع."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con la superficie de algo que mida menos de 1 m por cada lado.",
+        "va": "Inventa'n tu una amb la superfície d'alguna cosa que faça menys d'1 m per cada costat.",
+        "en": "Make one up about the area of something less than 1 m on each side.",
+        "fr": "Invente une question sur la surface d'un objet de moins de 1 m de chaque côté.",
+        "ar": "لنخترع مسألة عن مساحة شيء يقلّ طول كل ضلع فيه عن 1 m."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que tener {{−6}} puntos es mejor que tener {{−2}}, porque 6 es más que 2. ¿Cómo le convencerías de que no?",
+        "va": "Algú diu que tindre {{−6}} punts és millor que tindre'n {{−2}}, perquè 6 és més que 2. Com el convenceries que no?",
+        "en": "Someone says that having {{−6}} points is better than having {{−2}}, because 6 is more than 2. How would you convince them otherwise?",
+        "fr": "Quelqu'un dit qu'avoir {{−6}} points, c'est mieux qu'en avoir {{−2}}, parce que 6 est plus que 2. Comment lui montrerais-tu que non ?",
+        "ar": "يقول أحدهم إن امتلاك {{−6}} نقاط أفضل من امتلاك {{−2}}، لأن 6 أكبر من 2. كيف نقنعه بأن هذا غير صحيح؟"
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, poned dos botones en la recta del juego y preguntad cuál está más cerca de ganar.",
+        "va": "Si no sap com començar, poseu dos botons en la recta del joc i pregunteu quin està més prop de guanyar.",
+        "en": "If they don't know how to start, put two buttons on the game line and ask which is closer to winning.",
+        "fr": "Si votre enfant ne sait pas comment commencer, posez deux boutons sur la droite du jeu et demandez lequel est le plus près de gagner.",
+        "ar": "إذا صعُبت البداية، ضعوا زرّين على خط اللعبة واسألوا: أيهما أقرب إلى الفوز؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si explica que {{−2}} está más arriba en la recta, o que le faltan menos puntos para llegar a cero. Podéis preguntar: «¿Y si fueran grados bajo cero?».",
+          "va": "Val si explica que {{−2}} està més amunt en la recta, o que li falten menys punts per a arribar a zero. Podeu preguntar: «I si foren graus sota zero?».",
+          "en": "It works if they explain that {{−2}} is higher on the line, or needs fewer points to get back to zero. You can ask: “What if they were degrees below zero?”.",
+          "fr": "L'idée y est si votre enfant explique que {{−2}} est plus haut sur la droite, ou qu'il manque moins de points pour revenir à zéro. Vous pouvez demander : « Et si c'étaient des degrés en dessous de zéro ? ».",
+          "ar": "يكفي أن يُشرح أن {{−2}} أعلى على الخط، أو أنه يحتاج إلى نقاط أقل للوصول إلى الصفر. ويمكنكم أن تسألوا: «وماذا لو كانت درجات تحت الصفر؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "0db36985bffc"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "0db36985bffc"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "0db36985bffc"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "0db36985bffc"
+      }
+    }
+  }
+}

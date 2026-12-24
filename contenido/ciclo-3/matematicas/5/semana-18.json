@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s18",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 18,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Sumar trozos iguales",
+    "va": "Sumar trossos iguals",
+    "en": "Adding equal pieces",
+    "fr": "Additionner des parts égales",
+    "ar": "جمع أجزاء متساوية"
+  },
+  "objetivo": {
+    "es": "Esta semana suman y restan fracciones con el mismo denominador, juntando y quitando trozos de una pizza de papel hasta completar y pasar de una entera.",
+    "va": "Aquesta setmana sumen i resten fraccions amb el mateix denominador (denominador), ajuntant i llevant trossos d'una pizza de paper fins a completar-ne una d'entera i passar-se.",
+    "en": "This week they add and subtract fractions (fracciones) with the same denominator (denominador), putting together and taking away pieces of a paper pizza until they make a whole one and go beyond.",
+    "fr": "Cette semaine, on additionne et on soustrait des fractions (fracciones) de même dénominateur (denominador), en réunissant et en enlevant les parts d'une pizza en papier jusqu'à en compléter une et la dépasser.",
+    "ar": "هذا الأسبوع يجمعون ويطرحون كسورًا (fracciones) لها المقام (denominador) نفسه، بضمّ قطع من بيتزا ورقية ونزعها حتى تكتمل بيتزا كاملة وأكثر."
+  },
+  "comoAyudar": {
+    "es": "Si aparece {{8/8}} o más, no lo expliquéis: preguntad «¿cuántas pizzas enteras hay ahí?» y dejad que lo coloque sobre el círculo.",
+    "va": "Si apareix {{8/8}} o més, no ho expliqueu: pregunteu «quantes pizzes senceres hi ha ahí?» i deixeu que ho col·loque damunt del cercle.",
+    "en": "If they get {{8/8}} or more, don't explain it: ask “How many whole pizzas are in there?” and let them lay the pieces on the circle.",
+    "fr": "Si vous arrivez à {{8/8}} ou plus, n'expliquez pas : demandez « combien de pizzas entières y a-t-il là-dedans ? » et laissez votre enfant placer les parts sur le disque.",
+    "ar": "إذا ظهر {{8/8}} أو أكثر، لا تشرحوا: اسألوا «كم بيتزا كاملة هنا؟» ودعوهم يرتّبون القطع على الدائرة."
+  },
+  "saberes": [
+    "matematicas.fracciones.suma-resta-fracciones",
+    "matematicas.fracciones.fraccion"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.5.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La pizza de octavos",
+      "va": "La pizza de huitens",
+      "en": "The pizza in eighths",
+      "fr": "La pizza en huitièmes",
+      "ar": "بيتزا الأثمان"
+    },
+    "material": [
+      {
+        "es": "5 hojas de papel",
+        "va": "5 fulls de paper",
+        "en": "5 sheets of paper",
+        "fr": "5 feuilles de papier",
+        "ar": "5 أوراق"
+      },
+      {
+        "es": "Un plato para dibujar los círculos",
+        "va": "Un plat per a dibuixar els cercles",
+        "en": "A plate to draw round",
+        "fr": "Une assiette pour tracer les disques",
+        "ar": "طبق لرسم الدوائر"
+      },
+      {
+        "es": "Tijeras",
+        "va": "Tisores",
+        "en": "Scissors",
+        "fr": "Des ciseaux",
+        "ar": "مقصّ"
+      },
+      {
+        "es": "Lápiz",
+        "va": "Llapis",
+        "en": "A pencil",
+        "fr": "Un crayon",
+        "ar": "قلم رصاص"
+      },
+      {
+        "es": "Un dado",
+        "va": "Un dau",
+        "en": "A die",
+        "fr": "Un dé",
+        "ar": "حجر نرد"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tijeras",
+        "texto": {
+          "es": "Dibujad cinco círculos con el plato, recortadlos y dobladlos en 8 partes iguales. Cortad tres en trozos; los otros dos son las bandejas.",
+          "va": "Dibuixeu cinc cercles amb el plat, retalleu-los i doblegueu-los en 8 parts iguals. Talleu-ne tres a trossos; els altres dos són les safates.",
+          "en": "Draw five circles round the plate, cut them out and fold them into 8 equal parts. Cut three into pieces; the other two are trays.",
+          "fr": "Tracez cinq disques avec l'assiette, découpez-les et pliez-les en 8 parts égales. Découpez-en trois en morceaux ; les deux autres servent de plateaux.",
+          "ar": "ارسموا خمس دوائر بالطبق، وقصّوها واطووها إلى 8 أجزاء متساوية. قطّعوا ثلاث دوائر إلى قطع، واجعلوا الأخريين صينيّتين."
+        }
+      },
+      {
+        "pictograma": "dado",
+        "texto": {
+          "es": "Dos personas o dos equipos. Por turnos, tirad el dado y poned esos trozos en vuestra bandeja. Decid la suma: por ejemplo, {{3/8 + 4/8 = 7/8}}.",
+          "va": "Dos persones o dos equips. Per torns, tireu el dau i poseu eixos trossos en la vostra safata. Digueu la suma: per exemple, {{3/8 + 4/8 = 7/8}}.",
+          "en": "Two players or two teams. Take turns to roll and put that many pieces on your tray. Say the sum: for example, {{3/8 + 4/8 = 7/8}}.",
+          "fr": "Deux personnes ou deux équipes. À tour de rôle, lancez le dé et posez autant de parts sur votre plateau. Dites l'addition : par exemple, {{3/8 + 4/8 = 7/8}}.",
+          "ar": "شخصان أو فريقان. بالتناوب، ارموا النرد وضعوا هذا العدد من القطع في صينيّتكم. وقولوا الجمع، مثلًا: {{3/8 + 4/8 = 7/8}}."
+        }
+      },
+      {
+        "pictograma": "pizza",
+        "texto": {
+          "es": "Cuando os paséis de {{8/8}}, habrá una pizza entera y algunos trozos más. Decidlo de las dos maneras, como octavos y como enteros y trozos.",
+          "va": "Quan passeu de {{8/8}}, hi haurà una pizza sencera i alguns trossos més. Digueu-ho de les dos maneres, com a huitens i com a senceres i trossos.",
+          "en": "When you go past {{8/8}}, you will have a whole pizza and some extra pieces. Say it both ways: in eighths, and as whole pizzas and pieces.",
+          "fr": "Quand vous dépassez {{8/8}}, vous avez une pizza entière et quelques parts en plus. Dites-le de deux façons : en huitièmes, puis en pizzas entières et en parts.",
+          "ar": "عندما تتجاوزون {{8/8}}، تكون لديكم بيتزا كاملة وقطع إضافية. قولوا ذلك بطريقتين: بالأثمان، وبالبيتزات الكاملة والقطع."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Ahora al revés: empezad con una pizza entera y quitad lo que marca el dado. Antes de quitar los trozos, decid cuánto quedará y después miradlo.",
+          "va": "Ara al revés: comenceu amb una pizza sencera i lleveu el que marca el dau. Abans de llevar els trossos, digueu quant quedarà i després mireu-ho.",
+          "en": "Now the other way: start with a whole pizza and take away what the die shows. Before removing the pieces, say what will be left, then look.",
+          "fr": "Maintenant à l'envers : partez d'une pizza entière et enlevez ce que montre le dé. Avant d'enlever les parts, dites ce qu'il restera, puis regardez.",
+          "ar": "والآن بالعكس: ابدؤوا ببيتزا كاملة وانزعوا ما يظهر على النرد. وقبل نزع القطع، قولوا كم سيبقى ثم انظروا."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad con una sola pizza por persona y con trozos de cuartos.",
+      "va": "Jugueu amb una sola pizza per persona i amb trossos de quarts.",
+      "en": "Play with one pizza each, cut into quarters.",
+      "fr": "Jouez avec une seule pizza par personne, coupée en quarts.",
+      "ar": "العبوا ببيتزا واحدة لكل شخص مقطّعة إلى أرباع."
+    },
+    "masDificil": {
+      "es": "Antes de tirar, decid qué número os hace falta para completar justo la pizza. ¿Siempre puede salir en un dado?",
+      "va": "Abans de tirar, digueu quin nombre vos fa falta per a completar justa la pizza. Sempre pot eixir en un dau?",
+      "en": "Before rolling, say which number would finish the pizza exactly. Can a die always give it?",
+      "fr": "Avant de lancer, dites quel nombre il vous faut pour compléter juste la pizza. Un dé peut-il toujours le donner ?",
+      "ar": "قبل الرمي، قولوا ما العدد الذي تحتاجون إليه لإكمال البيتزا تمامًا. هل يمكن أن يعطيه النرد دائمًا؟"
+    },
+    "paraQueSirve": {
+      "es": "Con los trozos delante se ve que al sumar octavos cambia cuántos hay, pero no su tamaño: por eso el 8 se queda igual.",
+      "va": "Amb els trossos davant es veu que en sumar huitens canvia quants n'hi ha, però no la grandària: per això el 8 es queda igual.",
+      "en": "With the pieces in front of them, they see that adding eighths changes how many there are, not their size: that is why the 8 stays the same.",
+      "fr": "Avec les parts sous les yeux, on voit qu'en additionnant des huitièmes, leur nombre change mais pas leur taille : c'est pourquoi le 8 reste.",
+      "ar": "عندما تكون القطع أمامهم يرون أن جمع الأثمان يغيّر عددها لا حجمها، ولهذا يبقى العدد 8 كما هو."
+    },
+    "aviso": {
+      "es": "Tijeras siempre con cuidado. Guardad los trozos pequeños lejos de hermanos o hermanas pequeños.",
+      "va": "Les tisores, sempre amb compte. Guardeu els trossos menuts lluny de germans o germanes menuts.",
+      "en": "Take care with scissors. Keep the small pieces away from younger brothers or sisters.",
+      "fr": "Attention avec les ciseaux. Rangez les petits morceaux loin des petits frères et sœurs.",
+      "ar": "استعملوا المقصّ بحذر، وأبعدوا القطع الصغيرة عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Una pizza está cortada en 8 trozos iguales. Nico come {{3/8}} y su madre, {{2/8}}. ¿Qué fracción de la pizza han comido?",
+        "va": "Una pizza està tallada en 8 trossos iguals. Nico menja {{3/8}} i sa mare, {{2/8}}. Quina fracció de la pizza han menjat?",
+        "en": "A pizza is cut into 8 equal slices. Nico eats {{3/8}} and his mum eats {{2/8}}. What fraction of the pizza have they eaten?",
+        "fr": "Une pizza est coupée en 8 parts égales. Nico en mange {{3/8}} et sa mère {{2/8}}. Quelle fraction de la pizza ont-ils mangée ?",
+        "ar": "قُطّعت بيتزا إلى 8 قطع متساوية. أكل نيكو {{3/8}} وأكلت أمه {{2/8}}. ما الكسر الذي أكلاه من البيتزا؟"
+      },
+      "pista": {
+        "es": "Dibuja la pizza y pinta los trozos de cada persona. ¿Cuántos hay pintados?",
+        "va": "Dibuixa la pizza i pinta els trossos de cada persona. Quants en veus pintats?",
+        "en": "Draw the pizza and colour each person's slices. How many are coloured?",
+        "fr": "Dessine la pizza et colorie les parts de chacun. Combien de parts sont coloriées ?",
+        "ar": "لنرسم البيتزا ونلوّن قطع كل شخص. كم قطعة ملوّنة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/8 + 2/8",
+        "resultado": "5/8",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Han comido {{5/8}} de la pizza.",
+          "va": "Han menjat {{5/8}} de la pizza.",
+          "en": "They have eaten {{5/8}} of the pizza.",
+          "fr": "Ils ont mangé {{5/8}} de la pizza.",
+          "ar": "أكلا {{5/8}} من البيتزا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tres personas que comen trozos de la misma pizza.",
+        "va": "Inventa'n tu una amb tres persones que mengen trossos de la mateixa pizza.",
+        "en": "Make one up with three people eating slices of the same pizza.",
+        "fr": "Invente une question avec trois personnes qui mangent des parts de la même pizza.",
+        "ar": "لنخترع مسألة عن ثلاثة أشخاص يأكلون قطعًا من البيتزا نفسها."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Quedaban {{7/8}} de una tarta y entre las abuelas y Sara se comen {{4/8}}. ¿Qué fracción de la tarta queda?",
+        "va": "Quedaven {{7/8}} d'una coca i entre les àvies i Sara se'n mengen {{4/8}}. Quina fracció de la coca queda?",
+        "en": "There was {{7/8}} of a cake left, and Sara and her grandmothers eat {{4/8}}. What fraction of the cake is left?",
+        "fr": "Il restait {{7/8}} d'un gâteau, et Sara et ses grands-mères en mangent {{4/8}}. Quelle fraction du gâteau reste-t-il ?",
+        "ar": "بقي {{7/8}} من كعكة، ثم أكلت سارة وجدّتاها {{4/8}} منها. ما الكسر الباقي من الكعكة؟"
+      },
+      "pista": {
+        "es": "Imagina los 7 trozos en el plato y quita los que se comen.",
+        "va": "Imagina els 7 trossos en el plat i lleva els que es mengen.",
+        "en": "Picture the 7 slices on the plate and take away the ones that get eaten.",
+        "fr": "Imagine les 7 parts dans le plat et enlève celles qui sont mangées.",
+        "ar": "لنتخيّل القطع السبع في الطبق وننزع ما يُؤكل."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "7/8 - 4/8",
+        "resultado": "3/8",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Quedan {{3/8}} de la tarta.",
+          "va": "Queden {{3/8}} de la coca.",
+          "en": "{{3/8}} of the cake is left.",
+          "fr": "Il reste {{3/8}} du gâteau.",
+          "ar": "يبقى {{3/8}} من الكعكة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que se empiece con la tarta entera.",
+        "va": "Inventa'n tu una en què es comence amb la coca sencera.",
+        "en": "Make one up that starts with the whole cake.",
+        "fr": "Invente une question qui commence avec le gâteau entier.",
+        "ar": "لنخترع مسألة تبدأ بكعكة كاملة."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En la mesa hay {{5/8}} de una pizza y {{6/8}} de otra igual. ¿Cuántos octavos hay en total? ¿Es más o menos que una pizza entera?",
+        "va": "En la taula hi ha {{5/8}} d'una pizza i {{6/8}} d'una altra d'igual. Quants huitens hi ha en total? És més o menys que una pizza sencera?",
+        "en": "On the table there is {{5/8}} of one pizza and {{6/8}} of another the same size. How many eighths is that? Is it more or less than a whole pizza?",
+        "fr": "Sur la table, il y a {{5/8}} d'une pizza et {{6/8}} d'une autre de même taille. Combien de huitièmes cela fait-il ? Est-ce plus ou moins qu'une pizza entière ?",
+        "ar": "على المائدة {{5/8}} من بيتزا و{{6/8}} من بيتزا أخرى مثلها. كم ثُمنًا المجموع؟ وهل هو أكثر من بيتزا كاملة أم أقل؟"
+      },
+      "pista": {
+        "es": "Antes de sumar, fíjate: ¿cada parte es más o menos que media pizza?",
+        "va": "Abans de sumar, fixa't: cada part és més o menys que mitja pizza?",
+        "en": "Before adding, look: is each amount more or less than half a pizza?",
+        "fr": "Avant d'additionner, regarde : chaque morceau fait-il plus ou moins d'une demi-pizza ?",
+        "ar": "قبل الجمع، لننتبه: هل كل مقدار أكثر من نصف بيتزا أم أقل؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5/8 + 6/8",
+        "resultado": "11/8",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay {{11/8}}: más que una pizza entera, porque sobran tres octavos.",
+          "va": "Hi ha {{11/8}}: més que una pizza sencera, perquè en sobren tres huitens.",
+          "en": "There are {{11/8}}: more than a whole pizza, with three eighths over.",
+          "fr": "Il y a {{11/8}} : plus qu'une pizza entière, avec trois huitièmes en plus.",
+          "ar": "المجموع {{11/8}}: أكثر من بيتزا كاملة، بثلاثة أثمان."
+        }
+      },
+      "inventala": {
+        "es": "Inventa dos trozos que juntos hagan justo una pizza entera.",
+        "va": "Inventa dos trossos que junts facen justament una pizza sencera.",
+        "en": "Make up two amounts that together make exactly one whole pizza.",
+        "fr": "Invente deux morceaux qui font ensemble exactement une pizza entière.",
+        "ar": "لنخترع مقدارين يكوّنان معًا بيتزا كاملة تمامًا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 5,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar la división entre dos cifras: hay 156 sillas y se ponen en filas de 12. ¿Cuántas filas salen?",
+        "va": "Per a recordar la divisió entre dos xifres: hi ha 156 cadires i es posen en files de 12. Quantes files ixen?",
+        "en": "Let's remember dividing by two digits: there are 156 chairs set out in rows of 12. How many rows are there?",
+        "fr": "Pour se souvenir de la division par un nombre à deux chiffres : on range 156 chaises en rangées de 12. Combien de rangées obtient-on ?",
+        "ar": "لنتذكّر القسمة على عدد من رقمين: لدينا 156 كرسيًّا نرتّبها في صفوف في كل صف 12. كم صفًّا ينتج؟"
+      },
+      "pista": {
+        "es": "Con 10 filas, ¿cuántas sillas se ponen? ¿Cuántas quedan?",
+        "va": "Amb 10 files, quantes cadires es posen? Quantes en queden?",
+        "en": "With 10 rows, how many chairs are used? How many are left?",
+        "fr": "Avec 10 rangées, combien de chaises place-t-on ? Combien en reste-t-il ?",
+        "ar": "في 10 صفوف، كم كرسيًّا نضع؟ وكم يبقى؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "156 : 12",
+        "resultado": 13,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Salen 13 filas.",
+          "va": "Ixen 13 files.",
+          "en": "There are 13 rows.",
+          "fr": "On obtient 13 rangées.",
+          "ar": "ينتج 13 صفًّا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de colocar cosas en filas de 15.",
+        "va": "Inventa'n tu una de col·locar coses en files de 15.",
+        "en": "Make one up about putting things in rows of 15.",
+        "fr": "Invente une question où l'on range des objets par rangées de 15.",
+        "ar": "لنخترع مسألة عن ترتيب أشياء في صفوف من 15."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que {{1/4 + 2/4}} es {{3/8}}, porque ha sumado arriba y abajo. ¿Cómo le convencerías de que no, con los trozos?",
+        "va": "Algú diu que {{1/4 + 2/4}} és {{3/8}}, perquè ha sumat a dalt i a baix. Com el convenceries que no, amb els trossos?",
+        "en": "Someone says that {{1/4 + 2/4}} is {{3/8}}, because they added top and bottom. How would you use the pieces to convince them otherwise?",
+        "fr": "Quelqu'un dit que {{1/4 + 2/4}} font {{3/8}}, parce qu'il a additionné en haut et en bas. Comment lui montrerais-tu que non, avec les parts ?",
+        "ar": "يقول أحدهم إن {{1/4 + 2/4}} يساوي {{3/8}}، لأنه جمع البسطين والمقامين. كيف نقنعه بالقطع أن هذا غير صحيح؟"
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, dibujad dos pizzas iguales, una en cuartos y otra en octavos.",
+        "va": "Si no sap com començar, dibuixeu dos pizzes iguals, una en quarts i l'altra en huitens.",
+        "en": "If they don't know how to start, draw two identical pizzas, one in quarters and one in eighths.",
+        "fr": "Si votre enfant ne sait pas comment commencer, dessinez deux pizzas identiques, l'une en quarts, l'autre en huitièmes.",
+        "ar": "إذا صعُبت البداية، ارسموا بيتزتين متماثلتين: واحدة مقسّمة أرباعًا والأخرى أثمانًا."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si muestra que los trozos siguen siendo cuartos, o que {{3/8}} es menos que lo que ya había con {{2/4}}. Podéis preguntar: «¿Puede quedar menos al añadir?».",
+          "va": "Val si mostra que els trossos continuen sent quarts, o que {{3/8}} és menys del que ja hi havia amb {{2/4}}. Podeu preguntar: «En afegir, pot quedar menys?».",
+          "en": "It works if they show the pieces are still quarters, or that {{3/8}} is less than the {{2/4}} already there. You can ask: “Can you end up with less by adding?”.",
+          "fr": "L'idée y est si votre enfant montre que les parts restent des quarts, ou que {{3/8}} est moins que les {{2/4}} déjà là. Vous pouvez demander : « En ajoutant, peut-on avoir moins ? ».",
+          "ar": "يكفي أن يُبيَّن أن القطع ما زالت أرباعًا، أو أن {{3/8}} أقل من {{2/4}} الموجودة أصلًا. ويمكنكم أن تسألوا: «هل يمكن أن يقلّ المقدار عندما نضيف؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "ceb3fb0b8bc4"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "ceb3fb0b8bc4"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "ceb3fb0b8bc4"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "ceb3fb0b8bc4"
+      }
+    }
+  }
+}
