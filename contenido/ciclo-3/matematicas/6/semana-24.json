@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s24",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 24,
+  "tipo": "tema",
+  "titulo": {
+    "es": "El número que hay en todos los círculos",
+    "va": "El nombre que hi ha en tots els cercles",
+    "en": "The number hiding in every circle",
+    "fr": "Le nombre caché dans tous les cercles",
+    "ar": "العدد الموجود في كل الدوائر"
+  },
+  "objetivo": {
+    "es": "Esta semana miden objetos redondos y descubren que la vuelta es siempre algo más de 3 veces el diámetro: el número pi.",
+    "va": "Aquesta setmana mesuren objectes redons i descobrixen que la volta és sempre un poc més de 3 vegades el diàmetre (diámetro): el nombre pi (número pi).",
+    "en": "This week they measure round objects and discover that the distance around is always a little more than 3 times the diameter (diámetro): the number pi (número pi).",
+    "fr": "Cette semaine, on mesure des objets ronds et on découvre que le tour fait toujours un peu plus de 3 fois le diamètre (diámetro) : le nombre pi (número pi).",
+    "ar": "هذا الأسبوع يقيسون أشياء دائرية ويكتشفون أن طول الدورة حولها أكبر دائمًا بقليل من 3 أمثال القُطر (diámetro): إنه العدد π (número pi)."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿cuántas veces crees que cabe el ancho en la vuelta?» antes de medir, y luego dejad que compruebe con la cuerda.",
+    "va": "Pregunteu «quantes vegades creus que cap l'ample en la volta?» abans de mesurar, i després deixeu que ho comprove amb la corda.",
+    "en": "Ask “How many times do you think the width fits around?” before measuring, then let them check with the string.",
+    "fr": "Demandez « combien de fois la largeur tient-elle dans le tour, à ton avis ? » avant de mesurer, puis laissez votre enfant vérifier avec la ficelle.",
+    "ar": "اسألوا قبل القياس: «كم مرة تظنون أن العرض يدخل في الدورة؟» ثم دعوهم يتحققون بالخيط."
+  },
+  "saberes": [
+    "matematicas.geometria.pi",
+    "matematicas.geometria.circunferencia"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.2.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Rodear y medir",
+      "va": "Envoltar i mesurar",
+      "en": "Wrap it and measure it",
+      "fr": "Entourer et mesurer",
+      "ar": "نلفّ ونقيس"
+    },
+    "material": [
+      {
+        "es": "Una cuerda o un trozo de lana",
+        "va": "Una corda o un tros de llana",
+        "en": "A piece of string or wool",
+        "fr": "Une ficelle ou un brin de laine",
+        "ar": "خيط أو قطعة صوف"
+      },
+      {
+        "es": "Una regla o una cinta métrica",
+        "va": "Un regle o una cinta mètrica",
+        "en": "A ruler or a measuring tape",
+        "fr": "Une règle ou un mètre ruban",
+        "ar": "مسطرة أو شريط قياس"
+      },
+      {
+        "es": "Una tapa, un plato y un vaso",
+        "va": "Una tapa, un plat i un got",
+        "en": "A lid, a plate and a glass",
+        "fr": "Un couvercle, une assiette et un verre",
+        "ar": "غطاء وصحن وكأس"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "cuerda",
+        "texto": {
+          "es": "Rodead con la cuerda el borde de la tapa, del plato y del vaso. Marcad donde se cierra la vuelta, estirad la cuerda y medid ese trozo.",
+          "va": "Envolteu amb la corda la vora de la tapa, del plat i del got. Marqueu on es tanca la volta, estireu la corda i mesureu eixe tros.",
+          "en": "Wrap the string round the rim of the lid, the plate and the glass. Mark where it meets, straighten the string and measure that length.",
+          "fr": "Entourez avec la ficelle le bord du couvercle, de l'assiette et du verre. Marquez l'endroit où le tour se ferme, tendez la ficelle et mesurez ce morceau.",
+          "ar": "لفّوا الخيط حول حافة الغطاء والصحن والكأس. ضعوا علامة حيث تكتمل الدورة، ثم مدّوا الخيط وقيسوا ذلك الطول."
+        }
+      },
+      {
+        "pictograma": "regla",
+        "texto": {
+          "es": "Medid el diámetro de cada uno: la distancia más grande de borde a borde, pasando por el centro.",
+          "va": "Mesureu el diàmetre de cada un: la distància més gran de vora a vora, passant pel centre.",
+          "en": "Measure each diameter: the longest distance from edge to edge, going through the centre.",
+          "fr": "Mesurez le diamètre de chaque objet : la plus grande distance d'un bord à l'autre, en passant par le centre.",
+          "ar": "قيسوا قُطر كل منها: أكبر مسافة من حافة إلى حافة مرورًا بالمركز."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Antes de dividir, estimad cuántas veces cabe el diámetro en la vuelta. Después dividid la vuelta entre el diámetro. Por ejemplo, con 31,4 cm y 10 cm: {{31,4 : 10 = 3,14}}.",
+          "va": "Abans de dividir, estimeu quantes vegades cap el diàmetre en la volta. Després dividiu la volta entre el diàmetre. Per exemple, amb 31,4 cm i 10 cm: {{31,4 : 10 = 3,14}}.",
+          "en": "Before dividing, estimate how many times the diameter fits around. Then divide the distance around by the diameter. For example, with 31,4 cm and 10 cm: {{31,4 : 10 = 3,14}}.",
+          "fr": "Avant de diviser, estimez combien de fois le diamètre tient dans le tour. Puis divisez le tour par le diamètre. Par exemple, avec 31,4 cm et 10 cm : {{31,4 : 10 = 3,14}}.",
+          "ar": "قبل القسمة، قدّروا كم مرة يدخل القطر في الدورة. ثم اقسموا طول الدورة على القطر. مثلًا مع 31,4 سم و10 سم: {{31,4 : 10 = 3,14}}."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Mirad los tres resultados. ¿Qué se repite? Ese número se llama pi (π). ¿Por qué no os han salido los tres idénticos?",
+          "va": "Mireu els tres resultats. Què es repetix? Eixe nombre es diu pi (π). Per què no vos han eixit els tres idèntics?",
+          "en": "Look at the three results. What keeps coming up? That number is called pi (π). Why didn't all three come out exactly the same?",
+          "fr": "Regardez les trois résultats. Qu'est-ce qui revient ? Ce nombre s'appelle pi (π). Pourquoi les trois ne sont-ils pas exactement identiques ?",
+          "ar": "انظروا إلى النتائج الثلاث. ما الذي يتكرر؟ هذا العدد يسمّى باي (π). لماذا لم تخرج النتائج الثلاث متطابقة تمامًا؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Sin dividir: cortad trozos de cuerda del largo del diámetro y ved cuántos caben alrededor de la tapa.",
+      "va": "Sense dividir: talleu trossos de corda de la llargària del diàmetre i mireu quants en caben al voltant de la tapa.",
+      "en": "Without dividing: cut pieces of string as long as the diameter and see how many fit around the lid.",
+      "fr": "Sans diviser : coupez des bouts de ficelle de la longueur du diamètre et voyez combien tiennent autour du couvercle.",
+      "ar": "دون قسمة: قصّوا قطع خيط بطول القطر وانظروا كم قطعة تدخل حول الغطاء."
+    },
+    "masDificil": {
+      "es": "Elegid un objeto redondo más grande y medid solo su diámetro. Predecid lo que medirá la cuerda y comprobadlo.",
+      "va": "Trieu un objecte redó més gran i mesureu només el diàmetre. Prediu quant farà la corda i comproveu-ho.",
+      "en": "Pick a bigger round object and measure only its diameter. Predict how long the string will be, then check.",
+      "fr": "Choisissez un objet rond plus grand et mesurez seulement son diamètre. Prévoyez la longueur de la ficelle, puis vérifiez.",
+      "ar": "اختاروا شيئًا دائريًا أكبر وقيسوا قطره فقط. توقّعوا طول الخيط ثم تحققوا."
+    },
+    "paraQueSirve": {
+      "es": "Descubrir pi midiendo explica de dónde sale: con el diámetro se puede saber cuánto mide la vuelta de cualquier círculo.",
+      "va": "Descobrir pi mesurant explica d'on ix: amb el diàmetre es pot saber quant fa la volta de qualsevol cercle.",
+      "en": "Discovering pi by measuring shows where it comes from: with the diameter you can tell the distance around any circle.",
+      "fr": "Découvrir pi en mesurant explique d'où il vient : avec le diamètre, on connaît le tour de n'importe quel cercle.",
+      "ar": "اكتشاف العدد π بالقياس يبيّن من أين جاء: بمعرفة القطر نعرف طول محيط أي دائرة."
+    },
+    "aviso": {
+      "es": "Con vasos y platos que se puedan romper, trabajad sobre la mesa y lejos del borde.",
+      "va": "Amb gots i plats que es puguen trencar, treballeu damunt la taula i lluny de la vora.",
+      "en": "With glasses and plates that can break, work on the table, well away from the edge.",
+      "fr": "Avec des verres et des assiettes fragiles, travaillez sur la table, loin du bord.",
+      "ar": "مع الكؤوس والصحون القابلة للكسر، اعملوا على الطاولة بعيدًا عن حافتها."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una tapa mide 10 cm de diámetro. ¿Cuánto mide, aproximadamente, su contorno? Usa {{π ≈ 3,14}}.",
+        "va": "Una tapa fa 10 cm de diàmetre. Quant fa, aproximadament, el seu contorn? Usa {{π ≈ 3,14}}.",
+        "en": "A lid has a diameter of 10 cm. Roughly how far is it around the edge? Use {{π ≈ 3,14}}.",
+        "fr": "Un couvercle a un diamètre de 10 cm. Combien mesure à peu près son tour ? Prends {{π ≈ 3,14}}.",
+        "ar": "قُطر غطاء 10 سم. كم طول محيطه تقريبًا؟ لنستعمل {{π ≈ 3,14}}."
+      },
+      "pista": {
+        "es": "¿Cuántas veces cabe el diámetro en la vuelta?",
+        "va": "Quantes vegades cap el diàmetre en la volta?",
+        "en": "How many times does the diameter fit around?",
+        "fr": "Combien de fois le diamètre tient-il dans le tour ?",
+        "ar": "كم مرة يدخل القطر في الدورة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3,14 × 10",
+        "resultado": "31,4",
+        "unidad": "cm",
+        "texto": {
+          "es": "Mide unos 31,4 cm.",
+          "va": "Fa uns 31,4 cm.",
+          "en": "It is about 31,4 cm.",
+          "fr": "Environ 31,4 cm.",
+          "ar": "نحو 31,4 سم."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con el diámetro de algo redondo de tu casa.",
+        "va": "Inventa'n tu una amb el diàmetre d'alguna cosa redona de casa.",
+        "en": "Make one up with the diameter of something round at home.",
+        "fr": "Invente une question avec le diamètre d'un objet rond de chez toi.",
+        "ar": "لنخترع مسألة بقطر شيء دائري في بيتنا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "La rueda de una bicicleta mide 60 cm de diámetro. Con {{π ≈ 3,14}}, ¿cuántos metros avanza en 10 vueltas completas?",
+        "va": "La roda d'una bicicleta fa 60 cm de diàmetre. Amb {{π ≈ 3,14}}, quants metres avança en 10 voltes completes?",
+        "en": "A bicycle wheel has a diameter of 60 cm. Using {{π ≈ 3,14}}, how many metres does it travel in 10 full turns?",
+        "fr": "Une roue de vélo a un diamètre de 60 cm. Avec {{π ≈ 3,14}}, de combien de mètres avance-t-elle en 10 tours complets ?",
+        "ar": "قُطر عجلة دراجة 60 سم. باستعمال {{π ≈ 3,14}}، كم مترًا تتقدم في 10 دورات كاملة؟"
+      },
+      "pista": {
+        "es": "En una vuelta, la rueda avanza lo que mide su contorno. Calcula una y después diez.",
+        "va": "En una volta, la roda avança el que fa el seu contorn. Calcula'n una i després deu.",
+        "en": "In one turn the wheel travels the length of its edge. Work out one turn, then ten.",
+        "fr": "En un tour, la roue avance de la longueur de son contour. Calcule un tour, puis dix.",
+        "ar": "في الدورة الواحدة تتقدم العجلة بقدر محيطها. لنحسب دورة واحدة ثم عشرًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3,14 × 60 × 10 : 100",
+        "resultado": "18,84",
+        "unidad": "m",
+        "texto": {
+          "es": "Avanza unos 18,84 m.",
+          "va": "Avança uns 18,84 m.",
+          "en": "It travels about 18,84 m.",
+          "fr": "Elle avance d'environ 18,84 m.",
+          "ar": "تتقدم نحو 18,84 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una rueda de otro tamaño.",
+        "va": "Inventa'n tu una amb una roda d'una altra grandària.",
+        "en": "Make one up with a wheel of a different size.",
+        "fr": "Invente une question avec une roue d'une autre taille.",
+        "ar": "لنخترع مسألة بعجلة قياسها مختلف."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "El contorno de un estanque redondo mide unos 12,56 m. Con {{π ≈ 3,14}}, ¿cuánto mide su diámetro?",
+        "va": "El contorn d'un estany redó fa uns 12,56 m. Amb {{π ≈ 3,14}}, quant fa el diàmetre?",
+        "en": "The edge of a round pond is about 12,56 m long. Using {{π ≈ 3,14}}, what is its diameter?",
+        "fr": "Le tour d'un bassin rond mesure environ 12,56 m. Avec {{π ≈ 3,14}}, quel est son diamètre ?",
+        "ar": "طول محيط بركة دائرية نحو 12,56 م. باستعمال {{π ≈ 3,14}}، كم طول قُطرها؟"
+      },
+      "pista": {
+        "es": "Ahora va al revés: ¿qué número, multiplicado por pi, da el contorno? Estímalo primero.",
+        "va": "Ara va al revés: quin nombre, multiplicat per pi, dona el contorn? Estima'l primer.",
+        "en": "Now it goes backwards: which number, multiplied by pi, gives the distance around? Estimate it first.",
+        "fr": "Cette fois, c'est à l'envers : quel nombre, multiplié par pi, donne le tour ? Estime-le d'abord.",
+        "ar": "هذه المرة بالعكس: ما العدد الذي إذا ضُرب في π أعطى المحيط؟ لنقدّره أولًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12,56 : 3,14",
+        "resultado": 4,
+        "unidad": "m",
+        "texto": {
+          "es": "Su diámetro mide unos 4 m.",
+          "va": "El diàmetre fa uns 4 m.",
+          "en": "Its diameter is about 4 m.",
+          "fr": "Son diamètre mesure environ 4 m.",
+          "ar": "قُطرها نحو 4 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que se sepa el contorno y se busque el diámetro.",
+        "va": "Inventa'n tu una en què se sàpia el contorn i es busque el diàmetre.",
+        "en": "Make one up where you know the distance around and look for the diameter.",
+        "fr": "Invente une question où l'on connaît le tour et l'on cherche le diamètre.",
+        "ar": "لنخترع مسألة نعرف فيها المحيط ونبحث عن القطر."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 14,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: ¿cuántos vasos de 0,2 l se llenan con una botella de 1,8 l?",
+        "va": "Per a recordar: quants gots de 0,2 l s'omplin amb una botella d'1,8 l?",
+        "en": "Let's remember: how many 0,2 l glasses can you fill from a 1,8 l bottle?",
+        "fr": "Pour se souvenir : combien de verres de 0,2 l remplit-on avec une bouteille de 1,8 l ?",
+        "ar": "لنتذكّر: كم كأسًا سعتها 0,2 ل نملأ من قارورة سعتها 1,8 ل؟"
+      },
+      "pista": {
+        "es": "Cuenta en décimas: ¿cuántas tiene la botella y cuántas cada vaso?",
+        "va": "Compta en dècimes: quantes en té la botella i quantes cada got?",
+        "en": "Count in tenths: how many does the bottle have, and how many does each glass hold?",
+        "fr": "Compte en dixièmes : combien en a la bouteille et combien dans chaque verre ?",
+        "ar": "لنعدّ بالأعشار: كم عُشرًا في القارورة وكم في كل كأس؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1,8 : 0,2",
+        "resultado": 9,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Se llenan 9 vasos.",
+          "va": "S'omplin 9 gots.",
+          "en": "You can fill 9 glasses.",
+          "fr": "On remplit 9 verres.",
+          "ar": "نملأ 9 كؤوس."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de cuántas veces cabe un decimal en otro.",
+        "va": "Inventa'n tu una de quantes vegades cap un decimal en un altre.",
+        "en": "Make one up about how many times one decimal fits into another.",
+        "fr": "Invente une question : combien de fois un nombre décimal tient dans un autre.",
+        "ar": "لنخترع مسألة: كم مرة يدخل عدد عشري في آخر."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Una moneda y una plaza redonda enorme: ¿en cuál cabe más veces el diámetro dentro de su contorno? Convénceme.",
+        "va": "Una moneda i una plaça redona enorme: en quina cap més vegades el diàmetre dins del contorn? Convenç-me.",
+        "en": "A coin and a huge round plaza: in which does the diameter fit more times around the edge? Convince me.",
+        "fr": "Une pièce de monnaie et une immense place ronde : dans laquelle le diamètre tient-il le plus de fois dans le tour ? Convaincs-moi.",
+        "ar": "قطعة نقدية وساحة دائرية ضخمة: في أيهما يدخل القطر مرات أكثر في المحيط؟ أقنعوني."
+      },
+      "pista": {
+        "es": "Pensad en vuestros tres objetos: eran de tamaños distintos. ¿Qué pasó con la división?",
+        "va": "Penseu en els vostres tres objectes: eren de grandàries diferents. Què va passar amb la divisió?",
+        "en": "Think of your three objects: they were different sizes. What happened with the division?",
+        "fr": "Pensez à vos trois objets : ils n'avaient pas la même taille. Qu'a donné la division ?",
+        "ar": "تذكّروا الأشياء الثلاثة: كانت أحجامها مختلفة. ماذا حدث في القسمة؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Cabe las mismas veces: un poco más de 3. Si la plaza es grande, crecen el diámetro y el contorno a la vez. Podéis preguntar: «¿Y si el diámetro es el doble?».",
+          "va": "Cap les mateixes vegades: un poc més de 3. Si la plaça és gran, creixen el diàmetre i el contorn alhora. Podeu preguntar: «I si el diàmetre és el doble?».",
+          "en": "It fits the same number of times: a little more than 3. In a big circle the diameter and the edge grow together. You can ask: “What if the diameter is twice as long?”.",
+          "fr": "Il tient autant de fois : un peu plus de 3. Sur une grande place, le diamètre et le tour grandissent ensemble. Vous pouvez demander : « Et si le diamètre est deux fois plus grand ? ».",
+          "ar": "يدخل العدد نفسه من المرات: أكثر من 3 بقليل. ففي الساحة الكبيرة يكبر القطر والمحيط معًا. ويمكنكم أن تسألوا: «وماذا لو صار القطر ضعف ما كان؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "d3cf9634e778"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "d3cf9634e778"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "d3cf9634e778"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "d3cf9634e778"
+      }
+    }
+  }
+}

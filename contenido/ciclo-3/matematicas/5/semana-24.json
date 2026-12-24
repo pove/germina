@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s24",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 24,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Dividir y que toque justo",
+    "va": "Dividir i que toque just",
+    "en": "Sharing it out exactly",
+    "fr": "Diviser pour tomber juste",
+    "ar": "نقسم حتى لا يبقى شيء"
+  },
+  "objetivo": {
+    "es": "Esta semana reparten euros y litros sin que sobre nada: cuando quedan unidades, las cambian por décimas y centésimas y siguen dividiendo.",
+    "va": "Aquesta setmana repartixen euros i litres sense que sobre res: quan queden unitats, les canvien per dècimes (décimas) i centèsimes (centésimas) i continuen dividint.",
+    "en": "This week they share out euros and litres with nothing left over: when some whole ones remain, they swap them for tenths (décimas) and hundredths (centésimas) and carry on dividing.",
+    "fr": "Cette semaine, on partage des euros et des litres sans qu'il reste rien : quand il reste des unités, on les échange contre des dixièmes (décimas) et des centièmes (centésimas) et on continue à diviser.",
+    "ar": "هذا الأسبوع يوزّعون اليوروهات واللترات دون أن يبقى شيء: إذا بقيت وحدات، يبدّلونها بأعشار (décimas) وأجزاء من مئة (centésimas) ويتابعون القسمة."
+  },
+  "comoAyudar": {
+    "es": "Si se atasca con lo que sobra, preguntad «¿en qué monedas lo podrías cambiar?» y dejad que lo reparta con sus manos.",
+    "va": "Si s'encalla amb el que sobra, pregunteu «en quines monedes ho podries canviar?» i deixeu que ho repartisca amb les seues mans.",
+    "en": "If they get stuck on what is left over, ask “What coins could you change it into?” and let them share it out by hand.",
+    "fr": "Si ce qui reste bloque votre enfant, demandez « en quelles pièces pourrais-tu le changer ? » et laissez-le partager avec ses mains.",
+    "ar": "إذا تعثّروا في الباقي، اسألوا: «بأي قطع نقدية يمكن تبديله؟» ودعوهم يوزّعونه بأيديهم."
+  },
+  "saberes": [
+    "matematicas.fracciones.decimales",
+    "matematicas.operaciones.producto-cociente"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.3.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "¿Cuál sale mejor?",
+      "va": "Quin ix més a compte?",
+      "en": "Which is better value?",
+      "fr": "Lequel est le plus avantageux ?",
+      "ar": "أيهما أوفر؟"
+    },
+    "material": [
+      {
+        "es": "Un folleto de supermercado o dos envases con su precio",
+        "va": "Un fullet de supermercat o dos envasos amb el seu preu",
+        "en": "A supermarket leaflet or two packets with their prices",
+        "fr": "Un prospectus de supermarché ou deux paquets avec leur prix",
+        "ar": "منشور أسعار من متجر أو عبوتان مع سعريهما"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "folleto",
+        "texto": {
+          "es": "Buscad dos paquetes del mismo producto con distinta cantidad. Por ejemplo: 6 yogures por 1,50 € y 8 yogures por 1,84 €.",
+          "va": "Busqueu dos paquets del mateix producte amb quantitats diferents. Per exemple: 6 iogurts per 1,50 € i 8 iogurts per 1,84 €.",
+          "en": "Find two packs of the same product with different amounts. For example: 6 yoghurts for 1,50 € and 8 yoghurts for 1,84 €.",
+          "fr": "Cherchez deux paquets du même produit avec des quantités différentes. Par exemple : 6 yaourts pour 1,50 € et 8 yaourts pour 1,84 €.",
+          "ar": "ابحثوا عن عبوتين من المنتج نفسه بكميتين مختلفتين. مثلًا: 6 علب زبادي بسعر 1,50 €، و8 علب بسعر 1,84 €."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Antes de calcular, cada persona dice qué paquete cree que sale mejor y por qué.",
+          "va": "Abans de calcular, cada persona diu quin paquet creu que ix més a compte i per què.",
+          "en": "Before working anything out, each person says which pack they think is better value and why.",
+          "fr": "Avant de calculer, chaque personne dit quel paquet est le plus avantageux, à son avis, et pourquoi.",
+          "ar": "قبل الحساب، يقول كل شخص أي العبوتين يظنها أوفر ولماذا."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Dividid cada precio entre las unidades que trae. En el ejemplo: {{1,50 : 6 = 0,25}} y {{1,84 : 8 = 0,23}}. Si no acaba, parad en los céntimos.",
+          "va": "Dividiu cada preu entre les unitats que porta. En l'exemple: {{1,50 : 6 = 0,25}} i {{1,84 : 8 = 0,23}}. Si no acaba, pareu als cèntims.",
+          "en": "Divide each price by the number of items in the pack. In the example: {{1,50 : 6 = 0,25}} and {{1,84 : 8 = 0,23}}. If it goes on, stop at the cents.",
+          "fr": "Divisez chaque prix par le nombre d'unités du paquet. Dans l'exemple : {{1,50 : 6 = 0,25}} et {{1,84 : 8 = 0,23}}. Si cela ne s'arrête pas, arrêtez-vous aux centimes.",
+          "ar": "اقسموا كل سعر على عدد القطع في العبوة. في المثال: {{1,50 : 6 = 0,25}} و{{1,84 : 8 = 0,23}}. وإذا لم تنتهِ القسمة، توقفوا عند السنتات."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Cuál sale mejor? ¿Compraríais siempre ese? Pensad si en casa se gastaría todo antes de que se estropee.",
+          "va": "Quin ix més a compte? Compraríeu sempre eixe? Penseu si a casa es gastaria tot abans que es faça malbé.",
+          "en": "Which is better value? Would you always buy that one? Think about whether it would all get used at home before going off.",
+          "fr": "Lequel est le plus avantageux ? L'achèteriez-vous toujours ? Demandez-vous si tout serait consommé à la maison avant de s'abîmer.",
+          "ar": "أيهما أوفر؟ وهل تشترونه دائمًا؟ فكّروا هل سيُستهلك كله في البيت قبل أن يفسد."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Comparad paquetes que se dividan justo, como 4 por 2 € y 5 por 3 €, y repartid el dinero con monedas.",
+      "va": "Compareu paquets que es dividisquen just, com 4 per 2 € i 5 per 3 €, i repartiu els diners amb monedes.",
+      "en": "Compare packs that divide exactly, such as 4 for 2 € and 5 for 3 €, and share the money out with coins.",
+      "fr": "Comparez des paquets qui tombent juste, comme 4 pour 2 € et 5 pour 3 €, et partagez l'argent avec des pièces.",
+      "ar": "قارنوا بين عبوات تقبل القسمة دون باقٍ، مثل 4 بسعر 2 € و5 بسعر 3 €، ووزّعوا المال بالقطع النقدية."
+    },
+    "masDificil": {
+      "es": "Comparad un paquete de 500 g con uno de 200 g: ¿cuánto cuestan 100 g en cada uno?",
+      "va": "Compareu un paquet de 500 g amb un de 200 g: quant costen 100 g en cada un?",
+      "en": "Compare a 500 g packet with a 200 g packet: how much do 100 g cost in each?",
+      "fr": "Comparez un paquet de 500 g et un paquet de 200 g : combien coûtent 100 g dans chacun ?",
+      "ar": "قارنوا بين عبوة وزنها 500 غ وأخرى وزنها 200 غ: كم ثمن 100 غ في كل منهما؟"
+    },
+    "paraQueSirve": {
+      "es": "Saber cuánto cuesta cada unidad permite comparar paquetes distintos, y ahí los decimales aparecen solos.",
+      "va": "Saber quant costa cada unitat permet comparar paquets diferents, i ahí els decimals apareixen sols.",
+      "en": "Knowing what each item costs lets you compare different packs, and that is where decimals turn up on their own.",
+      "fr": "Savoir combien coûte chaque unité permet de comparer des paquets différents, et les nombres à virgule apparaissent tout seuls.",
+      "ar": "معرفة ثمن القطعة الواحدة تتيح المقارنة بين عبوات مختلفة، وهنا تظهر الأعداد العشرية من تلقاء نفسها."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Cuatro personas pagan a partes iguales una pizza que cuesta 9 €. ¿Cuánto pone cada una?",
+        "va": "Quatre persones paguen a parts iguals una pizza que costa 9 €. Quant posa cada una?",
+        "en": "Four people split the cost of a 9 € pizza equally. How much does each one pay?",
+        "fr": "Quatre personnes paient à parts égales une pizza à 9 €. Combien chaque personne met-elle ?",
+        "ar": "يدفع أربعة أشخاص بالتساوي ثمن بيتزا سعرها 9 €. كم يدفع كل شخص؟"
+      },
+      "pista": {
+        "es": "Reparte primero los euros enteros. El euro que sobra, cámbialo en monedas.",
+        "va": "Repartix primer els euros sencers. L'euro que sobra, canvia'l en monedes.",
+        "en": "Share out the whole euros first. Change the euro that is left over into coins.",
+        "fr": "Partage d'abord les euros entiers. Change en pièces l'euro qui reste.",
+        "ar": "لنوزّع أولًا اليوروهات الكاملة، ثم نبدّل اليورو الباقي بقطع نقدية."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "9 : 4",
+        "resultado": "2,25",
+        "unidad": "euros",
+        "texto": {
+          "es": "Cada persona pone 2,25 €.",
+          "va": "Cada persona posa 2,25 €.",
+          "en": "Each person pays 2,25 €.",
+          "fr": "Chaque personne met 2,25 €.",
+          "ar": "يدفع كل شخص 2,25 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de pagar algo entre varias personas en la que salgan céntimos.",
+        "va": "Inventa'n tu una de pagar una cosa entre diverses persones en què isquen cèntims.",
+        "en": "Make one up about several people paying for something where cents appear.",
+        "fr": "Invente une question où plusieurs personnes paient ensemble et où apparaissent des centimes.",
+        "ar": "لنخترع مسألة يدفع فيها عدة أشخاص ثمن شيء وتظهر فيها السنتات."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Repartes 3 litros de limonada entre 4 jarras, todas con la misma cantidad y sin que sobre nada. ¿Cuántos litros van en cada jarra?",
+        "va": "Repartixes 3 litres de llimonada entre 4 gerres, totes amb la mateixa quantitat i sense que sobre res. Quants litres van en cada gerra?",
+        "en": "You share 3 litres of lemonade between 4 jugs, all with the same amount and nothing left over. How many litres go in each jug?",
+        "fr": "Tu partages 3 litres de limonade entre 4 carafes, toutes avec la même quantité et sans reste. Combien de litres dans chaque carafe ?",
+        "ar": "نوزّع 3 لترات من عصير الليمون على 4 أباريق بالتساوي ودون أن يبقى شيء. كم لترًا في كل إبريق؟"
+      },
+      "pista": {
+        "es": "¿Llega a 1 litro cada jarra? Piensa los 3 litros como 30 décimas.",
+        "va": "Arriba a 1 litre cada gerra? Pensa els 3 litres com 30 dècimes.",
+        "en": "Does each jug get 1 whole litre? Think of the 3 litres as 30 tenths.",
+        "fr": "Chaque carafe reçoit-elle 1 litre ? Pense aux 3 litres comme à 30 dixièmes.",
+        "ar": "هل يصل كل إبريق إلى لتر كامل؟ لنفكّر في اللترات الثلاثة على أنها 30 عُشرًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 : 4",
+        "resultado": "0,75",
+        "unidad": "l",
+        "texto": {
+          "es": "En cada jarra van 0,75 l.",
+          "va": "En cada gerra van 0,75 l.",
+          "en": "Each jug gets 0,75 l.",
+          "fr": "Chaque carafe reçoit 0,75 l.",
+          "ar": "في كل إبريق 0,75 ل."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de repartir litros en la que a cada parte le toque menos de 1.",
+        "va": "Inventa'n tu una de repartir litres en què a cada part li toque menys d'1.",
+        "en": "Make one up about sharing litres where each share is less than 1.",
+        "fr": "Invente une question de partage de litres où chaque part fait moins de 1.",
+        "ar": "لنخترع مسألة توزيع لترات يكون فيها نصيب كل جزء أقل من 1."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Un paquete de 5 cuadernos cuesta 6 €. Sueltos, cada cuaderno vale 1,35 €. ¿Cuánto ahorras por cuaderno si compras el paquete?",
+        "va": "Un paquet de 5 quaderns costa 6 €. Solts, cada quadern val 1,35 €. Quant estalvies per quadern si compres el paquet?",
+        "en": "A pack of 5 notebooks costs 6 €. Bought singly, each one is 1,35 €. How much do you save per notebook by buying the pack?",
+        "fr": "Un lot de 5 cahiers coûte 6 €. À l'unité, chaque cahier vaut 1,35 €. Combien économises-tu par cahier en achetant le lot ?",
+        "ar": "رزمة من 5 دفاتر ثمنها 6 €. وثمن الدفتر الواحد إذا اشتُري وحده 1,35 €. كم نوفّر في كل دفتر إذا اشترينا الرزمة؟"
+      },
+      "pista": {
+        "es": "Averigua primero a cuánto sale cada cuaderno del paquete y compara.",
+        "va": "Esbrina primer a quant ix cada quadern del paquet i compara.",
+        "en": "First find out what each notebook in the pack costs, then compare.",
+        "fr": "Cherche d'abord à combien revient chaque cahier du lot, puis compare.",
+        "ar": "لنعرف أولًا ثمن الدفتر الواحد داخل الرزمة، ثم نقارن."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1,35 - 6 : 5",
+        "resultado": "0,15",
+        "unidad": "euros",
+        "texto": {
+          "es": "Ahorras 0,15 € en cada cuaderno.",
+          "va": "Estalvies 0,15 € en cada quadern.",
+          "en": "You save 0,15 € on each notebook.",
+          "fr": "Tu économises 0,15 € par cahier.",
+          "ar": "نوفّر 0,15 € في كل دفتر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una comparando un paquete con las cosas sueltas.",
+        "va": "Inventa'n tu una comparant un paquet amb les coses soltes.",
+        "en": "Make one up comparing a pack with single items.",
+        "fr": "Invente une question qui compare un lot et des objets à l'unité.",
+        "ar": "لنخترع مسألة نقارن فيها بين رزمة وأشياء تُباع منفردة."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 8,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar: Omar va a la biblioteca cada 6 días y Lía, cada 10. Hoy se han encontrado allí. ¿Dentro de cuántos días volverán a coincidir?",
+        "va": "Per a recordar: Omar va a la biblioteca cada 6 dies i Lía, cada 10. Hui s'hi han trobat. D'ací a quants dies tornaran a coincidir?",
+        "en": "Let's remember: Omar goes to the library every 6 days and Lía every 10. Today they met there. In how many days will they coincide again?",
+        "fr": "Pour se souvenir : Omar va à la bibliothèque tous les 6 jours et Lía tous les 10 jours. Aujourd'hui, ils s'y sont croisés. Dans combien de jours s'y retrouveront-ils ?",
+        "ar": "لنتذكّر: يذهب عمر إلى المكتبة كل 6 أيام وليا كل 10 أيام. وقد التقيا هناك اليوم. بعد كم يومًا يلتقيان من جديد؟"
+      },
+      "pista": {
+        "es": "Escribe los días en que va cada persona, contando desde hoy, y busca el primero que se repite.",
+        "va": "Escriu els dies que va cada persona, comptant des de hui, i busca el primer que es repetix.",
+        "en": "Write down the days each person goes, counting from today, and look for the first one that appears twice.",
+        "fr": "Écris les jours où chaque personne y va, en comptant à partir d'aujourd'hui, et cherche le premier en commun.",
+        "ar": "لنكتب الأيام التي يذهب فيها كل منهما بدءًا من اليوم، ونبحث عن أول يوم يتكرّر."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 × 3",
+        "resultado": 30,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Dentro de 30 días: es el primer múltiplo que comparten 6 y 10.",
+          "va": "D'ací a 30 dies: és el primer múltiple que compartixen 6 i 10.",
+          "en": "In 30 days: it is the first multiple that 6 and 10 share.",
+          "fr": "Dans 30 jours : c'est le premier multiple commun à 6 et 10.",
+          "ar": "بعد 30 يومًا: إنه أول مضاعف مشترك بين 6 و10."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos cosas que pasan cada cierto tiempo.",
+        "va": "Inventa'n tu una amb dues coses que passen cada cert temps.",
+        "en": "Make one up with two things that happen every so often.",
+        "fr": "Invente une question avec deux choses qui se répètent régulièrement.",
+        "ar": "لنخترع مسألة عن شيئين يتكرر كل منهما بعد مدة ثابتة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Álex quiere repartir 10 € entre 4 personas y dice: «Tocan 2 y sobran 2, ya no se puede seguir». ¿Qué le explicarías?",
+        "va": "Àlex vol repartir 10 € entre 4 persones i diu: «En toquen 2 i en sobren 2, ja no es pot continuar». Què li explicaries?",
+        "en": "Álex wants to share 10 € between 4 people and says: “Each gets 2 and 2 are left, you can't go any further.” What would you explain?",
+        "fr": "Álex veut partager 10 € entre 4 personnes et dit : « Chacun a 2 et il reste 2, on ne peut pas aller plus loin. » Qu'est-ce que tu lui expliquerais ?",
+        "ar": "يريد أليكس توزيع 10 € على 4 أشخاص ويقول: «لكل شخص 2 ويبقى 2، ولا يمكن المتابعة». ماذا تشرحون له؟"
+      },
+      "pista": {
+        "es": "Poned monedas sobre la mesa. ¿Hay monedas que valgan menos de 1 €?",
+        "va": "Poseu monedes damunt la taula. Hi ha monedes que valguen menys d'1 €?",
+        "en": "Put coins on the table. Are there coins worth less than 1 €?",
+        "fr": "Posez des pièces sur la table. Existe-t-il des pièces qui valent moins de 1 € ?",
+        "ar": "ضعوا قطعًا نقدية على الطاولة. هل توجد قطع قيمتها أقل من 1 €؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "La idea es que los 2 € que sobran se pueden cambiar por monedas más pequeñas y seguir repartiendo: tocan 2,50 € por persona. Podéis preguntar: «¿Y si fueran 10 globos?».",
+          "va": "La idea és que els 2 € que sobren es poden canviar per monedes més menudes i continuar repartint: en toquen 2,50 € per persona. Podeu preguntar: «I si foren 10 globus?».",
+          "en": "The idea is that the 2 € left over can be changed into smaller coins and shared out too: each person gets 2,50 €. You can ask: “What if they were 10 balloons?”.",
+          "fr": "L'idée : les 2 € qui restent peuvent être changés en pièces plus petites et partagés à leur tour : 2,50 € par personne. Vous pouvez demander : « Et si c'étaient 10 ballons ? ».",
+          "ar": "الفكرة أنه يمكن تبديل اليوروين الباقيين بقطع أصغر ومتابعة التوزيع: نصيب كل شخص 2,50 €. ويمكنكم أن تسألوا: «وماذا لو كانت 10 بالونات؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "886e85aaef51"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "886e85aaef51"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "886e85aaef51"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "886e85aaef51"
+      }
+    }
+  }
+}

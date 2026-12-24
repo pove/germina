@@ -1,17 +1,17 @@
 # Germina
 
-Web estática (PWA) para que las familias de 1.º a 4.º de Primaria acompañen las Matemáticas en casa: cada semana, una **semilla** con un reto sin pantalla y una pregunta diaria; lo jugado forma su **jardín**. Cinco idiomas (es, va, en, fr, ar). Sin datos personales.
+Web estática (PWA) para que las familias de 1.º a 6.º de Primaria acompañen las Matemáticas en casa: cada semana, una **semilla** con un reto sin pantalla y una pregunta diaria; lo jugado forma su **jardín**. Cinco idiomas (es, va, en, fr, ar). Sin datos personales.
 
 - **Qué construir:** [docs/especificacion.md](docs/especificacion.md). Manda sobre todo lo demás.
 - **En qué orden:** [docs/tareas.md](docs/tareas.md). Trabaja una etapa cada vez y marca sus casillas al terminar.
-- **Modelo de contenido:** [contenido/ciclo-2/matematicas/3/semana-07.json](contenido/ciclo-2/matematicas/3/semana-07.json). Toda semilla nueva lo imita.
+- **Modelo de contenido:** [contenido/ciclo-2/matematicas/3/semana-07.json](contenido/ciclo-2/matematicas/3/semana-07.json). Toda semilla nueva lo imita. En 5.º y 6.º, los modelos son [5/semana-01](contenido/ciclo-3/matematicas/5/semana-01.json) y [6/semana-01](contenido/ciclo-3/matematicas/6/semana-01.json).
 
 ## Reglas que no se rompen
 
 1. **Ninguna petición a otro dominio.** Nada de CDN, Google Fonts, analítica, APIs de traducción ni servicios externos, tampoco en tiempo de construcción para el contenido. Tipografías, iconos y QR van dentro del sitio.
 2. **Ningún dato personal.** Solo `localStorage` con el formato de la especificación (6.1). Nada de cookies, formularios ni cuentas.
 3. **Palabras de Germina** (especificación, 5.4). En la interfaz y el contenido, en los cinco idiomas, nunca: deberes, tarea, ficha, ejercicio, repaso, examen, prueba, nota, corregir, solución, obligatorio, guerra, batalla, progreso… Ni siquiera para negarlas. Se dice semilla, reto, pregunta, jardín, «¡Lo hemos jugado!», «¡Lo hemos hablado!», semana de recordar, respuesta.
-4. **Números como en el cuaderno, en los cinco idiomas:** cifras 0–9 (también en árabe: `numberingSystem: 'latn'`), coma decimal, `×` y `:`, hora `20:15`. Las operaciones van en `{{…}}` y se pintan como `<bdi dir="ltr">`.
+4. **Números como en el cuaderno, en los cinco idiomas:** cifras 0–9 (también en árabe: `numberingSystem: 'latn'`), coma decimal, `×` y `:`, hora `20:15`. Las operaciones van en `{{…}}` y se pintan como `<bdi dir="ltr">`. En 5.º y 6.º, también fracciones, porcentajes, potencias y negativos (`{{3/4}}`, `{{25 %}}`, `{{5²}}`, `{{−3}}`): especificación, 4.4.
 5. **Árabe de derecha a izquierda:** `dir="rtl"` en `<html>`, CSS con propiedades lógicas, nunca `left`/`right` para maquetar.
 6. **Sin castigo:** sin rachas, rankings, puntos ni notificaciones. El jardín no tiene plantas secas.
 7. **Identificadores del currículo completos:** `matematicas.numeros.sistema-decimal`, `matematicas.c2.5.1`. Una semilla solo cita saberes y criterios de su ciclo.

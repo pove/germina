@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s20",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 20,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Con la coma debajo de la coma",
+    "va": "Amb la coma davall de la coma",
+    "en": "Point under point",
+    "fr": "Virgule sous virgule",
+    "ar": "الفاصلة تحت الفاصلة"
+  },
+  "objetivo": {
+    "es": "Esta semana suman y restan decimales con precios y medidas, estiman antes de calcular y entienden por qué la coma va debajo de la coma.",
+    "va": "Aquesta setmana sumen i resten decimals (decimales) amb preus i mesures, estimen (estimar) abans de calcular i entenen per què la coma va davall de la coma.",
+    "en": "This week they add and subtract decimals (decimales) with prices and measurements, estimate (estimar) before calculating and see why the decimal point (coma decimal) goes under the decimal point.",
+    "fr": "Cette semaine, on additionne et on soustrait des nombres décimaux (decimales) avec des prix et des mesures, on estime (estimar) avant de calculer et on comprend pourquoi la virgule se place sous la virgule.",
+    "ar": "هذا الأسبوع يجمعون الأعداد العشرية (decimales) ويطرحونها في الأسعار والقياسات، ويقدّرون (estimar) قبل الحساب، ويفهمون لماذا توضع الفاصلة (coma decimal) تحت الفاصلة."
+  },
+  "comoAyudar": {
+    "es": "Si las cifras se descolocan, no las recoloquéis vosotros: preguntad «¿qué estás sumando con qué?, ¿euros con euros?».",
+    "va": "Si les xifres es descol·loquen, no les recol·loqueu vosaltres: pregunteu «què estàs sumant amb què?, euros amb euros?».",
+    "en": "If the digits end up out of line, don't move them yourselves: ask “What are you adding to what? Euros to euros?”.",
+    "fr": "Si les chiffres sont mal alignés, ne les replacez pas vous-mêmes : demandez « qu'est-ce que tu additionnes avec quoi ? des euros avec des euros ? ».",
+    "ar": "إذا لم تكن الأرقام في أماكنها، لا ترتّبوها أنتم: اسألوا «ماذا تجمعون مع ماذا؟ هل اليورو مع اليورو؟»."
+  },
+  "saberes": [
+    "matematicas.fracciones.decimales",
+    "matematicas.fracciones.utilidad"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.1.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El ticket tapado",
+      "va": "El tiquet tapat",
+      "en": "The hidden total",
+      "fr": "Le ticket caché",
+      "ar": "الإيصال المخفيّ"
+    },
+    "material": [
+      {
+        "es": "Un ticket de la compra, o uno inventado",
+        "va": "Un tiquet de la compra, o un d'inventat",
+        "en": "A shopping receipt, or a made-up one",
+        "fr": "Un ticket de courses, ou un inventé",
+        "ar": "إيصال مشتريات، أو إيصال من صنعكم"
+      },
+      {
+        "es": "Un trozo de papel para tapar",
+        "va": "Un tros de paper per a tapar",
+        "en": "A scrap of paper to cover with",
+        "fr": "Un bout de papier pour cacher",
+        "ar": "قطعة ورق للتغطية"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "ticket",
+        "texto": {
+          "es": "Buscad un ticket corto, de unos cinco productos, y tapad el total sin mirarlo. Si lo inventáis, una persona pone los precios, los suma aparte y tapa su total.",
+          "va": "Busqueu un tiquet curt, d'uns cinc productes, i tapeu el total sense mirar-lo. Si l'inventeu, una persona posa els preus, els suma a banda i tapa el seu total.",
+          "en": "Find a short receipt, with about five items, and cover the total without looking. If you make one up, one person sets the prices, adds them up separately and covers the total.",
+          "fr": "Cherchez un ticket court, d'environ cinq articles, et cachez le total sans le regarder. Si vous l'inventez, une personne met les prix, les additionne à part et cache son total.",
+          "ar": "ابحثوا عن إيصال قصير فيه نحو خمسة منتجات، وغطّوا المجموع دون النظر إليه. وإذا صنعتموه أنتم، يضع شخص واحد الأسعار ويجمعها على حدة ويغطّي المجموع."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Cada persona dice a ojo cuánto suman, en euros enteros, y explica cómo lo ha pensado.",
+          "va": "Cada persona diu a ull quant sumen, en euros sencers, i explica com ho ha pensat.",
+          "en": "Each person guesses the total in whole euros and explains how they thought about it.",
+          "fr": "Chaque personne estime le total en euros entiers et explique comment elle a raisonné.",
+          "ar": "يقدّر كل شخص المجموع باليورو الكامل ويشرح كيف فكّر."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Sumad todos los precios en columna, con la coma debajo de la coma. Antes, comentad qué cifra es de euros, cuál de décimas y cuál de centésimas.",
+          "va": "Sumeu tots els preus en columna, amb la coma davall de la coma. Abans, comenteu quina xifra és d'euros, quina de dècimes i quina de centèsimes.",
+          "en": "Add all the prices in a column, point under point. First, talk about which digit is euros, which is tenths and which is hundredths.",
+          "fr": "Additionnez tous les prix en colonne, virgule sous virgule. Avant, dites quel chiffre représente les euros, les dixièmes et les centièmes.",
+          "ar": "اجمعوا كل الأسعار في عمود، الفاصلة تحت الفاصلة. وقبل ذلك، حدّدوا أي رقم لليورو وأيها للأعشار وأيها لأجزاء المئة."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Destapad el total. ¿Coincide? ¿Quién se acercó más a ojo? Si no coincide, buscad juntos dónde se ha ido.",
+          "va": "Destapeu el total. Coincidix? Qui s'ha acostat més a ull? Si no coincidix, busqueu junts on se n'ha anat.",
+          "en": "Uncover the total. Does it match? Whose guess was closest? If it doesn't match, look together for where it went astray.",
+          "fr": "Découvrez le total. Est-ce le même ? Qui était le plus près avec son estimation ? Sinon, cherchez ensemble où ça a dérapé.",
+          "ar": "اكشفوا المجموع. هل يتطابق؟ من كان تقديره أقرب؟ وإن لم يتطابق، ابحثوا معًا أين حدث الفرق."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad tres productos con precios acabados en 0,50 € o en euros enteros.",
+      "va": "Useu tres productes amb preus acabats en 0,50 € o en euros sencers.",
+      "en": "Use three items with prices ending in 0,50 € or in whole euros.",
+      "fr": "Prenez trois articles avec des prix finissant par 0,50 € ou en euros entiers.",
+      "ar": "استعملوا ثلاثة منتجات أسعارها تنتهي بـ0,50 € أو باليورو الكامل."
+    },
+    "masDificil": {
+      "es": "Con un billete de 20 €, calculad la vuelta y comprobadla sumando hacia arriba.",
+      "va": "Amb un bitllet de 20 €, calculeu el canvi i comproveu-lo sumant cap amunt.",
+      "en": "Paying with a 20 € note, work out the change and check it by counting up.",
+      "fr": "Avec un billet de 20 €, calculez la monnaie et vérifiez en complétant.",
+      "ar": "بورقة 20 €، احسبوا الباقي من المال وتحقّقوا منه بالعدّ صعودًا."
+    },
+    "paraQueSirve": {
+      "es": "Sumar precios une el valor de cada cifra con algo que se toca: céntimos con céntimos y euros con euros.",
+      "va": "Sumar preus unix el valor de cada xifra amb una cosa que es toca: cèntims amb cèntims i euros amb euros.",
+      "en": "Adding prices links the value of each digit to something real: cents with cents and euros with euros.",
+      "fr": "Additionner des prix relie la valeur de chaque chiffre à du concret : les centimes avec les centimes, les euros avec les euros.",
+      "ar": "جمع الأسعار يربط قيمة كل رقم بشيء ملموس: السنتات مع السنتات واليورو مع اليورو."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Una barra de pan cuesta 1,35 € y un brik de leche, 0,95 €. ¿Cuánto cuestan las dos cosas?",
+        "va": "Una barra de pa costa 1,35 € i un bric de llet, 0,95 €. Quant costen les dues coses?",
+        "en": "A loaf of bread costs 1,35 € and a carton of milk 0,95 €. How much do the two cost?",
+        "fr": "Une baguette coûte 1,35 € et une brique de lait 0,95 €. Combien coûtent les deux ?",
+        "ar": "سعر رغيف الخبز 1,35 € وسعر علبة الحليب 0,95 €. كم ثمنهما معًا؟"
+      },
+      "pista": {
+        "es": "0,95 € es casi 1 €. ¿Puedes sumar 1 y quitar lo que sobra?",
+        "va": "0,95 € és quasi 1 €. Pots sumar 1 i llevar el que sobra?",
+        "en": "0,95 € is nearly 1 €. Can you add 1 and take off the extra?",
+        "fr": "0,95 €, c'est presque 1 €. Peux-tu ajouter 1 et enlever ce qu'il y a en trop ?",
+        "ar": "0,95 € قريبة من 1 €. هل يمكن أن نضيف 1 ثم ننقص الزائد؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1,35 + 0,95",
+        "resultado": "2,30",
+        "unidad": "euros",
+        "texto": {
+          "es": "Cuestan 2,30 €.",
+          "va": "Costen 2,30 €.",
+          "en": "They cost 2,30 €.",
+          "fr": "Les deux coûtent 2,30 €.",
+          "ar": "ثمنهما 2,30 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos cosas de la nevera y sus precios.",
+        "va": "Inventa'n tu una amb dues coses de la nevera i els seus preus.",
+        "en": "Make one up with two things from the fridge and their prices.",
+        "fr": "Invente une question avec deux aliments du frigo et leurs prix.",
+        "ar": "لنخترع مسألة عن شيئين من الثلاجة وسعريهما."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Ariadna compra un cuaderno de 3,75 € y paga con un billete de 10 €. ¿Cuánto le devuelven?",
+        "va": "Ariadna compra un quadern de 3,75 € i paga amb un bitllet de 10 €. Quant li tornen?",
+        "en": "Ariadna buys a notebook for 3,75 € and pays with a 10 € note. How much change does she get?",
+        "fr": "Ariadna achète un cahier à 3,75 € et paie avec un billet de 10 €. Combien lui rend-on ?",
+        "ar": "تشتري أريادنا دفترًا بـ3,75 € وتدفع بورقة 10 €. كم الباقي من المال؟"
+      },
+      "pista": {
+        "es": "Sube desde 3,75: primero hasta 4 y después hasta 10.",
+        "va": "Puja des de 3,75: primer fins a 4 i després fins a 10.",
+        "en": "Count up from 3,75: first to 4 and then to 10.",
+        "fr": "Monte à partir de 3,75 : d'abord jusqu'à 4, puis jusqu'à 10.",
+        "ar": "لنصعد من 3,75: أولًا حتى 4 ثم حتى 10."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 - 3,75",
+        "resultado": "6,25",
+        "unidad": "euros",
+        "texto": {
+          "es": "Le devuelven 6,25 €.",
+          "va": "Li tornen 6,25 €.",
+          "en": "She gets 6,25 € change.",
+          "fr": "On lui rend 6,25 €.",
+          "ar": "الباقي 6,25 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa una compra en la que la vuelta sea de 2,50 €.",
+        "va": "Inventa una compra en què el canvi siga de 2,50 €.",
+        "en": "Make up a purchase where the change is 2,50 €.",
+        "fr": "Invente un achat où la monnaie rendue est de 2,50 €.",
+        "ar": "لنخترع عملية شراء يكون الباقي فيها 2,50 €."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Joel tiene una cinta de 2,5 m y corta un trozo de 0,75 m para una cometa. ¿Cuántos metros de cinta le quedan?",
+        "va": "Joel té una cinta de 2,5 m i en talla un tros de 0,75 m per a un catxirulo. Quants metres de cinta li queden?",
+        "en": "Joel has a 2,5 m ribbon and cuts off 0,75 m for a kite. How many metres of ribbon are left?",
+        "fr": "Joel a un ruban de 2,5 m et en coupe 0,75 m pour un cerf-volant. Combien de mètres de ruban lui reste-t-il ?",
+        "ar": "لدى خويل شريط طوله 2,5 م، يقصّ منه 0,75 م لطائرة ورقية. كم مترًا بقي من الشريط؟"
+      },
+      "pista": {
+        "es": "Escribe 2,5 con dos cifras después de la coma antes de restar.",
+        "va": "Escriu 2,5 amb dues xifres després de la coma abans de restar.",
+        "en": "Write 2,5 with two digits after the point before you subtract.",
+        "fr": "Écris 2,5 avec deux chiffres après la virgule avant de soustraire.",
+        "ar": "لنكتب 2,5 برقمين بعد الفاصلة قبل الطرح."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2,5 - 0,75",
+        "resultado": "1,75",
+        "unidad": "m",
+        "texto": {
+          "es": "Le quedan 1,75 m.",
+          "va": "Li queden 1,75 m.",
+          "en": "He has 1,75 m left.",
+          "fr": "Il lui reste 1,75 m.",
+          "ar": "بقي له 1,75 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una cuerda o una cinta que midáis en casa.",
+        "va": "Inventa'n tu una amb una corda o una cinta que mesureu a casa.",
+        "en": "Make one up with a string or ribbon you measure at home.",
+        "fr": "Invente une question avec une ficelle ou un ruban que vous mesurez à la maison.",
+        "ar": "لنخترع مسألة عن حبل أو شريط نقيسه في البيت."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 4,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar la multiplicación por dos cifras: en un teatro hay 23 filas de 125 butacas. ¿Cuántas butacas hay?",
+        "va": "Per a recordar la multiplicació per dues xifres: en un teatre hi ha 23 files de 125 butaques. Quantes butaques hi ha?",
+        "en": "Let's remember multiplying by two digits: a theatre has 23 rows of 125 seats. How many seats are there?",
+        "fr": "Pour se souvenir de la multiplication à deux chiffres : un théâtre compte 23 rangées de 125 fauteuils. Combien de fauteuils y a-t-il ?",
+        "ar": "لنتذكّر الضرب في عدد من رقمين: في مسرح 23 صفًّا، في كل صف 125 مقعدًا. كم مقعدًا فيه؟"
+      },
+      "pista": {
+        "es": "Parte 23 en 20 y 3. Antes, estima: ¿saldrá más o menos que 2500?",
+        "va": "Partix 23 en 20 i 3. Abans, estima: eixirà més o menys que 2500?",
+        "en": "Split 23 into 20 and 3. First estimate: more or less than 2500?",
+        "fr": "Décompose 23 en 20 et 3. Avant, estime : plus ou moins que 2500 ?",
+        "ar": "لنفكّك 23 إلى 20 و3. وقبل ذلك نقدّر: أكثر من 2500 أم أقل؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "23 × 125",
+        "resultado": 2875,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 2875 butacas.",
+          "va": "Hi ha 2875 butaques.",
+          "en": "There are 2875 seats.",
+          "fr": "Il y a 2875 fauteuils.",
+          "ar": "فيه 2875 مقعدًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con filas de un cine, un huerto o una caja de huevos grande.",
+        "va": "Inventa'n tu una amb files d'un cine, un hort o una caixa d'ous gran.",
+        "en": "Make one up with rows in a cinema, a vegetable garden or a big egg box.",
+        "fr": "Invente une question avec les rangées d'un cinéma, d'un potager ou d'une grande boîte d'œufs.",
+        "ar": "لنخترع مسألة عن صفوف في سينما أو بستان أو علبة بيض كبيرة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué al hacer {{2,5 + 0,75}} en columna ponemos la coma debajo de la coma y no alineamos por la derecha? Convénceme.",
+        "va": "Per què en fer {{2,5 + 0,75}} en columna posem la coma davall de la coma i no alineem per la dreta? Convenç-me.",
+        "en": "When you do {{2,5 + 0,75}} in a column, why do you put point under point instead of lining up on the right? Convince me.",
+        "fr": "Quand on pose {{2,5 + 0,75}}, pourquoi mettre la virgule sous la virgule au lieu d'aligner à droite ? Convaincs-moi.",
+        "ar": "عند حساب {{2,5 + 0,75}} في عمود، لماذا نضع الفاصلة تحت الفاصلة ولا نصفّ الأعداد من اليمين؟ أقنعوني."
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, preguntad qué vale el 5 de 2,5 y qué vale el 5 de 0,75.",
+        "va": "Si no sap com començar, pregunteu què val el 5 de 2,5 i què val el 5 de 0,75.",
+        "en": "If they don't know how to start, ask what the 5 in 2,5 is worth, and what the 5 in 0,75 is worth.",
+        "fr": "Si votre enfant ne sait pas comment commencer, demandez ce que vaut le 5 de 2,5 et le 5 de 0,75.",
+        "ar": "إذا صعُبت البداية، اسألوا: ما قيمة الرقم 5 في 2,5؟ وما قيمته في 0,75؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que se juntan décimas con décimas y unidades con unidades. Podéis preguntar: «¿Y con 2,5 € y 0,75 €, qué monedas sumas?».",
+          "va": "Val si conta que s'ajunten dècimes amb dècimes i unitats amb unitats. Podeu preguntar: «I amb 2,5 € i 0,75 €, quines monedes sumes?».",
+          "en": "It works if they say tenths go with tenths and ones with ones. You can ask: “With 2,5 € and 0,75 €, which coins are you adding?”.",
+          "fr": "L'idée y est si votre enfant dit qu'on réunit les dixièmes avec les dixièmes et les unités avec les unités. Vous pouvez demander : « Avec 2,5 € et 0,75 €, quelles pièces additionnes-tu ? ».",
+          "ar": "يكفي أن يُقال إن الأعشار تُجمع مع الأعشار والآحاد مع الآحاد. ويمكنكم أن تسألوا: «ومع 2,5 € و0,75 €، ما القطع النقدية التي تجمعونها؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "7d25feb92929"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "7d25feb92929"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "7d25feb92929"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "7d25feb92929"
+      }
+    }
+  }
+}

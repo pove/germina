@@ -57,10 +57,10 @@
           "items": { "$ref": "#/$defs/texto" }
         },
         "ideas": {
-          "description": "Cinco a ocho ideas cortas, siempre las mismas a lo largo del curso.",
+          "description": "Cinco a nueve ideas cortas, siempre las mismas a lo largo del curso.",
           "type": "array",
           "minItems": 5,
-          "maxItems": 8,
+          "maxItems": 9,
           "items": { "$ref": "#/$defs/texto" }
         },
         "fuentes": { "$ref": "#/$defs/fuentes" }

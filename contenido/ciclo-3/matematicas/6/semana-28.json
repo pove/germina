@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s28",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 28,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Las tres esquinas",
+    "va": "Els tres cantons",
+    "en": "The three corners",
+    "fr": "Les trois coins",
+    "ar": "الزوايا الثلاث"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren que los tres ángulos de un triángulo suman siempre 180° y usan eso para otros polígonos.",
+    "va": "Aquesta setmana descobrixen que els tres angles (ángulos) d'un triangle sumen sempre 180° i ho usen per a altres polígons (polígonos).",
+    "en": "This week they discover that the three angles (ángulo) of a triangle always add up to 180 degrees (grado) and use that for other polygons (polígono).",
+    "fr": "Cette semaine, on découvre que les trois angles (ángulo) d'un triangle font toujours 180 degrés (grado) et on s'en sert pour d'autres polygones (polígono).",
+    "ar": "هذا الأسبوع يكتشفون أن مجموع زوايا (ángulo) المثلث الثلاث 180 درجة (grado) دائمًا، ويستعملون ذلك في مضلّعات (polígono) أخرى."
+  },
+  "comoAyudar": {
+    "es": "Cuando lo vea con un triángulo, preguntad «¿pasará con todos?, ¿cómo podríamos ver si hay uno que no?».",
+    "va": "Quan ho veja amb un triangle, pregunteu «passarà amb tots?, com podríem veure si n'hi ha un que no?».",
+    "en": "Once they see it with one triangle, ask “Will it happen with all of them? How could we find one where it doesn't?”.",
+    "fr": "Quand votre enfant le voit avec un triangle, demandez « est-ce vrai pour tous ? Comment chercher un triangle qui ferait exception ? ».",
+    "ar": "حين يرون ذلك في مثلث واحد، اسألوا: «هل يحدث مع كل المثلثات؟ وكيف نبحث عن مثلث لا يحدث معه؟»."
+  },
+  "saberes": [
+    "matematicas.geometria.angulos",
+    "matematicas.geometria.vertices-lados"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.6.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Tres esquinas en línea",
+      "va": "Tres cantons en línia",
+      "en": "Three corners in a line",
+      "fr": "Trois coins alignés",
+      "ar": "ثلاث زوايا على خط"
+    },
+    "material": [
+      {
+        "es": "Papel usado",
+        "va": "Paper usat",
+        "en": "Scrap paper",
+        "fr": "Du papier de brouillon",
+        "ar": "ورق مستعمل"
+      },
+      {
+        "es": "Regla, lápiz y tijeras",
+        "va": "Regle, llapis i tisores",
+        "en": "Ruler, pencil and scissors",
+        "fr": "Règle, crayon et ciseaux",
+        "ar": "مسطرة وقلم رصاص ومقص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "formas",
+        "texto": {
+          "es": "Cada persona dibuja con la regla un triángulo grande, como quiera, y lo recorta. Cuanto más distintos sean, mejor.",
+          "va": "Cada persona dibuixa amb el regle un triangle gran, com vulga, i el retalla. Com més diferents siguen, millor.",
+          "en": "Each person draws a big triangle with the ruler, any shape they like, and cuts it out. The more different they are, the better.",
+          "fr": "Chaque personne trace à la règle un grand triangle, comme elle veut, et le découpe. Plus ils sont différents, mieux c'est.",
+          "ar": "يرسم كل شخص بالمسطرة مثلثًا كبيرًا كما يشاء ويقصّه. وكلما اختلفت المثلثات كان أفضل."
+        }
+      },
+      {
+        "pictograma": "manos",
+        "texto": {
+          "es": "Marcad las tres esquinas con un punto y arrancadlas con las manos, dejando los bordes rotos irregulares.",
+          "va": "Marqueu els tres cantons amb un punt i arranqueu-los amb les mans, deixant les vores trencades irregulars.",
+          "en": "Mark the three corners with a dot and tear them off by hand, leaving ragged torn edges.",
+          "fr": "Marquez les trois coins d'un point et arrachez-les à la main, en laissant des bords déchirés irréguliers.",
+          "ar": "ضعوا نقطة على كل ركن، ثم انزعوا الأركان الثلاثة باليد لتبقى حواف التمزيق غير منتظمة."
+        }
+      },
+      {
+        "pictograma": "angulo",
+        "texto": {
+          "es": "Juntad las tres puntas marcadas en un mismo sitio, tocándose por los bordes rectos, sin huecos ni montarse. ¿Qué forman?",
+          "va": "Ajunteu les tres puntes marcades en un mateix lloc, tocant-se per les vores rectes, sense buits ni muntar-se. Què formen?",
+          "en": "Put the three marked points together in one spot, straight edges touching, with no gaps or overlaps. What do they make?",
+          "fr": "Réunissez les trois pointes marquées au même endroit, bords droits l'un contre l'autre, sans vide ni chevauchement. Que forment-elles ?",
+          "ar": "ضمّوا الرؤوس الثلاثة المعلَّمة في نقطة واحدة، بحيث تتلامس الحواف المستقيمة دون فراغ ولا تراكب. ماذا تكوّن؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Ha pasado con todos los triángulos? ¿Cuántos grados tiene media vuelta? Probad con las cuatro esquinas de un cuadrilátero.",
+          "va": "Ha passat amb tots els triangles? Quants graus té mitja volta? Proveu amb els quatre cantons d'un quadrilàter.",
+          "en": "Did it happen with every triangle? How many degrees are there in half a turn? Now try the four corners of a quadrilateral.",
+          "fr": "Est-ce arrivé avec tous les triangles ? Combien de degrés fait un demi-tour ? Essayez avec les quatre coins d'un quadrilatère.",
+          "ar": "هل حدث ذلك مع كل المثلثات؟ كم درجة في نصف الدورة؟ جرّبوا الآن بالأركان الأربعة لشكل رباعي."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced los triángulos muy grandes, para que las esquinas arrancadas se manejen bien con los dedos.",
+      "va": "Feu els triangles molt grans, perquè els cantons arrancats es manegen bé amb els dits.",
+      "en": "Make the triangles very big, so the torn corners are easy to handle.",
+      "fr": "Faites de très grands triangles, pour que les coins arrachés soient faciles à manipuler.",
+      "ar": "اصنعوا مثلثات كبيرة جدًا ليسهل الإمساك بالأركان المنزوعة."
+    },
+    "masDificil": {
+      "es": "Dibujad un pentágono y partidlo en triángulos desde un vértice. ¿Cuánto suman sus cinco ángulos?",
+      "va": "Dibuixeu un pentàgon i partiu-lo en triangles des d'un vèrtex. Quant sumen els cinc angles?",
+      "en": "Draw a pentagon and split it into triangles from one vertex. What do its five angles add up to?",
+      "fr": "Dessinez un pentagone et découpez-le en triangles à partir d'un sommet. Combien font ses cinq angles ensemble ?",
+      "ar": "ارسموا مضلّعًا خماسيًا وقسّموه إلى مثلثات من رأس واحد. كم مجموع زواياه الخمس؟"
+    },
+    "paraQueSirve": {
+      "es": "Comprobarlo con las manos en triángulos distintos hace que la regla de los 180° no sea un dato suelto, sino algo que se ha visto.",
+      "va": "Comprovar-ho amb les mans en triangles diferents fa que la regla dels 180° no siga una dada solta, sinó una cosa que s'ha vist.",
+      "en": "Checking it by hand with different triangles means the 180° rule is not just a fact to remember but something they have seen.",
+      "fr": "Le vérifier avec les mains sur différents triangles fait de la règle des 180° autre chose qu'une information isolée : quelque chose qu'on a vu.",
+      "ar": "التحقق منه باليدين في مثلثات مختلفة يجعل قاعدة 180 درجة أمرًا شاهدوه بأنفسهم، لا مجرد معلومة."
+    },
+    "aviso": {
+      "es": "Cuidado con las tijeras al recortar.",
+      "va": "Atenció amb les tisores en retallar.",
+      "en": "Take care with the scissors when cutting out.",
+      "fr": "Attention aux ciseaux au moment de découper.",
+      "ar": "انتبهوا للمقص أثناء القص."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Dos ángulos de un triángulo miden 65° y 45°. ¿Cuánto mide el tercero?",
+        "va": "Dos angles d'un triangle fan 65° i 45°. Quant fa el tercer?",
+        "en": "Two angles of a triangle are 65° and 45°. How big is the third one?",
+        "fr": "Deux angles d'un triangle mesurent 65° et 45°. Combien mesure le troisième ?",
+        "ar": "زاويتان في مثلث قياسهما 65 درجة و45 درجة. كم قياس الزاوية الثالثة؟"
+      },
+      "pista": {
+        "es": "Piensa en las tres esquinas juntas: ¿qué forman entre todas?",
+        "va": "Pensa en els tres cantons junts: què formen entre tots?",
+        "en": "Think of the three corners put together: what do they make?",
+        "fr": "Pense aux trois coins réunis : que forment-ils ensemble ?",
+        "ar": "لنتذكّر الأركان الثلاثة مجتمعة: ماذا تكوّن معًا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "180 - 65 - 45",
+        "resultado": 70,
+        "unidad": "grados",
+        "texto": {
+          "es": "El tercero mide 70°.",
+          "va": "El tercer fa 70°.",
+          "en": "The third one is 70°.",
+          "fr": "Le troisième mesure 70°.",
+          "ar": "قياس الثالثة 70 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una dando dos ángulos de un triángulo.",
+        "va": "Inventa'n tu una donant dos angles d'un triangle.",
+        "en": "Make one up giving two angles of a triangle.",
+        "fr": "Invente une question en donnant deux angles d'un triangle.",
+        "ar": "لنخترع مسألة نعطي فيها زاويتين من مثلث."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un triángulo isósceles tiene un ángulo de 40° entre sus dos lados iguales. Los otros dos ángulos miden lo mismo. ¿Cuánto mide cada uno?",
+        "va": "Un triangle isòsceles té un angle de 40° entre els dos costats iguals. Els altres dos angles fan el mateix. Quant fa cada un?",
+        "en": "An isosceles triangle has a 40° angle between its two equal sides. The other two angles are the same size. How big is each one?",
+        "fr": "Un triangle isocèle a un angle de 40° entre ses deux côtés égaux. Les deux autres angles sont égaux. Combien mesure chacun ?",
+        "ar": "مثلث متساوي الساقين، الزاوية بين ضلعيه المتساويين 40 درجة، والزاويتان الأخريان متساويتان. كم قياس كل منهما؟"
+      },
+      "pista": {
+        "es": "Averigua primero cuántos grados quedan para los dos juntos.",
+        "va": "Esbrina primer quants graus queden per als dos junts.",
+        "en": "First find how many degrees are left for the two of them together.",
+        "fr": "Cherche d'abord combien de degrés restent pour les deux ensemble.",
+        "ar": "لنعرف أولًا كم درجة تبقى للزاويتين معًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(180 - 40) : 2",
+        "resultado": 70,
+        "unidad": "grados",
+        "texto": {
+          "es": "Cada uno mide 70°.",
+          "va": "Cada un fa 70°.",
+          "en": "Each one is 70°.",
+          "fr": "Chacun mesure 70°.",
+          "ar": "قياس كل منهما 70 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un triángulo isósceles en la que sepas uno de los ángulos iguales.",
+        "va": "Inventa'n tu una amb un triangle isòsceles en què sàpies un dels angles iguals.",
+        "en": "Make one up with an isosceles triangle where you know one of the equal angles.",
+        "fr": "Invente une question avec un triangle isocèle dont tu connais un des angles égaux.",
+        "ar": "لنخترع مسألة عن مثلث متساوي الساقين نعرف فيه إحدى الزاويتين المتساويتين."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Desde un vértice de un hexágono trazas líneas y queda partido en 4 triángulos. ¿Cuánto suman todos los ángulos del hexágono?",
+        "va": "Des d'un vèrtex d'un hexàgon traces línies i queda partit en 4 triangles. Quant sumen tots els angles de l'hexàgon?",
+        "en": "You draw lines from one vertex of a hexagon and it splits into 4 triangles. What do all the angles of the hexagon add up to?",
+        "fr": "Depuis un sommet d'un hexagone, tu traces des segments qui le partagent en 4 triangles. Combien font tous les angles de l'hexagone ?",
+        "ar": "نرسم خطوطًا من رأس مضلّع سداسي فينقسم إلى 4 مثلثات. كم مجموع زوايا المضلّع السداسي كلها؟"
+      },
+      "pista": {
+        "es": "Dibújalo. Fíjate en que los ángulos de los triángulos rellenan los del hexágono.",
+        "va": "Dibuixa'l. Fixa't que els angles dels triangles omplin els de l'hexàgon.",
+        "en": "Draw it. Notice that the angles of the triangles fill up the angles of the hexagon.",
+        "fr": "Dessine-le. Observe que les angles des triangles remplissent ceux de l'hexagone.",
+        "ar": "لنرسمه. نلاحظ أن زوايا المثلثات تملأ زوايا المضلّع السداسي."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 × 180",
+        "resultado": 720,
+        "unidad": "grados",
+        "texto": {
+          "es": "Suman 720°.",
+          "va": "Sumen 720°.",
+          "en": "They add up to 720°.",
+          "fr": "Ils font 720°.",
+          "ar": "مجموعها 720 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un polígono de otro número de lados.",
+        "va": "Inventa'n tu una amb un polígon d'un altre nombre de costats.",
+        "en": "Make one up with a polygon with a different number of sides.",
+        "fr": "Invente une question avec un polygone ayant un autre nombre de côtés.",
+        "ar": "لنخترع مسألة بمضلّع له عدد مختلف من الأضلاع."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 7,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: en una cueva, una espeleóloga está a {{−14}} metros y sube hasta una repisa a {{−6}} metros. ¿Cuántos metros ha subido?",
+        "va": "Per a recordar: en una cova, una espeleòloga està a {{−14}} metres i puja fins a un replà a {{−6}} metres. Quants metres ha pujat?",
+        "en": "Let's remember: in a cave, a caver is at {{−14}} metres and climbs to a ledge at {{−6}} metres. How many metres has she climbed?",
+        "fr": "Pour se souvenir : dans une grotte, une spéléologue est à {{−14}} mètres et monte jusqu'à un rebord à {{−6}} mètres. De combien de mètres est-elle montée ?",
+        "ar": "لنتذكّر: في كهف، توجد مستكشفة عند {{−14}} مترًا وتصعد إلى حافة صخرية عند {{−6}} أمتار. كم مترًا صعدت؟"
+      },
+      "pista": {
+        "es": "Dibuja una recta vertical con el 0 arriba. ¿Llega a pasar por el 0?",
+        "va": "Dibuixa una recta vertical amb el 0 dalt. Arriba a passar pel 0?",
+        "en": "Draw a vertical number line with 0 at the top. Does she get as far as 0?",
+        "fr": "Dessine une droite verticale avec le 0 en haut. Passe-t-elle par le 0 ?",
+        "ar": "لنرسم خط أعداد رأسيًّا والصفر في أعلاه. هل تصل إلى الصفر؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "14 - 6",
+        "resultado": 8,
+        "unidad": "m",
+        "texto": {
+          "es": "Ha subido 8 metros.",
+          "va": "Ha pujat 8 metres.",
+          "en": "She has climbed 8 metres.",
+          "fr": "Elle est montée de 8 mètres.",
+          "ar": "صعدت 8 أمتار."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos alturas, las dos bajo cero.",
+        "va": "Inventa'n tu una amb dues altures, les dues sota zero.",
+        "en": "Make one up with two heights, both below zero.",
+        "fr": "Invente une question avec deux hauteurs, toutes les deux en dessous de zéro.",
+        "ar": "لنخترع مسألة عن ارتفاعين كلاهما تحت الصفر."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Puede un triángulo tener dos ángulos rectos? Convénceme con un dibujo y con lo que sabes de la suma de sus ángulos.",
+        "va": "Pot un triangle tindre dos angles rectes? Convenç-me amb un dibuix i amb el que saps de la suma dels angles.",
+        "en": "Can a triangle have two right angles? Convince me with a drawing and what you know about what its angles add up to.",
+        "fr": "Un triangle peut-il avoir deux angles droits ? Convaincs-moi avec un dessin et avec ce que tu sais de la somme de ses angles.",
+        "ar": "هل يمكن أن يكون في المثلث زاويتان قائمتان؟ أقنعوني برسم وبما تعرفونه عن مجموع زواياه."
+      },
+      "pista": {
+        "es": "Dibujad un lado y, en cada extremo, un ángulo recto. ¿Llegan a encontrarse los otros dos lados?",
+        "va": "Dibuixeu un costat i, en cada extrem, un angle recte. Arriben a trobar-se els altres dos costats?",
+        "en": "Draw one side and a right angle at each end. Do the other two sides ever meet?",
+        "fr": "Dessinez un côté et, à chaque bout, un angle droit. Les deux autres côtés finissent-ils par se rencontrer ?",
+        "ar": "ارسموا ضلعًا وعند كل طرف زاوية قائمة. هل يلتقي الضلعان الآخران؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No puede: dos rectos ya son 180° y no queda nada para el tercero; en el dibujo, los dos lados van en paralelo. Podéis seguir con: «¿Y dos obtusos?».",
+          "va": "No pot: dos rectes ja són 180° i no queda res per al tercer; en el dibuix, els dos costats van en paral·lel. Podeu continuar amb: «I dos d'obtusos?».",
+          "en": "It can't: two right angles already make 180°, leaving nothing for the third; in the drawing the two sides run parallel. You can carry on with: “What about two obtuse ones?”.",
+          "fr": "Non : deux angles droits font déjà 180°, il ne reste rien pour le troisième ; sur le dessin, les deux côtés sont parallèles. Vous pouvez continuer avec : « Et deux angles obtus ? ».",
+          "ar": "لا يمكن: الزاويتان القائمتان مجموعهما 180 درجة فلا يبقى شيء للثالثة؛ وفي الرسم يسير الضلعان متوازيين. ويمكنكم المتابعة بسؤال: «وماذا عن زاويتين منفرجتين؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "f8e91009e28d"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "f8e91009e28d"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "f8e91009e28d"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "f8e91009e28d"
+      }
+    }
+  }
+}

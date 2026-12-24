@@ -2,11 +2,10 @@
   "version": 2,
   "area": "matematicas",
   "fuentes": {
-    "saberes": "Decreto 106/2022, anexo III, Matemáticas, apartado 4 (no modificado por el Decreto 96/2026). Ciclos leídos de la tabla oficial: inspiration/extractos/saberes-matematicas-2-ciclo.md",
-    "criterios": "Decreto 96/2026, artículo único, punto 28 (sustituye el apartado 6 de Matemáticas del anexo III). El texto del criterio matematicas.c1.4.3 respeta la errata del DOGV («del aula en mediante»)"
+    "saberes": "Decreto 106/2022, anexo III, Matemáticas, apartado 4 (no modificado por el Decreto 96/2026). Ciclos leídos de la tabla oficial y comprobados los tres por la posición de cada marca en la página: inspiration/extractos/saberes-matematicas-2-ciclo.md",
+    "criterios": "Decreto 96/2026, artículo único, punto 28 (sustituye el apartado 6 de Matemáticas del anexo III). Los textos de los criterios matematicas.c1.4.3 («del aula en mediante») y matematicas.c3.5.1 («icónicomanipulativas») respetan las erratas del DOGV"
   },
-  "nota": "Identificadores propios de Germina, el decreto no numera los saberes. Formato: saberes «área.bloque.saber» (un saber compartido entre ciclos tiene un solo identificador y lista sus ciclos); criterios «área.cN.n.m», porque su texto cambia en cada ciclo. Los saberes se asignan por ciclo, no por curso: el reparto entre los dos cursos de cada ciclo lo decide el centro.",
-  "pendiente": "Criterios de evaluación del 3.er ciclo: se añadirán cuando se active ese ciclo.",
+  "nota": "Identificadores propios de Germina, el decreto no numera los saberes. Formato: saberes «área.bloque.saber» (un saber compartido entre ciclos tiene un solo identificador y lista sus ciclos); criterios «área.cN.n.m», porque su texto cambia en cada ciclo. Los saberes se asignan por ciclo, no por curso: el reparto entre los dos cursos de cada ciclo lo decide el centro. «tiposProblema» es propio de Germina: los tipos «fraccion», «porcentaje», «proporcionalidad» y «probabilidad» se añadieron para el 3.er ciclo, a partir de sus saberes.",
   "bloques": [
     {
       "id": "matematicas.numeros",
@@ -1116,6 +1115,186 @@
       "ciclo": 2,
       "competencia": "matematicas.CE8",
       "texto": "Comenzar a desarrollar estrategias básicas de autorregulación emocional ante las dificultades en el aprendizaje matemático, identificando cuándo necesita ayuda."
+    },
+    {
+      "id": "matematicas.c3.1.1",
+      "ciclo": 3,
+      "competencia": "matematicas.CE1",
+      "texto": "Identificar la información del enunciado de un problema o situación planteada, relacionándola con otras situaciones análogas de su entorno próximo y con los conocimientos y procedimientos adquiridos."
+    },
+    {
+      "id": "matematicas.c3.1.2",
+      "ciclo": 3,
+      "competencia": "matematicas.CE1",
+      "texto": "Utilizar y aplicar estrategias formales básicas aplicando los conceptos y procedimientos que le permitan obtener la solución correcta en un problema o situación problemática."
+    },
+    {
+      "id": "matematicas.c3.1.3",
+      "ciclo": 3,
+      "competencia": "matematicas.CE1",
+      "texto": "Reflexionar sobre la coherencia y la adecuación de la solución obtenida al problema planteado."
+    },
+    {
+      "id": "matematicas.c3.1.4",
+      "ciclo": 3,
+      "competencia": "matematicas.CE1",
+      "texto": "Conectar la situación problemática con su entorno personal, educativo y social, y extraer conclusiones que le permitan plantear problemas, tanto del mismo como de otros contextos."
+    },
+    {
+      "id": "matematicas.c3.2.1",
+      "ciclo": 3,
+      "competencia": "matematicas.CE2",
+      "texto": "Realizar conjeturas matemáticas a partir de la observación o experimentación de casos concretos, y formalizar los conceptos y procedimientos implicados."
+    },
+    {
+      "id": "matematicas.c3.2.2",
+      "ciclo": 3,
+      "competencia": "matematicas.CE2",
+      "texto": "Conectar conceptos y relaciones matemáticas en, y mediante, los procedimientos de razonamiento matemático."
+    },
+    {
+      "id": "matematicas.c3.2.3",
+      "ciclo": 3,
+      "competencia": "matematicas.CE2",
+      "texto": "Analizar y justificar patrones o regularidades, construyendo contenido matemático de naturaleza numérica, métrica, espacial, geométrica o estocástica."
+    },
+    {
+      "id": "matematicas.c3.2.4",
+      "ciclo": 3,
+      "competencia": "matematicas.CE2",
+      "texto": "Utilizar y comparar con fluidez y de manera flexible distintos procedimientos matemáticos relativos al cálculo, la medida, el sentido espacial y geométrico, el tratamiento de datos o los procesos aleatorios."
+    },
+    {
+      "id": "matematicas.c3.3.1",
+      "ciclo": 3,
+      "competencia": "matematicas.CE3",
+      "texto": "Identificar el contenido y las herramientas matemáticas sencillas que permiten abordar situaciones reales del ámbito personal, educativo y social, posibilitando la construcción de modelos matemáticos concretos."
+    },
+    {
+      "id": "matematicas.c3.3.2",
+      "ciclo": 3,
+      "competencia": "matematicas.CE3",
+      "texto": "Trabajar matemáticamente sobre modelos concretos con la finalidad de obtener soluciones que permitan describir, interpretar y extraer conclusiones sobre una situación real."
+    },
+    {
+      "id": "matematicas.c3.3.3",
+      "ciclo": 3,
+      "competencia": "matematicas.CE3",
+      "texto": "Identificar y justificar diferencias y similitudes entre modelos matemáticos correspondientes a situaciones reales en contextos similares."
+    },
+    {
+      "id": "matematicas.c3.3.4",
+      "ciclo": 3,
+      "competencia": "matematicas.CE3",
+      "texto": "Validar la solución obtenida a partir de modelos matemáticos y detectar errores básicos al contrastarla con la situación real."
+    },
+    {
+      "id": "matematicas.c3.4.1",
+      "ciclo": 3,
+      "competencia": "matematicas.CE4",
+      "texto": "Diseñar y aplicar algoritmos mediante códigos visuales o herramientas tecnológicas para resolver situaciones problemáticas."
+    },
+    {
+      "id": "matematicas.c3.4.2",
+      "ciclo": 3,
+      "competencia": "matematicas.CE4",
+      "texto": "Descomponer patrones de cierta complejidad en otros más sencillos utilizando programación por bloques."
+    },
+    {
+      "id": "matematicas.c3.4.3",
+      "ciclo": 3,
+      "competencia": "matematicas.CE4",
+      "texto": "Utilizar la simbología básica de la programación por bloques para resolver problemas."
+    },
+    {
+      "id": "matematicas.c3.4.4",
+      "ciclo": 3,
+      "competencia": "matematicas.CE4",
+      "texto": "Analizar situaciones de cierta dificultad, valorando distintas posibilidades y combinaciones, para definir y conseguir estrategias ganadoras en juegos de lógica o juegos de tablero."
+    },
+    {
+      "id": "matematicas.c3.5.1",
+      "ciclo": 3,
+      "competencia": "matematicas.CE5",
+      "texto": "Manejar las representaciones icónicomanipulativas, numéricas, geométricas y gráficas de objetos matemáticos en situaciones reales del ámbito personal, educativo y social, respetando las reglas que los rigen."
+    },
+    {
+      "id": "matematicas.c3.5.2",
+      "ciclo": 3,
+      "competencia": "matematicas.CE5",
+      "texto": "Realizar conversiones entre las representaciones icónico-manipulativas, numéricas, geométricas y gráficas de objetos matemáticos en situaciones reales del ámbito personal, educativo y social."
+    },
+    {
+      "id": "matematicas.c3.5.3",
+      "ciclo": 3,
+      "competencia": "matematicas.CE5",
+      "texto": "Seleccionar el simbolismo matemático adecuado para describir matemáticamente situaciones correspondientes al ámbito personal, educativo y social."
+    },
+    {
+      "id": "matematicas.c3.6.1",
+      "ciclo": 3,
+      "competencia": "matematicas.CE6",
+      "texto": "Interpretar correctamente mensajes orales y escritos que incluyan contenido matemático."
+    },
+    {
+      "id": "matematicas.c3.6.2",
+      "ciclo": 3,
+      "competencia": "matematicas.CE6",
+      "texto": "Comunicar de manera formal aspectos relacionados con conceptos y procedimientos matemáticos, empleando algunos elementos formales básicos."
+    },
+    {
+      "id": "matematicas.c3.6.3",
+      "ciclo": 3,
+      "competencia": "matematicas.CE6",
+      "texto": "Explicar y dar significado matemático a resultados provenientes de situaciones problemáticas del ámbito personal, educativo o social."
+    },
+    {
+      "id": "matematicas.c3.6.4",
+      "ciclo": 3,
+      "competencia": "matematicas.CE6",
+      "texto": "Argumentar y debatir, contrastando con sus compañeros y compañeras, sus propios razonamientos, apoyándose en el lenguaje matemático."
+    },
+    {
+      "id": "matematicas.c3.7.1",
+      "ciclo": 3,
+      "competencia": "matematicas.CE7",
+      "texto": "Reconocer y valorar la importancia de las matemáticas para la comprensión y el tratamiento de algunas situaciones o cuestiones relevantes en la vida cotidiana del alumnado."
+    },
+    {
+      "id": "matematicas.c3.7.2",
+      "ciclo": 3,
+      "competencia": "matematicas.CE7",
+      "texto": "Reconocer y valorar el contenido matemático de carácter numérico, geométrico o espacial presente en obras pictóricas, dibujos animados, cómics, elementos arquitectónicos, esculturas y demás manifestaciones artísticas."
+    },
+    {
+      "id": "matematicas.c3.7.3",
+      "ciclo": 3,
+      "competencia": "matematicas.CE7",
+      "texto": "Reconocer y valorar la importancia de la creación de conceptos, ideas y herramientas matemáticas, como elementos necesarios para el avance social y cultural."
+    },
+    {
+      "id": "matematicas.c3.8.1",
+      "ciclo": 3,
+      "competencia": "matematicas.CE8",
+      "texto": "Interiorizar los errores como parte del proceso de aprendizaje, adoptando las medidas pertinentes para su superación."
+    },
+    {
+      "id": "matematicas.c3.8.2",
+      "ciclo": 3,
+      "competencia": "matematicas.CE8",
+      "texto": "Mantener una actitud positiva y perseverante ante las tareas matemáticas, afrontando las dificultades con esfuerzo y constancia, tanto en el trabajo individual como en el colaborativo."
+    },
+    {
+      "id": "matematicas.c3.8.3",
+      "ciclo": 3,
+      "competencia": "matematicas.CE8",
+      "texto": "Gestionar los recursos cognitivos y emocionales para reconducir el proceso de aprendizaje en momentos de dificultad o incertidumbre, así como en las situaciones de conflicto derivadas del trabajo en equipo con la finalidad de la superación personal y grupal."
+    },
+    {
+      "id": "matematicas.c3.8.4",
+      "ciclo": 3,
+      "competencia": "matematicas.CE8",
+      "texto": "Afrontar retos y situaciones problemáticas en el aprendizaje matemático con una actitud abierta y flexible, regulando sus emociones y perseverando ante la dificultad."
     }
   ],
   "tiposProblema": [
@@ -1158,6 +1337,22 @@
     {
       "id": "diagrama-arbol",
       "nombre": "Diagrama de árbol"
+    },
+    {
+      "id": "fraccion",
+      "nombre": "Fracción (parte de un todo o de una cantidad)"
+    },
+    {
+      "id": "porcentaje",
+      "nombre": "Porcentaje"
+    },
+    {
+      "id": "proporcionalidad",
+      "nombre": "Proporcionalidad directa (recetas, escalas, precio por unidad)"
+    },
+    {
+      "id": "probabilidad",
+      "nombre": "Probabilidad (casos favorables entre casos posibles)"
     },
     {
       "id": "medida",

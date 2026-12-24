@@ -20,6 +20,8 @@ export const CURSO_1 = '1/matematicas/1';
 export const CURSO_2 = '1/matematicas/2';
 export const CURSO_3 = '2/matematicas/3';
 export const CURSO_4 = '2/matematicas/4';
+export const CURSO_5 = '3/matematicas/5';
+export const CURSO_6 = '3/matematicas/6';
 
 /** Miércoles de la semana 7 de 2026 (pregunta 3). */
 export const MIERCOLES_SEMANA_7 = '2026-10-21T10:00:00';

@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s03",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 3,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Cada operación, a su turno",
+    "va": "Cada operació, al seu torn",
+    "en": "Every operation in its turn",
+    "fr": "Chaque opération à son tour",
+    "ar": "لكل عملية دورها"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren en qué orden se calcula cuando hay varias operaciones seguidas y para qué sirven los paréntesis.",
+    "va": "Aquesta setmana descobrixen en quin orde es calcula quan hi ha diverses operacions (operaciones) seguides i per a què servixen els parèntesis (paréntesis).",
+    "en": "This week they find out the order to work in when there are several operations (operaciones) in a row, and what brackets (paréntesis) are for.",
+    "fr": "Cette semaine, on découvre dans quel ordre calculer quand plusieurs opérations (operaciones) se suivent, et à quoi servent les parenthèses (paréntesis).",
+    "ar": "هذا الأسبوع يكتشفون ترتيب الحساب عندما تتوالى عدة عمليات (operaciones)، وفائدة الأقواس (paréntesis)."
+  },
+  "comoAyudar": {
+    "es": "Pedid que diga en voz alta qué calcula primero y por qué. Si dos personas obtienen resultados distintos, mirad juntos el orden, sin prisa por decidir quién acierta.",
+    "va": "Demaneu que diga en veu alta què calcula primer i per què. Si dues persones obtenen resultats diferents, mireu junts l'orde, sense pressa per decidir qui l'encerta.",
+    "en": "Ask them to say aloud what they work out first and why. If two people get different answers, look at the order together, with no rush to decide who is right.",
+    "fr": "Demandez-lui de dire à voix haute ce qu'il ou elle calcule d'abord et pourquoi. Si vous trouvez des résultats différents, regardez l'ordre ensemble, sans vous presser de dire qui a raison.",
+    "ar": "اطلبوا منهم أن يقولوا بصوت عالٍ ماذا يحسبون أولًا ولماذا. وإذا حصل شخصان على ناتجين مختلفين، فانظروا معًا في الترتيب دون استعجال."
+  },
+  "saberes": [
+    "matematicas.operaciones.igualdad",
+    "matematicas.operaciones.propiedades",
+    "matematicas.operaciones.calculo-mental"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.5.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Llegar al 24",
+      "va": "Arribar al 24",
+      "en": "Make 24",
+      "fr": "Arriver à 24",
+      "ar": "الوصول إلى 24"
+    },
+    "material": [
+      {
+        "es": "Cartas del 1 al 9, de una baraja o en papelitos",
+        "va": "Cartes de l'1 al 9, d'una baralla o en paperets",
+        "en": "Cards from 1 to 9, from a pack or on slips of paper",
+        "fr": "Des cartes de 1 à 9, d'un jeu ou sur des petits papiers",
+        "ar": "أوراق من 1 إلى 9، من ورق اللعب أو على قصاصات"
+      },
+      {
+        "es": "Papel y lápiz para cada persona",
+        "va": "Paper i llapis per a cada persona",
+        "en": "Paper and a pencil for each person",
+        "fr": "Du papier et un crayon par personne",
+        "ar": "ورقة وقلم رصاص لكل شخص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "cartas",
+        "texto": {
+          "es": "Mezclad las cartas, sacad cuatro y dejadlas donde todo el mundo las vea.",
+          "va": "Mescleu les cartes, traieu-ne quatre i deixeu-les on tot el món les veja.",
+          "en": "Shuffle the cards, draw four and leave them where everyone can see them.",
+          "fr": "Mélangez les cartes, tirez-en quatre et laissez-les visibles.",
+          "ar": "اخلطوا الأوراق واسحبوا أربعًا وضعوها أمام الجميع."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Buscad cómo llegar a 24 usando cada carta una sola vez, con {{+ − × :}} y paréntesis. Si no sale, vale quedarse lo más cerca posible.",
+          "va": "Busqueu com arribar a 24 usant cada carta una sola vegada, amb {{+ − × :}} i parèntesis. Si no ix, val quedar-se tan prop com es puga.",
+          "en": "Look for ways to reach 24 using each card just once, with {{+ − × :}} and brackets. If you can't, getting as close as possible counts.",
+          "fr": "Cherchez comment arriver à 24 en utilisant chaque carte une seule fois, avec {{+ − × :}} et des parenthèses. Sinon, approchez-vous le plus possible.",
+          "ar": "ابحثوا عن طريقة للوصول إلى 24 باستعمال كل ورقة مرة واحدة، مع {{+ − × :}} والأقواس. وإذا لم تنجح، يكفي الاقتراب قدر الإمكان."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Escribid cada manera en una sola línea. Con 9, 3, 6 y 2, por ejemplo: {{(9 − 3) × (6 − 2) = 24}}.",
+          "va": "Escriviu cada manera en una sola línia. Amb 9, 3, 6 i 2, per exemple: {{(9 − 3) × (6 − 2) = 24}}.",
+          "en": "Write each way on a single line. With 9, 3, 6 and 2, for example: {{(9 − 3) × (6 − 2) = 24}}.",
+          "fr": "Écrivez chaque façon sur une seule ligne. Avec 9, 3, 6 et 2, par exemple : {{(9 − 3) × (6 − 2) = 24}}.",
+          "ar": "اكتبوا كل طريقة في سطر واحد. بالأعداد 9 و3 و6 و2 مثلًا: {{(9 − 3) × (6 − 2) = 24}}."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Intercambiad los papeles y calculad lo que escribió la otra persona. ¿Qué se calcula primero? ¿Sobra algún paréntesis?",
+          "va": "Intercanvieu els papers i calculeu el que ha escrit l'altra persona. Què es calcula primer? Sobra algun parèntesi?",
+          "en": "Swap papers and work out what the other person wrote. What gets worked out first? Is any pair of brackets not needed?",
+          "fr": "Échangez vos feuilles et calculez ce que l'autre a écrit. Que calcule-t-on en premier ? Y a-t-il des parenthèses inutiles ?",
+          "ar": "تبادلوا الأوراق واحسبوا ما كتبه الشخص الآخر. ماذا نحسب أولًا؟ وهل توجد أقواس يمكن الاستغناء عنها؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad tres cartas y decid qué números del 1 al 20 sabéis formar con ellas.",
+      "va": "Useu tres cartes i digueu quins nombres de l'1 al 20 sabeu formar amb elles.",
+      "en": "Use three cards and see which numbers from 1 to 20 you can make with them.",
+      "fr": "Prenez trois cartes et voyez quels nombres de 1 à 20 vous savez former avec elles.",
+      "ar": "استعملوا ثلاث أوراق وانظروا أي الأعداد من 1 إلى 20 يمكنكم تكوينها بها."
+    },
+    "masDificil": {
+      "es": "Con las mismas cuatro cartas, buscad dos maneras distintas de llegar a 24. ¿Cuál es el número más grande que podéis formar con ellas?",
+      "va": "Amb les mateixes quatre cartes, busqueu dues maneres diferents d'arribar a 24. Quin és el nombre més gran que podeu formar amb elles?",
+      "en": "With the same four cards, find two different ways to reach 24. What is the largest number you can make with them?",
+      "fr": "Avec les mêmes quatre cartes, trouvez deux façons différentes d'arriver à 24. Quel est le plus grand nombre que vous pouvez former avec elles ?",
+      "ar": "بالأوراق الأربع نفسها، ابحثوا عن طريقتين مختلفتين للوصول إلى 24. ما أكبر عدد يمكنكم تكوينه بها؟"
+    },
+    "paraQueSirve": {
+      "es": "Para que otra persona entienda una cuenta escrita, las dos siguen el mismo orden. Aquí se ve por qué y para qué están los paréntesis.",
+      "va": "Perquè una altra persona entenga un compte escrit, les dues seguixen el mateix orde. Ací es veu per què i per a què estan els parèntesis.",
+      "en": "For someone else to read a written calculation the same way, both follow the same order. Here they see why, and what brackets are for.",
+      "fr": "Pour qu'une autre personne lise un calcul de la même façon, on suit le même ordre. On voit ici pourquoi, et à quoi servent les parenthèses.",
+      "ar": "لكي يقرأ شخص آخر العملية المكتوبة بالطريقة نفسها، يتّبع الجميع الترتيب نفسه. هنا يظهر السبب وفائدة الأقواس."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "La madre de Yusuf compra 3 bocadillos de 4 € y una botella grande de agua de 2 €. Escríbelo en una sola operación: ¿cuánto paga?",
+        "va": "La mare de Yusuf compra 3 entrepans de 4 € i una botella gran d'aigua de 2 €. Escriu-ho en una sola operació (operación): quant paga?",
+        "en": "Yusuf's mum buys 3 sandwiches at 4 € each and a large bottle of water for 2 €. Write it as one operation (operación): how much does she pay?",
+        "fr": "La mère de Yusuf achète 3 sandwichs à 4 € et une grande bouteille d'eau à 2 €. Écris-le en une seule opération (operación) : combien paie-t-elle ?",
+        "ar": "تشتري أمّ يوسف 3 شطائر ثمن الواحدة 4 € وقارورة ماء كبيرة بـ 2 €. لنكتب ذلك في عملية (operación) واحدة: كم تدفع؟"
+      },
+      "pista": {
+        "es": "¿Qué se repite 3 veces y qué se compra una sola vez?",
+        "va": "Què es repetix 3 vegades i què es compra una sola vegada?",
+        "en": "What is bought 3 times and what only once?",
+        "fr": "Qu'achète-t-on 3 fois et quoi une seule fois ?",
+        "ar": "ما الذي يتكرّر 3 مرات، وما الذي نشتريه مرة واحدة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 × 4 + 2",
+        "resultado": 14,
+        "unidad": "euros",
+        "texto": {
+          "es": "Paga 14 €: {{3 × 4 + 2 = 14}}.",
+          "va": "Paga 14 €: {{3 × 4 + 2 = 14}}.",
+          "en": "She pays 14 €: {{3 × 4 + 2 = 14}}.",
+          "fr": "Elle paie 14 € : {{3 × 4 + 2 = 14}}.",
+          "ar": "تدفع 14 €: {{3 × 4 + 2 = 14}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una compra con varias cosas iguales y una distinta.",
+        "va": "Inventa una compra amb diverses coses iguals i una de diferent.",
+        "en": "Make up a shopping trip with several items the same and one different.",
+        "fr": "Invente des courses avec plusieurs articles identiques et un différent.",
+        "ar": "لنخترع عملية شراء فيها عدة أشياء متماثلة وشيء مختلف."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Izan dice que {{5 + 5 × 5}} da 50. ¿Cuánto da de verdad? ¿Qué habrá calculado primero?",
+        "va": "Izan diu que {{5 + 5 × 5}} dona 50. Quant dona de veritat? Què deu haver calculat primer?",
+        "en": "Izan says {{5 + 5 × 5}} makes 50. What does it really make? What do you think he worked out first?",
+        "fr": "Izan dit que {{5 + 5 × 5}} fait 50. Combien cela fait-il vraiment ? Qu'a-t-il dû calculer en premier ?",
+        "ar": "يقول إيزان إن {{5 + 5 × 5}} يساوي 50. كم يساوي حقًا؟ وماذا تظنون أنه حسب أولًا؟"
+      },
+      "pista": {
+        "es": "Sin paréntesis, hay una operación que va antes que la suma.",
+        "va": "Sense parèntesis, hi ha una operació que va abans que la suma.",
+        "en": "With no brackets, one operation comes before the addition.",
+        "fr": "Sans parenthèses, une opération passe avant l'addition.",
+        "ar": "من دون أقواس، توجد عملية تسبق الجمع."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 + 5 × 5",
+        "resultado": 30,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Da 30: primero {{5 × 5 = 25}} y luego se suman 5. Seguramente sumó primero.",
+          "va": "Dona 30: primer {{5 × 5 = 25}} i després se sumen 5. Segurament ha sumat primer.",
+          "en": "It makes 30: first {{5 × 5 = 25}}, then add 5. He probably added first.",
+          "fr": "Cela fait 30 : d'abord {{5 × 5 = 25}}, puis on ajoute 5. Il a sans doute additionné en premier.",
+          "ar": "الناتج 30: أولًا {{5 × 5 = 25}} ثم نضيف 5. غالبًا أنه جمع أولًا."
+        }
+      },
+      "inventala": {
+        "es": "Escribe tú una operación que engañe y pide a otra persona que la calcule.",
+        "va": "Escriu una operació que enganye i demana a una altra persona que la calcule.",
+        "en": "Write a tricky operation and ask someone else to work it out.",
+        "fr": "Écris une opération piégeuse et demande à quelqu'un de la calculer.",
+        "ar": "لنكتب عملية خادعة ونطلب من شخص آخر حسابها."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Cuatro primos van a un museo. Cada uno paga 7 € de entrada y 3 € de audioguía. Antes de calcular, di si llegarán a 50 € entre todos. Después, escríbelo con un paréntesis.",
+        "va": "Quatre cosins van a un museu. Cada un paga 7 € d'entrada i 3 € d'audioguia. Abans de calcular, digues si arribaran a 50 € entre tots. Després, escriu-ho amb un parèntesi.",
+        "en": "Four cousins go to a museum. Each pays 7 € to get in and 3 € for an audio guide. Before working it out, say if they will reach 50 € altogether. Then write it using brackets.",
+        "fr": "Quatre cousins vont au musée. Chacun paie 7 € d'entrée et 3 € d'audioguide. Avant de calculer, dis s'ils arriveront à 50 € en tout. Puis écris le calcul avec des parenthèses.",
+        "ar": "يزور أربعة من أبناء العمومة متحفًا. يدفع كل واحد 7 € للدخول و3 € للدليل الصوتي. قبل الحساب، لنقُل هل يبلغ المجموع 50 €. ثم لنكتب العملية بالأقواس."
+      },
+      "pista": {
+        "es": "Piensa primero cuánto paga un primo. ¿Cuántas veces se repite eso?",
+        "va": "Pensa primer quant paga un cosí. Quantes vegades es repetix això?",
+        "en": "First think how much one cousin pays. How many times is that repeated?",
+        "fr": "Pense d'abord à ce que paie un cousin. Combien de fois cela se répète-t-il ?",
+        "ar": "لنفكّر أولًا كم يدفع واحد منهم. كم مرة يتكرّر ذلك؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 × (7 + 3)",
+        "resultado": 40,
+        "unidad": "euros",
+        "texto": {
+          "es": "Pagan 40 €, no llegan a 50 €: {{4 × (7 + 3) = 40}}.",
+          "va": "Paguen 40 €, no arriben a 50 €: {{4 × (7 + 3) = 40}}.",
+          "en": "They pay 40 €, less than 50 €: {{4 × (7 + 3) = 40}}.",
+          "fr": "Ils paient 40 €, moins de 50 € : {{4 × (7 + 3) = 40}}.",
+          "ar": "يدفعون 40 €، أقل من 50 €: {{4 × (7 + 3) = 40}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que cada persona compre las mismas dos cosas.",
+        "va": "Inventa'n tu una en què cada persona compre les mateixes dues coses.",
+        "en": "Make one up where everyone buys the same two things.",
+        "fr": "Invente une question où chaque personne achète les deux mêmes choses.",
+        "ar": "لنخترع مسألة يشتري فيها كل شخص الشيئين نفسيهما."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 2,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para recordar cómo redondear: un partido lo ven 38 700 personas y otro, 42 100. Redondeando al millar, ¿cuántas más ven el segundo?",
+        "va": "Per a recordar com arrodonir: un partit el veuen 38 700 persones i un altre, 42 100. Arrodonint al miler (millar), quantes més veuen el segon?",
+        "en": "Let's remember rounding: 38 700 people watch one match and 42 100 watch another. Rounding to the nearest thousand (millar), how many more watch the second?",
+        "fr": "Pour se souvenir des arrondis : 38 700 personnes regardent un match et 42 100 un autre. En arrondissant au millier (millar), combien de plus regardent le second ?",
+        "ar": "لنتذكّر التقريب: يشاهد مباراةً 38 700 شخص ويشاهد أخرى 42 100. بالتقريب إلى أقرب ألف (millar)، كم يزيد مشاهدو الثانية؟"
+      },
+      "pista": {
+        "es": "Redondea cada número por separado y después mira cuánto va de uno a otro.",
+        "va": "Arrodonix cada nombre per separat i després mira quant va d'un a l'altre.",
+        "en": "Round each number on its own, then see how far it is from one to the other.",
+        "fr": "Arrondis chaque nombre séparément, puis regarde l'écart entre les deux.",
+        "ar": "لنقرّب كل عدد على حدة، ثم ننظر كم الفرق بينهما."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "42000 - 39000",
+        "resultado": 3000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unas 3000 personas más.",
+          "va": "Unes 3000 persones més.",
+          "en": "About 3000 more people.",
+          "fr": "Environ 3000 personnes de plus.",
+          "ar": "نحو 3000 شخص أكثر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos programas y la gente que los ve.",
+        "va": "Inventa'n tu una amb dos programes i la gent que els veu.",
+        "en": "Make one up about two programmes and how many people watch them.",
+        "fr": "Invente une question sur deux émissions et le nombre de personnes qui les regardent.",
+        "ar": "لنخترع مسألة عن برنامجين وعدد من يشاهدونهما."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué {{2 + 3 × 4}} no da lo mismo que {{(2 + 3) × 4}}? Explícamelo con un dibujo o con cosas de la mesa.",
+        "va": "Per què {{2 + 3 × 4}} no dona el mateix que {{(2 + 3) × 4}}? Explica-m'ho amb un dibuix o amb coses de la taula.",
+        "en": "Why doesn't {{2 + 3 × 4}} make the same as {{(2 + 3) × 4}}? Explain it to me with a drawing or with things on the table.",
+        "fr": "Pourquoi {{2 + 3 × 4}} ne donne-t-il pas la même chose que {{(2 + 3) × 4}} ? Explique-le-moi avec un dessin ou des objets.",
+        "ar": "لماذا لا يساوي {{2 + 3 × 4}} ما يساويه {{(2 + 3) × 4}}؟ اشرحوا لي برسم أو بأشياء على الطاولة."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, formad grupos de 4 garbanzos o dibujadlos en filas.",
+        "va": "Si no sap per on començar, formeu grups de 4 cigrons o dibuixeu-los en files.",
+        "en": "If they don't know where to start, make groups of 4 chickpeas or draw them in rows.",
+        "fr": "Si votre enfant ne sait pas par où commencer, faites des groupes de 4 pois chiches ou dessinez-les en rangées.",
+        "ar": "إذا صعُبت البداية، كوّنوا مجموعات من 4 حبات حمّص أو ارسموها في صفوف."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si muestra que en la primera hay 3 grupos de 4 y 2 sueltos, y en la segunda, 5 grupos de 4. Podéis preguntar: «¿Dónde están los grupos en tu dibujo?».",
+          "va": "Val si mostra que en la primera hi ha 3 grups de 4 i 2 solts, i en la segona, 5 grups de 4. Podeu preguntar: «On estan els grups en el teu dibuix?».",
+          "en": "It works if they show that the first has 3 groups of 4 and 2 loose ones, and the second, 5 groups of 4. You can ask: “Where are the groups in your drawing?”.",
+          "fr": "L'idée y est si votre enfant montre que le premier fait 3 groupes de 4 et 2 à part, et le second, 5 groupes de 4. Vous pouvez demander : « Où sont les groupes sur ton dessin ? ».",
+          "ar": "يكفي أن يظهر أن في الأولى 3 مجموعات من 4 وحبتين منفردتين، وفي الثانية 5 مجموعات من 4. ويمكنكم أن تسألوا: «أين المجموعات في الرسم؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "1865fcf8dfeb"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "1865fcf8dfeb"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "1865fcf8dfeb"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "1865fcf8dfeb"
+      }
+    }
+  }
+}

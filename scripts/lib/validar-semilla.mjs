@@ -1,7 +1,7 @@
 // Reglas de contenido de una semilla (especificación, apartado 11).
 // Todo error o aviso lleva archivo, campo y motivo.
 import { huella } from './huella.mjs';
-import { ErrorOperacion, evaluar, aTexto, comprobarIgualdad } from './operaciones.mjs';
+import { ErrorOperacion, evaluar, aTexto, comprobarIgualdad, iguales } from './operaciones.mjs';
 import { palabrasProhibidasEn } from './palabras.mjs';
 
 export const IDIOMAS = ['es', 'va', 'en', 'fr', 'ar'];
@@ -77,7 +77,7 @@ export function revisarTextos(documento, { error, aviso, huecos = false }) {
       // 6. Palabras de Germina, en cualquier idioma.
       for (const p of palabrasProhibidasEn(valor[idioma])) error([...r, idioma], `aparece la palabra «${p}», que Germina no usa (especificación, 5.4)`);
     }
-    // 4b. Las igualdades de «{{…}}» cuadran (se comprueba en español; el resto debe ser idéntico).
+    // 4b. Las igualdades y comparaciones de «{{…}}» cuadran (se comprueba en español; el resto debe ser idéntico).
     for (const parte of porIdioma.es) {
       const res = comprobarIgualdad(parte);
       if (res.estado === 'no-cuadra') error([...r, 'es'], `«{{${parte}}}» no cuadra: ${res.detalle}`);
@@ -122,6 +122,87 @@ function revisarPrimerCiclo(semilla, error) {
   for (const [nodo, ruta] of recorrer(semilla)) {
     if (!esTexto(nodo)) continue;
     for (const parte of extraerMarcado(nodo.es).partes) revisar(parte, [...ruta, 'es']);
+  }
+}
+
+/** Lo que se puede comprobar de los números del 3.er ciclo, por curso (especificación, 4.5). */
+const TERCER_CICLO = {
+  5: {
+    maximo: 1_000_000,
+    potenciaDe10: 6,
+    potenciaDe2: 3,
+    denominador: (d) => d <= 12 || [20, 25, 50, 100, 1000].includes(d),
+    denominadores: 'hasta 12, 20, 25, 50, 100 o 1000',
+    porcentaje: (p) => p === 1 || (p % 5 === 0 && p <= 100),
+    porcentajes: 'el 1 % o de 5 en 5 hasta el 100 %',
+  },
+  6: {
+    maximo: 1_000_000_000,
+    potenciaDe10: 9,
+    potenciaDe2: 10,
+    denominador: (d) => d <= 100 || d === 1000,
+    denominadores: 'hasta 100, o 1000',
+    porcentaje: () => true,
+    porcentajes: '',
+  },
+};
+/** Palabras como mucho en español: por encima, el texto no se entiende al leerlo en voz alta. */
+const MAX_PALABRAS = { pregunta: 45, pista: 35, paso: 55 };
+
+/** Lo que fuera de «{{…}}» se desordena en árabe o no se escribe como en el cuaderno. */
+const FUERA_DEL_MARCADO = [
+  [/\d\s*\/\s*\d/, 'una fracción', '{{3/4}}'],
+  [/[¼½¾⅐-⅞]/, 'una fracción de un solo carácter', '{{1/2}}'],
+  [/\d\s*[%٪]|[%٪]\s*\d/, 'un porcentaje', '{{25 %}}'],
+  [/(?<![\p{L}\p{N}])[−-]\d/u, 'un número negativo', '{{−3}}'],
+  [/\d[⁰¹²³⁴-⁹]/, 'una potencia', '{{5²}}'],
+  [/(?<![\d,])\d{1,3}(?: \d{3})+(?![\d,])/, 'un número grande con espacios', '{{1 250 000}}'],
+  [/\d\.\d/, 'un número con punto', '2,5 o {{1 250 000}}'],
+  [/[٠-٩]/, 'cifras que no son 0–9', '25'],
+];
+
+/**
+ * Regla 11: reto de 10 a 15 minutos; en `operacion` y en «{{…}}», los números de cada curso; en el texto de fuera,
+ * ninguna fracción, porcentaje, número negativo ni potencia sin su «{{…}}»; y textos que se puedan leer en voz alta.
+ */
+function revisarTercerCiclo(semilla, error) {
+  if (semilla.reto.minutos < 10) error(['reto', 'minutos'], `${semilla.reto.minutos} minutos: en el 3.er ciclo el reto dura de 10 a 15`);
+  const limites = TERCER_CICLO[semilla.curso];
+  const revisar = (expresion, ruta) => {
+    const mal = (que) => error(ruta, `«${expresion}» lleva ${que}`);
+    if (limites) {
+      const sinEspacios = expresion.replace(/(\d)[ \u00a0\u202f](?=\d{3}(?!\d))/g, '$1');
+      for (const [n] of sinEspacios.matchAll(/(?<!,\d*)\d+/g)) if (Number(n) > limites.maximo) mal(`${n}: en ${semilla.curso}.º los números llegan hasta el ${limites.maximo}`);
+      for (const [, d] of sinEspacios.matchAll(/\/\s*(\d+)/g)) if (!limites.denominador(Number(d))) mal(`el denominador ${d}: en ${semilla.curso}.º son ${limites.denominadores}`);
+      for (const [, p] of sinEspacios.matchAll(/(\d+)\s*%/g)) if (!limites.porcentaje(Number(p))) mal(`el ${p} %: en ${semilla.curso}.º son ${limites.porcentajes}`);
+      for (const [, base, e] of sinEspacios.matchAll(/(\d+|\))([⁰¹²³⁴-⁹]+)/g)) {
+        const n = Number([...e].map((c) => '⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)).join(''));
+        const mayor = base === '10' ? limites.potenciaDe10 : base === '2' ? limites.potenciaDe2 : 3;
+        if (n > mayor) mal(`${base} elevado a ${n}: en ${semilla.curso}.º el exponente de ${base} llega hasta ${mayor}`);
+      }
+    }
+    if (/,\d{4,}/.test(expresion)) mal('más de tres decimales: se llega hasta las milésimas');
+  };
+  const largo = (texto, tipo, ruta) => {
+    const n = texto.es.replace(/\{\{.*?\}\}/g, 'x').split(/\s+/).filter(Boolean).length;
+    if (n > MAX_PALABRAS[tipo]) error([...ruta, 'es'], `${n} palabras: en el 3.er ciclo ${tipo === 'pregunta' ? 'la pregunta' : tipo === 'pista' ? 'la pista' : 'el paso'} tiene ${MAX_PALABRAS[tipo]} como mucho`);
+  };
+  semilla.preguntas.forEach((p, i) => {
+    if (p.respuesta.tipo === 'calculo') revisar(p.respuesta.operacion, ['preguntas', i, 'respuesta', 'operacion']);
+    largo(p.texto, 'pregunta', ['preguntas', i, 'texto']);
+    largo(p.pista, 'pista', ['preguntas', i, 'pista']);
+  });
+  semilla.reto.pasos.forEach((paso, i) => largo(paso.texto, 'paso', ['reto', 'pasos', i, 'texto']));
+  for (const [nodo, ruta] of recorrer(semilla)) {
+    if (!esTexto(nodo)) continue;
+    for (const parte of extraerMarcado(nodo.es).partes) revisar(parte, [...ruta, 'es']);
+    for (const idioma of IDIOMAS) {
+      const fuera = nodo[idioma].replace(/\{\{.*?\}\}/g, '◦');
+      for (const [regla, que, ejemplo] of FUERA_DEL_MARCADO) {
+        const m = regla.exec(fuera);
+        if (m) error([...ruta, idioma], `«${m[0]}» es ${que} fuera de «{{…}}»: se escribe ${ejemplo}`);
+      }
+    }
   }
 }
 
@@ -212,8 +293,14 @@ export function validarSemilla(semilla, archivo, ctx) {
   semilla.preguntas.forEach((p, i) => {
     if (p.respuesta.tipo !== 'calculo') return;
     try {
-      const v = evaluar(p.respuesta.operacion, { soloEnteros: true });
-      if (v.d !== 1n || v.n !== BigInt(p.respuesta.resultado)) {
+      // Decimales, fracciones, porcentajes y potencias, solo en el 3.er ciclo; antes, todo con enteros.
+      const { operacion, resultado } = p.respuesta;
+      if (semilla.ciclo < 3 && typeof resultado !== 'number') {
+        error(['preguntas', i, 'respuesta', 'resultado'], `«${resultado}» no es entero: los decimales y las fracciones llegan en el 3.er ciclo`);
+        return;
+      }
+      const v = evaluar(operacion, semilla.ciclo < 3 ? { soloEnteros: true } : { decimales: true });
+      if (!iguales(v, evaluar(String(resultado), { decimales: true }))) {
         error(['preguntas', i, 'respuesta', 'resultado'], `«${p.respuesta.operacion}» da ${aTexto(v)}, no ${p.respuesta.resultado}`);
       }
     } catch (e) {
@@ -234,6 +321,9 @@ export function validarSemilla(semilla, archivo, ctx) {
 
   // 10. Lo que se puede comprobar de las reglas del 1.er ciclo (especificación, 4.5).
   if (semilla.ciclo === 1) revisarPrimerCiclo(semilla, error);
+
+  // 11. Lo mismo, del 3.er ciclo.
+  if (semilla.ciclo === 3) revisarTercerCiclo(semilla, error);
 
   // 7. Huellas de las traducciones (avisos, no errores).
   const actual = huella(semilla);

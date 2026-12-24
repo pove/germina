@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s35",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 35,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Dos a la vez",
+    "va": "Dos alhora",
+    "en": "Two at once",
+    "fr": "Deux à la fois",
+    "ar": "اثنان معًا"
+  },
+  "objetivo": {
+    "es": "Esta semana miran experimentos de dos pasos, como tirar dos dados, y usan tablas y diagramas de árbol para no dejarse ningún caso.",
+    "va": "Aquesta setmana miren experiments de dos passos, com tirar dos daus, i usen taules i diagrames d'arbre (diagrama de árbol) per a no deixar-se cap cas.",
+    "en": "This week they look at two-step experiments, such as rolling two dice, and use tables and tree diagrams (diagrama de árbol) so that no case is left out.",
+    "fr": "Cette semaine, on étudie des expériences en deux temps, comme lancer deux dés, avec des tableaux et des arbres de choix (diagrama de árbol) pour n'oublier aucun cas.",
+    "ar": "هذا الأسبوع يدرسون تجارب من خطوتين، مثل رمي نردين، ويستعملون الجداول والمخطّطات الشجرية (diagrama de árbol) كي لا تفوتهم أي حالة."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿cómo sabes que no te falta ninguno?». Ordenar los casos es lo difícil, y merece su tiempo.",
+    "va": "Pregunteu «com saps que no te'n falta cap?». Ordenar els casos és el difícil, i mereix el seu temps.",
+    "en": "Ask “How do you know you haven't missed any?”. Putting the cases in order is the hard part, and worth taking time over.",
+    "fr": "Demandez « comment sais-tu qu'il n'en manque aucun ? ». Organiser les cas est le plus difficile et mérite qu'on y passe du temps.",
+    "ar": "اسألوا: «كيف تعرفون أنه لا تنقصكم أي حالة؟». ترتيب الحالات هو الجزء الصعب ويستحق الوقت."
+  },
+  "saberes": [
+    "matematicas.probabilidad.contingencia",
+    "matematicas.probabilidad.espacio-muestral"
+  ],
+  "criterios": [
+    "matematicas.c3.5.1",
+    "matematicas.c3.5.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La tabla de los dos dados",
+      "va": "La taula dels dos daus",
+      "en": "The two-dice table",
+      "fr": "Le tableau des deux dés",
+      "ar": "جدول النردين"
+    },
+    "material": [
+      {
+        "es": "Dos dados, a poder ser de distinto color",
+        "va": "Dos daus, si pot ser de colors diferents",
+        "en": "Two dice, ideally in different colours",
+        "fr": "Deux dés, si possible de couleurs différentes",
+        "ar": "نردان، ويُستحسن أن يكونا بلونين مختلفين"
+      },
+      {
+        "es": "Papel cuadriculado y lápiz",
+        "va": "Paper quadriculat i llapis",
+        "en": "Squared paper and a pencil",
+        "fr": "Du papier quadrillé et un crayon",
+        "ar": "ورق مربّعات وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "dado",
+        "texto": {
+          "es": "Vais a tirar dos dados y sumar. Antes, cada persona apunta qué suma cree que saldrá más veces.",
+          "va": "Tirareu dos daus i sumareu. Abans, cada persona apunta quina suma creu que eixirà més vegades.",
+          "en": "You are going to roll two dice and add them. First, everyone writes down which total they think will come up most.",
+          "fr": "Vous allez lancer deux dés et additionner. Avant, chaque personne note la somme qui, à son avis, sortira le plus souvent.",
+          "ar": "سترمون نردين وتجمعون. قبل ذلك، يكتب كل شخص المجموع الذي يظنّ أنه سيظهر أكثر."
+        }
+      },
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Haced una tabla de 6 por 6: un dado en las filas y el otro en las columnas. Escribid en cada casilla la suma. ¿Cuántas casillas tiene?",
+          "va": "Feu una taula de 6 per 6: un dau en les files i l'altre en les columnes. Escriviu en cada casella la suma. Quantes caselles té?",
+          "en": "Make a 6 by 6 table: one dice for the rows and the other for the columns. Write the total in each box. How many boxes are there?",
+          "fr": "Faites un tableau de 6 sur 6 : un dé pour les lignes et l'autre pour les colonnes. Écrivez la somme dans chaque case. Combien de cases y a-t-il ?",
+          "ar": "ارسموا جدولًا 6 في 6: نرد للصفوف والآخر للأعمدة. اكتبوا المجموع في كل خانة. كم خانة فيه؟"
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Contad cuántas veces está cada suma, de 2 a 12. Antes de seguir, podéis cambiar la que apuntasteis. ¿Cuál elegís ahora y por qué?",
+          "va": "Compteu quantes vegades està cada suma, de 2 a 12. Abans de continuar, podeu canviar la que vau apuntar. Quina trieu ara i per què?",
+          "en": "Count how many times each total appears, from 2 to 12. Before going on, you can change the one you wrote down. Which do you choose now, and why?",
+          "fr": "Comptez combien de fois figure chaque somme, de 2 à 12. Avant de continuer, vous pouvez changer celle que vous aviez notée. Laquelle choisissez-vous maintenant, et pourquoi ?",
+          "ar": "عدّوا كم مرة يظهر كل مجموع، من 2 إلى 12. قبل المتابعة يمكنكم تغيير المجموع الذي كتبتموه. ماذا تختارون الآن ولماذا؟"
+        }
+      },
+      {
+        "pictograma": "manos",
+        "texto": {
+          "es": "Tirad los dados 36 veces y haced una rayita en la suma que salga. Comparad con la tabla: ¿se parece? ¿Coincide del todo?",
+          "va": "Tireu els daus 36 vegades i feu una ratlleta en la suma que isca. Compareu amb la taula: s'assembla? Coincidix del tot?",
+          "en": "Roll the dice 36 times and make a tally mark for each total. Compare with the table: is it similar? Does it match exactly?",
+          "fr": "Lancez les dés 36 fois et faites un bâton pour chaque somme obtenue. Comparez avec le tableau : est-ce proche ? Est-ce identique ?",
+          "ar": "ارموا النردين 36 مرة وضعوا خطًا صغيرًا عند المجموع الذي يظهر. قارنوا بالجدول: هل يشبهه؟ وهل يطابقه تمامًا؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced la tabla con dos monedas: solo hay cuatro casillas. Tiradlas 20 veces.",
+      "va": "Feu la taula amb dues monedes: només hi ha quatre caselles. Tireu-les 20 vegades.",
+      "en": "Make the table with two coins: there are only four boxes. Toss them 20 times.",
+      "fr": "Faites le tableau avec deux pièces : il n'y a que quatre cases. Lancez-les 20 fois.",
+      "ar": "اعملوا الجدول بقطعتين نقديتين: ليس فيه سوى أربع خانات. ارموهما 20 مرة."
+    },
+    "masDificil": {
+      "es": "Haced la tabla de la diferencia entre los dos dados. ¿Qué resultado es ahora el más fácil?",
+      "va": "Feu la taula de la diferència entre els dos daus. Quin resultat és ara el més fàcil?",
+      "en": "Make the table for the difference between the two dice. Which result is most likely now?",
+      "fr": "Faites le tableau de la différence entre les deux dés. Quel résultat est maintenant le plus probable ?",
+      "ar": "اعملوا جدول الفرق بين النردين. ما النتيجة الأكثر احتمالًا الآن؟"
+    },
+    "paraQueSirve": {
+      "es": "La tabla muestra que hay sumas que se consiguen de muchas maneras y otras de una sola: por eso no todas salen igual.",
+      "va": "La taula mostra que hi ha sumes que s'aconseguixen de moltes maneres i altres d'una sola: per això no totes ixen igual.",
+      "en": "The table shows that some totals can be made in many ways and others in only one: that is why they don't all come up equally.",
+      "fr": "Le tableau montre que certaines sommes s'obtiennent de nombreuses façons et d'autres d'une seule : voilà pourquoi elles ne sortent pas toutes autant.",
+      "ar": "يبيّن الجدول أن بعض المجاميع تتحقّق بطرق كثيرة وبعضها بطريقة واحدة، ولذلك لا تظهر كلها بالقدر نفسه."
+    },
+    "aviso": {
+      "es": "Si usáis dados pequeños, cuidado si hay niños o niñas menores en casa.",
+      "va": "Si useu daus menuts, compte si hi ha xiquets o xiquetes més menuts a casa.",
+      "en": "With small dice, take care if there are younger children at home.",
+      "fr": "Avec de petits dés, attention s'il y a de jeunes enfants à la maison.",
+      "ar": "إذا كان النردان صغيرين فانتبهوا عند وجود أطفال صغار في البيت."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "diagrama-arbol",
+      "texto": {
+        "es": "Tienes 3 camisetas y 2 pantalones. Dibuja el diagrama de árbol: ¿cuántas maneras distintas hay de combinarlos?",
+        "va": "Tens 3 samarretes i 2 pantalons. Dibuixa el diagrama d'arbre (diagrama de árbol): de quantes maneres diferents es poden combinar?",
+        "en": "You have 3 T-shirts and 2 pairs of trousers. Draw the tree diagram (diagrama de árbol): how many different ways can you combine them?",
+        "fr": "Tu as 3 tee-shirts et 2 pantalons. Dessine l'arbre de choix (diagrama de árbol) : de combien de façons différentes peux-tu les associer ?",
+        "ar": "لديكم 3 قمصان وبنطالان. ارسموا المخطّط الشجري (diagrama de árbol): بكم طريقة مختلفة يمكن تنسيقها؟"
+      },
+      "pista": {
+        "es": "Empieza por una camiseta: ¿con cuántos pantalones puede ir? Haz lo mismo con las otras.",
+        "va": "Comença per una samarreta: amb quants pantalons pot anar? Fes el mateix amb les altres.",
+        "en": "Start with one T-shirt: how many pairs of trousers can it go with? Do the same with the others.",
+        "fr": "Commence par un tee-shirt : avec combien de pantalons peut-il aller ? Fais de même avec les autres.",
+        "ar": "لنبدأ بقميص واحد: مع كم بنطال يمكن أن يُلبس؟ ثم نفعل الأمر نفسه مع البقية."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 × 2",
+        "resultado": 6,
+        "unidad": "unidades",
+        "texto": {
+          "es": "6 maneras distintas.",
+          "va": "6 maneres diferents.",
+          "en": "6 different ways.",
+          "fr": "6 façons différentes.",
+          "ar": "6 طرق مختلفة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con bocadillos y bebidas.",
+        "va": "Inventa'n tu una amb entrepans i begudes.",
+        "en": "Make one up with sandwiches and drinks.",
+        "fr": "Invente une question avec des sandwichs et des boissons.",
+        "ar": "لنخترع مسألة عن الشطائر والمشروبات."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Lanzas dos monedas. ¿Qué probabilidad hay de que salgan una cara y una cruz?",
+        "va": "Llances dues monedes. Quina és la probabilitat que isquen una cara i una creu?",
+        "en": "You toss two coins. What is the probability of getting one head and one tail?",
+        "fr": "Tu lances deux pièces. Quelle est la probabilité d'obtenir un pile et un face ?",
+        "ar": "ترمون قطعتين نقديتين. ما احتمال ظهور وجه وكتابة؟"
+      },
+      "pista": {
+        "es": "Haz el árbol con la primera moneda y luego la segunda. ¿Es lo mismo cara y cruz que cruz y cara?",
+        "va": "Fes l'arbre amb la primera moneda i després la segona. És el mateix cara i creu que creu i cara?",
+        "en": "Draw the tree with the first coin and then the second. Is head then tail the same case as tail then head?",
+        "fr": "Fais l'arbre avec la première pièce puis la seconde. Pile puis face, est-ce le même cas que face puis pile ?",
+        "ar": "لنرسم الشجرة للقطعة الأولى ثم الثانية. هل «وجه ثم كتابة» هي الحالة نفسها «كتابة ثم وجه»؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2 : 4",
+        "resultado": "1/2",
+        "unidad": "unidades",
+        "texto": {
+          "es": "{{2/4 = 1/2}}: hay dos casos que valen de cuatro.",
+          "va": "{{2/4 = 1/2}}: hi ha dos casos que valen de quatre.",
+          "en": "{{2/4 = 1/2}}: two cases out of four count.",
+          "fr": "{{2/4 = 1/2}} : deux cas sur quatre conviennent.",
+          "ar": "{{2/4 = 1/2}}: حالتان ملائمتان من أربع."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú otra pregunta sobre las dos monedas.",
+        "va": "Inventa tu una altra pregunta sobre les dues monedes.",
+        "en": "Make up another question about the two coins.",
+        "fr": "Invente une autre question sur les deux pièces.",
+        "ar": "لنخترع سؤالًا آخر عن القطعتين."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Tiras dos dados y sumas. ¿Qué probabilidad hay de que la suma sea 4?",
+        "va": "Tires dos daus i sumes. Quina és la probabilitat que la suma siga 4?",
+        "en": "You roll two dice and add them. What is the probability that the total is 4?",
+        "fr": "Tu lances deux dés et tu additionnes. Quelle est la probabilité que la somme soit 4 ?",
+        "ar": "ترمون نردين وتجمعون. ما احتمال أن يكون المجموع 4؟"
+      },
+      "pista": {
+        "es": "Busca en la tabla de 36 casillas todas las que suman 4. Ojo: 1 y 3 no es la misma casilla que 3 y 1.",
+        "va": "Busca en la taula de 36 caselles totes les que sumen 4. Atenció: 1 i 3 no és la mateixa casella que 3 i 1.",
+        "en": "Find every box in the 36-box table that adds up to 4. Careful: 1 and 3 is not the same box as 3 and 1.",
+        "fr": "Cherche dans le tableau de 36 cases toutes celles dont la somme est 4. Attention : 1 et 3 n'est pas la même case que 3 et 1.",
+        "ar": "لنبحث في جدول الـ36 خانة عن كل الخانات التي مجموعها 4. انتبهوا: خانة 1 و3 غير خانة 3 و1."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 : 36",
+        "resultado": "1/12",
+        "unidad": "unidades",
+        "texto": {
+          "es": "{{3/36 = 1/12}}: tres casillas de las 36.",
+          "va": "{{3/36 = 1/12}}: tres caselles de les 36.",
+          "en": "{{3/36 = 1/12}}: three of the 36 boxes.",
+          "fr": "{{3/36 = 1/12}} : trois cases sur les 36.",
+          "ar": "{{3/36 = 1/12}}: ثلاث خانات من 36."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otra suma y compara cuál es más fácil.",
+        "va": "Inventa'n tu una amb una altra suma i compara quina és més fàcil.",
+        "en": "Make one up with another total and compare which is more likely.",
+        "fr": "Invente une question avec une autre somme et compare laquelle est la plus probable.",
+        "ar": "لنخترع مسألة بمجموع آخر ونقارن أيهما أكثر احتمالًا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 7,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "En una liga, un equipo tiene {{−5}} de diferencia de goles y otro tiene 7. ¿Cuántos goles hay de una diferencia a la otra?",
+        "va": "En una lliga, un equip té {{−5}} de diferència de gols i un altre en té 7. Quants gols hi ha d'una diferència a l'altra?",
+        "en": "In a league, one team has a goal difference of {{−5}} and another has 7. How many goals are there from one to the other?",
+        "fr": "Dans un championnat, une équipe a une différence de buts de {{−5}} et une autre de 7. Combien de buts séparent ces deux nombres ?",
+        "ar": "في دوري، فارق أهداف فريق {{−5}} وفارق أهداف فريق آخر 7. كم هدفًا بين الفارقين؟"
+      },
+      "pista": {
+        "es": "Dibuja la recta y cuenta primero hasta el cero, y después desde el cero.",
+        "va": "Dibuixa la recta i compta primer fins al zero, i després des del zero.",
+        "en": "Draw the number line and count up to zero first, and then on from zero.",
+        "fr": "Dessine la droite et compte d'abord jusqu'à zéro, puis à partir de zéro.",
+        "ar": "لنرسم خط الأعداد ونعدّ أولًا حتى الصفر ثم من الصفر."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 + 7",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 12 goles.",
+          "va": "Hi ha 12 gols.",
+          "en": "There are 12 goals.",
+          "fr": "12 buts les séparent.",
+          "ar": "بينهما 12 هدفًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con los puntos de un juego en el que se pueda bajar de cero.",
+        "va": "Inventa'n tu una amb els punts d'un joc en què es puga baixar de zero.",
+        "en": "Make one up with the points in a game where you can go below zero.",
+        "fr": "Invente une question avec les points d'un jeu où l'on peut descendre sous zéro.",
+        "ar": "لنخترع مسألة عن نقاط لعبة يمكن فيها النزول تحت الصفر."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Con dos dados, ¿por qué la suma 7 sale más veces que la suma 2? Explícamelo con la tabla.",
+        "va": "Amb dos daus, per què la suma 7 ix més vegades que la suma 2? Explica-m'ho amb la taula.",
+        "en": "With two dice, why does a total of 7 come up more often than a total of 2? Explain it to me with the table.",
+        "fr": "Avec deux dés, pourquoi la somme 7 sort-elle plus souvent que la somme 2 ? Explique-le-moi avec le tableau.",
+        "ar": "عند رمي نردين، لماذا يظهر المجموع 7 أكثر من المجموع 2؟ اشرحوا لي بالجدول."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, pedid que diga todas las parejas de dados que dan 2 y después todas las que dan 7.",
+        "va": "Si no sap per on començar, demaneu que diga totes les parelles de daus que donen 2 i després totes les que donen 7.",
+        "en": "If they don't know where to start, ask them to list all the pairs of dice that make 2 and then all those that make 7.",
+        "fr": "Si votre enfant ne sait pas par où commencer, demandez toutes les paires de dés qui donnent 2, puis toutes celles qui donnent 7.",
+        "ar": "إذا صعُبت البداية، اطلبوا ذكر كل أزواج النردين التي مجموعها 2، ثم كل التي مجموعها 7."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que el 2 solo sale con 1 y 1, y el 7 de seis maneras. Podéis seguir: «¿quiere decir que en la próxima tirada saldrá 7?».",
+          "va": "Val si conta que el 2 només ix amb 1 i 1, i el 7 de sis maneres. Podeu continuar: «vol dir que en la pròxima tirada eixirà 7?».",
+          "en": "It works if they say that 2 only comes from 1 and 1, while 7 can be made in six ways. You can carry on: “Does that mean the next roll will be 7?”.",
+          "fr": "L'idée y est si votre enfant dit que 2 ne s'obtient qu'avec 1 et 1, et 7 de six façons. Vous pouvez continuer : « cela veut-il dire que le prochain lancer donnera 7 ? ».",
+          "ar": "يكفي أن يُقال إن 2 لا يظهر إلا من 1 و1، و7 يظهر بست طرق. ويمكنكم المتابعة: «هل يعني ذلك أن الرمية القادمة ستعطي 7؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "c594da2ab297"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "c594da2ab297"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "c594da2ab297"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "c594da2ab297"
+      }
+    }
+  }
+}

@@ -79,6 +79,35 @@ body {
   overflow-wrap: break-word; /* palabras largas con el zoom al 200 % */
 }
 
+/* Fracciones de las operaciones ({{3/4}}): una cifra sobre otra, como en el cuaderno. La «/» se oye y se copia, no se ve. */
+.fraccion {
+  position: relative;
+  display: inline-flex;
+  margin-inline: 0.1em;
+  flex-direction: column;
+  align-items: stretch;
+  font-size: max(1rem, 0.85em);
+  line-height: 1.15;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.fraccion > span {
+  padding-inline: 0.15em;
+}
+
+.fraccion > .fraccion-barra {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.fraccion > .fraccion-denominador {
+  border-block-start: 0.09em solid currentColor;
+}
+
 /* Banda del curso: a todo el ancho, bajo el menú */
 .banda-curso {
   border-block: 1px solid var(--borde);

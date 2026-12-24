@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s18",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 18,
+  "tipo": "tema",
+  "titulo": {
+    "es": "El tanto por ciento de todo",
+    "va": "El tant per cent de tot",
+    "en": "Per cent of anything",
+    "fr": "Des pourcentages de tout",
+    "ar": "النسبة المئوية من كل شيء"
+  },
+  "objetivo": {
+    "es": "Esta semana calculan porcentajes de una cantidad juntando trozos fáciles, como el {{10 %}}, el {{5 %}} y el {{25 %}}, y buscan más de un camino para llegar.",
+    "va": "Aquesta setmana calculen percentatges (porcentajes) d'una quantitat ajuntant trossos fàcils, com el {{10 %}}, el {{5 %}} i el {{25 %}}, i busquen més d'un camí per a arribar-hi.",
+    "en": "This week they work out percentages (porcentajes) of an amount by putting together easy pieces, such as {{10 %}}, {{5 %}} and {{25 %}}, and look for more than one route.",
+    "fr": "Cette semaine, on calcule des pourcentages (porcentajes) d'une quantité en réunissant des morceaux faciles, comme {{10 %}}, {{5 %}} et {{25 %}}, et on cherche plusieurs chemins.",
+    "ar": "هذا الأسبوع يحسبون النسب المئوية (porcentajes) من مقدار بضمّ أجزاء سهلة مثل {{10 %}} و{{5 %}} و{{25 %}}، ويبحثون عن أكثر من طريقة."
+  },
+  "comoAyudar": {
+    "es": "No enseñéis vuestra manera de entrada. Preguntad «¿qué trozo te sabes ya?» y, al acabar, «¿se te ocurre otro camino?».",
+    "va": "No ensenyeu la vostra manera d'entrada. Pregunteu «quin tros ja saps?» i, en acabar, «se t'acudix un altre camí?».",
+    "en": "Don't show your method first. Ask “Which piece do you already know?” and, at the end, “Can you think of another way?”.",
+    "fr": "Ne montrez pas votre méthode d'emblée. Demandez « quel morceau connais-tu déjà ? » et, à la fin, « vois-tu un autre chemin ? ».",
+    "ar": "لا تعرضوا طريقتكم من البداية. اسألوا: «ما الجزء الذي تعرفونه؟»، وفي النهاية: «هل هناك طريقة أخرى؟»."
+  },
+  "saberes": [
+    "matematicas.fracciones.porcentajes",
+    "matematicas.fracciones.decimales"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.2.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Porcentajes por piezas",
+      "va": "Percentatges per peces",
+      "en": "Percentages piece by piece",
+      "fr": "Des pourcentages par morceaux",
+      "ar": "نسب مئوية قطعة قطعة"
+    },
+    "material": [
+      {
+        "es": "Una tira de papel de 20 cm",
+        "va": "Una tira de paper de 20 cm",
+        "en": "A 20 cm strip of paper",
+        "fr": "Une bande de papier de 20 cm",
+        "ar": "شريط ورقي طوله 20 سم"
+      },
+      {
+        "es": "Una regla",
+        "va": "Un regle",
+        "en": "A ruler",
+        "fr": "Une règle",
+        "ar": "مسطرة"
+      },
+      {
+        "es": "Lápiz y papel",
+        "va": "Llapis i paper",
+        "en": "Pencil and paper",
+        "fr": "Un crayon et du papier",
+        "ar": "قلم رصاص وورقة"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tira",
+        "texto": {
+          "es": "La tira entera es el {{100 %}} y vale 80. Marcad una raya cada 2 cm: cada trozo es el {{10 %}}. Escribid debajo cuánto vale cada raya.",
+          "va": "La tira sencera és el {{100 %}} i val 80. Marqueu una ratlla cada 2 cm: cada tros és el {{10 %}}. Escriviu davall quant val cada ratlla.",
+          "en": "The whole strip is {{100 %}} and is worth 80. Mark a line every 2 cm: each piece is {{10 %}}. Write under each line what it is worth.",
+          "fr": "La bande entière représente {{100 %}} et vaut 80. Tracez un trait tous les 2 cm : chaque morceau fait {{10 %}}. Écrivez sous chaque trait ce qu'il vaut.",
+          "ar": "الشريط كله يمثّل {{100 %}} وقيمته 80. ضعوا خطًّا كل 2 سم، فيكون كل جزء {{10 %}}. واكتبوا تحت كل خط قيمته."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Buscad en la tira el {{5 %}} y el {{25 %}}. Explicad de qué trozo ha salido cada uno.",
+          "va": "Busqueu en la tira el {{5 %}} i el {{25 %}}. Expliqueu de quin tros ha eixit cada un.",
+          "en": "Find {{5 %}} and {{25 %}} on the strip. Explain which piece each one came from.",
+          "fr": "Trouvez sur la bande {{5 %}} et {{25 %}}. Expliquez de quel morceau vient chacun.",
+          "ar": "ابحثوا على الشريط عن {{5 %}} و{{25 %}}، واشرحوا من أي جزء جاء كل منهما."
+        }
+      },
+      {
+        "pictograma": "formas",
+        "texto": {
+          "es": "Ahora calculad el {{35 %}} y el {{15 %}} de 80 juntando piezas. Antes, decid a ojo cuánto saldrá. ¿Encontráis dos maneras distintas?",
+          "va": "Ara calculeu el {{35 %}} i el {{15 %}} de 80 ajuntant peces. Abans, digueu a ull quant eixirà. Trobeu dues maneres diferents?",
+          "en": "Now work out {{35 %}} and {{15 %}} of 80 by joining pieces. First, guess the answer. Can you find two different ways?",
+          "fr": "Calculez maintenant {{35 %}} et {{15 %}} de 80 en réunissant des morceaux. Avant, donnez une estimation. Trouvez-vous deux façons différentes ?",
+          "ar": "والآن احسبوا {{35 %}} و{{15 %}} من 80 بضمّ القطع. وقبل ذلك قدّروا الناتج. هل تجدون طريقتين مختلفتين؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Elegid otro total, por ejemplo 60 o 300, y decid el {{35 %}} sin hacer otra tira. ¿Qué piezas os han servido otra vez?",
+          "va": "Trieu un altre total, per exemple 60 o 300, i digueu el {{35 %}} sense fer una altra tira. Quines peces vos han servit una altra vegada?",
+          "en": "Pick another total, such as 60 or 300, and say {{35 %}} of it without making a new strip. Which pieces did you use again?",
+          "fr": "Choisissez un autre total, par exemple 60 ou 300, et donnez {{35 %}} sans refaire de bande. Quels morceaux vous ont resservi ?",
+          "ar": "اختاروا مجموعًا آخر، مثل 60 أو 300، وقولوا {{35 %}} منه دون صنع شريط جديد. ما القطع التي استعملتموها من جديد؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Calculad solo el {{10 %}}, el {{20 %}} y el {{50 %}} de 80.",
+      "va": "Calculeu només el {{10 %}}, el {{20 %}} i el {{50 %}} de 80.",
+      "en": "Work out only {{10 %}}, {{20 %}} and {{50 %}} of 80.",
+      "fr": "Calculez seulement {{10 %}}, {{20 %}} et {{50 %}} de 80.",
+      "ar": "احسبوا فقط {{10 %}} و{{20 %}} و{{50 %}} من 80."
+    },
+    "masDificil": {
+      "es": "Buscad el {{1 %}} y con él calculad el {{32 %}} de 300.",
+      "va": "Busqueu l'{{1 %}} i amb ell calculeu el {{32 %}} de 300.",
+      "en": "Find {{1 %}} and use it to work out {{32 %}} of 300.",
+      "fr": "Trouvez {{1 %}} et servez-vous-en pour calculer {{32 %}} de 300.",
+      "ar": "جدوا {{1 %}} واستعملوه لحساب {{32 %}} من 300."
+    },
+    "paraQueSirve": {
+      "es": "Construir un porcentaje con piezas permite calcularlo de cabeza en una tienda o en una noticia, y ver si un resultado es razonable.",
+      "va": "Construir un percentatge amb peces permet calcular-lo de cap en una tenda o en una notícia, i veure si un resultat és raonable.",
+      "en": "Building a percentage out of pieces means it can be worked out in your head in a shop or from a news story, and helps check whether a result makes sense.",
+      "fr": "Construire un pourcentage par morceaux permet de le calculer de tête dans un magasin ou devant une information, et de voir si un résultat est plausible.",
+      "ar": "تركيب النسبة المئوية من قطع يسمح بحسابها ذهنيًّا في متجر أو عند سماع خبر، ومعرفة ما إذا كانت النتيجة معقولة."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "En un viaje en tren de 240 km ya habéis hecho el {{35 %}}. ¿Cuántos kilómetros lleváis?",
+        "va": "En un viatge en tren de 240 km ja heu fet el {{35 %}}. Quants quilòmetres porteu?",
+        "en": "On a 240 km train journey you have already covered {{35 %}}. How many kilometres have you travelled?",
+        "fr": "Lors d'un voyage en train de 240 km, vous avez déjà parcouru {{35 %}}. Combien de kilomètres avez-vous faits ?",
+        "ar": "في رحلة بالقطار طولها 240 كم قطعتم {{35 %}} منها. كم كيلومترًا قطعتم؟"
+      },
+      "pista": {
+        "es": "Calcula el {{10 %}} de 240. ¿Cómo haces 35 con dieces y un cinco?",
+        "va": "Calcula el {{10 %}} de 240. Com fas 35 amb deus i un cinc?",
+        "en": "Work out {{10 %}} of 240. How do you make 35 from tens and a five?",
+        "fr": "Calcule {{10 %}} de 240. Comment fais-tu 35 avec des dix et un cinq ?",
+        "ar": "لنحسب {{10 %}} من 240. كيف نكوّن 35 من عشرات وخمسة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "35 % × 240",
+        "resultado": 84,
+        "unidad": "km",
+        "texto": {
+          "es": "Lleváis 84 km.",
+          "va": "Porteu 84 km.",
+          "en": "You have travelled 84 km.",
+          "fr": "Vous avez fait 84 km.",
+          "ar": "قطعتم 84 كم."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un viaje que hagáis y el porcentaje que lleváis.",
+        "va": "Inventa'n tu una amb un viatge que feu i el percentatge que porteu.",
+        "en": "Make one up about a journey you make and the percentage covered.",
+        "fr": "Invente une question sur un trajet que vous faites et le pourcentage parcouru.",
+        "ar": "لنخترع مسألة عن رحلة تقومون بها والنسبة التي قطعتموها."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Un vídeo dura 20 minutos y has visto el {{15 %}}. ¿Cuántos minutos has visto?",
+        "va": "Un vídeo dura 20 minuts i n'has vist el {{15 %}}. Quants minuts has vist?",
+        "en": "A video lasts 20 minutes and you have watched {{15 %}} of it. How many minutes have you watched?",
+        "fr": "Une vidéo dure 20 minutes et tu en as regardé {{15 %}}. Combien de minutes as-tu regardées ?",
+        "ar": "مدّة فيديو 20 دقيقة وشاهدنا {{15 %}} منه. كم دقيقة شاهدنا؟"
+      },
+      "pista": {
+        "es": "El {{15 %}} es un {{10 %}} y la mitad de otro {{10 %}}.",
+        "va": "El {{15 %}} és un {{10 %}} i la meitat d'un altre {{10 %}}.",
+        "en": "{{15 %}} is one {{10 %}} and half of another {{10 %}}.",
+        "fr": "{{15 %}}, c'est un {{10 %}} et la moitié d'un autre {{10 %}}.",
+        "ar": "{{15 %}} هي {{10 %}} ونصف {{10 %}} أخرى."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "15 % × 20",
+        "resultado": 3,
+        "unidad": "min",
+        "texto": {
+          "es": "Has visto 3 minutos.",
+          "va": "Has vist 3 minuts.",
+          "en": "You have watched 3 minutes.",
+          "fr": "Tu as regardé 3 minutes.",
+          "ar": "شاهدنا 3 دقائق."
+        }
+      },
+      "inventala": {
+        "es": "Elige una canción o un vídeo e inventa una pregunta con un porcentaje.",
+        "va": "Tria una cançó o un vídeo i inventa una pregunta amb un percentatge.",
+        "en": "Choose a song or a video and make up a question with a percentage.",
+        "fr": "Choisis une chanson ou une vidéo et invente une question avec un pourcentage.",
+        "ar": "لنختر أغنية أو فيديو ونخترع سؤالًا فيه نسبة مئوية."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "En un coro hay 40 personas y el {{45 %}} toca además un instrumento. ¿Cuántas personas son?",
+        "va": "En un cor hi ha 40 persones i el {{45 %}} toca a més un instrument. Quantes persones són?",
+        "en": "A choir has 40 people, and {{45 %}} of them also play an instrument. How many people is that?",
+        "fr": "Dans une chorale de 40 personnes, {{45 %}} jouent aussi d'un instrument. Combien de personnes cela fait-il ?",
+        "ar": "في جوقة 40 شخصًا، و{{45 %}} منهم يعزفون أيضًا على آلة موسيقية. كم شخصًا هم؟"
+      },
+      "pista": {
+        "es": "¿Está cerca de la mitad? Calcula la mitad y piensa cuánto le sobra.",
+        "va": "Està prop de la meitat? Calcula la meitat i pensa quant li sobra.",
+        "en": "Is it close to half? Work out half and think how much too much that is.",
+        "fr": "Est-ce proche de la moitié ? Calcule la moitié et demande-toi ce qu'il y a en trop.",
+        "ar": "هل هي قريبة من النصف؟ لنحسب النصف ونفكّر كم يزيد."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "45 % × 40",
+        "resultado": 18,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son 18 personas.",
+          "va": "Són 18 persones.",
+          "en": "That is 18 people.",
+          "fr": "Cela fait 18 personnes.",
+          "ar": "هم 18 شخصًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una sobre un grupo al que pertenezcas, con números inventados.",
+        "va": "Inventa'n tu una sobre un grup al qual pertanyes, amb nombres inventats.",
+        "en": "Make one up about a group you belong to, with made-up numbers.",
+        "fr": "Invente une question sur un groupe dont tu fais partie, avec des nombres inventés.",
+        "ar": "لنخترع مسألة عن مجموعة ننتمي إليها، بأعداد من خيالنا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 10,
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Para recordar la suma de fracciones: el sábado pintas {{2/3}} de una valla y el domingo, {{1/4}}. ¿Qué fracción de la valla está pintada?",
+        "va": "Per a recordar la suma de fraccions: dissabte pintes {{2/3}} d'una tanca i diumenge, {{1/4}}. Quina fracció de la tanca està pintada?",
+        "en": "Let's remember adding fractions: on Saturday you paint {{2/3}} of a fence and on Sunday, {{1/4}}. What fraction of the fence is painted?",
+        "fr": "Pour se souvenir de l'addition des fractions : samedi, tu peins {{2/3}} d'une clôture et dimanche, {{1/4}}. Quelle fraction de la clôture est peinte ?",
+        "ar": "لنتذكّر جمع الكسور: تطلون يوم السبت {{2/3}} من سياج، ويوم الأحد {{1/4}} منه. أي كسر من السياج صار مطليًّا؟"
+      },
+      "pista": {
+        "es": "Busca un tamaño de trozo que sirva para las dos: ¿en cuántas partes partes la valla?",
+        "va": "Busca una grandària de tros que servisca per a les dues: en quantes parts partixes la tanca?",
+        "en": "Find a size of part that works for both: how many parts will you split the fence into?",
+        "fr": "Cherche une taille de part qui convienne aux deux : en combien de parts partages-tu la clôture ?",
+        "ar": "لنبحث عن حجم جزء يصلح للكسرين: إلى كم جزءًا نقسّم السياج؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2/3 + 1/4",
+        "resultado": "11/12",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Está pintada {{11/12}} de la valla.",
+          "va": "Està pintada {{11/12}} de la tanca.",
+          "en": "{{11/12}} of the fence is painted.",
+          "fr": "{{11/12}} de la clôture sont peints.",
+          "ar": "صار {{11/12}} من السياج مطليًّا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo que se haga en dos días y dos fracciones distintas.",
+        "va": "Inventa'n tu una amb alguna cosa que es faça en dos dies i dues fraccions diferents.",
+        "en": "Make one up with something done over two days and two different fractions.",
+        "fr": "Invente une question avec quelque chose fait en deux jours et deux fractions différentes.",
+        "ar": "لنخترع مسألة عن شيء يُنجَز في يومين بكسرين مختلفين."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Es lo mismo el {{20 %}} de 50 que el {{50 %}} de 20? Calcúlalo, mira si pasa con otros números y explica por qué.",
+        "va": "És el mateix el {{20 %}} de 50 que el {{50 %}} de 20? Calcula-ho, mira si passa amb altres nombres i explica per què.",
+        "en": "Is {{20 %}} of 50 the same as {{50 %}} of 20? Work it out, see whether it happens with other numbers and explain why.",
+        "fr": "{{20 %}} de 50, est-ce pareil que {{50 %}} de 20 ? Calcule, regarde si cela arrive avec d'autres nombres et explique pourquoi.",
+        "ar": "هل {{20 %}} من 50 هي نفسها {{50 %}} من 20؟ لنحسب، ونرَ هل يحدث ذلك مع أعداد أخرى، ونشرح السبب."
+      },
+      "pista": {
+        "es": "Si no sabe cómo seguir, escribid cada porcentaje como fracción de 100 y mirad qué se multiplica.",
+        "va": "Si no sap com continuar, escriviu cada percentatge com a fracció de 100 i mireu què es multiplica.",
+        "en": "If they get stuck, write each percentage as a fraction out of 100 and look at what gets multiplied.",
+        "fr": "Si votre enfant bloque, écrivez chaque pourcentage comme une fraction sur 100 et regardez ce qu'on multiplie.",
+        "ar": "إذا توقّفوا، اكتبوا كل نسبة على شكل كسر مقامه 100 وانظروا ما الذي يُضرب."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Las dos dan 10. Vale cualquier razón: que en las dos se multiplica 20 por 50 y se divide entre 100. Podéis preguntar: «¿Te ayuda para calcular el {{16 %}} de 25?».",
+          "va": "Les dues donen 10. Val qualsevol raó: que en les dues es multiplica 20 per 50 i es dividix entre 100. Podeu preguntar: «T'ajuda a calcular el {{16 %}} de 25?».",
+          "en": "Both give 10. Any reason counts: in both, 20 is multiplied by 50 and divided by 100. You can ask: “Does it help you work out {{16 %}} of 25?”.",
+          "fr": "Les deux font 10. Toute raison convient : dans les deux cas, on multiplie 20 par 50 et on divise par 100. Vous pouvez demander : « Est-ce que ça t'aide à calculer {{16 %}} de 25 ? ».",
+          "ar": "كلتاهما تعطي 10. يُقبل أي تعليل، مثل أننا في الحالتين نضرب 20 في 50 ونقسم على 100. ويمكنكم أن تسألوا: «هل يساعد هذا على حساب {{16 %}} من 25؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "2f7e68b7438f"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "2f7e68b7438f"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "2f7e68b7438f"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "2f7e68b7438f"
+      }
+    }
+  }
+}

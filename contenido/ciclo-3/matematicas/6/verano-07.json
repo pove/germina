@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.v07",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "verano": 7,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Un día fuera",
+    "va": "Un dia fora",
+    "en": "A day out",
+    "fr": "Une journée dehors",
+    "ar": "يوم خارج البيت"
+  },
+  "objetivo": {
+    "es": "En verano, planear un día fuera imaginario con 60 € pone a trabajar los decimales y los porcentajes: estimar, sumar precios, aplicar un descuento y guardar algo.",
+    "va": "A l'estiu, planejar un dia fora imaginari amb 60 € posa a treballar els decimals i els percentatges (porcentajes): estimar, sumar preus, aplicar un descompte i guardar alguna cosa.",
+    "en": "In summer, planning an imaginary day out with 60 € puts decimals and percentages (porcentajes) to work: estimating, adding prices, applying a discount and keeping something back.",
+    "fr": "En été, préparer une sortie imaginaire avec 60 € fait travailler les nombres décimaux et les pourcentages (porcentajes) : estimer, additionner des prix, appliquer une réduction et garder une réserve.",
+    "ar": "في الصيف، يوظّف التخطيط لنزهة متخيَّلة بمبلغ 60 € الأعداد العشرية والنسب المئوية (porcentajes): التقدير، وجمع الأسعار، وتطبيق تخفيض، والاحتفاظ بجزء."
+  },
+  "comoAyudar": {
+    "es": "Dejad que decida el plan. Si algo no cabe, preguntad «¿qué cambiarías y cuánto ahorras con ese cambio?».",
+    "va": "Deixeu que decidisca el pla. Si alguna cosa no hi cap, pregunteu «què canviaries i quant estalvies amb eixe canvi?».",
+    "en": "Let them decide the plan. If something does not fit, ask “What would you change, and how much does that save?”.",
+    "fr": "Laissez votre enfant décider du programme. Si quelque chose ne rentre pas, demandez « que changerais-tu, et combien économises-tu ainsi ? ».",
+    "ar": "دعوهم يقرّرون الخطة. وإذا لم يكفِ المبلغ لشيء، اسألوا: «ماذا ستغيّرون؟ وكم يوفّر هذا التغيير؟»."
+  },
+  "saberes": [
+    "matematicas.fracciones.decimales",
+    "matematicas.fracciones.porcentajes"
+  ],
+  "criterios": [
+    "matematicas.c3.1.4",
+    "matematicas.c3.1.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "60 € para una excursión",
+      "va": "60 € per a una excursió",
+      "en": "60 € for an outing",
+      "fr": "60 € pour une excursion",
+      "ar": "60 € لرحلة قصيرة"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      },
+      {
+        "es": "Algún folleto o precios inventados",
+        "va": "Algun fullet o preus inventats",
+        "en": "A leaflet or made-up prices",
+        "fr": "Un dépliant ou des prix inventés",
+        "ar": "منشور إعلاني أو أسعار متخيَّلة"
+      },
+      {
+        "es": "Seis papelitos de 10 €, como si fueran billetes",
+        "va": "Sis paperets de 10 €, com si foren bitllets",
+        "en": "Six pieces of paper worth 10 € each, as play money",
+        "fr": "Six petits papiers de 10 €, comme des billets",
+        "ar": "ست أوراق صغيرة قيمة كل منها 10 €، بمثابة نقود للعب"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "folleto",
+        "texto": {
+          "es": "Elegid un destino imaginario y escribid el precio del transporte, de dos entradas distintas y de la comida para todos. Usad precios con céntimos.",
+          "va": "Trieu una destinació imaginària i escriviu el preu del transport, de dues entrades diferents i del menjar per a tots. Useu preus amb cèntims.",
+          "en": "Choose an imaginary destination and write the price of transport, of two different tickets and of food for everyone. Use prices with cents.",
+          "fr": "Choisissez une destination imaginaire et notez le prix du transport, de deux entrées différentes et du repas pour tout le monde, avec des centimes.",
+          "ar": "اختاروا وجهة متخيَّلة، واكتبوا ثمن المواصلات وتذكرتين مختلفتين وطعام الجميع. استعملوا أسعارًا فيها سنتات."
+        }
+      },
+      {
+        "pictograma": "billete",
+        "texto": {
+          "es": "Apartad un {{10 %}} de los 60 € para imprevistos. Antes de sumar, decid a ojo si el resto os llegará.",
+          "va": "Aparteu un {{10 %}} dels 60 € per a imprevistos. Abans de sumar, digueu a ull si la resta vos arribarà.",
+          "en": "Set aside {{10 %}} of the 60 € for surprises. Before adding up, guess whether the rest will be enough.",
+          "fr": "Mettez de côté {{10 %}} des 60 € pour les imprévus. Avant d'additionner, devinez si le reste suffira.",
+          "ar": "ضعوا جانبًا {{10 %}} من الـ60 € للطوارئ. وقبل الجمع، قدّروا بالنظر هل يكفيكم الباقي."
+        }
+      },
+      {
+        "pictograma": "ticket",
+        "texto": {
+          "es": "Aplicad un descuento del {{20 %}} a una de las entradas y sumadlo todo. Si no llega, cambiad algo.",
+          "va": "Apliqueu un descompte del {{20 %}} a una de les entrades i sumeu-ho tot. Si no arriba, canvieu alguna cosa.",
+          "en": "Apply a {{20 %}} discount to one of the tickets and add everything up. If it is not enough, change something.",
+          "fr": "Appliquez une réduction de {{20 %}} sur l'une des entrées et additionnez tout. Si ça ne suffit pas, changez quelque chose.",
+          "ar": "طبّقوا تخفيضًا قدره {{20 %}} على إحدى التذكرتين واجمعوا كل شيء. وإذا لم يكفِ المبلغ فغيّروا شيئًا."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Cada persona explica qué plan prefiere y por qué. ¿Cuánto sobra? ¿Qué haríais con ello?",
+          "va": "Cada persona explica quin pla preferix i per què. Quant sobra? Què en faríeu?",
+          "en": "Each person explains which plan they prefer and why. How much is left? What would you do with it?",
+          "fr": "Chaque personne explique le programme qu'elle préfère et pourquoi. Combien reste-t-il ? Qu'en feriez-vous ?",
+          "ar": "يشرح كل شخص الخطة التي يفضّلها ولماذا. كم يبقى؟ وماذا تفعلون به؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad precios en euros enteros y dejad el descuento para el final.",
+      "va": "Useu preus en euros sencers i deixeu el descompte per al final.",
+      "en": "Use prices in whole euros and leave the discount until the end.",
+      "fr": "Utilisez des prix en euros entiers et gardez la réduction pour la fin.",
+      "ar": "استعملوا أسعارًا باليورو الصحيح واتركوا التخفيض إلى النهاية."
+    },
+    "masDificil": {
+      "es": "Comparad dos ofertas para las entradas: un {{25 %}} de descuento o «cuatro por el precio de tres». ¿Cuál conviene?",
+      "va": "Compareu dues ofertes per a les entrades: un {{25 %}} de descompte o «quatre pel preu de tres». Quina convé?",
+      "en": "Compare two offers on the tickets: {{25 %}} off, or “four for the price of three”. Which is better?",
+      "fr": "Comparez deux offres sur les entrées : {{25 %}} de réduction ou « quatre pour le prix de trois ». Laquelle choisir ?",
+      "ar": "قارنوا بين عرضين للتذاكر: تخفيض {{25 %}}، أو «أربع بثمن ثلاث». أيهما أفضل؟"
+    },
+    "paraQueSirve": {
+      "es": "Hacer un presupuesto es decidir antes de gastar. Estimar, mirar los descuentos y guardar un margen evita sorpresas.",
+      "va": "Fer un pressupost és decidir abans de gastar. Estimar, mirar els descomptes i guardar un marge evita sorpreses.",
+      "en": "Making a budget means deciding before spending. Estimating, checking discounts and keeping a margin avoids surprises.",
+      "fr": "Faire un budget, c'est décider avant de dépenser. Estimer, regarder les réductions et garder une marge évite les surprises.",
+      "ar": "وضع ميزانية يعني أن نقرّر قبل أن ننفق. والتقدير والانتباه للتخفيضات والاحتفاظ بهامش يجنّبنا المفاجآت."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "El tren cuesta 4,60 € por persona, ida y vuelta. ¿Cuánto pagan 3 personas?",
+        "va": "El tren costa 4,60 € per persona, anar i tornar. Quant paguen 3 persones?",
+        "en": "The train costs 4,60 € per person, return. How much do 3 people pay?",
+        "fr": "Le train coûte 4,60 € par personne, aller et retour. Combien paient 3 personnes ?",
+        "ar": "ثمن تذكرة القطار ذهابًا وإيابًا 4,60 € للشخص. كم يدفع 3 أشخاص؟"
+      },
+      "pista": {
+        "es": "Suma primero los euros de las tres personas y luego los céntimos.",
+        "va": "Suma primer els euros de les tres persones i després els cèntims.",
+        "en": "Add the euros for the three people first and then the cents.",
+        "fr": "Additionne d'abord les euros des trois personnes, puis les centimes.",
+        "ar": "لنجمع يورو الأشخاص الثلاثة أولًا ثم السنتات."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4,6 × 3",
+        "resultado": "13,8",
+        "unidad": "euros",
+        "texto": {
+          "es": "Pagan 13,80 €.",
+          "va": "Paguen 13,80 €.",
+          "en": "They pay 13,80 €.",
+          "fr": "Ils paient 13,80 €.",
+          "ar": "يدفعون 13,80 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un billete de autobús para tu familia o tus amistades.",
+        "va": "Inventa'n tu una amb un bitllet d'autobús per a la teua família o les teues amistats.",
+        "en": "Make one up with a bus ticket for your family or friends.",
+        "fr": "Invente une question avec un billet de bus pour ta famille ou tes proches.",
+        "ar": "لنخترع مسألة بتذكرة حافلة لأسرتنا أو أصدقائنا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "La entrada a un parque cuesta 12,50 € y hoy tiene un {{20 %}} de descuento. ¿Cuánto cuesta?",
+        "va": "L'entrada a un parc costa 12,50 € i hui té un {{20 %}} de descompte. Quant costa?",
+        "en": "Entry to a park is 12,50 € and today there is {{20 %}} off. How much does it cost?",
+        "fr": "L'entrée d'un parc coûte 12,50 € et bénéficie aujourd'hui de {{20 %}} de réduction. Combien coûte-t-elle ?",
+        "ar": "ثمن دخول حديقة 12,50 €، وعليه اليوم تخفيض {{20 %}}. كم ثمنه؟"
+      },
+      "pista": {
+        "es": "Calcula primero el {{10 %}} y piensa cuántos son.",
+        "va": "Calcula primer el {{10 %}} i pensa quants en són.",
+        "en": "Work out {{10 %}} first and think how many of those there are.",
+        "fr": "Calcule d'abord {{10 %}}, puis pense au nombre de fois.",
+        "ar": "لنحسب {{10 %}} أولًا ونفكّر كم مرة نحتاجها."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12,5 - 20 % × 12,5",
+        "resultado": 10,
+        "unidad": "euros",
+        "texto": {
+          "es": "Cuesta 10 €.",
+          "va": "Costa 10 €.",
+          "en": "It costs 10 €.",
+          "fr": "Elle coûte 10 €.",
+          "ar": "ثمنه 10 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que el descuento sea del {{15 %}}.",
+        "va": "Inventa'n tu una en què el descompte siga del {{15 %}}.",
+        "en": "Make one up with a {{15 %}} discount.",
+        "fr": "Invente une question avec une réduction de {{15 %}}.",
+        "ar": "لنخترع مسألة بتخفيض قدره {{15 %}}."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Con 60 €, gastas 13,80 € en el tren, 30 € en entradas y 9,70 € en comida. ¿Cuánto sobra?",
+        "va": "Amb 60 €, gastes 13,80 € en el tren, 30 € en entrades i 9,70 € en menjar. Quant sobra?",
+        "en": "From 60 € you spend 13,80 € on the train, 30 € on tickets and 9,70 € on food. How much is left?",
+        "fr": "Avec 60 €, tu dépenses 13,80 € de train, 30 € d'entrées et 9,70 € de repas. Combien reste-t-il ?",
+        "ar": "من 60 € تنفقون 13,80 € على القطار و30 € على التذاكر و9,70 € على الطعام. كم يبقى؟"
+      },
+      "pista": {
+        "es": "Estima primero redondeando cada gasto al euro.",
+        "va": "Estima primer arrodonint cada despesa a l'euro.",
+        "en": "Estimate first by rounding each cost to the nearest euro.",
+        "fr": "Estime d'abord en arrondissant chaque dépense à l'euro.",
+        "ar": "لنقدّر أولًا بتقريب كل مصروف إلى أقرب يورو."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "60 - (13,8 + 30 + 9,7)",
+        "resultado": "6,5",
+        "unidad": "euros",
+        "texto": {
+          "es": "Sobran 6,50 €.",
+          "va": "Sobren 6,50 €.",
+          "en": "There is 6,50 € left.",
+          "fr": "Il reste 6,50 €.",
+          "ar": "يبقى 6,50 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con vuestro plan y vuestros precios.",
+        "va": "Inventa'n tu una amb el vostre pla i els vostres preus.",
+        "en": "Make one up with your plan and your prices.",
+        "fr": "Invente une question avec votre programme et vos prix.",
+        "ar": "لنخترع مسألة بخطتنا وأسعارنا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 33,
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Para recordar: en una bolsa hay 3 bolas rojas y 5 azules, iguales al tacto. ¿Cuál es la probabilidad de sacar una roja?",
+        "va": "Per a recordar: en una bossa hi ha 3 boles roges i 5 blaves, iguals al tacte. Quina és la probabilitat de traure'n una roja?",
+        "en": "Let's remember: a bag holds 3 red balls and 5 blue ones that feel the same. What is the probability of drawing a red one?",
+        "fr": "Pour se souvenir : un sac contient 3 boules rouges et 5 bleues, identiques au toucher. Quelle est la probabilité de tirer une rouge ?",
+        "ar": "لنتذكّر: في كيس 3 كرات حمراء و5 زرقاء متماثلة في الملمس. ما احتمال سحب كرة حمراء؟"
+      },
+      "pista": {
+        "es": "¿Cuántas bolas hay en total? ¿Cuántas de ellas te sirven?",
+        "va": "Quantes boles hi ha en total? Quantes d'elles et servixen?",
+        "en": "How many balls are there altogether? How many of them count?",
+        "fr": "Combien de boules y a-t-il en tout ? Combien conviennent ?",
+        "ar": "كم كرة في المجموع؟ وكم منها يحقّق المطلوب؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 : (3 + 5)",
+        "resultado": "3/8",
+        "unidad": "unidades",
+        "texto": {
+          "es": "La probabilidad es de {{3/8}}.",
+          "va": "La probabilitat és de {{3/8}}.",
+          "en": "The probability is {{3/8}}.",
+          "fr": "La probabilité est de {{3/8}}.",
+          "ar": "الاحتمال {{3/8}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una bolsa en la que sacar roja tenga probabilidad {{1/2}}.",
+        "va": "Inventa tu una bossa en què traure roja tinga probabilitat {{1/2}}.",
+        "en": "Make up a bag where the probability of red is {{1/2}}.",
+        "fr": "Invente un sac où la probabilité de tirer une rouge est {{1/2}}.",
+        "ar": "لنخترع كيسًا يكون فيه احتمال سحب الأحمر {{1/2}}."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Una tienda rebaja un {{20 %}} y después otro {{20 %}} sobre el nuevo precio. ¿Es lo mismo que un {{40 %}}? Convénceme con un precio inventado.",
+        "va": "Una botiga rebaixa un {{20 %}} i després un altre {{20 %}} sobre el preu nou. És el mateix que un {{40 %}}? Convenç-me amb un preu inventat.",
+        "en": "A shop takes {{20 %}} off and then another {{20 %}} off the new price. Is that the same as {{40 %}} off? Convince me with a made-up price.",
+        "fr": "Un magasin baisse de {{20 %}}, puis encore de {{20 %}} sur le nouveau prix. Est-ce pareil que {{40 %}} ? Convaincs-moi avec un prix inventé.",
+        "ar": "يخفّض متجر السعر {{20 %}}، ثم {{20 %}} أخرى من السعر الجديد. هل هذا مثل تخفيض {{40 %}}؟ أقنعوني بسعر متخيَّل."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Y si algo costara 100 €? Haz los dos descuentos».",
+        "va": "Si no sap per on començar: «I si una cosa costara 100 €? Fes els dos descomptes».",
+        "en": "If they don't know where to start: “What if something cost 100 €? Apply both discounts”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Et si un objet coûtait 100 € ? Fais les deux réductions ».",
+        "ar": "إذا صعُبت البداية، قولوا: «وماذا لو كان ثمن شيء 100 €؟ لنطبّق التخفيضين»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que el segundo descuento se calcula sobre menos dinero. Con 100 € quedan 64 €, no 60 €. Preguntad: «¿Qué descuento es en total?».",
+          "va": "Val si veu que el segon descompte es calcula sobre menys diners. Amb 100 € queden 64 €, no 60 €. Pregunteu: «Quin descompte és en total?».",
+          "en": "It works if they see the second discount is taken from less money. With 100 € you end at 64 €, not 60 €. Ask: “So what is the total discount?”.",
+          "fr": "L'idée y est si votre enfant voit que la seconde réduction porte sur une somme plus petite. Avec 100 €, il reste 64 €, pas 60 €. Demandez : « Quelle est la réduction totale ? ».",
+          "ar": "يكفي أن يُلاحَظ أن التخفيض الثاني يُحسب من مبلغ أقل. فمن 100 € يبقى 64 € لا 60 €. واسألوا: «ما التخفيض الإجمالي إذن؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "749f538ff0dd"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "749f538ff0dd"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "749f538ff0dd"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "749f538ff0dd"
+      }
+    }
+  }
+}

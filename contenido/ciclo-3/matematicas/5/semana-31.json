@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s31",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 31,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Un metro cuadrado",
+    "va": "Un metre quadrat",
+    "en": "One square metre",
+    "fr": "Un mètre carré",
+    "ar": "متر مربّع"
+  },
+  "objetivo": {
+    "es": "Esta semana construyen un metro cuadrado, se hacen una idea de su tamaño y descubren cuántos decímetros cuadrados caben dentro.",
+    "va": "Aquesta setmana construïxen un metre quadrat (metro cuadrado), es fan una idea de la seua mida i descobrixen quants decímetres quadrats hi caben.",
+    "en": "This week they build a square metre (metro cuadrado), get a feel for its size and find out how many square decimetres fit inside.",
+    "fr": "Cette semaine, on construit un mètre carré (metro cuadrado), on se fait une idée de sa taille et on découvre combien de décimètres carrés il contient.",
+    "ar": "هذا الأسبوع يصنعون مترًا مربّعًا (metro cuadrado)، ويكوّنون فكرة عن اتّساعه، ويكتشفون كم ديسيمترًا مربّعًا يتّسع له."
+  },
+  "comoAyudar": {
+    "es": "Antes de cada medida, preguntad «¿cuántos crees que caben?». Si se equivoca por mucho, mejor: mirad juntos qué le ha engañado.",
+    "va": "Abans de cada mesura, pregunteu «quants creus que hi caben?». Si s'equivoca de molt, millor: mireu junts què l'ha enganyat.",
+    "en": "Before each measurement, ask “How many do you think will fit?”. If the guess is far off, all the better: look together at what misled them.",
+    "fr": "Avant chaque mesure, demandez « combien en tient-il, à ton avis ? ». Si l'écart est grand, tant mieux : cherchez ensemble ce qui l'a trompé.",
+    "ar": "قبل كل قياس، اسألوا: «كم تظنّون أنه يتّسع؟». وإذا كان الفرق كبيرًا فذلك أفضل: ابحثوا معًا عمّا خدعهم."
+  },
+  "saberes": [
+    "matematicas.medida.unidades",
+    "matematicas.medida.magnitudes",
+    "matematicas.geometria.perimetros-areas"
+  ],
+  "criterios": [
+    "matematicas.c3.3.1",
+    "matematicas.c3.5.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El metro cuadrado de periódico",
+      "va": "El metre quadrat de diari",
+      "en": "The newspaper square metre",
+      "fr": "Le mètre carré en papier journal",
+      "ar": "المتر المربّع من ورق الجرائد"
+    },
+    "material": [
+      {
+        "es": "Papel de periódico o folletos grandes",
+        "va": "Paper de diari o fullets grans",
+        "en": "Newspaper or large leaflets",
+        "fr": "Du papier journal ou de grands prospectus",
+        "ar": "ورق جرائد أو منشورات كبيرة"
+      },
+      {
+        "es": "Cinta adhesiva y tijeras",
+        "va": "Cinta adhesiva i tisores",
+        "en": "Sticky tape and scissors",
+        "fr": "Du ruban adhésif et des ciseaux",
+        "ar": "شريط لاصق ومقص"
+      },
+      {
+        "es": "Una cinta métrica",
+        "va": "Una cinta mètrica",
+        "en": "A tape measure",
+        "fr": "Un mètre ruban",
+        "ar": "شريط قياس"
+      },
+      {
+        "es": "Lápiz y papel",
+        "va": "Llapis i paper",
+        "en": "Pencil and paper",
+        "fr": "Un crayon et du papier",
+        "ar": "قلم رصاص وورقة"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "papel",
+        "texto": {
+          "es": "Unid hojas con cinta y recortad un cuadrado de 1 metro de lado. Comprobad los cuatro lados con la cinta métrica y las esquinas con la esquina de un folio.",
+          "va": "Uniu fulls amb cinta i retalleu un quadrat d'1 metre de costat. Comproveu els quatre costats amb la cinta mètrica i els cantons amb el cantó d'un foli.",
+          "en": "Tape sheets together and cut out a square with 1 metre sides. Check the four sides with the tape measure and the corners with the corner of a sheet of paper.",
+          "fr": "Assemblez des feuilles avec du ruban et découpez un carré de 1 mètre de côté. Vérifiez les quatre côtés avec le mètre ruban et les coins avec le coin d'une feuille.",
+          "ar": "ألصقوا أوراقًا معًا وقصّوا مربّعًا طول ضلعه متر واحد. تحقّقوا من الأضلاع الأربعة بشريط القياس، ومن الزوايا بزاوية ورقة."
+        }
+      },
+      {
+        "pictograma": "huellas",
+        "texto": {
+          "es": "Decid cuántas personas creéis que caben de pie dentro. Probadlo despacio, sin empujar, y contad.",
+          "va": "Digueu quantes persones creieu que hi caben dretes dins. Proveu-ho a poc a poc, sense espentes, i compteu-les.",
+          "en": "Say how many people you think can stand inside. Try it slowly, without pushing, and count.",
+          "fr": "Dites combien de personnes tiennent debout à l'intérieur, à votre avis. Essayez doucement, sans pousser, et comptez.",
+          "ar": "قولوا كم شخصًا تظنّون أنه يقف داخله. جرّبوا بهدوء دون تدافع، ثم عدّوا."
+        }
+      },
+      {
+        "pictograma": "casa",
+        "texto": {
+          "es": "¿Cuántos cuadrados como este harían falta para cubrir el suelo de una habitación? Aventurad un número. Después medid el largo y el ancho en metros, redondead y calculad.",
+          "va": "Quants quadrats com este farien falta per a cobrir el terra d'una habitació? Aventureu un nombre. Després mesureu el llarg i l'ample en metres, arrodoniu i calculeu.",
+          "en": "How many squares like this would it take to cover a room's floor? Make a guess. Then measure the length and width in metres, round them and work it out.",
+          "fr": "Combien de carrés comme celui-ci faudrait-il pour couvrir le sol d'une pièce ? Donnez un nombre à vue d'œil. Puis mesurez la longueur et la largeur en mètres, arrondissez et calculez.",
+          "ar": "كم مربّعًا مثله يكفي لتغطية أرضية غرفة؟ خمّنوا. ثم قيسوا الطول والعرض بالأمتار، وقرّبوا، واحسبوا."
+        }
+      },
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "En una esquina del cuadrado grande, dibujad uno de 10 cm de lado: es un decímetro cuadrado. ¿Cuántos caben en una fila? ¿Y en todo el metro cuadrado?",
+          "va": "En un cantó del quadrat gran, dibuixeu-ne un de 10 cm de costat: és un decímetre quadrat. Quants n'hi caben en una fila? I en tot el metre quadrat?",
+          "en": "In a corner of the big square, draw one with 10 cm sides: that is a square decimetre. How many fit in one row? And in the whole square metre?",
+          "fr": "Dans un coin du grand carré, dessinez-en un de 10 cm de côté : c'est un décimètre carré. Combien en tient-il dans une rangée ? Et dans tout le mètre carré ?",
+          "ar": "في إحدى زوايا المربّع الكبير ارسموا مربّعًا ضلعه 10 سم: إنه ديسيمتر مربّع. كم منه يتّسع في صف واحد؟ وكم في المتر المربّع كله؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Construid el metro cuadrado y buscad en casa cosas más grandes y más pequeñas que él.",
+      "va": "Construïu el metre quadrat i busqueu a casa coses més grans i més menudes que ell.",
+      "en": "Build the square metre and look around for things bigger and smaller than it.",
+      "fr": "Construisez le mètre carré et cherchez à la maison des choses plus grandes et plus petites que lui.",
+      "ar": "اصنعوا المتر المربّع وابحثوا في البيت عن أشياء أكبر منه وأصغر."
+    },
+    "masDificil": {
+      "es": "Cortad el metro cuadrado por la mitad y juntad las dos partes a lo largo. ¿Sigue midiendo 1 m²? ¿Y su borde?",
+      "va": "Talleu el metre quadrat per la meitat i ajunteu les dues parts pel costat curt. Continua fent 1 m²? I la vora?",
+      "en": "Cut the square metre in half and join the two parts end to end. Is it still 1 m²? What about its edge?",
+      "fr": "Coupez le mètre carré en deux et mettez les deux parties bout à bout. Fait-il toujours 1 m² ? Et son tour ?",
+      "ar": "اقطعوا المتر المربّع إلى نصفين وضعوا الجزأين طرفًا لطرف. هل تبقى مساحته 1 م²؟ وماذا عن محيطه؟"
+    },
+    "paraQueSirve": {
+      "es": "Tocar y pisar un metro cuadrado da una referencia para estimar superficies y para entender que en él hay 100 decímetros cuadrados, no 10.",
+      "va": "Tocar i xafar un metre quadrat dona una referència per a estimar superfícies (superficie) i per a entendre que hi ha 100 decímetres quadrats, no 10.",
+      "en": "Touching and standing on a square metre gives a reference for estimating surfaces (superficie) and for seeing that it holds 100 square decimetres, not 10.",
+      "fr": "Toucher et fouler un mètre carré donne un repère pour estimer des surfaces (superficie) et comprendre qu'il contient 100 décimètres carrés, et non 10.",
+      "ar": "لمس المتر المربّع والوقوف عليه يعطي مرجعًا لتقدير السطوح (superficie) ولفهم أن فيه 100 ديسيمتر مربّع لا 10."
+    },
+    "aviso": {
+      "es": "Las tijeras, con cuidado. Dentro del cuadrado, sin empujar: el papel resbala.",
+      "va": "Les tisores, amb compte. Dins del quadrat, sense espentes: el paper esvara.",
+      "en": "Take care with scissors. No pushing inside the square: paper is slippery.",
+      "fr": "Attention avec les ciseaux. Ne vous bousculez pas dans le carré : le papier glisse.",
+      "ar": "استعملوا المقص بحذر. لا تتدافعوا داخل المربّع، فالورق يزلق."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una alfombra rectangular mide 3 m de largo y 2 m de ancho. ¿Cuántos cuadrados de 1 m² hacen falta para taparla entera?",
+        "va": "Una catifa rectangular fa 3 m de llarg i 2 m d'ample. Quants quadrats d'1 m² fan falta per a tapar-la sencera?",
+        "en": "A rectangular rug is 3 m long and 2 m wide. How many 1 m² squares does it take to cover it completely?",
+        "fr": "Un tapis rectangulaire mesure 3 m de long et 2 m de large. Combien de carrés de 1 m² faut-il pour le couvrir entièrement ?",
+        "ar": "سجّادة مستطيلة طولها 3 م وعرضها 2 م. كم مربّعًا مساحته 1 م² يلزم لتغطيتها كاملة؟"
+      },
+      "pista": {
+        "es": "Imagina los cuadrados en filas sobre la alfombra: ¿cuántos hay en una fila y cuántas filas salen?",
+        "va": "Imagina els quadrats en files damunt de la catifa: quants n'hi ha en una fila i quantes files ixen?",
+        "en": "Picture the squares in rows on the rug: how many are in one row and how many rows are there?",
+        "fr": "Imagine les carrés en rangées sur le tapis : combien par rangée et combien de rangées ?",
+        "ar": "لنتخيّل المربّعات صفوفًا فوق السجّادة: كم في كل صف وكم صفًّا هناك؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 × 2",
+        "resultado": 6,
+        "unidad": "m2",
+        "texto": {
+          "es": "Hacen falta 6 cuadrados: mide 6 m².",
+          "va": "Fan falta 6 quadrats: fa 6 m².",
+          "en": "It takes 6 squares: the rug is 6 m².",
+          "fr": "Il faudra 6 carrés : le tapis mesure 6 m².",
+          "ar": "يلزم 6 مربّعات: مساحتها 6 م²."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un suelo de casa y estima sus lados a ojo.",
+        "va": "Inventa'n tu una amb un terra de casa i estima'n els costats a ull.",
+        "en": "Make one up with a floor at home, estimating its sides by eye.",
+        "fr": "Invente une question avec un sol de la maison, en estimant ses côtés à l'œil.",
+        "ar": "لنخترع مسألة عن أرضية في البيت ونقدّر ضلعيها بالنظر."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "En un metro cuadrado caben 100 decímetros cuadrados. Si Noa ya ha colocado 3 filas de 10, ¿cuántos dm² le faltan para llenarlo?",
+        "va": "En un metre quadrat hi caben 100 decímetres quadrats. Si Noa ja n'ha col·locat 3 files de 10, quants dm² li falten per a omplir-lo?",
+        "en": "A square metre holds 100 square decimetres. If Noa has already laid 3 rows of 10, how many dm² are left to fill it?",
+        "fr": "Un mètre carré contient 100 décimètres carrés. Si Noa a déjà posé 3 rangées de 10, combien de dm² manque-t-il pour le remplir ?",
+        "ar": "يتّسع المتر المربّع لـ100 ديسيمتر مربّع. إذا وضعت نوا 3 صفوف في كل منها 10، فكم دسم² يبقى لملئه؟"
+      },
+      "pista": {
+        "es": "¿Cuántos cuadraditos hay ya en las 3 filas? Mira cuánto falta hasta 100.",
+        "va": "Quants quadrets hi ha ja en les 3 files? Mira quant falta fins a 100.",
+        "en": "How many small squares are already in the 3 rows? See how far it is to 100.",
+        "fr": "Combien de petits carrés y a-t-il déjà dans les 3 rangées ? Regarde combien il manque pour aller à 100.",
+        "ar": "كم مربّعًا صغيرًا في الصفوف الثلاثة؟ لننظر كم ينقص للوصول إلى 100."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "100 - 3 × 10",
+        "resultado": 70,
+        "unidad": "dm2",
+        "texto": {
+          "es": "Le faltan 70 dm².",
+          "va": "Li falten 70 dm².",
+          "en": "There are 70 dm² left.",
+          "fr": "Il manque 70 dm².",
+          "ar": "يبقى 70 دسم²."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con medio metro cuadrado.",
+        "va": "Inventa'n tu una amb mig metre quadrat.",
+        "en": "Make one up with half a square metre.",
+        "fr": "Invente une question avec un demi-mètre carré.",
+        "ar": "لنخترع مسألة عن نصف متر مربّع."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "La tapa de un cuaderno mide 20 cm por 30 cm. ¿Qué área tiene en cm²? Antes, piensa: ¿será más o menos que 1 m²?",
+        "va": "La tapa d'un quadern fa 20 cm per 30 cm. Quina àrea (área) té en cm²? Abans, pensa: serà més o menys que 1 m²?",
+        "en": "A notebook cover is 20 cm by 30 cm. What is its area (área) in cm²? First, think: will it be more or less than 1 m²?",
+        "fr": "La couverture d'un cahier mesure 20 cm sur 30 cm. Quelle est son aire (área) en cm² ? D'abord, réfléchis : est-ce plus ou moins que 1 m² ?",
+        "ar": "غلاف دفتر أبعاده 20 سم و30 سم. ما مساحته (área) بالـسم²؟ فكّروا أولًا: هل هي أكثر من 1 م² أم أقل؟"
+      },
+      "pista": {
+        "es": "Empieza por 2 veces 3 y piensa en qué pasa con los ceros. Compara la tapa con tu cuadrado de periódico.",
+        "va": "Comença per 2 vegades 3 i pensa què passa amb els zeros. Compara la tapa amb el teu quadrat de diari.",
+        "en": "Start with 2 times 3 and think about what happens to the zeros. Compare the cover with your newspaper square.",
+        "fr": "Commence par 2 fois 3 et pense à ce que deviennent les zéros. Compare la couverture avec ton carré en journal.",
+        "ar": "لنبدأ بـ2 مرات 3 ونفكّر فيما يحدث للأصفار. قارنوا الغلاف بمربّع الجرائد."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "20 × 30",
+        "resultado": 600,
+        "unidad": "cm2",
+        "texto": {
+          "es": "Tiene 600 cm², mucho menos que 1 m², que son {{10 000}} cm².",
+          "va": "Té 600 cm², molt menys que 1 m², que són {{10 000}} cm².",
+          "en": "It is 600 cm², much less than 1 m², which is {{10 000}} cm².",
+          "fr": "Elle mesure 600 cm², bien moins que 1 m², qui vaut {{10 000}} cm².",
+          "ar": "مساحته 600 سم²، وهي أقل بكثير من 1 م² الذي يساوي {{10 000}} سم²."
+        }
+      },
+      "inventala": {
+        "es": "Elige un objeto plano, estima sus lados y pregunta su área.",
+        "va": "Tria un objecte pla, estima'n els costats i pregunta'n l'àrea.",
+        "en": "Choose a flat object, estimate its sides and ask for its area.",
+        "fr": "Choisis un objet plat, estime ses côtés et demande son aire.",
+        "ar": "لنختر شيئًا مسطّحًا ونقدّر ضلعيه ونسأل عن مساحته."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 19,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Dos cintas miden 1,5 m y 1,45 m. ¿Cuál es más larga y cuánto más?",
+        "va": "Dues cintes fan 1,5 m i 1,45 m. Quina és més llarga i quant més?",
+        "en": "Two ribbons are 1,5 m and 1,45 m long. Which is longer, and by how much?",
+        "fr": "Deux rubans mesurent 1,5 m et 1,45 m. Lequel est le plus long, et de combien ?",
+        "ar": "شريطان طولهما 1,5 م و1,45 م. أيهما أطول، وبكم؟"
+      },
+      "pista": {
+        "es": "Escribe los dos con dos cifras después de la coma y compara las centésimas.",
+        "va": "Escriu els dos amb dues xifres després de la coma i compara les centèsimes.",
+        "en": "Write both with two digits after the comma and compare the hundredths.",
+        "fr": "Écris les deux avec deux chiffres après la virgule et compare les centièmes.",
+        "ar": "لنكتب العددين برقمين بعد الفاصلة ونقارن الأجزاء من مئة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1,5 - 1,45",
+        "resultado": "0,05",
+        "unidad": "m",
+        "texto": {
+          "es": "La de 1,5 m: es 0,05 m más larga, o sea, 5 cm.",
+          "va": "La d'1,5 m: és 0,05 m més llarga, és a dir, 5 cm.",
+          "en": "The 1,5 m one: it is 0,05 m longer, that is, 5 cm.",
+          "fr": "Celui de 1,5 m : il est plus long de 0,05 m, soit 5 cm.",
+          "ar": "الشريط ذو 1,5 م: أطول بـ0,05 م، أي 5 سم."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos medidas que parezcan una mayor y sea la otra.",
+        "va": "Inventa'n tu una amb dues mesures en què semble que una és major i ho siga l'altra.",
+        "en": "Make one up with two measurements where one looks bigger but the other one is.",
+        "fr": "Invente une question avec deux mesures où l'une paraît plus grande alors que c'est l'autre.",
+        "ar": "لنخترع مسألة بقياسين يبدو أحدهما أكبر والآخر هو الأكبر فعلًا."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Si 1 m son 100 cm, ¿por qué en 1 m² no caben 100 cm², sino {{10 000}}? Explícamelo con un dibujo.",
+        "va": "Si 1 m són 100 cm, per què en 1 m² no hi caben 100 cm², sinó {{10 000}}? Explica-m'ho amb un dibuix.",
+        "en": "If 1 m is 100 cm, why does 1 m² hold not 100 cm² but {{10 000}}? Explain it to me with a drawing.",
+        "fr": "Si 1 m vaut 100 cm, pourquoi 1 m² ne contient-il pas 100 cm², mais {{10 000}} ? Explique-le-moi avec un dessin.",
+        "ar": "إذا كان 1 م يساوي 100 سم، فلماذا لا يتّسع 1 م² لـ100 سم² بل لـ{{10 000}}؟ اشرحوا لي برسم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, preguntad cuántos cuadraditos de 1 cm caben en la primera fila y cuántas filas hay.",
+        "va": "Si no sap per on començar, pregunteu quants quadrets d'1 cm caben en la primera fila i quantes files hi ha.",
+        "en": "If they don't know where to start, ask how many 1 cm squares fit in the first row and how many rows there are.",
+        "fr": "Si votre enfant ne sait pas par où commencer, demandez combien de carrés de 1 cm tiennent dans la première rangée et combien il y a de rangées.",
+        "ar": "إذا صعُبت البداية، اسألوا: كم مربّعًا ضلعه 1 سم يتّسع في الصف الأول، وكم صفًّا هناك؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que hay 100 en cada fila y 100 filas. Un dibujo de la primera fila ayuda. Podéis seguir: «¿y cuántos dm² caben en 1 m²?».",
+          "va": "Val si conta que n'hi ha 100 en cada fila i 100 files. Un dibuix de la primera fila ajuda. Podeu continuar: «i quants dm² caben en 1 m²?».",
+          "en": "It works if they say there are 100 in each row and 100 rows. A drawing of the first row helps. You can carry on: “And how many dm² fit in 1 m²?”.",
+          "fr": "L'idée y est si votre enfant dit qu'il y en a 100 par rangée et 100 rangées. Un dessin de la première rangée aide. Vous pouvez continuer : « et combien de dm² tiennent dans 1 m² ? ».",
+          "ar": "يكفي أن يُقال إن في كل صف 100 وإن هناك 100 صف. رسم الصف الأول يساعد. ويمكنكم المتابعة: «وكم دسم² يتّسع في 1 م²؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "d6973ea318eb"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "d6973ea318eb"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "d6973ea318eb"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "d6973ea318eb"
+      }
+    }
+  }
+}

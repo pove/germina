@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.v05",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "verano": 5,
+  "tipo": "verano",
+  "titulo": {
+    "es": "El mapa del paseo",
+    "va": "El mapa del passeig",
+    "en": "The map of the walk",
+    "fr": "Le plan de la promenade",
+    "ar": "خريطة النزهة"
+  },
+  "objetivo": {
+    "es": "En verano, dibujar de memoria el mapa de un paseo conocido pone en juego el norte, los giros y las distancias en metros y kilómetros.",
+    "va": "A l'estiu, dibuixar de memòria el mapa d'un passeig conegut posa en joc el nord, els girs i les distàncies en metres (metros) i quilòmetres.",
+    "en": "In summer, drawing from memory the map of a familiar walk brings in north, turns and distances in metres (metros) and kilometres.",
+    "fr": "En été, dessiner de mémoire le plan d'une promenade connue fait travailler le nord, les virages et les distances en mètres (metros) et en kilomètres.",
+    "ar": "في الصيف، رسم خريطة من الذاكرة لنزهة معروفة يوظّف الشمال والانعطافات والمسافات بالمتر (metros) والكيلومتر."
+  },
+  "comoAyudar": {
+    "es": "Haced de quien no conoce el camino: seguid sus indicaciones con el dedo y preguntad «¿y aquí, hacia dónde voy?».",
+    "va": "Feu de qui no coneix el camí: seguiu les seues indicacions amb el dit i pregunteu «i ací, cap on vaig?».",
+    "en": "Play the person who doesn't know the way: follow their directions with your finger and ask “And here, which way do I go?”.",
+    "fr": "Jouez la personne qui ne connaît pas le chemin : suivez les indications du doigt et demandez « et ici, je vais où ? ».",
+    "ar": "تقمّصوا دور من لا يعرف الطريق: اتبعوا إرشاداتهم بالإصبع واسألوا: «وهنا، إلى أين أذهب؟»."
+  },
+  "saberes": [
+    "matematicas.geometria.localizacion",
+    "matematicas.medida.unidades"
+  ],
+  "criterios": [
+    "matematicas.c3.5.1",
+    "matematicas.c3.6.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El camino de memoria",
+      "va": "El camí de memòria",
+      "en": "The route from memory",
+      "fr": "Le chemin de mémoire",
+      "ar": "الطريق من الذاكرة"
+    },
+    "material": [
+      {
+        "es": "Una hoja grande de papel",
+        "va": "Un full gran de paper",
+        "en": "A large sheet of paper",
+        "fr": "Une grande feuille de papier",
+        "ar": "ورقة كبيرة"
+      },
+      {
+        "es": "Lápiz y colores",
+        "va": "Llapis i colors",
+        "en": "A pencil and colouring pencils",
+        "fr": "Un crayon et des crayons de couleur",
+        "ar": "قلم رصاص وأقلام تلوين"
+      },
+      {
+        "es": "Un botón o una piedrecita, para hacer de caminante",
+        "va": "Un botó o una pedreta, per a fer de caminant",
+        "en": "A button or a small stone to be the walker",
+        "fr": "Un bouton ou un petit caillou pour jouer le marcheur",
+        "ar": "زرّ أو حصاة صغيرة تمثّل الشخص الماشي"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "mapa",
+        "texto": {
+          "es": "Elegid un paseo que conozcáis, como ir a la plaza. Quien guía lo dibuja de memoria, con dos o tres sitios que sirvan de señal.",
+          "va": "Trieu un passeig que conegueu, com anar a la plaça. Qui guia el dibuixa de memòria, amb dos o tres llocs que servisquen de senyal.",
+          "en": "Choose a walk you know, such as going to the square. The guide draws it from memory, with two or three places that serve as landmarks.",
+          "fr": "Choisissez une promenade connue, comme aller à la place. La personne qui guide la dessine de mémoire, avec deux ou trois repères.",
+          "ar": "اختاروا نزهة تعرفونها، مثل الذهاب إلى الساحة. يرسمها من يتولّى الإرشاد من الذاكرة، مع معلمين أو ثلاثة."
+        }
+      },
+      {
+        "pictograma": "brujula",
+        "texto": {
+          "es": "Dibujad una flecha que señale el norte; si no sabéis dónde está, decidid uno. Poned N, S, E y O.",
+          "va": "Dibuixeu una fletxa que assenyale el nord; si no sabeu on és, decidiu-ne un. Poseu N, S, E i O.",
+          "en": "Draw an arrow pointing north; if you don't know where it is, decide on one. Add N, S, E and W.",
+          "fr": "Dessinez une flèche vers le nord ; si vous ne savez pas où il est, choisissez-en un. Ajoutez N, S, E et O.",
+          "ar": "ارسموا سهمًا يشير إلى الشمال، وإذا لم تعرفوا اتجاهه فاختاروا واحدًا. ثم اكتبوا الشمال والجنوب والشرق والغرب."
+        }
+      },
+      {
+        "pictograma": "regla",
+        "texto": {
+          "es": "Estimad cuántos metros mide cada tramo y escribidlo. Sumad: ¿es más o menos de un kilómetro?",
+          "va": "Estimeu quants metres mesura cada tram i escriviu-ho. Sumeu: és més o menys d'un quilòmetre?",
+          "en": "Estimate how many metres each stretch is and write it down. Add them up: is it more or less than a kilometre?",
+          "fr": "Estimez la longueur en mètres de chaque partie et notez-la. Additionnez : est-ce plus ou moins d'un kilomètre ?",
+          "ar": "قدّروا طول كل مقطع بالأمتار واكتبوه. اجمعوا: هل المجموع أكثر من كيلومتر أم أقل؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Quien no conoce el camino mueve el botón siguiendo solo las indicaciones, sin mirar dónde acaba. ¿Ha llegado? ¿Qué pista faltaba?",
+          "va": "Qui no coneix el camí mou el botó seguint només les indicacions, sense mirar on acaba. Ha arribat? Quina pista faltava?",
+          "en": "Someone who doesn't know the route moves the button following only the directions, without looking at where it ends. Did they arrive? What clue was missing?",
+          "fr": "La personne qui ne connaît pas le chemin déplace le bouton en suivant seulement les indications, sans regarder l'arrivée. Est-elle arrivée ? Quel indice manquait ?",
+          "ar": "يحرّك من لا يعرف الطريق الزرّ باتباع الإرشادات فقط، دون النظر إلى نقطة الوصول. هل وصل؟ ما المعلومة التي كانت ناقصة؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Dibujad el camino de vuestra habitación a la cocina y dad las indicaciones con «delante», «derecha» e «izquierda».",
+      "va": "Dibuixeu el camí de la vostra habitació a la cuina i doneu les indicacions amb «davant», «dreta» i «esquerra».",
+      "en": "Draw the route from your bedroom to the kitchen and give directions using “ahead”, “right” and “left”.",
+      "fr": "Dessinez le chemin de votre chambre à la cuisine et guidez avec « tout droit », « à droite » et « à gauche ».",
+      "ar": "ارسموا الطريق من غرفتكم إلى المطبخ، وأرشدوا بكلمات «إلى الأمام» و«يمينًا» و«يسارًا»."
+    },
+    "masDificil": {
+      "es": "Inventad una escala, por ejemplo 1 cm son 50 m, y dibujad de nuevo el mapa respetándola.",
+      "va": "Inventeu una escala, per exemple 1 cm són 50 m, i torneu a dibuixar el mapa respectant-la.",
+      "en": "Make up a scale, for example 1 cm stands for 50 m, and draw the map again keeping to it.",
+      "fr": "Inventez une échelle, par exemple 1 cm pour 50 m, et redessinez le plan en la respectant.",
+      "ar": "ابتكروا مقياسًا، مثل 1 سم يمثّل 50 م، وأعيدوا رسم الخريطة وفقه."
+    },
+    "paraQueSirve": {
+      "es": "Explicar un camino obliga a ordenar los pasos y a pensar desde el sitio de otra persona. Los mapas y los puntos cardinales sirven para orientarse en cualquier lugar.",
+      "va": "Explicar un camí obliga a ordenar els passos i a pensar des del lloc d'una altra persona. Els mapes i els punts cardinals servixen per a orientar-se en qualsevol lloc.",
+      "en": "Explaining a route makes you put the steps in order and think from someone else's point of view. Maps and compass points help you find your way anywhere.",
+      "fr": "Expliquer un chemin oblige à ordonner les étapes et à se mettre à la place d'autrui. Les plans et les points cardinaux aident à s'orienter partout.",
+      "ar": "شرح الطريق يُلزمنا بترتيب الخطوات والتفكير من موقع شخص آخر. والخرائط والاتجاهات الأربعة تساعد على معرفة الطريق في أي مكان."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "En un mapa, cada cuadrito son 50 m. De la fuente a la biblioteca hay 7 cuadritos en línea recta. ¿Cuántos metros son?",
+        "va": "En un mapa, cada quadret són 50 m. De la font a la biblioteca hi ha 7 quadrets en línia recta. Quants metres són?",
+        "en": "On a map, each square stands for 50 m. From the fountain to the library there are 7 squares in a straight line. How many metres is that?",
+        "fr": "Sur un plan, chaque carreau représente 50 m. De la fontaine à la bibliothèque, il y a 7 carreaux en ligne droite. Combien de mètres cela fait-il ?",
+        "ar": "على خريطة، كل مربّع يمثّل 50 م. من النافورة إلى المكتبة 7 مربّعات على خط مستقيم. كم مترًا المسافة؟"
+      },
+      "pista": {
+        "es": "Cada cuadrito vale lo mismo: cuenta de 50 en 50.",
+        "va": "Cada quadret val el mateix: compta de 50 en 50.",
+        "en": "Every square is worth the same: count in fifties.",
+        "fr": "Chaque carreau vaut la même chose : compte de 50 en 50.",
+        "ar": "لكل مربّع القيمة نفسها: لنعدّ خمسين خمسين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "7 × 50",
+        "resultado": 350,
+        "unidad": "m",
+        "texto": {
+          "es": "Son 350 m.",
+          "va": "Són 350 m.",
+          "en": "It is 350 m.",
+          "fr": "Cela fait 350 m.",
+          "ar": "المسافة 350 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otro mapa en el que cada cuadrito valga 200 m.",
+        "va": "Inventa'n tu una amb un altre mapa en què cada quadret valga 200 m.",
+        "en": "Make one up with another map where each square stands for 200 m.",
+        "fr": "Invente une question avec un autre plan où chaque carreau vaut 200 m.",
+        "ar": "لنخترع مسألة بخريطة أخرى يمثّل فيها كل مربّع 200 م."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un paseo tiene tres tramos: 350 m, 1,2 km y 450 m. ¿Cuántos kilómetros son en total?",
+        "va": "Un passeig té tres trams: 350 m, 1,2 km i 450 m. Quants quilòmetres són en total?",
+        "en": "A walk has three stretches: 350 m, 1,2 km and 450 m. How many kilometres is it altogether?",
+        "fr": "Une promenade a trois parties : 350 m, 1,2 km et 450 m. Combien de kilomètres cela fait-il en tout ?",
+        "ar": "نزهة من ثلاثة مقاطع: 350 م و1,2 كم و450 م. كم كيلومترًا المجموع؟"
+      },
+      "pista": {
+        "es": "Pon los tres tramos en la misma unidad antes de juntarlos.",
+        "va": "Posa els tres trams en la mateixa unitat abans d'ajuntar-los.",
+        "en": "Put all three stretches in the same unit before adding them.",
+        "fr": "Mets les trois parties dans la même unité avant de les réunir.",
+        "ar": "لنحوّل المقاطع الثلاثة إلى الوحدة نفسها قبل جمعها."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "0,35 + 1,2 + 0,45",
+        "resultado": 2,
+        "unidad": "km",
+        "texto": {
+          "es": "Son 2 km.",
+          "va": "Són 2 km.",
+          "en": "It is 2 km.",
+          "fr": "Cela fait 2 km.",
+          "ar": "المجموع 2 كم."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tramos en metros y en kilómetros que sumen 3 km.",
+        "va": "Inventa'n tu una amb trams en metres i en quilòmetres que sumen 3 km.",
+        "en": "Make one up with stretches in metres and kilometres that add up to 3 km.",
+        "fr": "Invente une question avec des parties en mètres et en kilomètres qui font 3 km.",
+        "ar": "لنخترع مسألة بمقاطع بالمتر والكيلومتر مجموعها 3 كم."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Caminando sin prisa, Nadia avanza unos 60 m cada minuto. ¿Cuántos minutos tarda, más o menos, en recorrer 900 m?",
+        "va": "Caminant sense pressa, Nadia avança uns 60 m cada minut. Quants minuts tarda, més o menys, a recórrer 900 m?",
+        "en": "Walking at an easy pace, Nadia covers about 60 m each minute. About how many minutes does she take to walk 900 m?",
+        "fr": "En marchant sans se presser, Nadia avance d'environ 60 m par minute. Combien de minutes lui faut-il, à peu près, pour parcourir 900 m ?",
+        "ar": "تمشي نادية دون استعجال فتقطع نحو 60 م في الدقيقة. كم دقيقة تقريبًا تحتاج لقطع 900 م؟"
+      },
+      "pista": {
+        "es": "¿Cuánto avanza en 10 minutos? Mira después lo que queda.",
+        "va": "Quant avança en 10 minuts? Mira després el que queda.",
+        "en": "How far does she get in 10 minutes? Then see what is left.",
+        "fr": "Quelle distance fait-elle en 10 minutes ? Regarde ensuite ce qui reste.",
+        "ar": "كم تقطع في 10 دقائق؟ ثم لننظر إلى ما تبقّى."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "900 : 60",
+        "resultado": 15,
+        "unidad": "min",
+        "texto": {
+          "es": "Unos 15 minutos.",
+          "va": "Uns 15 minuts.",
+          "en": "About 15 minutes.",
+          "fr": "Environ 15 minutes.",
+          "ar": "نحو 15 دقيقة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un sitio al que vayas andando: estima primero los metros.",
+        "va": "Inventa'n tu una amb un lloc on vages caminant: estima primer els metres.",
+        "en": "Make one up with a place you walk to: estimate the metres first.",
+        "fr": "Invente une question avec un endroit où tu vas à pied : estime d'abord les mètres.",
+        "ar": "لنخترع مسألة عن مكان نذهب إليه مشيًا: نقدّر الأمتار أولًا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 36,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para recordar: una nevera con hielo está a {{−6}} grados, un congelador, a {{−18}} y una terraza, a {{−1}}. Ordena los tres sitios, del más frío al menos frío.",
+        "va": "Per a recordar: una nevera amb gel està a {{−6}} graus, un congelador, a {{−18}} i una terrassa, a {{−1}}. Ordena els tres llocs, del més fred al menys fred.",
+        "en": "Let's remember: a cool box with ice is at {{−6}} degrees, a freezer at {{−18}} and a terrace at {{−1}}. Put the three places in order, from the coldest to the least cold.",
+        "fr": "Pour se souvenir : une glacière est à {{−6}} degrés, un congélateur à {{−18}} et une terrasse à {{−1}}. Range les trois endroits, du plus froid au moins froid.",
+        "ar": "لنتذكّر: حرارة صندوق تبريد {{−6}} درجات، وحرارة مجمّد {{−18}} درجة، وحرارة شرفة {{−1}}. لنرتّب الأماكن الثلاثة من الأبرد إلى الأقل برودة."
+      },
+      "pista": {
+        "es": "Dibuja un termómetro con el 0 arriba y pon los tres números. ¿Cuál queda más abajo?",
+        "va": "Dibuixa un termòmetre amb el 0 dalt i posa els tres nombres. Quin queda més avall?",
+        "en": "Draw a thermometer with 0 at the top and mark the three numbers. Which one is lowest down?",
+        "fr": "Dessine un thermomètre avec le 0 en haut et place les trois nombres. Lequel est le plus bas ?",
+        "ar": "لنرسم ميزان حرارة والصفر في أعلاه، ولنضع الأعداد الثلاثة. أيّها في الأسفل؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Primero el congelador, después la nevera y por último la terraza: {{−18 < −6 < −1}}. Cuanto más lejos del 0 hacia abajo, más frío.",
+          "va": "Primer el congelador, després la nevera i al final la terrassa: {{−18 < −6 < −1}}. Com més lluny del 0 cap avall, més fred.",
+          "en": "First the freezer, then the cool box and last the terrace: {{−18 < −6 < −1}}. The further below 0, the colder.",
+          "fr": "D'abord le congélateur, puis la glacière et enfin la terrasse : {{−18 < −6 < −1}}. Plus on descend sous 0, plus il fait froid.",
+          "ar": "المجمّد أولًا، ثم صندوق التبريد، وأخيرًا الشرفة: {{−18 < −6 < −1}}. كلما ابتعدنا عن الصفر نحو الأسفل زاد البرد."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos sitios muy fríos y pregunta cuál lo es más.",
+        "va": "Inventa'n tu una amb dos llocs molt freds i pregunta quin ho és més.",
+        "en": "Make one up with two very cold places and ask which is colder.",
+        "fr": "Invente une question avec deux endroits très froids et demande lequel l'est le plus.",
+        "ar": "لنخترع مسألة عن مكانين باردين جدًا ونسأل أيهما أبرد."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Para indicar un camino, decir «gira a la derecha» a veces confunde y decir «ve hacia el norte», no tanto. ¿Por qué pasa? Explícamelo con vuestro mapa.",
+        "va": "Per a indicar un camí, dir «gira a la dreta» a vegades confon i dir «ves cap al nord», no tant. Per què passa? Explica-m'ho amb el vostre mapa.",
+        "en": "When giving directions, “turn right” can sometimes confuse and “head north” much less so. Why is that? Explain it to me using your map.",
+        "fr": "Pour indiquer un chemin, « tourne à droite » peut embrouiller, et « va vers le nord » beaucoup moins. Pourquoi ? Explique-le-moi avec votre plan.",
+        "ar": "عند وصف الطريق، قد تُربك عبارة «انعطفوا يمينًا» أحيانًا، بينما «اتجهوا شمالًا» أقل إرباكًا. لماذا؟ اشرحوا لي بخريطتكم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «Ponte de espaldas al dibujo. ¿Tu derecha sigue en el mismo lado?».",
+        "va": "Si no sap per on començar: «Posa't d'esquena al dibuix. La teua dreta continua al mateix costat?».",
+        "en": "If they don't know where to start: “Turn your back on the drawing. Is your right still on the same side?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Tourne le dos au dessin. Ta droite est-elle toujours du même côté ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «أديروا ظهركم للرسم. هل بقيت يمينكم في الجهة نفسها؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que la derecha depende de hacia dónde mira cada uno y el norte no. Podéis preguntar: «¿Cuándo usarías cada una?».",
+          "va": "Val si conta que la dreta depén de cap on mira cada u i el nord no. Podeu preguntar: «Quan usaries cada una?».",
+          "en": "It works if they say that right depends on which way you face and north does not. You can ask: “When would you use each one?”.",
+          "fr": "L'idée y est si votre enfant dit que la droite dépend de la direction du regard, pas le nord. Vous pouvez demander : « Quand utiliserais-tu chacune ? ».",
+          "ar": "يكفي أن يقال إن اليمين يتوقّف على الجهة التي ننظر إليها، بخلاف الشمال. ويمكنكم أن تسألوا: «متى نستعمل كل عبارة؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "f7d216ced7e1"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "f7d216ced7e1"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "f7d216ced7e1"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "f7d216ced7e1"
+      }
+    }
+  }
+}

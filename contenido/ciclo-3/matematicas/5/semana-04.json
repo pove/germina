@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s04",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 4,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Multiplicar a lo grande",
+    "va": "Multiplicar en gran",
+    "en": "Multiplying big",
+    "fr": "Multiplier en grand",
+    "ar": "الضرب بالأعداد الكبيرة"
+  },
+  "objetivo": {
+    "es": "Esta semana multiplican por números de dos y tres cifras partiéndolos en trozos cómodos, y estiman antes para comprobar si el resultado tiene sentido.",
+    "va": "Aquesta setmana multipliquen per nombres de dos i tres xifres partint-los en trossos còmodes, i estimen (estimar) abans per a comprovar si el resultat té sentit.",
+    "en": "This week they multiply by two- and three-digit numbers by splitting them into friendly parts, and estimate (estimar) first to check that the answer makes sense.",
+    "fr": "Cette semaine, on multiplie par des nombres de deux ou trois chiffres en les découpant en morceaux faciles, et on estime (estimar) d'abord pour voir si le résultat a du sens.",
+    "ar": "هذا الأسبوع يضربون في أعداد من رقمين وثلاثة أرقام بتقسيمها إلى أجزاء سهلة، ويقدّرون (estimar) أولًا ليتأكّدوا من أن الناتج معقول."
+  },
+  "comoAyudar": {
+    "es": "No hace falta que lo haga como vosotros lo aprendisteis. Preguntad «¿en qué trozos lo has partido?» y «¿tiene sentido ese resultado?».",
+    "va": "No cal que ho faça com vosaltres ho vau aprendre. Pregunteu «en quins trossos ho has partit?» i «té sentit eixe resultat?».",
+    "en": "It needn't be done the way you learnt it. Ask “What parts did you split it into?” and “Does that answer make sense?”.",
+    "fr": "Votre enfant n'a pas à faire comme vous avez appris. Demandez « en quels morceaux l'as-tu découpé ? » et « ce résultat a-t-il du sens ? ».",
+    "ar": "لا يلزم أن يحسبوا بالطريقة التي تعلّمتموها. اسألوا: «إلى أي أجزاء قسّمتم العدد؟» و«هل هذا الناتج معقول؟»."
+  },
+  "saberes": [
+    "matematicas.operaciones.producto-cociente",
+    "matematicas.operaciones.propiedades",
+    "matematicas.operaciones.calculo-mental"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.1.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Un año de…",
+      "va": "Un any de…",
+      "en": "A year of…",
+      "fr": "Une année de…",
+      "ar": "سنة من…"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "calendario",
+        "texto": {
+          "es": "Elegid algo que en casa pase cada día: vasos de agua, minutos de lectura, rebanadas de pan… ¿Cuántos son en un día, más o menos?",
+          "va": "Trieu alguna cosa que a casa passe cada dia: gots d'aigua, minuts de lectura, llesques de pa… Quants són en un dia, més o menys?",
+          "en": "Choose something that happens at home every day: glasses of water, minutes of reading, slices of bread… About how many is that in one day?",
+          "fr": "Choisissez quelque chose qui arrive chaque jour chez vous : verres d'eau, minutes de lecture, tranches de pain… Combien est-ce par jour, à peu près ?",
+          "ar": "اختاروا شيئًا يحدث في البيت كل يوم: كؤوس الماء أو دقائق القراءة أو شرائح الخبز… كم يكون عددها تقريبًا في يوم واحد؟"
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Antes de calcular, cada persona dice a ojo cuántos serán en un año y lo apunta.",
+          "va": "Abans de calcular, cada persona diu a ull quants seran en un any i ho apunta.",
+          "en": "Before calculating, each person guesses how many that will be in a year and writes it down.",
+          "fr": "Avant de calculer, chaque personne dit à vue de nez combien cela fera en un an et le note.",
+          "ar": "قبل الحساب، يقدّر كل شخص كم سيكون العدد في سنة ويكتب تقديره."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced la cuenta con 365 días partiendo el 365. Si son 6 al día: {{300 × 6 + 60 × 6 + 5 × 6 = 2190}}. Cada persona puede encargarse de un trozo.",
+          "va": "Feu el compte amb 365 dies partint el 365. Si són 6 al dia: {{300 × 6 + 60 × 6 + 5 × 6 = 2190}}. Cada persona pot encarregar-se d'un tros.",
+          "en": "Work it out with 365 days by splitting the 365. If it is 6 a day: {{300 × 6 + 60 × 6 + 5 × 6 = 2190}}. Each person can take one part.",
+          "fr": "Calculez avec 365 jours en découpant 365. S'il y en a 6 par jour : {{300 × 6 + 60 × 6 + 5 × 6 = 2190}}. Chaque personne peut prendre un morceau.",
+          "ar": "احسبوا على 365 يومًا بتقسيم العدد 365. إذا كان العدد 6 في اليوم: {{300 × 6 + 60 × 6 + 5 × 6 = 2190}}. يمكن أن يتكفّل كل شخص بجزء."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Comparad la cuenta con lo que dijisteis. ¿Os habéis pasado u os habéis quedado cortos? ¿Qué días del año podrían ser distintos?",
+          "va": "Compareu el compte amb el que heu dit. Vos heu passat o vos heu quedat curts? Quins dies de l'any podrien ser diferents?",
+          "en": "Compare the result with your guesses. Were you over or under? Which days of the year might be different?",
+          "fr": "Comparez le calcul avec vos idées de départ. Était-ce trop ou pas assez ? Quels jours de l'année pourraient être différents ?",
+          "ar": "قارنوا الحساب بما قلتموه. هل كان تقديركم أكبر أم أصغر؟ وأي أيام السنة قد تكون مختلفة؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Calculad primero una semana y después un mes de 30 días.",
+      "va": "Calculeu primer una setmana i després un mes de 30 dies.",
+      "en": "Work out one week first, then a 30-day month.",
+      "fr": "Calculez d'abord pour une semaine, puis pour un mois de 30 jours.",
+      "ar": "احسبوا أسبوعًا أولًا، ثم شهرًا من 30 يومًا."
+    },
+    "masDificil": {
+      "es": "¿Cuántas horas tiene un año de 365 días? Antes de calcularlo, decid si serán más o menos de 10 000.",
+      "va": "Quantes hores té un any de 365 dies? Abans de calcular-ho, digueu si seran més o menys de 10 000.",
+      "en": "How many hours are there in a 365-day year? Before working it out, say whether it will be more or less than 10 000.",
+      "fr": "Combien d'heures y a-t-il dans une année de 365 jours ? Avant de calculer, dites s'il y en aura plus ou moins de 10 000.",
+      "ar": "كم ساعة في سنة من 365 يومًا؟ قبل الحساب، قولوا هل ستكون أكثر من 10 000 أم أقل."
+    },
+    "paraQueSirve": {
+      "es": "Partir un número grande en trozos es lo que hay detrás de la multiplicación escrita. Estimar antes ayuda a cazar un cero de más o de menos.",
+      "va": "Partir un nombre gran en trossos és el que hi ha darrere de la multiplicació escrita. Estimar abans ajuda a caçar un zero de més o de menys.",
+      "en": "Splitting a large number into parts is what lies behind written multiplication. Estimating first helps to catch a zero too many or too few.",
+      "fr": "Découper un grand nombre en morceaux, c'est ce qui se cache derrière la multiplication posée. Estimer d'abord aide à repérer un zéro en trop ou en moins.",
+      "ar": "تقسيم العدد الكبير إلى أجزاء هو أساس الضرب المكتوب. والتقدير أولًا يساعد على كشف صفر زائد أو ناقص."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Arantxa lee 25 minutos cada día. Sin calcular, ¿crees que en 30 días pasará de 500 minutos? Ahora haz la cuenta.",
+        "va": "Arantxa llig 25 minuts cada dia. Sense calcular, creus que en 30 dies passarà de 500 minuts? Ara fes el compte.",
+        "en": "Arantxa reads for 25 minutes every day. Without calculating, do you think she will go over 500 minutes in 30 days? Now work it out.",
+        "fr": "Arantxa lit 25 minutes chaque jour. Sans calculer, crois-tu qu'en 30 jours elle dépassera 500 minutes ? Maintenant, fais le calcul.",
+        "ar": "تقرأ أرانتشا 25 دقيقة كل يوم. من دون حساب، هل تظنون أنها ستتجاوز 500 دقيقة في 30 يومًا؟ والآن لنحسب."
+      },
+      "pista": {
+        "es": "¿Cuántos minutos son en 10 días? Con eso puedes llegar a 30.",
+        "va": "Quants minuts són en 10 dies? Amb això pots arribar a 30.",
+        "en": "How many minutes is that in 10 days? You can get to 30 from there.",
+        "fr": "Combien de minutes cela fait-il en 10 jours ? À partir de là, tu peux arriver à 30.",
+        "ar": "كم دقيقة تكون في 10 أيام؟ من هنا يمكننا الوصول إلى 30."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "25 × 30",
+        "resultado": 750,
+        "unidad": "min",
+        "texto": {
+          "es": "Lee 750 minutos: sí pasa de 500.",
+          "va": "Llig 750 minuts: sí que passa de 500.",
+          "en": "She reads for 750 minutes: yes, over 500.",
+          "fr": "Elle lit 750 minutes : oui, plus de 500.",
+          "ar": "تقرأ 750 دقيقة: نعم، أكثر من 500."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo que hagas un rato cada día.",
+        "va": "Inventa'n tu una amb alguna cosa que faces una estona cada dia.",
+        "en": "Make one up about something you do for a while every day.",
+        "fr": "Invente une question sur quelque chose que tu fais un moment chaque jour.",
+        "ar": "لنخترع مسألة عن شيء نفعله بعض الوقت كل يوم."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Un teatro tiene 24 filas de 36 butacas. ¿Cuántas personas pueden sentarse? Antes, redondea los dos números y di cuántas serán más o menos.",
+        "va": "Un teatre té 24 files de 36 butaques. Quantes persones poden seure? Abans, arrodonix els dos nombres i digues quantes seran més o menys.",
+        "en": "A theatre has 24 rows of 36 seats. How many people can sit down? First round both numbers and say roughly how many it will be.",
+        "fr": "Un théâtre a 24 rangées de 36 fauteuils. Combien de personnes peuvent s'asseoir ? D'abord, arrondis les deux nombres et dis à peu près combien.",
+        "ar": "في مسرح 24 صفًا في كل صف 36 مقعدًا. كم شخصًا يمكنه الجلوس؟ قبل ذلك، لنقرّب العددين ونقُل كم سيكون تقريبًا."
+      },
+      "pista": {
+        "es": "Parte las filas en 20 y 4, y calcula cada trozo por separado.",
+        "va": "Partix les files en 20 i 4, i calcula cada tros per separat.",
+        "en": "Split the rows into 20 and 4, and work out each part on its own.",
+        "fr": "Découpe les rangées en 20 et 4, et calcule chaque morceau séparément.",
+        "ar": "لنقسّم الصفوف إلى 20 و4، ونحسب كل جزء على حدة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "24 × 36",
+        "resultado": 864,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Pueden sentarse 864 personas.",
+          "va": "Poden seure 864 persones.",
+          "en": "864 people can sit down.",
+          "fr": "864 personnes peuvent s'asseoir.",
+          "ar": "يمكن أن يجلس 864 شخصًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con filas y columnas: baldosas, huevos o sillas.",
+        "va": "Inventa'n tu una amb files i columnes: taulells, ous o cadires.",
+        "en": "Make one up with rows and columns: tiles, eggs or chairs.",
+        "fr": "Invente une question avec des rangées : carreaux, œufs ou chaises.",
+        "ar": "لنخترع مسألة فيها صفوف وأعمدة: بلاط أو بيض أو كراسي."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Una panadería hace 135 panes cada día. ¿Cuántos hace en 12 días?",
+        "va": "Un forn fa 135 pans cada dia. Quants en fa en 12 dies?",
+        "en": "A bakery makes 135 loaves every day. How many does it make in 12 days?",
+        "fr": "Une boulangerie fait 135 pains chaque jour. Combien en fait-elle en 12 jours ?",
+        "ar": "يصنع مخبز 135 رغيفًا كل يوم. كم رغيفًا يصنع في 12 يومًا؟"
+      },
+      "pista": {
+        "es": "Calcula lo que hace en 10 días y añade lo de los 2 que faltan.",
+        "va": "Calcula el que fa en 10 dies i afig-hi el dels 2 que falten.",
+        "en": "Work out 10 days and then add the 2 days that are left.",
+        "fr": "Calcule pour 10 jours, puis ajoute les 2 jours qui restent.",
+        "ar": "لنحسب ما يصنعه في 10 أيام ثم نضيف اليومين الباقيين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "135 × 12",
+        "resultado": 1620,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hace 1620 panes.",
+          "va": "Fa 1620 pans.",
+          "en": "It makes 1620 loaves.",
+          "fr": "Elle fait 1620 pains.",
+          "ar": "يصنع 1620 رغيفًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una tienda que prepara lo mismo cada día.",
+        "va": "Inventa'n tu una amb una botiga que prepara el mateix cada dia.",
+        "en": "Make one up about a shop that prepares the same amount every day.",
+        "fr": "Invente une question avec un magasin qui prépare la même quantité chaque jour.",
+        "ar": "لنخترع مسألة عن متجر يحضّر الكمية نفسها كل يوم."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 3,
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Para recordar el orden de las operaciones: Amara tiene 100 pegatinas y da 8 a cada una de sus 6 amistades. ¿Cuántas le quedan?",
+        "va": "Per a recordar l'orde de les operacions (operaciones): Amara té 100 adhesius i en dona 8 a cada una de les seues 6 amistats. Quants li'n queden?",
+        "en": "Let's remember the order of operations (operaciones): Amara has 100 stickers and gives 8 to each of 6 friends. How many are left?",
+        "fr": "Pour se souvenir de l'ordre des opérations (operaciones) : Amara a 100 autocollants et en donne 8 à chacun de ses 6 amis et amies. Combien lui en reste-t-il ?",
+        "ar": "لنتذكّر ترتيب العمليات (operaciones): لدى أمارا 100 ملصق وتعطي 8 لكل من أصدقائها وصديقاتها الستة. كم يبقى لديها؟"
+      },
+      "pista": {
+        "es": "¿Cuántas pegatinas ha dado en total? Calcula eso primero.",
+        "va": "Quants adhesius ha donat en total? Calcula això primer.",
+        "en": "How many stickers has she given away altogether? Work that out first.",
+        "fr": "Combien d'autocollants a-t-elle donnés en tout ? Calcule cela d'abord.",
+        "ar": "كم ملصقًا أعطت في المجموع؟ لنحسب ذلك أولًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "100 - 6 × 8",
+        "resultado": 52,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Le quedan 52: {{100 − 6 × 8 = 52}}.",
+          "va": "Li'n queden 52: {{100 − 6 × 8 = 52}}.",
+          "en": "She has 52 left: {{100 − 6 × 8 = 52}}.",
+          "fr": "Il lui en reste 52 : {{100 − 6 × 8 = 52}}.",
+          "ar": "يبقى لديها 52: {{100 − 6 × 8 = 52}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que regales varios grupos iguales y te quede algo.",
+        "va": "Inventa'n tu una en què regales diversos grups iguals i et quede alguna cosa.",
+        "en": "Make one up where you give away several equal groups and have some left.",
+        "fr": "Invente une question où tu donnes plusieurs groupes égaux et il t'en reste.",
+        "ar": "لنخترع مسألة نعطي فيها عدة مجموعات متساوية ويبقى لنا شيء."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Para calcular {{99 × 7}} de cabeza, ¿cómo te ayuda saber cuánto es {{100 × 7}}? Explícamelo.",
+        "va": "Per a calcular {{99 × 7}} de cap, com t'ajuda saber quant és {{100 × 7}}? Explica-m'ho.",
+        "en": "To work out {{99 × 7}} in your head, how does knowing {{100 × 7}} help? Explain it to me.",
+        "fr": "Pour calculer {{99 × 7}} de tête, en quoi cela aide-t-il de connaître {{100 × 7}} ? Explique-le-moi.",
+        "ar": "لحساب {{99 × 7}} ذهنيًا، كيف تساعدنا معرفة {{100 × 7}}؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si se atasca, pensad en 100 bolsas con 7 nueces cada una. ¿Qué pasa si quitáis una bolsa?",
+        "va": "Si s'encalla, penseu en 100 bosses amb 7 anous cada una. Què passa si lleveu una bossa?",
+        "en": "If they get stuck, picture 100 bags with 7 walnuts in each. What happens if you take one bag away?",
+        "fr": "En cas de blocage, pensez à 100 sachets de 7 noix chacun. Que se passe-t-il si on enlève un sachet ?",
+        "ar": "إذا تعثّروا، تخيّلوا 100 كيس في كل منها 7 جوزات. ماذا يحدث إذا أزلنا كيسًا واحدًا؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que 99 veces 7 es un 7 menos que 100 veces 7. Podéis seguir: «¿Y con {{98 × 7}}, cuántos sietes quitarías?».",
+          "va": "Val si conta que 99 vegades 7 és un 7 menys que 100 vegades 7. Podeu continuar: «I amb {{98 × 7}}, quants sets llevaries?».",
+          "en": "It works if they say that 99 lots of 7 is one 7 fewer than 100 lots of 7. You can go on: “And with {{98 × 7}}, how many sevens would you take away?”.",
+          "fr": "L'idée y est si votre enfant dit que 99 fois 7, c'est un 7 de moins que 100 fois 7. Vous pouvez continuer : « Et pour {{98 × 7}}, combien de 7 enlèverais-tu ? ».",
+          "ar": "يكفي أن يقال إن 99 مرة 7 تنقص عن 100 مرة 7 بسبعة واحدة. ويمكنكم المتابعة: «وفي {{98 × 7}}، كم سبعة نزيل؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "e04fdee3b2cd"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "e04fdee3b2cd"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "e04fdee3b2cd"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "e04fdee3b2cd"
+      }
+    }
+  }
+}

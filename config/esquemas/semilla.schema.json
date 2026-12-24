@@ -94,7 +94,7 @@
     },
     "pictograma": {
       "description": "Nombre de un pictograma de la lista cerrada (docs/especificacion.md, apartado 4.6).",
-      "enum": ["dado", "cartas", "monedas", "billete", "reloj", "cronometro", "recta", "legumbres", "vaso", "plato", "galleta", "pizza", "papel", "lapiz", "regla", "cinta", "cuerda", "balanza", "botella", "bolsa", "calcetin", "pinza", "boton", "tablero", "palillos", "folleto", "ticket", "mapa", "brujula", "caja", "calendario", "termometro", "casa", "cocina", "sol", "manos", "bocadillo", "fruta", "pan", "huevera", "nevera", "pelota", "domino", "tarjetas", "sobre", "tijeras", "tira", "lupa", "ojo", "conversacion", "huellas", "formas", "angulo", "barras", "arbol", "ascensor"]
+      "enum": ["dado", "cartas", "monedas", "billete", "reloj", "cronometro", "recta", "legumbres", "vaso", "plato", "galleta", "pizza", "papel", "lapiz", "regla", "cinta", "cuerda", "balanza", "botella", "bolsa", "calcetin", "pinza", "boton", "tablero", "palillos", "folleto", "ticket", "mapa", "brujula", "caja", "calendario", "termometro", "casa", "cocina", "sol", "manos", "bocadillo", "fruta", "pan", "huevera", "nevera", "pelota", "domino", "tarjetas", "sobre", "tijeras", "tira", "lupa", "ojo", "conversacion", "huellas", "formas", "angulo", "barras", "arbol", "ascensor", "cubo", "cuadricula", "sectores", "compas", "ejes"]
     },
     "reto": {
       "type": "object",
@@ -136,9 +136,12 @@
       "required": ["tipo", "operacion", "resultado", "texto"],
       "properties": {
         "tipo": { "const": "calculo" },
-        "operacion": { "description": "Operación con enteros que da la respuesta: + - × : y paréntesis. Dinero en céntimos, longitudes en cm o mm, masas en g, capacidades en ml y horas en minutos cuando haga falta.", "type": "string", "pattern": "^[0-9+\\-×:() ]+$" },
-        "resultado": { "type": "integer" },
-        "unidad": { "enum": ["unidades", "cent", "euros", "min", "cm", "mm", "m", "g", "ml", "kg", "l"] },
+        "operacion": { "description": "Operación que da la respuesta: + - × : y paréntesis. En los ciclos 1 y 2, solo con enteros: dinero en céntimos, longitudes en cm o mm, masas en g, capacidades en ml y horas en minutos cuando haga falta. En el 3.er ciclo admite también coma decimal (2,5), fracciones (3/4), porcentajes (25%) y potencias (5²).", "type": "string", "pattern": "^[0-9+\\-×:() ,/%⁰¹²³⁴-⁹]+$" },
+        "resultado": {
+          "description": "Entero. En el 3.er ciclo, también un decimal con coma o una fracción, como texto: \"2,75\", \"3/4\".",
+          "anyOf": [{ "type": "integer" }, { "type": "string", "pattern": "^-?[0-9]+[,/][0-9]+$" }]
+        },
+        "unidad": { "description": "Desde «km», del 3.er ciclo. «grados» vale para ángulos y temperaturas.", "enum": ["unidades", "cent", "euros", "min", "cm", "mm", "m", "g", "ml", "kg", "l", "km", "cm2", "dm2", "m2", "cm3", "dm3", "m3", "grados", "por-ciento"] },
         "texto": { "$ref": "#/$defs/texto", "description": "La respuesta tal como se enseña a la familia." }
       }
     },

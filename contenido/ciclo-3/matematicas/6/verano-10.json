@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.v10",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "verano": 10,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Vuestro propio juego",
+    "va": "El vostre propi joc",
+    "en": "Your very own game",
+    "fr": "Votre propre jeu",
+    "ar": "لعبتكم الخاصة"
+  },
+  "objetivo": {
+    "es": "En verano, inventar un juego de tablero entre todos pone en juego lo que se sabe de azar y estrategia: decidir reglas, jugar, ver si es justo y mejorarlo.",
+    "va": "A l'estiu, inventar un joc de taula entre tots posa en joc el que se sap d'atzar (azar) i estratègia: decidir regles, jugar, veure si és just i millorar-lo.",
+    "en": "In summer, inventing a board game together puts to work what they know about chance (azar) and strategy: setting rules, playing, checking it is fair and improving it.",
+    "fr": "En été, inventer ensemble un jeu de plateau fait travailler ce qu'on sait du hasard (azar) et de la stratégie : fixer des règles, jouer, vérifier que c'est juste et l'améliorer.",
+    "ar": "في الصيف، يوظّف ابتكار لعبة لوحية معًا ما نعرفه عن الصدفة (azar) والاستراتيجية: وضع القواعد، واللعب، والتأكّد من عدالتها، ثم تحسينها."
+  },
+  "comoAyudar": {
+    "es": "Jugad como una persona más y, ante una duda, preguntad «¿qué dice vuestra regla? ¿Os parece justa para todos?».",
+    "va": "Jugueu com una persona més i, davant d'un dubte, pregunteu «què diu la vostra regla? Vos pareix justa per a tots?».",
+    "en": "Play like anyone else and, when in doubt, ask “What does your rule say? Does it seem fair to everyone?”.",
+    "fr": "Jouez comme les autres et, en cas de doute, demandez « que dit votre règle ? Vous paraît-elle juste pour tout le monde ? ».",
+    "ar": "العبوا كأي لاعب آخر، وعند الشك اسألوا: «ماذا تقول قاعدتكم؟ وهل تبدو عادلة للجميع؟»."
+  },
+  "saberes": [
+    "matematicas.computacional.juegos-estrategia",
+    "matematicas.probabilidad.concepto",
+    "matematicas.computacional.cooperativo"
+  ],
+  "criterios": [
+    "matematicas.c3.4.4",
+    "matematicas.c3.6.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Taller de juegos",
+      "va": "Taller de jocs",
+      "en": "Game workshop",
+      "fr": "Atelier de jeux",
+      "ar": "ورشة الألعاب"
+    },
+    "material": [
+      {
+        "es": "Una hoja grande o la tapa de una caja",
+        "va": "Un full gran o la tapa d'una caixa",
+        "en": "A large sheet of paper or a box lid",
+        "fr": "Une grande feuille ou le couvercle d'une boîte",
+        "ar": "ورقة كبيرة أو غطاء علبة"
+      },
+      {
+        "es": "Un dado (o seis papelitos numerados)",
+        "va": "Un dau (o sis paperets numerats)",
+        "en": "A die (or six numbered pieces of paper)",
+        "fr": "Un dé (ou six petits papiers numérotés)",
+        "ar": "حجر نرد (أو ست أوراق صغيرة مرقّمة)"
+      },
+      {
+        "es": "Botones o tapones como peones",
+        "va": "Botons o taps per a marcar el lloc de cadascú",
+        "en": "Buttons or bottle tops as counters",
+        "fr": "Des boutons ou des bouchons comme pions",
+        "ar": "أزرار أو أغطية قوارير بمثابة قطع اللعب"
+      },
+      {
+        "es": "Lápices y colores",
+        "va": "Llapis i colors",
+        "en": "Pencils and colouring pencils",
+        "fr": "Des crayons et des couleurs",
+        "ar": "أقلام رصاص وأقلام تلوين"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tablero",
+        "texto": {
+          "es": "Dibujad un camino de 20 casillas. Cada persona inventa una casilla especial: avanzar, volver atrás o resolver una pregunta.",
+          "va": "Dibuixeu un camí de 20 caselles. Cada persona inventa una casella especial: avançar, tornar arrere o contestar una pregunta.",
+          "en": "Draw a path of 20 squares. Each person invents one special square: move forward, go back or answer a question.",
+          "fr": "Dessinez un parcours de 20 cases. Chaque personne invente une case spéciale : avancer, reculer ou répondre à une question.",
+          "ar": "ارسموا مسارًا من 20 خانة. يبتكر كل شخص خانة خاصة: التقدّم، أو الرجوع، أو الإجابة عن سؤال."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Acordad las reglas y escribidlas en pocas frases. Añadid una decisión, como elegir qué peón mover. Antes de jugar, decid cuántas tiradas durará.",
+          "va": "Acordeu les regles i escriviu-les en poques frases. Afegiu una decisió, com triar quin botó moure. Abans de jugar, digueu quantes tirades durarà.",
+          "en": "Agree the rules and write them in a few sentences. Add a choice, such as which counter to move. Before playing, predict how many rolls it will last.",
+          "fr": "Mettez-vous d'accord sur les règles et notez-les en quelques phrases. Ajoutez un choix, comme quel pion bouger. Avant de jouer, devinez le nombre de lancers.",
+          "ar": "اتفقوا على القواعد واكتبوها في جمل قليلة. أضيفوا قرارًا، مثل اختيار القطعة التي تتحرّك. وقبل اللعب، توقّعوا عدد الرميات."
+        }
+      },
+      {
+        "pictograma": "dado",
+        "texto": {
+          "es": "Jugad una partida. Apuntad cuántas tiradas ha durado y dónde se ha atascado el juego o ha sido demasiado fácil.",
+          "va": "Jugueu una partida. Apunteu quantes tirades ha durat i on s'ha encallat el joc o ha sigut massa fàcil.",
+          "en": "Play one game. Note how many rolls it lasted and where it got stuck or was too easy.",
+          "fr": "Jouez une partie. Notez le nombre de lancers et les endroits où le jeu a bloqué ou a été trop facile.",
+          "ar": "العبوا جولة. دوّنوا عدد الرميات، وأين تعثّرت اللعبة أو كانت سهلة أكثر من اللازم."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "¿Tienen todos las mismas posibilidades? Cambiad una sola regla para mejorarlo y explicad qué esperáis que pase.",
+          "va": "Tenen tots les mateixes possibilitats? Canvieu una sola regla per a millorar-lo i expliqueu què espereu que passe.",
+          "en": "Does everyone have the same chances? Change just one rule to improve it and explain what you expect to happen.",
+          "fr": "Tout le monde a-t-il les mêmes chances ? Changez une seule règle pour l'améliorer et expliquez ce que vous attendez.",
+          "ar": "هل للجميع الفرص نفسها؟ غيّروا قاعدة واحدة فقط لتحسينها، واشرحوا ما تتوقّعون أن يحدث."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced un camino de 12 casillas, con una sola casilla especial.",
+      "va": "Feu un camí de 12 caselles, amb una sola casella especial.",
+      "en": "Make a path of 12 squares with just one special square.",
+      "fr": "Faites un parcours de 12 cases, avec une seule case spéciale.",
+      "ar": "ارسموا مسارًا من 12 خانة فيه خانة خاصة واحدة."
+    },
+    "masDificil": {
+      "es": "Inventad un juego cooperativo: todos contra el tablero, que avanza un peón propio cada vez que sale un 1.",
+      "va": "Inventeu un joc cooperatiu: tots contra el tauler, que avança un botó propi cada vegada que ix un 1.",
+      "en": "Invent a cooperative game: everyone against the board, which moves its own counter every time a 1 comes up.",
+      "fr": "Inventez un jeu coopératif : tout le monde contre le plateau, qui avance son propre pion à chaque 1.",
+      "ar": "ابتكروا لعبة تعاونية: الجميع ضد اللوحة، التي تتقدّم قطعتها كلما ظهر العدد 1."
+    },
+    "paraQueSirve": {
+      "es": "Inventar reglas obliga a pensar en todos los casos. Jugar y cambiarlas enseña a distinguir lo que depende del azar de lo que depende de decidir bien.",
+      "va": "Inventar regles obliga a pensar en tots els casos. Jugar i canviar-les ensenya a distingir el que depén de l'atzar del que depén de decidir bé.",
+      "en": "Inventing rules makes you think of every case. Playing and changing them shows what depends on chance and what depends on choosing well.",
+      "fr": "Inventer des règles oblige à penser à tous les cas. Jouer et les changer apprend à distinguer ce qui dépend du hasard de ce qui dépend des bons choix.",
+      "ar": "ابتكار القواعد يُلزمنا بالتفكير في كل الحالات. واللعب وتغييرها يعلّمان التمييز بين ما يعتمد على الصدفة وما يعتمد على حسن القرار."
+    },
+    "aviso": {
+      "es": "El dado y los botones, lejos de hermanos o hermanas pequeños.",
+      "va": "El dau i els botons, lluny de germans o germanes xicotets.",
+      "en": "Keep the die and buttons away from younger brothers and sisters.",
+      "fr": "Gardez le dé et les boutons loin des petits frères et sœurs.",
+      "ar": "أبعدوا النرد والأزرار عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "En un juego, sales de la casilla de inicio si sacas un 2 o más con un dado. ¿Qué probabilidad tienes en una tirada?",
+        "va": "En un joc, ixes de la casella d'eixida si traus un 2 o més amb un dau. Quina probabilitat tens en una tirada?",
+        "en": "In a game, you leave the starting square if you roll a 2 or more on a die. What is your probability in one roll?",
+        "fr": "Dans un jeu, tu quittes la case de départ si tu obtiens 2 ou plus au dé. Quelle est ta probabilité en un lancer ?",
+        "ar": "في لعبة، تغادرون خانة البداية إذا ظهر على النرد 2 أو أكثر. ما احتمال ذلك في رمية واحدة؟"
+      },
+      "pista": {
+        "es": "¿Cuántas caras te sirven de las que tiene el dado?",
+        "va": "Quantes cares et servixen de les que té el dau?",
+        "en": "How many of the die's faces work for you?",
+        "fr": "Combien de faces du dé te conviennent ?",
+        "ar": "كم وجهًا من أوجه النرد يحقّق المطلوب؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 : 6",
+        "resultado": "5/6",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Es {{5/6}}.",
+          "va": "És {{5/6}}.",
+          "en": "It is {{5/6}}.",
+          "fr": "Elle est de {{5/6}}.",
+          "ar": "الاحتمال {{5/6}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una regla de salida más difícil y di su probabilidad.",
+        "va": "Inventa tu una regla d'eixida més difícil i digues-ne la probabilitat.",
+        "en": "Make up a harder starting rule and give its probability.",
+        "fr": "Invente une règle de départ plus difficile et donne sa probabilité.",
+        "ar": "لنخترع قاعدة بداية أصعب ونذكر احتمالها."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Otra regla: se lanzan dos monedas y solo avanzas si salen dos caras. ¿Qué probabilidad hay?",
+        "va": "Una altra regla: es llancen dues monedes i només avances si ixen dues cares. Quina probabilitat hi ha?",
+        "en": "Another rule: two coins are tossed and you only move if both are heads. What is the probability?",
+        "fr": "Autre règle : on lance deux pièces et tu n'avances que si tu obtiens deux fois face. Quelle est la probabilité ?",
+        "ar": "قاعدة أخرى: تُرمى قطعتان نقديتان ولا تتقدّمون إلا إذا ظهر الوجه على كلتيهما. ما احتمال ذلك؟"
+      },
+      "pista": {
+        "es": "Escribe todas las parejas que pueden salir, distinguiendo una moneda de la otra.",
+        "va": "Escriu totes les parelles que poden eixir, distingint una moneda de l'altra.",
+        "en": "Write down all the pairs that can come up, telling one coin from the other.",
+        "fr": "Écris tous les couples possibles, en distinguant une pièce de l'autre.",
+        "ar": "لنكتب كل الأزواج الممكنة مع التمييز بين القطعتين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1 : 4",
+        "resultado": "1/4",
+        "unidad": "unidades",
+        "texto": {
+          "es": "La probabilidad es de {{1/4}}.",
+          "va": "La probabilitat és de {{1/4}}.",
+          "en": "The probability is {{1/4}}.",
+          "fr": "La probabilité est de {{1/4}}.",
+          "ar": "الاحتمال {{1/4}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una regla con dos monedas que sea más probable.",
+        "va": "Inventa tu una regla amb dues monedes que siga més probable.",
+        "en": "Make up a rule with two coins that is more likely.",
+        "fr": "Invente une règle à deux pièces plus probable.",
+        "ar": "لنخترع قاعدة بقطعتين يكون احتمالها أكبر."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Ana avanza si sale par en el dado y Leo, si sale 1, 2 o 3. ¿Es justo? ¿Cómo lo sabes?",
+        "va": "Ana avança si ix parell en el dau i Leo, si ix 1, 2 o 3. És just? Com ho saps?",
+        "en": "Ana moves if the die shows an even number and Leo if it shows 1, 2 or 3. Is it fair? How do you know?",
+        "fr": "Ana avance si le dé donne un nombre pair et Leo s'il donne 1, 2 ou 3. Est-ce juste ? Comment le sais-tu ?",
+        "ar": "تتقدّم آنا إذا ظهر على النرد عدد زوجي، ويتقدّم ليو إذا ظهر 1 أو 2 أو 3. هل هذا عادل؟ وكيف تعرفون؟"
+      },
+      "pista": {
+        "es": "Escribe las caras que hacen avanzar a cada persona y cuéntalas.",
+        "va": "Escriu les cares que fan avançar cada persona i compta-les.",
+        "en": "Write down the faces that move each person and count them.",
+        "fr": "Écris les faces qui font avancer chaque personne et compte-les.",
+        "ar": "لنكتب الأوجه التي تحرّك كل شخص ونعدّها."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Sí es justo: cada persona tiene 3 caras de 6, aunque no sean las mismas.",
+          "va": "Sí que és just: cada persona té 3 cares de 6, encara que no siguen les mateixes.",
+          "en": "Yes, it is fair: each person has 3 faces out of 6, even if they are not the same ones.",
+          "fr": "Oui, c'est juste : chaque personne a 3 faces sur 6, même si ce ne sont pas les mêmes.",
+          "ar": "نعم، هو عادل: لكل شخص 3 أوجه من 6، وإن لم تكن الأوجه نفسها."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú dos reglas que parezcan justas y no lo sean.",
+        "va": "Inventa tu dues regles que semblen justes i no ho siguen.",
+        "en": "Make up two rules that look fair but are not.",
+        "fr": "Invente deux règles qui semblent justes et ne le sont pas.",
+        "ar": "لنخترع قاعدتين تبدوان عادلتين وليستا كذلك."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 37,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar: compras 5 entradas iguales y unas palomitas de 3 €. En total pagas 38 €. ¿Cuánto cuesta cada entrada?",
+        "va": "Per a recordar: compres 5 entrades iguals i unes roses de dacsa de 3 €. En total pagues 38 €. Quant costa cada entrada?",
+        "en": "Let's remember: you buy 5 identical tickets and some popcorn for 3 €. You pay 38 € altogether. How much does each ticket cost?",
+        "fr": "Pour se souvenir : tu achètes 5 billets identiques et du pop-corn à 3 €. Tu paies 38 € en tout. Combien coûte chaque billet ?",
+        "ar": "لنتذكّر: تشترون 5 تذاكر متماثلة وفشارًا بـ3 €. تدفعون 38 € في المجموع. كم ثمن كل تذكرة؟"
+      },
+      "pista": {
+        "es": "Quita primero lo que no son entradas. ¿Qué queda?",
+        "va": "Lleva primer el que no són entrades. Què queda?",
+        "en": "First take away what is not tickets. What is left?",
+        "fr": "Enlève d'abord ce qui n'est pas un billet. Que reste-t-il ?",
+        "ar": "لنطرح أولًا ما ليس تذاكر. ماذا يبقى؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(38 - 3) : 5",
+        "resultado": 7,
+        "unidad": "euros",
+        "texto": {
+          "es": "Cada entrada cuesta 7 €: {{5 × 7 + 3 = 38}}.",
+          "va": "Cada entrada costa 7 €: {{5 × 7 + 3 = 38}}.",
+          "en": "Each ticket costs 7 €: {{5 × 7 + 3 = 38}}.",
+          "fr": "Chaque billet coûte 7 € : {{5 × 7 + 3 = 38}}.",
+          "ar": "ثمن كل تذكرة 7 €: {{5 × 7 + 3 = 38}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una compra con un precio por descubrir.",
+        "va": "Inventa tu una compra amb un preu per descobrir.",
+        "en": "Make up a purchase with one price to discover.",
+        "fr": "Invente un achat avec un prix à découvrir.",
+        "ar": "لنخترع عملية شراء فيها ثمن مجهول نكتشفه."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Qué regla de vuestro juego depende solo del azar y cuál deja decidir algo? Explícame cuál cambiarías para que pensar sirviera más.",
+        "va": "Quina regla del vostre joc depén només de l'atzar i quina deixa decidir alguna cosa? Explica'm quina canviaries perquè pensar servira més.",
+        "en": "Which rule in your game depends only on chance, and which lets you decide something? Explain which you would change so that thinking matters more.",
+        "fr": "Quelle règle de votre jeu dépend seulement du hasard et laquelle laisse décider ? Explique-moi laquelle changer pour que réfléchir compte davantage.",
+        "ar": "أي قاعدة في لعبتكم تعتمد على الصدفة وحدها، وأيها تتيح لكم أن تقرّروا؟ اشرحوا لي أيها تغيّرون ليصبح التفكير أهم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿En qué momento habéis elegido algo vosotros?».",
+        "va": "Si no sap per on començar: «En quin moment heu triat alguna cosa vosaltres?».",
+        "en": "If they don't know where to start: “At what point did you choose something yourselves?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « À quel moment avez-vous choisi quelque chose ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «في أي لحظة اخترتم شيئًا بأنفسكم؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si distingue lo que decide el dado de lo que decide quien juega. Podéis preguntar: «¿Con esa regla nueva gana siempre quien piensa mejor?».",
+          "va": "Val si distingix el que decidix el dau del que decidix qui juga. Podeu preguntar: «Amb eixa regla nova guanya sempre qui pensa millor?».",
+          "en": "It works if they tell what the die decides from what the player decides. You can ask: “With that new rule, does the better thinker always win?”.",
+          "fr": "L'idée y est si votre enfant distingue ce que décide le dé de ce que décide qui joue. Demandez : « Avec cette règle, qui réfléchit le mieux gagne-t-il toujours ? ».",
+          "ar": "يكفي التمييز بين ما يقرّره النرد وما يقرّره اللاعب. ويمكنكم أن تسألوا: «مع هذه القاعدة الجديدة، هل يفوز دائمًا من يفكّر أفضل؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "dbacc73d11c0"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "dbacc73d11c0"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "dbacc73d11c0"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "dbacc73d11c0"
+      }
+    }
+  }
+}

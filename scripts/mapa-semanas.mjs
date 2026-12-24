@@ -96,7 +96,7 @@ for (const ruta of rutasMapas) {
   // En el documento se omite el prefijo de área y ciclo, que es el mismo en todo el mapa.
   const corto = (id) => String(id).replace(`${mapa.area}.c${mapa.ciclo}.`, '').replace(`${mapa.area}.`, '');
   const lista = (ids) => ids.map(corto).join(', ');
-  const prepara = (c) => (cursos.includes(String(Number(c) + 1)) ? `prepara ${ordinal(Number(c) + 1)}` : `prepara el ${nombreCiclo(mapa.ciclo + 1)}`);
+  const prepara = (c) => (cursos.includes(String(Number(c) + 1)) ? `prepara ${ordinal(Number(c) + 1)}` : c === '6' ? 'prepara la ESO' : `prepara el ${nombreCiclo(mapa.ciclo + 1)}`);
   const cabecera = (primera) => [`| ${primera} | ${cursos.map(ordinal).join(' | ')} |`, `| :-: | ${cursos.map(() => '---').join(' | ')} |`];
 
   md.push(`## ${nombreCiclo(mapa.ciclo)} (${cursos.map(ordinal).join(' y ')})`, '');

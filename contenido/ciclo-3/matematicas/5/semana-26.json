@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s26",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 26,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Pesar, llenar y durar",
+    "va": "Pesar, omplir i durar",
+    "en": "Weighing, filling and timing",
+    "fr": "Peser, remplir et durer",
+    "ar": "الوزن والسعة والمدة"
+  },
+  "objetivo": {
+    "es": "Esta semana estiman cuánto pesa, cuánto cabe y cuánto dura algo, lo comprueban y pasan de gramos a kilos, de mililitros a litros y de horas a minutos.",
+    "va": "Aquesta setmana estimen quant pesa, quant cap i quant dura una cosa, ho comproven i passen de grams a quilos, de mil·lilitres (mililitros) a litres i d'hores a minuts.",
+    "en": "This week they estimate how much something weighs, holds or lasts, check it, and change grams into kilos, millilitres (mililitro) into litres and hours into minutes.",
+    "fr": "Cette semaine, on estime ce que pèse, contient ou dure quelque chose, on le vérifie et on passe des grammes aux kilos, des millilitres (mililitro) aux litres et des heures aux minutes.",
+    "ar": "هذا الأسبوع يقدّرون وزن الشيء وسعته ومدته، ثم يتحققون، وينتقلون من الغرامات إلى الكيلوغرامات، ومن المليلترات (mililitro) إلى اللترات، ومن الساعات إلى الدقائق."
+  },
+  "comoAyudar": {
+    "es": "Antes de pesar, preguntad «¿cuánto dirías?, ¿con qué lo comparas?». Tener un paquete de 1 kg a mano ayuda a afinar.",
+    "va": "Abans de pesar, pregunteu «quant diries?, amb què ho compares?». Tindre a mà un paquet d'1 kg ajuda a afinar.",
+    "en": "Before weighing, ask “What would you say? What are you comparing it with?”. Having a 1 kg packet to hand helps to get closer.",
+    "fr": "Avant de peser, demandez « tu dirais combien ? Tu compares avec quoi ? ». Avoir un paquet de 1 kg sous la main aide à affiner.",
+    "ar": "قبل الوزن، اسألوا: «كم تقدّرون؟ وبماذا تقارنونه؟». وجود عبوة وزنها 1 كغ قريبًا منكم يساعد على تقدير أدق."
+  },
+  "saberes": [
+    "matematicas.medida.unidades",
+    "matematicas.medida.magnitudes",
+    "matematicas.medida.cooperativo"
+  ],
+  "criterios": [
+    "matematicas.c3.3.1",
+    "matematicas.c3.2.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La mochila ligera",
+      "va": "La motxilla lleugera",
+      "en": "The light backpack",
+      "fr": "Le sac léger",
+      "ar": "الحقيبة الخفيفة"
+    },
+    "material": [
+      {
+        "es": "Una mochila con lo que suele llevar",
+        "va": "Una motxilla amb el que sol portar",
+        "en": "A backpack with what it usually carries",
+        "fr": "Un sac à dos avec son contenu habituel",
+        "ar": "حقيبة ظهر بما تحمله عادة"
+      },
+      {
+        "es": "Una báscula de cocina y, si tenéis, una de baño para la mochila entera",
+        "va": "Una balança de cuina i, si en teniu, una de bany per a la motxilla sencera",
+        "en": "Kitchen scales and, if you have them, bathroom scales for the whole backpack",
+        "fr": "Une balance de cuisine et, si vous en avez un, un pèse-personne pour le sac entier",
+        "ar": "ميزان مطبخ، وميزان الحمّام للحقيبة كلها إن وُجد"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "bolsa",
+        "texto": {
+          "es": "Sin abrirla, cada persona levanta la mochila y dice cuántos kilos cree que pesa. Apuntadlo.",
+          "va": "Sense obrir-la, cada persona alça la motxilla i diu quants quilos creu que pesa. Apunteu-ho.",
+          "en": "Without opening it, each person lifts the backpack and says how many kilos they think it weighs. Write it down.",
+          "fr": "Sans l'ouvrir, chaque personne soulève le sac et dit combien de kilos il pèse, à son avis. Notez-le.",
+          "ar": "دون فتحها، يرفع كل شخص الحقيبة ويقول كم كيلوغرامًا يظن أنها تزن. اكتبوا ذلك."
+        }
+      },
+      {
+        "pictograma": "balanza",
+        "texto": {
+          "es": "Sacad cinco cosas. De cada una, decid cuántos gramos pesará y pesadla después. Apuntad las dos cantidades una al lado de la otra.",
+          "va": "Traieu cinc coses. De cada una, digueu quants grams pesarà i peseu-la després. Apunteu les dues quantitats una al costat de l'altra.",
+          "en": "Take out five things. For each one, say how many grams it will weigh, then weigh it. Write the two amounts side by side.",
+          "fr": "Sortez cinq objets. Pour chacun, dites combien de grammes il pèsera, puis pesez-le. Notez les deux quantités côte à côte.",
+          "ar": "أخرجوا خمسة أشياء. قولوا كم غرامًا يزن كل منها ثم زِنوه. اكتبوا القيمتين إحداهما بجانب الأخرى."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Sumad los gramos de las cinco cosas y pasadlos a kilos. Por ejemplo, 1450 g: {{1450 : 1000 = 1,45}}, o sea, 1,45 kg.",
+          "va": "Sumeu els grams de les cinc coses i passeu-los a quilos. Per exemple, 1450 g: {{1450 : 1000 = 1,45}}, és a dir, 1,45 kg.",
+          "en": "Add up the grams of the five things and change them into kilos. For example, 1450 g: {{1450 : 1000 = 1,45}}, which is 1,45 kg.",
+          "fr": "Additionnez les grammes des cinq objets et convertissez-les en kilos. Par exemple, 1450 g : {{1450 : 1000 = 1,45}}, soit 1,45 kg.",
+          "ar": "اجمعوا غرامات الأشياء الخمسة وحوّلوها إلى كيلوغرامات. مثلًا 1450 غ: {{1450 : 1000 = 1,45}}، أي 1,45 كغ."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Volved a meterlo todo, pesad la mochila entera y comparad con lo que dijisteis. ¿Qué os ha sorprendido? ¿Hay algo que hoy no haga falta llevar?",
+          "va": "Torneu a ficar-ho tot, peseu la motxilla sencera i compareu amb el que heu dit. Què vos ha sorprés? Hi ha alguna cosa que hui no faça falta portar?",
+          "en": "Put everything back, weigh the whole backpack and compare it with what you said. What surprised you? Is there anything that doesn't need to go in today?",
+          "fr": "Remettez tout dedans, pesez le sac entier et comparez avec ce que vous aviez dit. Qu'est-ce qui vous a surpris ? Y a-t-il quelque chose d'inutile à emporter aujourd'hui ?",
+          "ar": "أعيدوا كل شيء إلى الحقيبة وزِنوها كلها، وقارنوا بما قلتم. ما الذي فاجأكم؟ وهل فيها شيء لا حاجة إلى حمله اليوم؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Comparad cada cosa con un paquete de 1 kg: ¿pesa más o menos? Después pesad solo tres.",
+      "va": "Compareu cada cosa amb un paquet d'1 kg: pesa més o menys? Després peseu-ne només tres.",
+      "en": "Compare each thing with a 1 kg packet: is it heavier or lighter? Then weigh just three.",
+      "fr": "Comparez chaque objet avec un paquet de 1 kg : est-il plus lourd ou plus léger ? Puis pesez-en seulement trois.",
+      "ar": "قارنوا كل شيء بعبوة وزنها 1 كغ: أهو أثقل أم أخف؟ ثم زِنوا ثلاثة أشياء فقط."
+    },
+    "masDificil": {
+      "es": "Sin sacar nada más, averiguad cuánto pesan juntas la mochila y las cosas que no habéis pesado una a una.",
+      "va": "Sense traure res més, esbrineu quant pesen juntes la motxilla i les coses que no heu pesat una a una.",
+      "en": "Without taking anything else out, find how much the backpack and the things you did not weigh one by one weigh together.",
+      "fr": "Sans rien sortir d'autre, trouvez combien pèsent ensemble le sac et les objets que vous n'avez pas pesés un par un.",
+      "ar": "دون إخراج أي شيء آخر، اعرفوا كم تزن معًا الحقيبة والأشياء التي لم تزنوها واحدًا واحدًا."
+    },
+    "paraQueSirve": {
+      "es": "Estimar y después pesar afina la idea de lo que es un gramo y un kilo, que luego sirve en la compra y en la cocina.",
+      "va": "Estimar i després pesar afina la idea del que és un gram i un quilo, que després servix en la compra i en la cuina.",
+      "en": "Estimating and then weighing sharpens their sense of a gram and a kilo, which is useful later for shopping and cooking.",
+      "fr": "Estimer puis peser affine l'idée de ce que représentent un gramme et un kilo, utile ensuite pour les courses et la cuisine.",
+      "ar": "التقدير ثم الوزن يجعل فكرة الغرام والكيلوغرام أدق، وهي تفيد بعد ذلك في التسوق والمطبخ."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una botella tiene 1,5 l de agua. Llenas 4 vasos de 200 ml. ¿Cuántos mililitros quedan en la botella?",
+        "va": "Una botella té 1,5 l d'aigua. Omplis 4 gots de 200 ml. Quants mil·lilitres queden en la botella?",
+        "en": "A bottle holds 1,5 l of water. You fill 4 glasses of 200 ml. How many millilitres are left in the bottle?",
+        "fr": "Une bouteille contient 1,5 l d'eau. Tu remplis 4 verres de 200 ml. Combien de millilitres reste-t-il dans la bouteille ?",
+        "ar": "في قارورة 1,5 ل من الماء. نملأ 4 أكواب سعة كل منها 200 مل. كم مليلترًا بقي في القارورة؟"
+      },
+      "pista": {
+        "es": "Pon todo en mililitros. ¿Cuánto se va en los cuatro vasos?",
+        "va": "Posa-ho tot en mil·lilitres. Quant se'n va en els quatre gots?",
+        "en": "Put everything in millilitres. How much goes into the four glasses?",
+        "fr": "Mets tout en millilitres. Combien part dans les quatre verres ?",
+        "ar": "لنكتب كل شيء بالمليلترات. كم يذهب في الأكواب الأربعة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1,5 × 1000 - 4 × 200",
+        "resultado": 700,
+        "unidad": "ml",
+        "texto": {
+          "es": "Quedan 700 ml.",
+          "va": "Queden 700 ml.",
+          "en": "There are 700 ml left.",
+          "fr": "Il reste 700 ml.",
+          "ar": "بقي 700 مل."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una jarra y varios vasos.",
+        "va": "Inventa'n tu una amb una gerra i diversos gots.",
+        "en": "Make one up with a jug and several glasses.",
+        "fr": "Invente une question avec une carafe et plusieurs verres.",
+        "ar": "لنخترع مسألة عن إبريق وعدة أكواب."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "tiempo",
+      "texto": {
+        "es": "Una película empieza a las 18:40 y termina a las 20:15. ¿Cuántos minutos dura?",
+        "va": "Una pel·lícula comença a les 18:40 i acaba a les 20:15. Quants minuts dura?",
+        "en": "A film starts at 18:40 and ends at 20:15. How many minutes does it last?",
+        "fr": "Un film commence à 18:40 et se termine à 20:15. Combien de minutes dure-t-il ?",
+        "ar": "يبدأ فيلم الساعة 18:40 وينتهي الساعة 20:15. كم دقيقة يستغرق؟"
+      },
+      "pista": {
+        "es": "Cuenta a saltos: primero hasta las 19:00, después hasta las 20:00 y al final lo que falta.",
+        "va": "Compta a bots: primer fins a les 19:00, després fins a les 20:00 i al final el que falta.",
+        "en": "Count in jumps: first up to 19:00, then up to 20:00 and finally the rest.",
+        "fr": "Compte par bonds : d'abord jusqu'à 19:00, puis jusqu'à 20:00 et enfin le reste.",
+        "ar": "لنعدّ بقفزات: أولًا حتى 19:00، ثم حتى 20:00، وأخيرًا ما تبقّى."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "20 + 60 + 15",
+        "resultado": 95,
+        "unidad": "min",
+        "texto": {
+          "es": "Dura 95 minutos, es decir, 1 hora y 35 minutos.",
+          "va": "Dura 95 minuts, és a dir, 1 hora i 35 minuts.",
+          "en": "It lasts 95 minutes, which is 1 hour and 35 minutes.",
+          "fr": "Il dure 95 minutes, c'est-à-dire 1 heure et 35 minutes.",
+          "ar": "يستغرق 95 دقيقة، أي ساعة و35 دقيقة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con la hora de inicio y de final de algo que te guste.",
+        "va": "Inventa'n tu una amb l'hora d'inici i de final d'alguna cosa que t'agrade.",
+        "en": "Make one up with the start and end times of something you enjoy.",
+        "fr": "Invente une question avec l'heure de début et de fin d'une activité que tu aimes.",
+        "ar": "لنخترع مسألة بوقت بداية ونهاية شيء نحبه."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un camión lleva 1,2 toneladas de naranjas repartidas en cajas de 15 kg. ¿Cuántas cajas lleva?",
+        "va": "Un camió porta 1,2 tones de taronges repartides en caixes de 15 kg. Quantes caixes porta?",
+        "en": "A lorry is carrying 1,2 tonnes of oranges packed in 15 kg boxes. How many boxes is it carrying?",
+        "fr": "Un camion transporte 1,2 tonne d'oranges dans des caisses de 15 kg. Combien de caisses transporte-t-il ?",
+        "ar": "تحمل شاحنة 1,2 طن من البرتقال موزعة في صناديق وزن كل منها 15 كغ. كم صندوقًا تحمل؟"
+      },
+      "pista": {
+        "es": "Una tonelada son 1000 kg. ¿Cuántos kilos lleva el camión? Empieza pensando en 10 cajas.",
+        "va": "Una tona (tonelada) són 1000 kg. Quants quilos porta el camió? Comença pensant en 10 caixes.",
+        "en": "A tonne (tonelada) is 1000 kg. How many kilos is the lorry carrying? Try 10 boxes first.",
+        "fr": "Une tonne (tonelada) fait 1000 kg. Combien de kilos le camion transporte-t-il ? Essaie d'abord avec 10 caisses.",
+        "ar": "الطن (tonelada) يساوي 1000 كغ. كم كيلوغرامًا تحمل الشاحنة؟ لنجرّب أولًا بـ 10 صناديق."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1,2 × 1000 : 15",
+        "resultado": 80,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Lleva 80 cajas.",
+          "va": "Porta 80 caixes.",
+          "en": "It is carrying 80 boxes.",
+          "fr": "Il transporte 80 caisses.",
+          "ar": "تحمل 80 صندوقًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una carga grande repartida en paquetes iguales.",
+        "va": "Inventa'n tu una amb una càrrega gran repartida en paquets iguals.",
+        "en": "Make one up about a big load split into equal packages.",
+        "fr": "Invente une question avec un gros chargement réparti en paquets égaux.",
+        "ar": "لنخترع مسألة عن حمولة كبيرة موزعة على طرود متساوية."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 9,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar: se quieren hacer equipos de 3 con 84 personas, sin que sobre nadie. Sin dividir, di si se puede. ¿Cuántos equipos serán?",
+        "va": "Per a recordar: es volen fer equips de 3 amb 84 persones, sense que en sobre cap. Sense dividir, digues si es pot. Quants equips seran?",
+        "en": "Let's remember: 84 people want to form teams of 3, with nobody left over. Without dividing, say whether it is possible. How many teams will there be?",
+        "fr": "Pour se souvenir : on veut former des équipes de 3 avec 84 personnes, sans que personne ne reste. Sans diviser, dis si c'est possible. Combien d'équipes y aura-t-il ?",
+        "ar": "لنتذكّر: نريد تكوين فرق من 3 أشخاص من بين 84 شخصًا دون أن يبقى أحد. دون قسمة، هل يمكن ذلك؟ وكم فريقًا سيكون؟"
+      },
+      "pista": {
+        "es": "Suma las cifras de 84 y mira si ese número está en la tabla del 3.",
+        "va": "Suma les xifres de 84 i mira si eixe nombre està en la taula del 3.",
+        "en": "Add the digits of 84 and see whether that number is in the 3 times table.",
+        "fr": "Additionne les chiffres de 84 et regarde si ce nombre est dans la table de 3.",
+        "ar": "لنجمع رقمي 84 ونرَ هل العدد الناتج في جدول 3."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "84 : 3",
+        "resultado": 28,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Sí que se puede, porque {{8 + 4 = 12}} está en la tabla del 3: serán 28 equipos.",
+          "va": "Sí que es pot, perquè {{8 + 4 = 12}} està en la taula del 3: seran 28 equips.",
+          "en": "Yes, because {{8 + 4 = 12}} is in the 3 times table: there will be 28 teams.",
+          "fr": "Oui, car {{8 + 4 = 12}} est dans la table de 3 : il y aura 28 équipes.",
+          "ar": "نعم يمكن، لأن {{8 + 4 = 12}} في جدول 3: سيكون هناك 28 فريقًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que no se pueda repartir en grupos de 3 sin que sobre.",
+        "va": "Inventa'n tu una en què no es puga repartir en grups de 3 sense que en sobre.",
+        "en": "Make one up where things can't be split into groups of 3 without some left over.",
+        "fr": "Invente une question où l'on ne peut pas faire des groupes de 3 sans reste.",
+        "ar": "لنخترع مسألة لا يمكن فيها التوزيع في مجموعات من 3 دون باقٍ."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "«¿Qué pesa más: 1 kg de plumas o 900 g de hierro?». Alguien contesta que el hierro. ¿Por qué crees que lo dice y qué le explicarías?",
+        "va": "«Què pesa més: 1 kg de plomes o 900 g de ferro?». Algú contesta que el ferro. Per què creus que ho diu i què li explicaries?",
+        "en": "“Which is heavier: 1 kg of feathers or 900 g of iron?” Someone answers that the iron is. Why do you think they say so, and what would you explain?",
+        "fr": "« Qu'est-ce qui pèse le plus : 1 kg de plumes ou 900 g de fer ? » Quelqu'un répond que c'est le fer. Pourquoi, à ton avis, et qu'est-ce que tu lui expliquerais ?",
+        "ar": "«أيهما أثقل: 1 كغ من الريش أم 900 غ من الحديد؟». يجيب أحدهم بأنه الحديد. لماذا يقول ذلك في رأيكم؟ وماذا تشرحون له؟"
+      },
+      "pista": {
+        "es": "Pensad en cuánto sitio ocupa cada cosa y, por separado, en cuántos gramos son.",
+        "va": "Penseu en quant de lloc ocupa cada cosa i, a part, en quants grams són.",
+        "en": "Think about how much space each thing takes up and, separately, how many grams it is.",
+        "fr": "Pensez à la place que prend chaque chose et, à part, au nombre de grammes.",
+        "ar": "لنفكّر في المكان الذي يشغله كل منهما، ثم على حدة في عدد الغرامات."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "La idea es que 1 kg son 1000 g, más que 900 g, aunque las plumas ocupen mucho y parezcan ligeras. Podéis preguntar: «¿Cuántos gramos faltan para que empaten?».",
+          "va": "La idea és que 1 kg són 1000 g, més que 900 g, encara que les plomes ocupen molt i pareguen lleugeres. Podeu preguntar: «Quants grams falten perquè empaten?».",
+          "en": "The idea is that 1 kg is 1000 g, more than 900 g, even though the feathers take up lots of room and seem light. You can ask: “How many grams more would make them equal?”.",
+          "fr": "L'idée : 1 kg font 1000 g, plus que 900 g, même si les plumes prennent beaucoup de place et semblent légères. Vous pouvez demander : « Combien de grammes manque-t-il pour l'égalité ? ».",
+          "ar": "الفكرة أن 1 كغ يساوي 1000 غ، وهو أكثر من 900 غ، مع أن الريش يشغل مكانًا كبيرًا ويبدو خفيفًا. ويمكنكم أن تسألوا: «كم غرامًا ينقص حتى يتساويا؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "830eb5c255c1"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "830eb5c255c1"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "830eb5c255c1"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "830eb5c255c1"
+      }
+    }
+  }
+}

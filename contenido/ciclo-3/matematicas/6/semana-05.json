@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s05",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 5,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Trenes que coinciden",
+    "va": "Trens que coincidixen",
+    "en": "Trains that meet",
+    "fr": "Des trains qui se retrouvent",
+    "ar": "قطارات تلتقي"
+  },
+  "objetivo": {
+    "es": "Esta semana buscan los múltiplos y los divisores que comparten dos números, para saber cuándo coinciden dos cosas y cómo hacer grupos iguales sin que sobre nada.",
+    "va": "Aquesta setmana busquen els múltiples (múltiplos) i els divisors (divisores) que compartixen dos nombres, per a saber quan coincidixen dues coses i com fer grups iguals sense que sobre res.",
+    "en": "This week they look for the multiples (múltiplos) and factors (divisores) that two numbers share, to find when two things meet and how to make equal groups with nothing left.",
+    "fr": "Cette semaine, on cherche les multiples (múltiplos) et les diviseurs (divisores) communs à deux nombres, pour savoir quand deux choses tombent ensemble et comment faire des groupes égaux sans reste.",
+    "ar": "هذا الأسبوع يبحثون عن المضاعفات (múltiplos) والقواسم (divisores) المشتركة بين عددين، ليعرفوا متى يلتقي أمران وكيف نكوّن مجموعات متساوية دون باقٍ."
+  },
+  "comoAyudar": {
+    "es": "Dejad que pruebe con los objetos antes de calcular. Preguntad «¿qué más números funcionan?» y «¿cómo sabes que no hay uno mayor?».",
+    "va": "Deixeu que experimente amb els objectes abans de calcular. Pregunteu «quins altres nombres funcionen?» i «com saps que no n'hi ha un de major?».",
+    "en": "Let them try with the objects before calculating. Ask “Which other numbers work?” and “How do you know there is no bigger one?”.",
+    "fr": "Laissez votre enfant essayer avec les objets avant de calculer. Demandez « quels autres nombres marchent ? » et « comment sais-tu qu'il n'y en a pas de plus grand ? ».",
+    "ar": "دعوهم يجرّبون بالأشياء قبل الحساب. اسألوا: «ما الأعداد الأخرى التي تنجح؟» و«كيف عرفتم أنه لا يوجد عدد أكبر؟»."
+  },
+  "saberes": [
+    "matematicas.numeros.multiplos-divisores",
+    "matematicas.numeros.cooperativo"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.1.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Bolsas iguales",
+      "va": "Bosses iguals",
+      "en": "Equal bags",
+      "fr": "Des sachets identiques",
+      "ar": "أكياس متماثلة"
+    },
+    "material": [
+      {
+        "es": "24 legumbres",
+        "va": "24 llegums",
+        "en": "24 dried beans or chickpeas",
+        "fr": "24 légumes secs",
+        "ar": "24 حبة من البقوليات"
+      },
+      {
+        "es": "36 pinzas o 36 botones",
+        "va": "36 pinces o 36 botons",
+        "en": "36 clothes pegs or 36 buttons",
+        "fr": "36 pinces à linge ou 36 boutons",
+        "ar": "36 ملقط غسيل أو 36 زرًا"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "legumbres",
+        "texto": {
+          "es": "Contad 24 legumbres y 36 pinzas. Cada montón va a ser una bolsa. ¿Cuántas bolsas iguales, sin que sobre nada, creéis que salen como mucho?",
+          "va": "Compteu 24 llegums i 36 pinces. Cada munt serà una bossa. Quantes bosses iguals, sense que sobre res, creieu que ixen com a màxim?",
+          "en": "Count 24 beans and 36 pegs. Each pile will be a bag. What is the greatest number of equal bags you think you can make, with nothing left over?",
+          "fr": "Comptez 24 légumes secs et 36 pinces. Chaque tas sera un sachet. Combien de sachets identiques au maximum, sans reste, pensez-vous faire ?",
+          "ar": "عدّوا 24 حبة و36 ملقطًا. كل كومة هي كيس. كم في ظنكم أكبر عدد من الأكياس المتماثلة دون أي باقٍ؟"
+        }
+      },
+      {
+        "pictograma": "manos",
+        "texto": {
+          "es": "Probad con 2, 3, 4, 5… montones. En cada montón, las mismas legumbres que en los otros y las mismas pinzas.",
+          "va": "Intenteu-ho amb 2, 3, 4, 5… munts. En cada munt, els mateixos llegums que en els altres i les mateixes pinces.",
+          "en": "Try 2, 3, 4, 5… piles. Every pile has the same number of beans as the others, and the same number of pegs.",
+          "fr": "Essayez avec 2, 3, 4, 5… tas. Chaque tas a autant de légumes secs que les autres, et autant de pinces.",
+          "ar": "جرّبوا 2 و3 و4 و5… أكوام. في كل كومة عدد الحبات نفسه وعدد الملاقط نفسه."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Apuntad qué números de bolsas funcionan y cuántas cosas lleva cada bolsa. ¿Cuál es el mayor?",
+          "va": "Apunteu quins nombres de bosses funcionen i quantes coses porta cada bossa. Quin és el major?",
+          "en": "Write down which numbers of bags work and what goes in each one. Which is the biggest?",
+          "fr": "Notez les nombres de sachets qui marchent et ce que contient chacun. Quel est le plus grand ?",
+          "ar": "اكتبوا أعداد الأكياس التي تنجح وما في كل كيس. ما أكبرها؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Por qué con 5 bolsas no sale? ¿Y con 8, que sí sirve para las legumbres? Decid qué tienen en común los números que funcionan.",
+          "va": "Per què amb 5 bosses no ix? I amb 8, que sí que servix per als llegums? Digueu què tenen en comú els nombres que funcionen.",
+          "en": "Why don't 5 bags work? And 8, which does work for the beans? Say what the numbers that work have in common.",
+          "fr": "Pourquoi 5 sachets ne marchent-ils pas ? Et 8, qui marche pourtant pour les légumes secs ? Dites ce que les bons nombres ont en commun.",
+          "ar": "لماذا لا ينجح 5 أكياس؟ و8، مع أنه ينجح مع الحبات؟ قولوا ما المشترك بين الأعداد التي تنجح."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad 12 legumbres y 18 pinzas.",
+      "va": "Useu 12 llegums i 18 pinces.",
+      "en": "Use 12 beans and 18 pegs.",
+      "fr": "Prenez 12 légumes secs et 18 pinces.",
+      "ar": "استعملوا 12 حبة و18 ملقطًا."
+    },
+    "masDificil": {
+      "es": "Escribid 24 y 36 como multiplicaciones de números primos. ¿Dónde se ven ahí las bolsas que habéis encontrado?",
+      "va": "Escriviu 24 i 36 com a multiplicacions de nombres primers (números primos). On es veuen ahí les bosses que heu trobat?",
+      "en": "Write 24 and 36 as multiplications of prime numbers (números primos). Where can you see your bags in them?",
+      "fr": "Écrivez 24 et 36 comme des multiplications de nombres premiers (números primos). Où y voit-on vos sachets ?",
+      "ar": "اكتبوا 24 و36 على صورة ضرب أعداد أوّلية (números primos). أين تظهر فيها الأكياس التي وجدتموها؟"
+    },
+    "paraQueSirve": {
+      "es": "Hacer lotes iguales con dos cosas distintas es buscar un divisor común. Con las manos se ve por qué unos números valen y otros dejan algo suelto.",
+      "va": "Fer lots iguals amb dues coses diferents és buscar un divisor comú. Amb les mans es veu per què uns nombres valen i altres deixen alguna cosa solta.",
+      "en": "Making identical sets from two different things means looking for a common factor. Hands-on, you see why some numbers work and others leave something over.",
+      "fr": "Faire des lots identiques avec deux sortes d'objets, c'est chercher un diviseur commun. Avec les mains, on voit pourquoi certains nombres marchent et pas d'autres.",
+      "ar": "تكوين مجموعات متماثلة من شيئين مختلفين هو بحث عن قاسم مشترك. وباليدين نرى لماذا تنجح بعض الأعداد ويُبقي غيرها شيئًا زائدًا."
+    },
+    "aviso": {
+      "es": "Las legumbres y los botones son pequeños: guardadlos lejos de hermanos o hermanas pequeños.",
+      "va": "Els llegums i els botons són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "Beans and buttons are small: keep them away from younger brothers and sisters.",
+      "fr": "Les légumes secs et les boutons sont petits : gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "الحبات والأزرار صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Un tren sale de la estación cada 12 minutos y otro cada 15. Acaban de salir juntos. ¿Dentro de cuántos minutos volverán a salir a la vez?",
+        "va": "Un tren ix de l'estació cada 12 minuts i un altre cada 15. Acaben d'eixir junts. D'ací a quants minuts tornaran a eixir alhora?",
+        "en": "One train leaves the station every 12 minutes and another every 15. They have just left together. In how many minutes will they next leave together?",
+        "fr": "Un train part de la gare toutes les 12 minutes et un autre toutes les 15. Ils viennent de partir ensemble. Dans combien de minutes repartiront-ils en même temps ?",
+        "ar": "ينطلق قطار من المحطة كل 12 دقيقة وآخر كل 15. انطلقا للتوّ معًا. بعد كم دقيقة ينطلقان معًا من جديد؟"
+      },
+      "pista": {
+        "es": "Di los múltiplos de 15 uno a uno. ¿Cuál es el primero que también está en los de 12?",
+        "va": "Digues els múltiples de 15 un a un. Quin és el primer que també està en els de 12?",
+        "en": "Say the multiples of 15 one by one. Which is the first that is also a multiple of 12?",
+        "fr": "Énonce les multiples de 15 un à un. Lequel est le premier à être aussi un multiple de 12 ?",
+        "ar": "لنذكر مضاعفات 15 واحدًا واحدًا. ما أولها الذي هو أيضًا من مضاعفات 12؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12 × 5",
+        "resultado": 60,
+        "unidad": "min",
+        "texto": {
+          "es": "Dentro de 60 minutos, una hora.",
+          "va": "D'ací a 60 minuts, una hora.",
+          "en": "In 60 minutes, one hour.",
+          "fr": "Dans 60 minutes, soit une heure.",
+          "ar": "بعد 60 دقيقة، أي ساعة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos líneas de autobús o de metro.",
+        "va": "Inventa'n tu una amb dues línies d'autobús o de metro.",
+        "en": "Make one up with two bus or metro lines.",
+        "fr": "Invente une question avec deux lignes de bus ou de métro.",
+        "ar": "لنخترع مسألة عن خطّين للحافلات أو للمترو."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Una floristería tiene 45 claveles y 30 margaritas, y quiere hacer ramos iguales sin que sobre ninguna flor. ¿Cuántos ramos puede hacer como mucho?",
+        "va": "Una floristeria té 45 clavells i 30 margarides, i vol fer rams iguals sense que sobre cap flor. Quants rams pot fer com a màxim?",
+        "en": "A florist has 45 carnations and 30 daisies and wants identical bunches with no flowers left over. What is the greatest number of bunches possible?",
+        "fr": "Un fleuriste a 45 œillets et 30 marguerites et veut faire des bouquets identiques sans aucune fleur de reste. Combien de bouquets au maximum ?",
+        "ar": "لدى محل زهور 45 زهرة قرنفل و30 أقحوانة، ويريد باقات متماثلة دون أي زهرة زائدة. ما أكبر عدد من الباقات؟"
+      },
+      "pista": {
+        "es": "Busca los números de ramos que valen para los claveles y los que valen para las margaritas.",
+        "va": "Busca els nombres de rams que valen per als clavells i els que valen per a les margarides.",
+        "en": "Find the numbers of bunches that work for the carnations and those that work for the daisies.",
+        "fr": "Cherche les nombres de bouquets qui conviennent aux œillets et ceux qui conviennent aux marguerites.",
+        "ar": "لنبحث عن أعداد الباقات التي تصلح للقرنفل والتي تصلح للأقحوان."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "45 : 3",
+        "resultado": 15,
+        "unidad": "unidades",
+        "texto": {
+          "es": "15 ramos, con 3 claveles y 2 margaritas cada uno.",
+          "va": "15 rams, amb 3 clavells i 2 margarides cada un.",
+          "en": "15 bunches, each with 3 carnations and 2 daisies.",
+          "fr": "15 bouquets, avec chacun 3 œillets et 2 marguerites.",
+          "ar": "15 باقة، في كل منها 3 قرنفلات وأقحوانتان."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de hacer lotes iguales con dos cosas.",
+        "va": "Inventa'n tu una de fer lots iguals amb dues coses.",
+        "en": "Make one up about making identical sets with two things.",
+        "fr": "Invente une question où l'on fait des lots identiques avec deux objets.",
+        "ar": "لنخترع مسألة عن تكوين مجموعات متماثلة من شيئين."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "En un juego suena una campana cada 4 segundos y un silbato cada 10. Suenan juntos al empezar. En los 60 segundos siguientes, ¿cuántas veces más coinciden?",
+        "va": "En un joc sona una campana cada 4 segons i un xiulet cada 10. Sonen junts en començar. En els 60 segons següents, quantes vegades més coincidixen?",
+        "en": "In a game a bell rings every 4 seconds and a whistle blows every 10. They sound together at the start. In the next 60 seconds, how many more times do they coincide?",
+        "fr": "Dans un jeu, une cloche sonne toutes les 4 secondes et un sifflet toutes les 10. Ils sonnent ensemble au départ. Dans les 60 secondes suivantes, combien de fois encore coïncident-ils ?",
+        "ar": "في لعبة يرنّ جرس كل 4 ثوانٍ وتُطلق صفارة كل 10. يُسمعان معًا في البداية. خلال الثواني الـ 60 التالية، كم مرة أخرى يتوافقان؟"
+      },
+      "pista": {
+        "es": "Primero busca cada cuántos segundos suenan juntos. Después mira cuántas veces cabe en 60.",
+        "va": "Primer busca cada quants segons sonen junts. Després mira quantes vegades cap en 60.",
+        "en": "First find how often they sound together. Then see how many times that fits into 60.",
+        "fr": "Cherche d'abord tous les combien ils sonnent ensemble. Puis regarde combien de fois cela tient dans 60.",
+        "ar": "لنبحث أولًا كل كم ثانية يُسمعان معًا، ثم ننظر كم مرة يدخل ذلك في 60."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "60 : 20",
+        "resultado": 3,
+        "unidad": "unidades",
+        "texto": {
+          "es": "3 veces más: a los 20, 40 y 60 segundos.",
+          "va": "3 vegades més: als 20, 40 i 60 segons.",
+          "en": "3 more times: at 20, 40 and 60 seconds.",
+          "fr": "3 fois encore : à 20, 40 et 60 secondes.",
+          "ar": "3 مرات أخرى: عند 20 و40 و60 ثانية."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos sonidos y pregunta cuántas veces coinciden en un rato.",
+        "va": "Inventa'n tu una amb dos sons i pregunta quantes vegades coincidixen en una estona.",
+        "en": "Make one up with two sounds and ask how many times they coincide in a while.",
+        "fr": "Invente une question avec deux sons et demande combien de fois ils coïncident en un moment.",
+        "ar": "لنخترع مسألة عن صوتين ونسأل كم مرة يتوافقان خلال مدة."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 4,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar las potencias: un tablero cuadrado tiene 8 casillas en cada lado. ¿Cuántas casillas tiene? Escríbelo como potencia.",
+        "va": "Per a recordar les potències (potencias): un tauler quadrat té 8 caselles en cada costat. Quantes caselles té? Escriu-ho com a potència.",
+        "en": "Let's remember powers (potencias): a square board has 8 squares along each side. How many squares does it have? Write it as a power.",
+        "fr": "Pour se souvenir des puissances (potencias) : un plateau carré a 8 cases de côté. Combien de cases a-t-il ? Écris-le comme une puissance.",
+        "ar": "لنتذكّر القوى (potencias): لوحة لعب مربّعة في كل ضلع منها 8 خانات. كم خانة فيها؟ لنكتب ذلك على صورة قوّة."
+      },
+      "pista": {
+        "es": "¿Cuántas filas tiene el tablero y cuántas casillas hay en cada una?",
+        "va": "Quantes files té el tauler i quantes caselles hi ha en cada una?",
+        "en": "How many rows does the board have and how many squares are in each?",
+        "fr": "Combien de rangées a le plateau et combien de cases par rangée ?",
+        "ar": "كم صفًا في اللوحة، وكم خانة في كل صف؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "8²",
+        "resultado": 64,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Tiene 64 casillas: {{8² = 64}}.",
+          "va": "Té 64 caselles: {{8² = 64}}.",
+          "en": "It has 64 squares: {{8² = 64}}.",
+          "fr": "Il a 64 cases : {{8² = 64}}.",
+          "ar": "فيها 64 خانة: {{8² = 64}}."
+        }
+      },
+      "inventala": {
+        "es": "Dibuja tú un tablero cuadrado de otro tamaño y escribe sus casillas como potencia.",
+        "va": "Dibuixa un tauler quadrat d'una altra grandària i escriu les seues caselles com a potència.",
+        "en": "Draw a square board of another size and write its squares as a power.",
+        "fr": "Dessine un plateau carré d'une autre taille et écris son nombre de cases comme une puissance.",
+        "ar": "لنرسم لوحة مربّعة بقياس آخر ونكتب عدد خاناتها على صورة قوّة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Un número acaba en 0. ¿Por qué se puede repartir seguro entre 2 y entre 5 sin que sobre nada? Explícamelo.",
+        "va": "Un nombre acaba en 0. Per què es pot repartir segur entre 2 i entre 5 sense que sobre res? Explica-m'ho.",
+        "en": "A number ends in 0. Why can it always be shared between 2 and between 5 with nothing left? Explain it to me.",
+        "fr": "Un nombre finit par 0. Pourquoi peut-on à coup sûr le partager en 2 et en 5 sans reste ? Explique-le-moi.",
+        "ar": "عدد ينتهي بصفر. لماذا يمكن حتمًا توزيعه على 2 وعلى 5 دون باقٍ؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si no arranca, pensad en 40 como grupos de 10. ¿Se puede partir cada grupo en 2? ¿Y en 5?",
+        "va": "Si no arranca, penseu en 40 com a grups de 10. Es pot partir cada grup en 2? I en 5?",
+        "en": "If they are stuck, think of 40 as groups of 10. Can each group be split into 2? And into 5?",
+        "fr": "En cas de blocage, voyez 40 comme des groupes de 10. Peut-on partager chaque groupe en 2 ? Et en 5 ?",
+        "ar": "إذا تعثّروا، فكّروا في 40 على أنها مجموعات من 10. هل يمكن قسمة كل مجموعة على 2؟ وعلى 5؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que el número está hecho de dieces enteros, y cada diez se reparte entre 2 y entre 5. Podéis seguir: «¿Y si acaba en 5?».",
+          "va": "Val si conta que el nombre està fet de deus sencers, i cada deu es repartix entre 2 i entre 5. Podeu continuar: «I si acaba en 5?».",
+          "en": "It works if they say the number is made of whole tens, and each ten splits into 2 and into 5. You can go on: “What if it ends in 5?”.",
+          "fr": "L'idée y est si votre enfant dit que le nombre est fait de dizaines entières, et que chaque dizaine se partage en 2 et en 5. Vous pouvez continuer : « Et s'il finit par 5 ? ».",
+          "ar": "يكفي أن يقال إن العدد مكوّن من عشرات كاملة، وكل عشرة تُقسم على 2 وعلى 5. ويمكنكم المتابعة: «وماذا لو انتهى بـ 5؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "84dd3c242de8"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "84dd3c242de8"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "84dd3c242de8"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "84dd3c242de8"
+      }
+    }
+  }
+}

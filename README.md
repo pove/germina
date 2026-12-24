@@ -1,6 +1,6 @@
 # Germina
 
-Una semilla de Matemáticas cada semana para que las familias de 1.º a 4.º de Primaria jueguen en casa, sin pantalla.
+Una semilla de Matemáticas cada semana para que las familias de 1.º a 6.º de Primaria jueguen en casa, sin pantalla.
 
 Germina es una web estática (PWA), sin cuentas ni datos personales, en español, valenciano, inglés, francés y árabe. Publicada en <https://pove.github.io/germina/>.
 
@@ -20,13 +20,13 @@ Bienvenida, esta semana, pregunta del día, reto (con cronómetro), jardín, qu�
 
 ## Estado
 
-El trabajo va por etapas, en [docs/tareas.md](docs/tareas.md): esqueleto, validador de contenido, núcleo lógico, idiomas, pantallas, llevar el jardín a otro móvil, funcionamiento sin conexión y páginas legales están hechos. Queda el contenido, por tandas (etapa 9). Por ahora solo existe la semana 7 de 3.º, que sirve de modelo.
+El trabajo va por etapas, en [docs/tareas.md](docs/tareas.md): esqueleto, validador de contenido, núcleo lógico, idiomas, pantallas, llevar el jardín a otro móvil, funcionamiento sin conexión y páginas legales están hechos. Las semillas de 1.º a 6.º están escritas; queda la revisión de las traducciones y la revisión docente.
 
 ## Documentación
 
 - [docs/especificacion.md](docs/especificacion.md): qué se construye. Manda sobre todo lo demás.
 - [docs/tareas.md](docs/tareas.md): en qué orden.
-- [docs/mapa-semanas.md](docs/mapa-semanas.md): qué toca cada semana de 1.º a 4.º (se genera, no se edita a mano).
+- [docs/mapa-semanas.md](docs/mapa-semanas.md): qué toca cada semana de 1.º a 6.º (se genera, no se edita a mano).
 - [docs/revision-accesibilidad.md](docs/revision-accesibilidad.md): qué se ha revisado en accesibilidad y qué falta.
 - [CLAUDE.md](CLAUDE.md): reglas para quien colabore, personas o agentes.
 
@@ -38,7 +38,7 @@ TypeScript `strict`, Preact con `@preact/signals`, Vite, un enrutador propio, `q
 
 ```
 config/       catálogo de ciclos y áreas, regla del curso, idiomas, currículo y esquemas JSON
-contenido/    semillas (ciclo-2/matematicas/{3,4}), mapa de semanas, objetivos y textos comunes
+contenido/    semillas (ciclo-1/matematicas/{1,2}, ciclo-2/…/{3,4}, ciclo-3/…/{5,6}), mapa de semanas, objetivos y textos comunes
 docs/         especificación, tareas y mapa de semanas
 e2e/          tests de extremo a extremo (Playwright)
 scripts/      validador de contenido, evaluador de operaciones y generador del mapa

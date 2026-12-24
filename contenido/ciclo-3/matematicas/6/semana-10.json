@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s10",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 10,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Sumar trozos distintos",
+    "va": "Sumar trossos diferents",
+    "en": "Adding different pieces",
+    "fr": "Additionner des morceaux différents",
+    "ar": "جمع قطع مختلفة"
+  },
+  "objetivo": {
+    "es": "Esta semana suman y restan fracciones con distinto denominador: primero buscan trozos del mismo tamaño, por ejemplo sextos, y después los cuentan.",
+    "va": "Aquesta setmana sumen i resten fraccions (fracciones) amb denominador (denominador) diferent: primer busquen trossos de la mateixa mida, per exemple sisens, i després els compten.",
+    "en": "This week they add and subtract fractions (fracciones) with different denominators (denominadores): first they find pieces of the same size, such as sixths, and then count them.",
+    "fr": "Cette semaine, on additionne et on soustrait des fractions (fracciones) de dénominateurs (denominadores) différents : on cherche d'abord des morceaux de même taille, par exemple des sixièmes, puis on les compte.",
+    "ar": "هذا الأسبوع يجمعون ويطرحون كسورًا (fracciones) مقاماتها (denominadores) مختلفة: يبحثون أولًا عن قطع من الحجم نفسه، كالأسداس مثلًا، ثم يعدّونها."
+  },
+  "comoAyudar": {
+    "es": "Si suma los de arriba y los de abajo, no le deis la regla: preguntad «¿puede salir menos que la mitad que ya había en el vaso?».",
+    "va": "Si suma els de dalt i els de baix, no li doneu la regla: pregunteu «pot eixir menys que la meitat que ja hi havia en el got?».",
+    "en": "If they add the tops and the bottoms, don't give them the rule: ask “Can we end up with less than the half that was already in the glass?”.",
+    "fr": "Si votre enfant additionne les numérateurs entre eux et les dénominateurs entre eux, ne donnez pas la règle : demandez « peut-on obtenir moins que la moitié qui était déjà dans le verre ? ».",
+    "ar": "إذا جمعوا البسطين ثم المقامين، فلا تعطوهم القاعدة: اسألوا «هل يمكن أن يكون الناتج أقل من النصف الذي كان في الكأس؟»."
+  },
+  "saberes": [
+    "matematicas.fracciones.suma-resta-fracciones",
+    "matematicas.fracciones.equivalentes"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.1.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Vasos y jarras",
+      "va": "Gots i gerres",
+      "en": "Glasses and jugs",
+      "fr": "Verres et carafes",
+      "ar": "كؤوس وأباريق"
+    },
+    "material": [
+      {
+        "es": "Dos vasos iguales, rectos y transparentes",
+        "va": "Dos gots iguals, rectes i transparents",
+        "en": "Two matching straight-sided clear glasses",
+        "fr": "Deux verres identiques, droits et transparents",
+        "ar": "كأسان متطابقان مستقيما الجوانب وشفافان"
+      },
+      {
+        "es": "Una jarra con agua y un cuenco vacío",
+        "va": "Una gerra amb aigua i un bol buit",
+        "en": "A jug of water and an empty bowl",
+        "fr": "Une carafe d'eau et un bol vide",
+        "ar": "إبريق ماء ووعاء فارغ"
+      },
+      {
+        "es": "Una tira de papel, tijeras y celo",
+        "va": "Una tira de paper, tisores i cinta adhesiva",
+        "en": "A strip of paper, scissors and sticky tape",
+        "fr": "Une bande de papier, des ciseaux et du ruban adhésif",
+        "ar": "شريط ورقي ومقص وشريط لاصق"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tira",
+        "texto": {
+          "es": "Cortad una tira tan alta como el vaso, dobladla en 6 partes iguales (primero en 3, luego por la mitad) y pegadla por fuera de uno de los vasos.",
+          "va": "Talleu una tira tan alta com el got, doblegueu-la en 6 parts iguals (primer en 3, després per la meitat) i apegueu-la per fora d'un dels gots.",
+          "en": "Cut a strip as tall as the glass, fold it into 6 equal parts (first into 3, then in half) and stick it on the outside of one glass.",
+          "fr": "Coupez une bande aussi haute que le verre, pliez-la en 6 parties égales (d'abord en 3, puis en deux) et collez-la à l'extérieur d'un des verres.",
+          "ar": "قصّوا شريطًا بارتفاع الكأس، واطووه إلى 6 أجزاء متساوية (أولًا إلى 3 ثم من النصف)، وألصقوه على الكأس من الخارج."
+        }
+      },
+      {
+        "pictograma": "vaso",
+        "texto": {
+          "es": "Llenad el otro vaso hasta {{1/2}}, comparando con la tira, y echadlo en el cuenco. Haced lo mismo con {{1/3}}. Antes de juntarlos en el vaso marcado, adivinad hasta dónde llegará.",
+          "va": "Ompliu l'altre got fins a {{1/2}}, comparant amb la tira, i aboqueu-ho en el bol. Feu el mateix amb {{1/3}}. Abans d'ajuntar-ho en el got marcat, endevineu fins on arribarà.",
+          "en": "Using the strip as a guide, fill the other glass up to {{1/2}} and pour it into the bowl. Do the same with {{1/3}}. Before pouring it all into the marked glass, guess how high it will reach.",
+          "fr": "En vous guidant avec la bande, remplissez l'autre verre jusqu'à {{1/2}} et versez dans le bol. Faites de même avec {{1/3}}. Avant de tout verser dans le verre marqué, devinez jusqu'où cela montera.",
+          "ar": "بالاستعانة بالشريط، املؤوا الكأس الأخرى إلى {{1/2}} وأفرغوها في الوعاء. افعلوا مثل ذلك مع {{1/3}}. قبل صبّ الكل في الكأس المعلَّمة، خمّنوا إلى أين سيصل الماء."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Verted el agua en el vaso marcado y contad sextos. Escribid la suma con los nombres nuevos: {{1/2 + 1/3 = 3/6 + 2/6 = 5/6}}.",
+          "va": "Aboqueu l'aigua en el got marcat i compteu sisens. Escriviu la suma amb els noms nous: {{1/2 + 1/3 = 3/6 + 2/6 = 5/6}}.",
+          "en": "Pour the water into the marked glass and count sixths. Write the addition with the new names: {{1/2 + 1/3 = 3/6 + 2/6 = 5/6}}.",
+          "fr": "Versez l'eau dans le verre marqué et comptez les sixièmes. Écrivez l'addition avec les nouveaux noms : {{1/2 + 1/3 = 3/6 + 2/6 = 5/6}}.",
+          "ar": "صبّوا الماء في الكأس المعلَّمة وعدّوا الأسداس. اكتبوا الجمع بالأسماء الجديدة: {{1/2 + 1/3 = 3/6 + 2/6 = 5/6}}."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Ahora al revés: con el vaso lleno hasta {{1/2}}, sacad agua hasta que quede {{1/3}}. ¿Qué fracción habéis quitado? ¿Cómo lo escribiríais?",
+          "va": "Ara al revés: amb el got ple fins a {{1/2}}, traieu aigua fins que quede {{1/3}}. Quina fracció heu llevat? Com ho escriuríeu?",
+          "en": "Now the other way round: with the glass filled to {{1/2}}, pour water out until {{1/3}} is left. What fraction did you take away? How would you write it?",
+          "fr": "Maintenant à l'envers : avec le verre rempli jusqu'à {{1/2}}, retirez de l'eau jusqu'à ce qu'il en reste {{1/3}}. Quelle fraction avez-vous enlevée ? Comment l'écrire ?",
+          "ar": "والآن بالعكس: والكأس مملوءة إلى {{1/2}}، أفرغوا الماء حتى يبقى {{1/3}}. أي كسر أزلنا؟ وكيف نكتبه؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Juntad solo medios y sextos: {{1/2 + 1/6}}.",
+      "va": "Ajunteu només mitjos i sisens: {{1/2 + 1/6}}.",
+      "en": "Combine only halves and sixths: {{1/2 + 1/6}}.",
+      "fr": "Réunissez seulement des demis et des sixièmes : {{1/2 + 1/6}}.",
+      "ar": "اجمعوا الأنصاف والأسداس فقط: {{1/2 + 1/6}}."
+    },
+    "masDificil": {
+      "es": "Haced una tira doblada en 12 partes y probad {{1/3 + 1/4}}. Antes de verter, decid por qué hacen falta doceavos.",
+      "va": "Feu una tira doblegada en 12 parts i proveu {{1/3 + 1/4}}. Abans d'abocar, digueu per què fan falta dotzens.",
+      "en": "Make a strip folded into 12 parts and try {{1/3 + 1/4}}. Before pouring, say why twelfths are useful here.",
+      "fr": "Faites une bande pliée en 12 parties et essayez {{1/3 + 1/4}}. Avant de verser, dites pourquoi les douzièmes sont utiles ici.",
+      "ar": "اصنعوا شريطًا مطويًا إلى 12 جزءًا وجرّبوا {{1/3 + 1/4}}. قبل الصب، قولوا لماذا نحتاج إلى أجزاء من اثني عشر."
+    },
+    "paraQueSirve": {
+      "es": "Con el agua se ve que medios y tercios no se pueden contar juntos hasta llamarlos sextos. Así la regla tiene un porqué.",
+      "va": "Amb l'aigua es veu que mitjos i terços no es poden comptar junts fins que se'ls diu sisens. Així la regla té un perquè.",
+      "en": "With water they can see that halves and thirds cannot be counted together until both are called sixths. That gives the rule a reason.",
+      "fr": "Avec l'eau, on voit que des demis et des tiers ne se comptent ensemble qu'une fois appelés sixièmes. La règle a ainsi une raison.",
+      "ar": "بالماء يتّضح أن الأنصاف والأثلاث لا تُعدّ معًا إلا إذا سمّيناها أسداسًا. وهكذا يصير للقاعدة سبب."
+    },
+    "aviso": {
+      "es": "Con vasos de cristal, moveos con cuidado y con una persona adulta cerca; secad enseguida lo que se derrame.",
+      "va": "Amb gots de vidre, moveu-vos amb compte i amb una persona adulta prop; eixugueu de seguida el que es vesse.",
+      "en": "With real glasses, move carefully with an adult nearby, and wipe up any spills straight away.",
+      "fr": "Avec des verres en verre, faites attention, avec une personne adulte à côté, et essuyez tout de suite ce qui se renverse.",
+      "ar": "مع الكؤوس الزجاجية، تحرّكوا بحذر وبحضور شخص بالغ، وامسحوا فورًا ما ينسكب."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Irene se come {{1/4}} de una pizza y Samir, {{3/8}} de la misma. ¿Qué fracción de la pizza se han comido entre los dos?",
+        "va": "Irene es menja {{1/4}} d'una pizza i Samir, {{3/8}} de la mateixa. Quina fracció de la pizza s'han menjat entre els dos?",
+        "en": "Irene eats {{1/4}} of a pizza and Samir eats {{3/8}} of the same one. What fraction of the pizza have they eaten between them?",
+        "fr": "Irene mange {{1/4}} d'une pizza et Samir {{3/8}} de la même. Quelle fraction de la pizza ont-ils mangée à eux deux ?",
+        "ar": "تأكل إيريني {{1/4}} من بيتزا، ويأكل سمير {{3/8}} منها. ما الكسر الذي أكلاه معًا من البيتزا؟"
+      },
+      "pista": {
+        "es": "Dibuja la pizza en 8 trozos. ¿Cuántos trozos son un cuarto?",
+        "va": "Dibuixa la pizza en 8 trossos. Quants trossos són un quart?",
+        "en": "Draw the pizza in 8 slices. How many slices make a quarter?",
+        "fr": "Dessine la pizza en 8 parts. Combien de parts font un quart ?",
+        "ar": "لنرسم البيتزا من 8 قطع. كم قطعة تساوي الربع؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1/4 + 3/8",
+        "resultado": "5/8",
+        "texto": {
+          "es": "Se han comido {{5/8}} de la pizza.",
+          "va": "S'han menjat {{5/8}} de la pizza.",
+          "en": "They have eaten {{5/8}} of the pizza.",
+          "fr": "Ils ont mangé {{5/8}} de la pizza.",
+          "ar": "أكلا {{5/8}} من البيتزا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una tableta de chocolate y dos personas.",
+        "va": "Inventa'n tu una amb una tauleta de xocolata i dues persones.",
+        "en": "Make one up with a bar of chocolate and two people.",
+        "fr": "Invente une question avec une tablette de chocolat et deux personnes.",
+        "ar": "لنخترع مسألة عن لوح شوكولاتة وشخصين."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En una jarra hay {{5/6}} de litro de limonada. Se sirve {{1/3}} de litro. ¿Cuánto queda en la jarra?",
+        "va": "En una gerra hi ha {{5/6}} de litre de llimonada. Se'n servix {{1/3}} de litre. Quant en queda en la gerra?",
+        "en": "A jug holds {{5/6}} of a litre of lemonade. {{1/3}} of a litre is poured out. How much is left in the jug?",
+        "fr": "Une carafe contient {{5/6}} de litre de citronnade. On sert {{1/3}} de litre. Combien reste-t-il dans la carafe ?",
+        "ar": "في إبريق {{5/6}} لتر من عصير الليمون. نسكب منه {{1/3}} لتر. كم يبقى في الإبريق؟"
+      },
+      "pista": {
+        "es": "¿Cuántos sextos de litro son un tercio? Después quita.",
+        "va": "Quants sisens de litre són un terç? Després lleva.",
+        "en": "How many sixths of a litre make a third? Then take away.",
+        "fr": "Combien de sixièmes de litre font un tiers ? Ensuite, enlève.",
+        "ar": "كم سدسًا من اللتر في الثلث؟ ثم ننزعها."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5/6 - 1/3",
+        "resultado": "1/2",
+        "unidad": "l",
+        "texto": {
+          "es": "Queda {{1/2}} litro, que son {{3/6}}.",
+          "va": "Queda {{1/2}} litre, que són {{3/6}}.",
+          "en": "{{1/2}} a litre is left, which is {{3/6}}.",
+          "fr": "Il reste {{1/2}} litre, soit {{3/6}}.",
+          "ar": "يبقى {{1/2}} لتر، أي {{3/6}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un depósito o una botella de la que se gasta una parte.",
+        "va": "Inventa'n tu una amb un depòsit o una botella d'on es gasta una part.",
+        "en": "Make one up with a tank or a bottle where part of it gets used.",
+        "fr": "Invente une question avec un réservoir ou une bouteille dont on utilise une partie.",
+        "ar": "لنخترع مسألة عن خزان أو قارورة يُستعمل جزء منها."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "De camino al polideportivo, Yasmín hace {{2/5}} del trayecto en autobús y {{1/4}} andando. Lo demás, en bici. ¿Qué fracción hace en bici?",
+        "va": "De camí al poliesportiu, Yasmín fa {{2/5}} del trajecte en autobús i {{1/4}} caminant. La resta, amb bici. Quina fracció fa amb bici?",
+        "en": "On the way to the sports centre, Yasmín does {{2/5}} of the journey by bus and {{1/4}} on foot. The rest is by bike. What fraction is by bike?",
+        "fr": "Pour aller au gymnase, Yasmín fait {{2/5}} du trajet en bus et {{1/4}} à pied. Le reste à vélo. Quelle fraction fait-elle à vélo ?",
+        "ar": "في طريقها إلى المركز الرياضي، تقطع ياسمين {{2/5}} من المسافة بالحافلة و{{1/4}} مشيًا، والباقي بالدراجة. ما الكسر الذي تقطعه بالدراجة؟"
+      },
+      "pista": {
+        "es": "Busca un denominador que valga para quintos y cuartos. El trayecto entero son todas esas partes.",
+        "va": "Busca un denominador que valga per a quints i quarts. El trajecte sencer són totes eixes parts.",
+        "en": "Find a denominator that works for fifths and quarters. The whole journey is all of those parts.",
+        "fr": "Cherche un dénominateur qui convienne aux cinquièmes et aux quarts. Le trajet entier, ce sont toutes ces parts.",
+        "ar": "لنبحث عن مقام يناسب الأخماس والأرباع. المسافة الكاملة هي كل تلك الأجزاء."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1 - 2/5 - 1/4",
+        "resultado": "7/20",
+        "texto": {
+          "es": "En bici hace {{7/20}} del trayecto.",
+          "va": "Amb bici fa {{7/20}} del trajecte.",
+          "en": "She does {{7/20}} of the journey by bike.",
+          "fr": "Elle fait {{7/20}} du trajet à vélo.",
+          "ar": "تقطع {{7/20}} من المسافة بالدراجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un día repartido en partes: qué fracción queda libre.",
+        "va": "Inventa'n tu una amb un dia repartit en parts: quina fracció queda lliure.",
+        "en": "Make one up with a day split into parts: what fraction is left free.",
+        "fr": "Invente une question avec une journée découpée en parts : quelle fraction reste libre.",
+        "ar": "لنخترع مسألة عن يوم مقسّم إلى أجزاء: ما الكسر الذي يبقى فارغًا؟"
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 8,
+      "tipoProblema": "escala-ascendente",
+      "texto": {
+        "es": "Para recordar: en unos ejes, el punto A es {{(−2, 3)}} y el punto B, {{(5, 3)}}. ¿Cuántos cuadritos hay de A a B?",
+        "va": "Per a recordar: en uns eixos, el punt A és {{(−2, 3)}} i el punt B, {{(5, 3)}}. Quants quadrets hi ha d'A a B?",
+        "en": "Let's remember: on a pair of axes, point A is {{(−2, 3)}} and point B is {{(5, 3)}}. How many squares is it from A to B?",
+        "fr": "Pour se souvenir : sur des axes, le point A est {{(−2, 3)}} et le point B {{(5, 3)}}. Combien de carreaux y a-t-il de A à B ?",
+        "ar": "لنتذكّر: على المحورين، النقطة A هي {{(−2, 3)}} والنقطة B هي {{(5, 3)}}. كم مربعًا بين A وB؟"
+      },
+      "pista": {
+        "es": "Los dos puntos están a la misma altura. Cuenta primero hasta el eje y después desde él.",
+        "va": "Els dos punts estan a la mateixa altura. Compta primer fins a l'eix i després des d'ell.",
+        "en": "Both points are at the same height. Count up to the axis first, and then on from it.",
+        "fr": "Les deux points sont à la même hauteur. Compte d'abord jusqu'à l'axe, puis à partir de l'axe.",
+        "ar": "النقطتان على الارتفاع نفسه. لنعدّ أولًا حتى المحور ثم بعده."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2 + 5",
+        "resultado": 7,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 7 cuadritos.",
+          "va": "Hi ha 7 quadrets.",
+          "en": "It is 7 squares.",
+          "fr": "Il y a 7 carreaux.",
+          "ar": "بينهما 7 مربعات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos puntos que estén uno encima del otro.",
+        "va": "Inventa'n tu una amb dos punts que estiguen un damunt de l'altre.",
+        "en": "Make one up with two points one above the other.",
+        "fr": "Invente une question avec deux points l'un au-dessus de l'autre.",
+        "ar": "لنخترع مسألة بنقطتين إحداهما فوق الأخرى."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que {{1/2}} más {{1/3}} son {{2/5}}. ¿Por qué no puede ser? Convénceme sin hacer la cuenta.",
+        "va": "Algú diu que {{1/2}} més {{1/3}} són {{2/5}}. Per què no pot ser? Convenç-me sense fer el compte.",
+        "en": "Someone says that {{1/2}} plus {{1/3}} is {{2/5}}. Why can't that be right? Convince me without working it out.",
+        "fr": "Quelqu'un dit que {{1/2}} plus {{1/3}} font {{2/5}}. Pourquoi est-ce impossible ? Convaincs-moi sans faire le calcul.",
+        "ar": "يقول أحدهم إن {{1/2}} زائد {{1/3}} يساوي {{2/5}}. لماذا لا يمكن ذلك؟ أقنعوني دون إجراء الحساب."
+      },
+      "pista": {
+        "es": "Si le cuesta, preguntad si {{2/5}} es más o menos que la mitad y comparadlo con lo que había al empezar.",
+        "va": "Si li costa, pregunteu si {{2/5}} és més o menys que la meitat i compareu-ho amb el que hi havia al principi.",
+        "en": "If it's hard, ask whether {{2/5}} is more or less than a half, and compare it with what you started with.",
+        "fr": "Si c'est difficile, demandez si {{2/5}} est plus ou moins que la moitié et comparez avec ce qu'il y avait au départ.",
+        "ar": "إذا صعُب الأمر، اسألوا: هل {{2/5}} أكبر من النصف أم أصغر؟ وقارنوه بما كان في البداية."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que al añadir algo a un medio sale más que un medio, y {{2/5}} es menos. Podéis preguntar: «¿Y cuánto te parece que puede salir?».",
+          "va": "Val si conta que en afegir alguna cosa a un mig ix més d'un mig, i {{2/5}} és menys. Podeu preguntar: «I quant et pareix que pot eixir?».",
+          "en": "It works if they say that adding something to a half gives more than a half, and {{2/5}} is less. You can ask: “So how much do you think it could be?”.",
+          "fr": "L'idée y est si votre enfant dit qu'en ajoutant quelque chose à un demi on obtient plus qu'un demi, et {{2/5}} est plus petit. Vous pouvez demander : « Alors combien cela peut-il faire, à ton avis ? ».",
+          "ar": "يكفي أن يقال إن إضافة شيء إلى النصف تعطي أكثر من النصف، و{{2/5}} أقل. ويمكنكم أن تسألوا: «فكم يمكن أن يكون الناتج في رأيكم؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "8bfc1e8a9c39"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "8bfc1e8a9c39"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "8bfc1e8a9c39"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "8bfc1e8a9c39"
+      }
+    }
+  }
+}

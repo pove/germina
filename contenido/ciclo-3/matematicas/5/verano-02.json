@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.v02",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "verano": 2,
+  "tipo": "verano",
+  "titulo": {
+    "es": "La regla escondida",
+    "va": "La regla amagada",
+    "en": "The hidden rule",
+    "fr": "La règle cachée",
+    "ar": "القاعدة المخفية"
+  },
+  "objetivo": {
+    "es": "En verano, se puede jugar a descubrir la regla de una secuencia de números: mirar cómo cambia, decir el que viene y comprobarlo entre dos.",
+    "va": "A l'estiu, es pot jugar a descobrir la regla d'una seqüència (secuencia) de nombres: mirar com canvia, dir el que ve i comprovar-ho entre dos.",
+    "en": "In summer, they can play at discovering the rule of a number sequence (secuencia): see how it changes, say what comes next and check it together.",
+    "fr": "En été, on peut jouer à découvrir la règle d'une suite (secuencia) de nombres : regarder comment elle change, dire le suivant et le vérifier à deux.",
+    "ar": "في الصيف، يمكن اللعب باكتشاف قاعدة متتالية (secuencia) من الأعداد: ملاحظة كيف تتغيّر، وقول العدد التالي، والتحقّق منه معًا."
+  },
+  "comoAyudar": {
+    "es": "Cuando proponga una regla, preguntad «¿funciona con todos los números que hay escritos?». No hace falta que sepáis la regla antes.",
+    "va": "Quan propose una regla, pregunteu «funciona amb tots els nombres que hi ha escrits?». No cal que sapieu la regla abans.",
+    "en": "When they suggest a rule, ask “Does it work for all the numbers written there?”. You don't need to know the rule beforehand.",
+    "fr": "Quand votre enfant propose une règle, demandez « est-ce qu'elle marche avec tous les nombres écrits ? ». Vous n'avez pas besoin de connaître la règle avant.",
+    "ar": "عندما يقترحون قاعدة، اسألوا: «هل تنجح مع كل الأعداد المكتوبة؟». لا يلزم أن تعرفوا القاعدة مسبقًا."
+  },
+  "saberes": [
+    "matematicas.computacional.secuencias-numericas",
+    "matematicas.computacional.cooperativo"
+  ],
+  "criterios": [
+    "matematicas.c3.2.3",
+    "matematicas.c3.6.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Adivina mi regla",
+      "va": "Endevina la meua regla",
+      "en": "Guess my rule",
+      "fr": "Devine ma règle",
+      "ar": "احزروا قاعدتي"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz para cada persona",
+        "va": "Paper i llapis per a cada persona",
+        "en": "Paper and a pencil for each person",
+        "fr": "Du papier et un crayon par personne",
+        "ar": "ورقة وقلم رصاص لكل شخص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Cada persona piensa en secreto una regla, como «sumar 4», y escribe los cuatro primeros números: 3, 7, 11, 15.",
+          "va": "Cada persona pensa en secret una regla, com «sumar 4», i escriu els quatre primers nombres: 3, 7, 11, 15.",
+          "en": "Each person secretly thinks of a rule, such as “add 4”, and writes down the first four numbers: 3, 7, 11, 15.",
+          "fr": "Chaque personne pense en secret à une règle, comme « ajouter 4 », et écrit les quatre premiers nombres : 3, 7, 11, 15.",
+          "ar": "يفكّر كل شخص سرًّا في قاعدة، مثل «أضيفوا 4»، ويكتب الأعداد الأربعة الأولى: 3 و7 و11 و15."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Cambiad de hoja. Mirad cuánto hay de cada número al siguiente, decid la regla y escribid los dos números que siguen.",
+          "va": "Canvieu de full. Mireu la diferència entre cada nombre i el següent, digueu la regla i escriviu els dos nombres que seguixen.",
+          "en": "Swap sheets. Look at the jump from each number to the next, say the rule and write the two numbers that follow.",
+          "fr": "Échangez les feuilles. Regardez l'écart entre chaque nombre et le suivant, dites la règle et écrivez les deux nombres qui suivent.",
+          "ar": "تبادلوا الأوراق. انظروا إلى الفرق بين كل عدد والذي يليه، وقولوا القاعدة، واكتبوا العددين التاليين."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Antes de seguir, predecid: ¿el número del décimo lugar pasará de 50? Escribid hasta llegar a él y comprobadlo.",
+          "va": "Abans de continuar, feu una previsió: el nombre del desé lloc passarà de 50? Escriviu fins a arribar-hi i comproveu-ho.",
+          "en": "Before going on, make a prediction: will the number in tenth place be more than 50? Write them out up to there and check.",
+          "fr": "Avant de continuer, faites une prévision : le dixième nombre dépassera-t-il 50 ? Écrivez la suite jusque-là et vérifiez.",
+          "ar": "قبل المتابعة، توقّعوا: هل سيزيد العدد العاشر على 50؟ اكتبوا الأعداد حتى تصلوا إليه وتحقّقوا."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad solo reglas de sumar 2, 5 o 10, empezando por un número pequeño.",
+      "va": "Useu només regles de sumar 2, 5 o 10, començant per un nombre xicotet.",
+      "en": "Use only rules that add 2, 5 or 10, starting from a small number.",
+      "fr": "Utilisez seulement des règles qui ajoutent 2, 5 ou 10, en partant d'un petit nombre.",
+      "ar": "استعملوا فقط قواعد تضيف 2 أو 5 أو 10، وابدؤوا بعدد صغير."
+    },
+    "masDificil": {
+      "es": "Probad una regla de dos pasos, como «doblar y sumar 1». ¿Cómo se descubre cuando los saltos no son iguales?",
+      "va": "Proveu una regla de dos passos, com «doblar i sumar 1». Com es descobrix quan els salts no són iguals?",
+      "en": "Try a two-step rule, such as “double and add 1”. How can you find it when the jumps are not all the same?",
+      "fr": "Essayez une règle en deux temps, comme « doubler puis ajouter 1 ». Comment la découvrir quand les écarts ne sont pas égaux ?",
+      "ar": "جرّبوا قاعدة من خطوتين، مثل «ضاعفوا ثم أضيفوا 1». كيف نكتشفها عندما لا تكون القفزات متساوية؟"
+    },
+    "paraQueSirve": {
+      "es": "Buscar lo que se repite y comprobarlo con todos los casos es una forma de pensar que sirve en matemáticas, en música y al programar.",
+      "va": "Buscar el que es repetix i comprovar-ho amb tots els casos és una manera de pensar que servix en matemàtiques, en música i quan es programa.",
+      "en": "Looking for what repeats and checking it against every case is a way of thinking that helps in maths, in music and in coding.",
+      "fr": "Chercher ce qui se répète et le vérifier sur tous les cas est une façon de penser utile en maths, en musique et en programmation.",
+      "ar": "البحث عمّا يتكرّر والتحقّق منه في كل الحالات طريقة تفكير تفيد في الرياضيات والموسيقى والبرمجة."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "La secuencia 4, 11, 18, 25 sigue siempre igual. ¿Qué número va en el octavo lugar?",
+        "va": "La seqüència 4, 11, 18, 25 continua sempre igual. Quin nombre va en el huité lloc?",
+        "en": "The sequence 4, 11, 18, 25 carries on in the same way. Which number is in eighth place?",
+        "fr": "La suite 4, 11, 18, 25 continue toujours de la même façon. Quel nombre est à la huitième place ?",
+        "ar": "المتتالية 4، 11، 18، 25 تستمر بالطريقة نفسها. ما العدد في المكان الثامن؟"
+      },
+      "pista": {
+        "es": "Mira cuánto se salta cada vez. ¿Cuántos saltos hay del primer número al octavo?",
+        "va": "Mira quant se salta cada vegada. Quants salts hi ha del primer nombre al huité?",
+        "en": "Look at the size of each jump. How many jumps are there from the first number to the eighth?",
+        "fr": "Regarde la taille de chaque saut. Combien de sauts y a-t-il du premier nombre au huitième ?",
+        "ar": "لننظر إلى مقدار كل قفزة. كم قفزة من العدد الأول إلى الثامن؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 + 7 × 7",
+        "resultado": 53,
+        "unidad": "unidades",
+        "texto": {
+          "es": "El 53.",
+          "va": "El 53.",
+          "en": "53.",
+          "fr": "C'est 53.",
+          "ar": "العدد 53."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una secuencia que salte de 9 en 9 y pregunta por un lugar lejano.",
+        "va": "Inventa tu una seqüència que salte de 9 en 9 i pregunta per un lloc llunyà.",
+        "en": "Make up a sequence that jumps in nines and ask about a place far along.",
+        "fr": "Invente une suite qui avance de 9 en 9 et demande quel nombre est à une place éloignée.",
+        "ar": "لنخترع متتالية تقفز 9 كل مرة ونسأل عن مكان بعيد فيها."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Con 1 mesa se sientan 6 personas. Cada mesa que se añade en fila deja sitio para 4 más. ¿Cuántas caben con 5 mesas?",
+        "va": "Amb 1 taula s'asseuen 6 persones. Cada taula que s'afig en fila deixa lloc per a 4 més. Quantes en caben amb 5 taules?",
+        "en": "One table seats 6 people. Each table added in a row makes room for 4 more. How many can sit with 5 tables?",
+        "fr": "Avec 1 table, 6 personnes peuvent s'asseoir. Chaque table ajoutée à la suite fait de la place pour 4 de plus. Combien avec 5 tables ?",
+        "ar": "تتسع طاولة واحدة لـ6 أشخاص. وكل طاولة تُضاف في الصف تزيد مكانًا لـ4. كم شخصًا تتسع 5 طاولات؟"
+      },
+      "pista": {
+        "es": "Haz una lista: 1 mesa, 2 mesas, 3 mesas… ¿Cuántas mesas añades a la primera?",
+        "va": "Fes una llista: 1 taula, 2 taules, 3 taules… Quantes taules afigs a la primera?",
+        "en": "Make a list: 1 table, 2 tables, 3 tables… How many tables do you add to the first one?",
+        "fr": "Fais une liste : 1 table, 2 tables, 3 tables… Combien de tables ajoutes-tu à la première ?",
+        "ar": "لنكتب قائمة: طاولة، طاولتان، 3 طاولات… كم طاولة نضيف إلى الأولى؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 + 4 × 4",
+        "resultado": 22,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Caben 22 personas.",
+          "va": "En caben 22 persones.",
+          "en": "22 people can sit.",
+          "fr": "22 personnes peuvent s'asseoir.",
+          "ar": "تتسع لـ22 شخصًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo que crezca siempre lo mismo, como una fila de casas de palillos.",
+        "va": "Inventa'n tu una amb alguna cosa que cresca sempre igual, com una fila de cases de furgadents.",
+        "en": "Make one up with something that always grows by the same amount, like a row of matchstick houses.",
+        "fr": "Invente une question avec quelque chose qui grandit toujours pareil, comme une rangée de maisons en bâtonnets.",
+        "ar": "لنخترع مسألة عن شيء يزيد بالمقدار نفسه كل مرة، مثل صف من بيوت من العيدان."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Una cuenta atrás empieza en 200 y baja de 15 en 15. ¿Cuál es el sexto número que se dice?",
+        "va": "Un compte arrere comença en 200 i baixa de 15 en 15. Quin és el sisé nombre que es diu?",
+        "en": "A countdown starts at 200 and goes down in steps of 15. What is the sixth number you say?",
+        "fr": "Un compte à rebours part de 200 et descend de 15 en 15. Quel est le sixième nombre qu'on dit ?",
+        "ar": "عدّ تنازلي يبدأ من 200 وينقص 15 كل مرة. ما العدد السادس الذي نقوله؟"
+      },
+      "pista": {
+        "es": "El 200 es el primero. ¿Cuántas veces quitas 15 para llegar al sexto?",
+        "va": "El 200 és el primer. Quantes vegades lleves 15 per a arribar al sisé?",
+        "en": "200 is the first one. How many times do you take away 15 to reach the sixth?",
+        "fr": "200 est le premier. Combien de fois enlèves-tu 15 pour arriver au sixième ?",
+        "ar": "العدد 200 هو الأول. كم مرة نطرح 15 لنصل إلى السادس؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "200 - 5 × 15",
+        "resultado": 125,
+        "unidad": "unidades",
+        "texto": {
+          "es": "El 125.",
+          "va": "El 125.",
+          "en": "125.",
+          "fr": "C'est 125.",
+          "ar": "العدد 125."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una cuenta atrás que acabe justo en 0.",
+        "va": "Inventa tu un compte arrere que acabe just en 0.",
+        "en": "Make up a countdown that ends exactly on 0.",
+        "fr": "Invente un compte à rebours qui finit pile sur 0.",
+        "ar": "لنخترع عدًّا تنازليًا ينتهي عند 0 تمامًا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 8,
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Para recordar: en un camino pones un farolillo cada 8 metros y una maceta cada 12. Al principio hay uno de cada. ¿A cuántos metros vuelven a coincidir?",
+        "va": "Per a recordar: en un camí poses un fanalet cada 8 metres i un cossiol cada 12. Al principi n'hi ha un de cada. A quants metres tornen a coincidir?",
+        "en": "Let's remember: along a path you put a lantern every 8 metres and a flowerpot every 12. There is one of each at the start. After how many metres do they coincide again?",
+        "fr": "Pour se souvenir : le long d'un chemin, tu places un lampion tous les 8 mètres et un pot de fleurs tous les 12. Au départ, il y en a un de chaque. À combien de mètres se retrouvent-ils ensemble ?",
+        "ar": "لنتذكّر: على طول ممر، تضعون فانوسًا كل 8 أمتار وأصيص زهور كل 12 مترًا. في البداية يوجد واحد من كل منهما. بعد كم مترًا يلتقيان من جديد؟"
+      },
+      "pista": {
+        "es": "Escribe los múltiplos de 8 y los de 12, y busca el primero que esté en las dos listas.",
+        "va": "Escriu els múltiples (múltiplos) de 8 i els de 12, i busca el primer que estiga en les dues llistes.",
+        "en": "Write the multiples (múltiplos) of 8 and of 12, and look for the first one in both lists.",
+        "fr": "Écris les multiples (múltiplos) de 8 et ceux de 12, et cherche le premier qui est dans les deux listes.",
+        "ar": "لنكتب مضاعفات (múltiplos) 8 و12، ونبحث عن أول عدد موجود في القائمتين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12 × 2",
+        "resultado": 24,
+        "unidad": "m",
+        "texto": {
+          "es": "A los 24 metros.",
+          "va": "Als 24 metres.",
+          "en": "After 24 metres.",
+          "fr": "À 24 mètres.",
+          "ar": "بعد 24 مترًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos cosas que se repitan a lo largo de un camino.",
+        "va": "Inventa'n tu una amb dues coses que es repetisquen al llarg d'un camí.",
+        "en": "Make one up with two things that repeat along a path.",
+        "fr": "Invente une question avec deux choses qui se répètent le long d'un chemin.",
+        "ar": "لنخترع مسألة عن شيئين يتكرّران على طول طريق."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Una secuencia empieza así: 2, 4. Yo digo que sigue el 6 y tú podrías decir que el 8. ¿Podemos tener razón los dos? Explícamelo.",
+        "va": "Una seqüència comença així: 2, 4. Jo dic que seguix el 6 i tu podries dir que el 8. Podem tindre raó tots dos? Explica-m'ho.",
+        "en": "A sequence starts like this: 2, 4. I say 6 comes next and you might say 8. Can we both be right? Explain it to me.",
+        "fr": "Une suite commence ainsi : 2, 4. Je dis que le suivant est 6 et tu pourrais dire 8. Peut-on avoir raison tous les deux ? Explique-le-moi.",
+        "ar": "متتالية تبدأ هكذا: 2، 4. أقول إن التالي 6، وقد تقولون إنه 8. هل يمكن أن يكون القولان صحيحين؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿De cuántas maneras se puede pasar del 2 al 4?».",
+        "va": "Si no sap per on començar: «De quantes maneres es pot passar del 2 al 4?».",
+        "en": "If they don't know where to start: “How many ways are there to get from 2 to 4?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « De combien de façons peut-on passer de 2 à 4 ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «بكم طريقة يمكن الانتقال من 2 إلى 4؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que con dos números caben varias reglas: sumar 2 o doblar. Podéis seguir con: «¿Qué tercer número te haría decidir?».",
+          "va": "Val si veu que amb dos nombres hi caben diverses regles: sumar 2 o doblar. Podeu continuar amb: «Quin tercer nombre et faria decidir?».",
+          "en": "It works if they see that two numbers fit more than one rule: add 2 or double. You can carry on with: “Which third number would help you decide?”.",
+          "fr": "L'idée y est si votre enfant voit qu'avec deux nombres, plusieurs règles conviennent : ajouter 2 ou doubler. Ensuite : « Quel troisième nombre te ferait choisir ? ».",
+          "ar": "يكفي أن يُلاحَظ أن عددين يقبلان أكثر من قاعدة: إضافة 2 أو المضاعفة. ويمكنكم المتابعة بسؤال: «ما العدد الثالث الذي يساعد على الاختيار؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "8ff43d52a082"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "8ff43d52a082"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "8ff43d52a082"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "8ff43d52a082"
+      }
+    }
+  }
+}

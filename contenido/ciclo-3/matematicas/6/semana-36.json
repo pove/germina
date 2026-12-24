@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s36",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 36,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Muchas, muchas tiradas",
+    "va": "Moltes, moltes tirades",
+    "en": "Lots and lots of throws",
+    "fr": "Beaucoup, beaucoup de lancers",
+    "ar": "رميات كثيرة كثيرة"
+  },
+  "objetivo": {
+    "es": "Esta semana comparan lo que esperan que salga con lo que sale de verdad, y ven qué pasa cuando se juntan muchas tiradas.",
+    "va": "Aquesta setmana comparen el que esperen que isca amb el que ix de veres, i veuen què passa quan s'ajunten moltes tirades.",
+    "en": "This week they compare what they expect to come up with what really comes up, and see what happens when many throws are added together.",
+    "fr": "Cette semaine, on compare ce qu'on attend avec ce qui sort vraiment, et on regarde ce qui se passe quand on réunit beaucoup de lancers.",
+    "ar": "هذا الأسبوع يقارنون بين ما يتوقّعون ظهوره وما يظهر فعلًا، ويرون ماذا يحدث حين تُجمع رميات كثيرة."
+  },
+  "comoAyudar": {
+    "es": "Preguntad antes de cada tanda «¿qué esperas que salga?» y después «¿te sorprende?». No hace falta que coincida.",
+    "va": "Pregunteu abans de cada tanda «què esperes que isca?» i després «et sorprén?». No cal que coincidisca.",
+    "en": "Before each round ask “What do you expect to come up?” and afterwards “Are you surprised?”. It is fine if the two do not match.",
+    "fr": "Avant chaque série, demandez « qu'est-ce que tu attends ? » puis « est-ce que cela te surprend ? ». Pas besoin que cela coïncide.",
+    "ar": "اسألوا قبل كل جولة: «ماذا تتوقّعون أن يظهر؟» وبعدها: «هل فاجأكم ذلك؟». لا يلزم أن يتطابقا."
+  },
+  "saberes": [
+    "matematicas.probabilidad.laplace-estimacion",
+    "matematicas.probabilidad.estimacion",
+    "matematicas.probabilidad.aleatorio"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.3.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Cien monedas al aire",
+      "va": "Cent monedes a l'aire",
+      "en": "A hundred coins in the air",
+      "fr": "Cent pièces en l'air",
+      "ar": "مئة قطعة في الهواء"
+    },
+    "material": [
+      {
+        "es": "10 monedas iguales",
+        "va": "10 monedes iguals",
+        "en": "10 identical coins",
+        "fr": "10 pièces identiques",
+        "ar": "10 قطع نقدية متماثلة"
+      },
+      {
+        "es": "Un vaso de plástico",
+        "va": "Un got de plàstic",
+        "en": "A plastic cup",
+        "fr": "Un gobelet en plastique",
+        "ar": "كأس بلاستيكية"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 14,
+    "pasos": [
+      {
+        "pictograma": "monedas",
+        "texto": {
+          "es": "Antes de empezar, cada persona dice cuántas caras cree que saldrán en 100 monedas. Haced una tabla: tirada, caras, caras acumuladas y monedas tiradas.",
+          "va": "Abans de començar, cada persona diu quantes cares creu que eixiran en 100 monedes. Feu una taula: tirada, cares, cares acumulades i monedes tirades.",
+          "en": "Before starting, each person says how many heads they think will come up in 100 coins. Make a table: throw, heads, running total of heads, coins thrown.",
+          "fr": "Avant de commencer, chaque personne dit combien de faces sortiront sur 100 pièces. Faites un tableau : lancer, faces, total des faces, pièces lancées.",
+          "ar": "قبل البدء، يقول كل شخص كم وجهًا يظن أن يظهر في 100 قطعة. اعملوا جدولًا: الرمية، عدد الوجوه، مجموع الوجوه، عدد القطع المرمية."
+        }
+      },
+      {
+        "pictograma": "vaso",
+        "texto": {
+          "es": "Agitad las 10 monedas en el vaso, volcadlas y contad las caras. Apuntadlas y sumadlas a las anteriores. Repetid 10 veces.",
+          "va": "Sacsegeu les 10 monedes en el got, aboqueu-les i compteu les cares. Apunteu-les i sumeu-les a les anteriors. Repetiu-ho 10 vegades.",
+          "en": "Shake the 10 coins in the cup, tip them out and count the heads. Write the number down and add it to the earlier ones. Do this 10 times.",
+          "fr": "Secouez les 10 pièces dans le gobelet, renversez-les et comptez les faces. Notez et ajoutez au total. Recommencez 10 fois.",
+          "ar": "هزّوا القطع العشر في الكأس وأفرغوها وعدّوا الوجوه. سجّلوا العدد وأضيفوه إلى ما سبق. كرّروا ذلك 10 مرات."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Comparad las caras acumuladas con la mitad de las monedas tiradas: 5 de 10, 10 de 20… hasta 50 de 100. ¿Qué os sorprendería más: 3 caras de diferencia en 10 monedas o en 100?",
+          "va": "Compareu les cares acumulades amb la meitat de les monedes tirades: 5 de 10, 10 de 20… fins a 50 de 100. Què vos sorprendria més: 3 cares de diferència en 10 monedes o en 100?",
+          "en": "Compare the running total of heads with half the coins thrown: 5 out of 10, 10 out of 20… up to 50 out of 100. Which would surprise you more: being 3 heads away in 10 coins or in 100?",
+          "fr": "Comparez le total des faces avec la moitié des pièces lancées : 5 sur 10, 10 sur 20… jusqu'à 50 sur 100. Qu'est-ce qui vous étonnerait le plus : 3 faces d'écart sur 10 pièces ou sur 100 ?",
+          "ar": "قارنوا مجموع الوجوه بنصف القطع المرمية: 5 من 10، 10 من 20… حتى 50 من 100. أيهما يفاجئكم أكثر: فرق 3 وجوه في 10 قطع أم في 100؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Tirad 5 veces las 10 monedas y comparad el total con la mitad de 50.",
+      "va": "Tireu 5 vegades les 10 monedes i compareu el total amb la meitat de 50.",
+      "en": "Throw the 10 coins 5 times and compare the total with half of 50.",
+      "fr": "Lancez les 10 pièces 5 fois et comparez le total avec la moitié de 50.",
+      "ar": "ارموا القطع العشر 5 مرات وقارنوا المجموع بنصف 50."
+    },
+    "masDificil": {
+      "es": "Escribid en cada fila la parte de caras, como fracción de las monedas tiradas, y dibujad cómo va cambiando en un gráfico.",
+      "va": "Escriviu en cada fila la part de cares, com a fracció de les monedes tirades, i dibuixeu com va canviant en un gràfic.",
+      "en": "On each row write the share of heads as a fraction of the coins thrown, and draw how it changes on a graph.",
+      "fr": "Sur chaque ligne, écrivez la part de faces en fraction des pièces lancées, et dessinez son évolution sur un graphique.",
+      "ar": "اكتبوا في كل سطر حصة الوجوه على شكل كسر من القطع المرمية، وارسموا تغيّرها في مخطط."
+    },
+    "paraQueSirve": {
+      "es": "En 10 monedas puede salir algo muy lejos de la mitad. Al juntar muchas, la parte de caras suele acercarse a {{1/2}}.",
+      "va": "En 10 monedes pot eixir una cosa molt lluny de la meitat. En ajuntar-ne moltes, la part de cares sol acostar-se a {{1/2}}.",
+      "en": "With 10 coins the result can be far from half. When many are added together, the share of heads usually gets close to {{1/2}}.",
+      "fr": "Avec 10 pièces, le résultat peut être très loin de la moitié. En en réunissant beaucoup, la part de faces s'approche souvent de {{1/2}}.",
+      "ar": "في 10 قطع قد تأتي النتيجة بعيدة جدًا عن النصف. وعند جمع رميات كثيرة تقترب حصة الوجوه عادةً من {{1/2}}."
+    },
+    "aviso": {
+      "es": "Las monedas son pequeñas: guardadlas lejos de hermanos o hermanas pequeños.",
+      "va": "Les monedes són menudes: guardeu-les lluny de germans o germanes menuts.",
+      "en": "Coins are small: keep them away from younger brothers and sisters.",
+      "fr": "Les pièces sont petites : gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "القطع النقدية صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Si tiras una moneda 200 veces, ¿cuántas caras esperarías, más o menos? ¿Saldrán exactamente esas?",
+        "va": "Si tires una moneda 200 vegades, quantes cares esperaries, més o menys? Eixiran exactament eixes?",
+        "en": "If you toss a coin 200 times, roughly how many heads would you expect? Will you get exactly that many?",
+        "fr": "Si tu lances une pièce 200 fois, combien de faces attendrais-tu, à peu près ? Est-ce qu'il y en aura exactement autant ?",
+        "ar": "إذا رميتم قطعة نقدية 200 مرة، كم وجهًا تتوقّعون تقريبًا؟ وهل سيظهر هذا العدد بالضبط؟"
+      },
+      "pista": {
+        "es": "¿Qué probabilidad tiene la cara en una tirada? Piensa qué parte de las 200 es.",
+        "va": "Quina probabilitat (probabilidad) té la cara en una tirada? Pensa quina part de les 200 és.",
+        "en": "What is the probability (probabilidad) of heads on one toss? Think what share of the 200 that is.",
+        "fr": "Quelle est la probabilité (probabilidad) d'obtenir face à un lancer ? Pense à la part des 200 que cela représente.",
+        "ar": "ما احتمال (probabilidad) ظهور الوجه في رمية واحدة؟ لنفكّر أي حصة من 200 تكون."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "200 : 2",
+        "resultado": 100,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unas 100, aunque casi nunca justo 100.",
+          "va": "Unes 100, encara que quasi mai justament 100.",
+          "en": "About 100, though hardly ever exactly 100.",
+          "fr": "Environ 100, mais presque jamais exactement 100.",
+          "ar": "نحو 100، وإن كان نادرًا ما يكون 100 بالضبط."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otro número de tiradas y di qué esperas.",
+        "va": "Inventa'n tu una amb un altre nombre de tirades i digues què esperes.",
+        "en": "Make one up with another number of tosses and say what you expect.",
+        "fr": "Invente une question avec un autre nombre de lancers et dis ce que tu attends.",
+        "ar": "لنخترع مسألة بعدد آخر من الرميات ونقول ما نتوقّع."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Vas a tirar un dado 60 veces. ¿Cuántas veces esperas que salga un 3, más o menos?",
+        "va": "Tiraràs un dau 60 vegades. Quantes vegades esperes que isca un 3, més o menys?",
+        "en": "You are going to roll a die 60 times. Roughly how many times do you expect a 3?",
+        "fr": "Tu vas lancer un dé 60 fois. Combien de fois attends-tu un 3, à peu près ?",
+        "ar": "سترمون حجر نرد 60 مرة. كم مرة تقريبًا تتوقّعون ظهور العدد 3؟"
+      },
+      "pista": {
+        "es": "¿Cuántas caras tiene el dado? ¿Hay alguna con más posibilidades que otra?",
+        "va": "Quantes cares té el dau? N'hi ha alguna amb més possibilitats que una altra?",
+        "en": "How many faces does the die have? Is any face more likely than another?",
+        "fr": "Combien de faces a le dé ? Une face a-t-elle plus de chances qu'une autre ?",
+        "ar": "كم وجهًا للنرد؟ وهل أحد الأوجه أوفر حظًّا من غيره؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "60 : 6",
+        "resultado": 10,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unas 10 veces.",
+          "va": "Unes 10 vegades.",
+          "en": "About 10 times.",
+          "fr": "Environ 10 fois.",
+          "ar": "نحو 10 مرات."
+        }
+      },
+      "inventala": {
+        "es": "Pregunta cuántas veces saldrá un número par y explica cómo lo sabes.",
+        "va": "Pregunta quantes vegades eixirà un nombre parell i explica com ho saps.",
+        "en": "Ask how many times an even number will come up and explain how you know.",
+        "fr": "Demande combien de fois sortira un nombre pair et explique comment tu le sais.",
+        "ar": "لنسأل كم مرة سيظهر عدد زوجي ونشرح كيف عرفنا."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Irene tira una moneda 5 veces y salen 5 caras. Dice: «Ahora toca cruz seguro». ¿Qué le dirías?",
+        "va": "Irene tira una moneda 5 vegades i ixen 5 cares. Diu: «Ara toca creu segur». Què li diries?",
+        "en": "Irene tosses a coin 5 times and gets 5 heads. She says: “Now it is bound to be tails.” What would you tell her?",
+        "fr": "Irene lance une pièce 5 fois et obtient 5 faces. Elle dit : « Maintenant, c'est sûrement pile. » Que lui dirais-tu ?",
+        "ar": "ترمي إيريني قطعة نقدية 5 مرات فيظهر الوجه 5 مرات. تقول: «الآن ستظهر الكتابة حتمًا». ماذا تقولون لها؟"
+      },
+      "pista": {
+        "es": "Piensa en la moneda: ¿puede saber lo que salió antes?",
+        "va": "Pensa en la moneda: pot saber el que ha eixit abans?",
+        "en": "Think about the coin: can it know what came up before?",
+        "fr": "Pense à la pièce : peut-elle savoir ce qui est sorti avant ?",
+        "ar": "لنفكّر في القطعة نفسها: هل يمكنها أن تعرف ما ظهر قبل ذلك؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No es seguro: la moneda no recuerda, y en la siguiente tirada cara y cruz siguen teniendo {{1/2}}. Preguntad: «¿Qué ha cambiado en la moneda?».",
+          "va": "No és segur: la moneda no recorda, i en la tirada següent cara i creu continuen tenint {{1/2}}. Pregunteu: «Què ha canviat en la moneda?».",
+          "en": "It is not certain: the coin has no memory, and on the next toss heads and tails still have {{1/2}} each. Ask: “What has changed about the coin?”.",
+          "fr": "Ce n'est pas certain : la pièce n'a pas de mémoire, et au lancer suivant face et pile ont toujours {{1/2}}. Demandez : « qu'est-ce qui a changé dans la pièce ? ».",
+          "ar": "ليس ذلك مؤكّدًا: القطعة لا تتذكّر، وفي الرمية التالية يبقى لكل من الوجه والكتابة {{1/2}}. اسألوا: «ما الذي تغيّر في القطعة؟»."
+        }
+      },
+      "inventala": {
+        "es": "Inventa otra frase sobre el azar que suene bien pero no sea verdad.",
+        "va": "Inventa una altra frase sobre l'atzar que sone bé però no siga veritat.",
+        "en": "Make up another sentence about chance that sounds right but is not true.",
+        "fr": "Invente une autre phrase sur le hasard qui sonne bien mais n'est pas vraie.",
+        "ar": "لنخترع جملة أخرى عن الصدفة تبدو صحيحة وليست كذلك."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 19,
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Para recordar: una tienda de campaña cuesta 120 € y tiene un {{30 %}} de descuento. ¿Cuánto cuesta ahora?",
+        "va": "Per a recordar: una tenda de campanya costa 120 € i té un {{30 %}} de descompte (descuento). Quant costa ara?",
+        "en": "Let's remember: a tent costs 120 € and has a {{30 %}} discount (descuento). How much does it cost now?",
+        "fr": "Pour se souvenir : une tente coûte 120 € et il y a {{30 %}} de réduction (descuento). Combien coûte-t-elle maintenant ?",
+        "ar": "لنتذكّر: خيمة ثمنها 120 € وعليها تخفيض (descuento) قدره {{30 %}}. كم ثمنها الآن؟"
+      },
+      "pista": {
+        "es": "Calcula primero el {{10 %}}. ¿Cuántas veces lo necesitas? ¿Qué haces después con el precio?",
+        "va": "Calcula primer el {{10 %}}. Quantes vegades el necessites? Què fas després amb el preu?",
+        "en": "Work out {{10 %}} first. How many times do you need it? What do you do with the price next?",
+        "fr": "Calcule d'abord {{10 %}}. Combien de fois en as-tu besoin ? Que fais-tu ensuite avec le prix ?",
+        "ar": "لنحسب أولًا {{10 %}}. كم مرة نحتاجها؟ وماذا نفعل بعد ذلك بالثمن؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "120 - 30 % × 120",
+        "resultado": 84,
+        "unidad": "euros",
+        "texto": {
+          "es": "Cuesta 84 €.",
+          "va": "Costa 84 €.",
+          "en": "It costs 84 €.",
+          "fr": "Elle coûte 84 €.",
+          "ar": "ثمنها 84 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una rebaja con un precio redondo.",
+        "va": "Inventa tu una rebaixa amb un preu redó.",
+        "en": "Make up a sale with a round price.",
+        "fr": "Invente une réduction avec un prix rond.",
+        "ar": "لنخترع تخفيضًا على ثمن سهل."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿De qué te fías más para saber si una moneda está equilibrada: de 10 tiradas o de 1000? Explícame por qué.",
+        "va": "De què et fies més per a saber si una moneda està equilibrada: de 10 tirades o de 1000? Explica'm per què.",
+        "en": "What would you trust more to tell whether a coin is fair: 10 tosses or 1000? Explain why.",
+        "fr": "Pour savoir si une pièce est équilibrée, à quoi te fierais-tu davantage : à 10 lancers ou à 1000 ? Explique pourquoi.",
+        "ar": "لمعرفة هل القطعة النقدية متوازنة، بمَ تثقون أكثر: بعشر رميات أم بألف؟ اشرحوا لي السبب."
+      },
+      "pista": {
+        "es": "Si duda, recordad juntos cómo cambiaba la cuenta en las primeras tiradas del reto y al final.",
+        "va": "Si dubta, recordeu junts com canviava el compte en les primeres tirades del repte i al final.",
+        "en": "If in doubt, recall together how the count changed in the first throws of the challenge and at the end.",
+        "fr": "En cas d'hésitation, rappelez-vous ensemble comment le compte changeait aux premiers lancers du défi et à la fin.",
+        "ar": "عند التردّد، تذكّروا معًا كيف كانت الأعداد تتغيّر في الرميات الأولى من التحدي وفي آخرها."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que con pocas tiradas el azar puede engañar y con muchas la parte de caras suele quedar cerca de la mitad. Preguntad: «¿8 caras de 10 te extrañarían? ¿Y 800 de 1000?».",
+          "va": "Val si conta que amb poques tirades l'atzar pot enganyar i amb moltes la part de cares sol quedar prop de la meitat. Pregunteu: «8 cares de 10 t'estranyarien? I 800 de 1000?».",
+          "en": "It works if they say that with few tosses chance can mislead, and with many the share of heads usually stays near half. Ask: “Would 8 heads in 10 surprise you? And 800 in 1000?”.",
+          "fr": "L'idée y est si votre enfant dit qu'avec peu de lancers le hasard peut tromper, et qu'avec beaucoup la part de faces reste souvent près de la moitié. Demandez : « 8 faces sur 10 t'étonneraient ? Et 800 sur 1000 ? ».",
+          "ar": "يكفي أن يقال إن الرميات القليلة قد تخدع، أما مع الكثيرة فتبقى حصة الوجوه عادةً قرب النصف. اسألوا: «هل تستغربون 8 وجوه من 10؟ وماذا عن 800 من 1000؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "094296f136ea"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "094296f136ea"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "094296f136ea"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "094296f136ea"
+      }
+    }
+  }
+}

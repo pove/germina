@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.v10",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "verano": 10,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Sesenta tiradas",
+    "va": "Seixanta tirades",
+    "en": "Sixty rolls",
+    "fr": "Soixante lancers",
+    "ar": "ستون رمية"
+  },
+  "objetivo": {
+    "es": "En verano, tirar un dado muchas veces permite hacer una predicción, contar lo que sale y ver que el azar no siempre hace lo que se espera.",
+    "va": "A l'estiu, tirar un dau moltes vegades permet fer una predicció, comptar el que ix i veure que l'atzar (azar) no sempre fa el que s'espera.",
+    "en": "In summer, rolling a die many times lets them make a prediction, count what comes up and see that chance (azar) does not always do what is expected.",
+    "fr": "En été, lancer un dé de nombreuses fois permet de faire une prévision, de compter ce qui sort et de voir que le hasard (azar) ne fait pas toujours ce qu'on attend.",
+    "ar": "في الصيف، يتيح رمي النرد مرات كثيرة وضع توقّع وعدّ ما يظهر، وملاحظة أن الصدفة (azar) لا تفعل دائمًا ما ننتظره."
+  },
+  "comoAyudar": {
+    "es": "Antes de mirar el recuento, preguntad «¿qué creías que iba a pasar, y por qué?». No hace falta que la predicción salga.",
+    "va": "Abans de mirar el recompte, pregunteu «què creies que passaria, i per què?». No cal que la predicció es complisca.",
+    "en": "Before looking at the count, ask “What did you think would happen, and why?”. The prediction need not come true.",
+    "fr": "Avant de regarder le décompte, demandez « qu'est-ce que tu pensais qu'il arriverait, et pourquoi ? ». La prévision n'est pas obligée de se réaliser.",
+    "ar": "قبل النظر إلى العدّ، اسألوا: «ماذا كنتم تتوقّعون أن يحدث، ولماذا؟». ولا يلزم أن يتحقّق التوقّع."
+  },
+  "saberes": [
+    "matematicas.probabilidad.estimacion",
+    "matematicas.probabilidad.aleatorio",
+    "matematicas.probabilidad.suceso"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.3.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "¿Cuántos seises saldrán?",
+      "va": "Quants sisos eixiran?",
+      "en": "How many sixes will there be?",
+      "fr": "Combien de six sortiront ?",
+      "ar": "كم مرة سيظهر العدد 6؟"
+    },
+    "material": [
+      {
+        "es": "Un dado (o seis papelitos numerados en una bolsa)",
+        "va": "Un dau (o sis paperets numerats en una bossa)",
+        "en": "A die (or six numbered pieces of paper in a bag)",
+        "fr": "Un dé (ou six petits papiers numérotés dans un sac)",
+        "ar": "حجر نرد (أو ست أوراق صغيرة مرقّمة في كيس)"
+      },
+      {
+        "es": "Un vaso para agitar el dado",
+        "va": "Un got per a agitar el dau",
+        "en": "A cup to shake the die in",
+        "fr": "Un gobelet pour secouer le dé",
+        "ar": "كأس لخضّ النرد"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Cada persona predice cuántas veces saldrá el 6 en 60 tiradas, lo escribe y explica por qué.",
+          "va": "Cada persona fa una predicció de quantes vegades eixirà el 6 en 60 tirades, l'escriu i explica per què.",
+          "en": "Each person predicts how many times 6 will come up in 60 rolls, writes it down and explains why.",
+          "fr": "Chaque personne prévoit combien de fois le 6 sortira en 60 lancers, le note et explique pourquoi.",
+          "ar": "يتوقّع كل شخص كم مرة سيظهر العدد 6 في 60 رمية، ويكتب توقّعه ويشرح سببه."
+        }
+      },
+      {
+        "pictograma": "dado",
+        "texto": {
+          "es": "Repartid las 60 tiradas. Tirad por turnos y haced una raya por cada resultado en una tabla del 1 al 6, agrupando de cinco en cinco.",
+          "va": "Repartiu les 60 tirades. Tireu per torns i feu una ratlla per cada resultat en una taula de l'1 al 6, agrupant de cinc en cinc.",
+          "en": "Share out the 60 rolls. Take turns and make a tally mark for each result in a table from 1 to 6, grouped in fives.",
+          "fr": "Partagez les 60 lancers. Lancez chacun à votre tour et notez un bâton par résultat dans un tableau de 1 à 6, par paquets de cinq.",
+          "ar": "تقاسموا الرميات الستين. ارموا بالتناوب، وضعوا خطًّا لكل نتيجة في جدول من 1 إلى 6، في مجموعات من خمسة."
+        }
+      },
+      {
+        "pictograma": "barras",
+        "texto": {
+          "es": "Contad cada fila y comprobad que entre todas suman 60. Dibujad una columna por número.",
+          "va": "Compteu cada fila i comproveu que entre totes sumen 60. Dibuixeu una columna per nombre.",
+          "en": "Count each row and check that they add up to 60. Draw a column for each number.",
+          "fr": "Comptez chaque ligne et vérifiez que le total fait 60. Dessinez une colonne par nombre.",
+          "ar": "عدّوا كل صف وتأكّدوا أن المجموع 60. ارسموا عمودًا لكل عدد."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "¿Quién se ha acercado más? Mirad las seis columnas: ¿son iguales? Decid qué creéis que pasaría con otras 60 tiradas.",
+          "va": "Qui s'ha acostat més? Mireu les sis columnes: són iguals? Digueu què creieu que passaria amb altres 60 tirades.",
+          "en": "Who got closest? Look at the six columns: are they equal? Say what you think would happen with another 60 rolls.",
+          "fr": "Qui a été le plus proche ? Regardez les six colonnes : sont-elles égales ? Dites ce qui se passerait avec 60 autres lancers.",
+          "ar": "من كان توقّعه الأقرب؟ انظروا إلى الأعمدة الستة: هل هي متساوية؟ قولوا ماذا تظنّون أنه سيحدث في 60 رمية أخرى."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Tirad 30 veces y apuntad solo si sale par o impar.",
+      "va": "Tireu 30 vegades i apunteu només si ix parell o imparell.",
+      "en": "Roll 30 times and write down only whether it is even or odd.",
+      "fr": "Lancez 30 fois et notez seulement si le résultat est pair ou impair.",
+      "ar": "ارموا 30 مرة وسجّلوا فقط هل النتيجة زوجية أم فردية."
+    },
+    "masDificil": {
+      "es": "Haced otras 60 tiradas y juntadlas con las primeras. ¿Se parecen más entre sí las columnas con 120?",
+      "va": "Feu 60 tirades més i ajunteu-les amb les primeres. S'assemblen més entre elles les columnes amb 120?",
+      "en": "Do another 60 rolls and add them to the first ones. Are the columns more alike with 120?",
+      "fr": "Faites 60 lancers de plus et ajoutez-les aux premiers. Les colonnes se ressemblent-elles davantage avec 120 ?",
+      "ar": "ارموا 60 رمية أخرى وأضيفوها إلى الأولى. هل تصبح الأعمدة أكثر تقاربًا مع 120؟"
+    },
+    "paraQueSirve": {
+      "es": "Predecir, probar muchas veces y comparar es como se estudia el azar. Ayuda a no creer que un número «ya toca» porque hace rato que no sale.",
+      "va": "Predir, provar moltes vegades i comparar és com s'estudia l'atzar. Ajuda a no creure que un nombre «ja toca» perquè fa estona que no ix.",
+      "en": "Predicting, trying many times and comparing is how chance is studied. It helps them not to believe a number is “due” because it has not come up for a while.",
+      "fr": "Prévoir, essayer souvent et comparer, c'est ainsi qu'on étudie le hasard. Cela évite de croire qu'un nombre « doit sortir » parce qu'on ne l'a pas vu depuis longtemps.",
+      "ar": "التوقّع ثم التجربة مرات كثيرة والمقارنة هي طريقة دراسة الصدفة. وتساعد على عدم الاعتقاد بأن عددًا «حان دوره» لأنه غاب مدة."
+    },
+    "aviso": {
+      "es": "El dado, lejos de hermanos o hermanas pequeños.",
+      "va": "El dau, lluny de germans o germanes xicotets.",
+      "en": "Keep the die away from younger brothers and sisters.",
+      "fr": "Gardez le dé loin des petits frères et sœurs.",
+      "ar": "أبعدوا النرد عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Con un dado de 6 caras, ¿es imposible, posible o seguro sacar un 7? ¿Y sacar un número menor que 7?",
+        "va": "Amb un dau de 6 cares, és impossible, possible o segur traure un 7? I traure un nombre menor que 7?",
+        "en": "With a six-sided die, is rolling a 7 impossible, possible or certain? And rolling a number less than 7?",
+        "fr": "Avec un dé à 6 faces, obtenir un 7 est-il impossible, possible ou certain ? Et obtenir un nombre plus petit que 7 ?",
+        "ar": "بحجر نرد من 6 أوجه، هل ظهور العدد 7 مستحيل أم ممكن أم مؤكّد؟ وظهور عدد أصغر من 7؟"
+      },
+      "pista": {
+        "es": "Di en voz alta todo lo que puede salir.",
+        "va": "Digues en veu alta tot el que pot eixir.",
+        "en": "Say out loud everything that can come up.",
+        "fr": "Dis à voix haute tout ce qui peut sortir.",
+        "ar": "لنقل بصوت عالٍ كل ما يمكن أن يظهر."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Sacar un 7 es imposible. Sacar un número menor que 7 es seguro.",
+          "va": "Traure un 7 és impossible. Traure un nombre menor que 7 és segur.",
+          "en": "Rolling a 7 is impossible. Rolling a number less than 7 is certain.",
+          "fr": "Obtenir un 7 est impossible. Obtenir un nombre plus petit que 7 est certain.",
+          "ar": "ظهور 7 مستحيل، وظهور عدد أصغر من 7 مؤكّد."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú algo seguro y algo imposible con un dado.",
+        "va": "Inventa tu una cosa segura i una d'impossible amb un dau.",
+        "en": "Make up something certain and something impossible with a die.",
+        "fr": "Invente un résultat certain et un résultat impossible avec un dé.",
+        "ar": "لنخترع حدثًا مؤكّدًا وآخر مستحيلًا بالنرد."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Tiras un dado 60 veces. Si las seis caras salieran las mismas veces, ¿cuántas veces saldría cada una?",
+        "va": "Tires un dau 60 vegades. Si les sis cares isqueren les mateixes vegades, quantes vegades eixiria cada una?",
+        "en": "You roll a die 60 times. If all six faces came up equally often, how many times would each appear?",
+        "fr": "Tu lances un dé 60 fois. Si les six faces sortaient aussi souvent les unes que les autres, combien de fois chacune apparaîtrait-elle ?",
+        "ar": "ترمون النرد 60 مرة. لو ظهرت الأوجه الستة بالعدد نفسه من المرات، فكم مرة يظهر كل وجه؟"
+      },
+      "pista": {
+        "es": "Reparte las 60 tiradas entre las caras.",
+        "va": "Repartix les 60 tirades entre les cares.",
+        "en": "Share the 60 rolls among the faces.",
+        "fr": "Partage les 60 lancers entre les faces.",
+        "ar": "لنوزّع الرميات الستين على الأوجه."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "60 : 6",
+        "resultado": 10,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unas 10 veces cada una. Al tirar de verdad, lo normal es que no salga justo.",
+          "va": "Unes 10 vegades cada una. Quan es tira de veritat, el normal és que no isca just.",
+          "en": "About 10 times each. When you really roll, it usually does not come out exactly.",
+          "fr": "Environ 10 fois chacune. En lançant pour de vrai, on ne tombe généralement pas pile dessus.",
+          "ar": "نحو 10 مرات لكل وجه. وعند الرمي الفعلي لا يأتي العدد مضبوطًا في الغالب."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con 30 tiradas de una moneda.",
+        "va": "Inventa'n tu una amb 30 tirades d'una moneda.",
+        "en": "Make one up with 30 tosses of a coin.",
+        "fr": "Invente une question avec 30 lancers d'une pièce.",
+        "ar": "لنخترع مسألة عن 30 رمية لقطعة نقدية."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "En 60 tiradas, el 1 ha salido 7 veces, el 2, 13, y las otras cuatro caras, las mismas veces cada una. ¿Cuántas?",
+        "va": "En 60 tirades, l'1 ha eixit 7 vegades, el 2, 13, i les altres quatre cares, les mateixes vegades cada una. Quantes?",
+        "en": "In 60 rolls, 1 came up 7 times, 2 came up 13 times and the other four faces came up equally often. How often?",
+        "fr": "En 60 lancers, le 1 est sorti 7 fois, le 2, 13 fois, et les quatre autres faces, chacune autant de fois. Combien ?",
+        "ar": "في 60 رمية ظهر العدد 1 سبع مرات والعدد 2 ثلاث عشرة مرة، وظهرت الأوجه الأربعة الأخرى بالتساوي. كم مرة ظهر كل منها؟"
+      },
+      "pista": {
+        "es": "¿Cuántas tiradas quedan para las otras cuatro caras?",
+        "va": "Quantes tirades queden per a les altres quatre cares?",
+        "en": "How many rolls are left for the other four faces?",
+        "fr": "Combien de lancers reste-t-il pour les quatre autres faces ?",
+        "ar": "كم رمية تبقى للأوجه الأربعة الأخرى؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(60 - 7 - 13) : 4",
+        "resultado": 10,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Cada una ha salido 10 veces.",
+          "va": "Cada una ha eixit 10 vegades.",
+          "en": "Each came up 10 times.",
+          "fr": "Chacune est sortie 10 fois.",
+          "ar": "ظهر كل منها 10 مرات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con los resultados que os han salido.",
+        "va": "Inventa'n tu una amb els resultats que vos han eixit.",
+        "en": "Make one up with the results you got.",
+        "fr": "Invente une question avec les résultats que vous avez obtenus.",
+        "ar": "لنخترع مسألة بالنتائج التي حصلنا عليها."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 7,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar: tienes 75 cuentas y cada pulsera lleva 9. ¿Cuántas pulseras enteras puedes hacer?",
+        "va": "Per a recordar: tens 75 boletes de collar i cada polsera en porta 9. Quantes polseres senceres pots fer?",
+        "en": "Let's remember: you have 75 beads and each bracelet takes 9. How many whole bracelets can you make?",
+        "fr": "Pour se souvenir : tu as 75 perles et chaque bracelet en demande 9. Combien de bracelets entiers peux-tu faire ?",
+        "ar": "لنتذكّر: لديكم 75 خرزة وكل سوار يحتاج إلى 9. كم سوارًا كاملًا يمكن أن تصنعوا؟"
+      },
+      "pista": {
+        "es": "Busca en la tabla del 9 el número más cercano a 75 sin pasarte.",
+        "va": "Busca en la taula del 9 el nombre més pròxim a 75 sense passar-te'n.",
+        "en": "Look in the 9 times table for the number closest to 75 without going over.",
+        "fr": "Cherche dans la table de 9 le nombre le plus proche de 75 sans le dépasser.",
+        "ar": "لنبحث في جدول 9 عن أقرب عدد إلى 75 دون تجاوزه."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(75 - 3) : 9",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "8 pulseras: gastas 72 cuentas y sobran 3.",
+          "va": "8 polseres: en gastes 72 i en sobren 3.",
+          "en": "8 bracelets: you use 72 beads and 3 are left over.",
+          "fr": "8 bracelets : tu utilises 72 perles et il en reste 3.",
+          "ar": "8 أساور: تستعملون 72 خرزة وتبقى 3."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que lo que sobra obligue a usar uno más.",
+        "va": "Inventa'n tu una en què el que sobra obligue a usar-ne un més.",
+        "en": "Make one up where what is left over means you need one more.",
+        "fr": "Invente une question où le reste oblige à en utiliser un de plus.",
+        "ar": "لنخترع مسألة يجعلنا الباقي فيها نحتاج إلى واحد إضافي."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice: «El 6 cuesta más que salga que el 1». ¿Qué le dirías? Convéncele usando lo que habéis contado.",
+        "va": "Algú diu: «El 6 costa més que isca que l'1». Què li diries? Convenç-lo o convenç-la usant el que heu comptat.",
+        "en": "Someone says: “A 6 is harder to get than a 1”. What would you say? Convince them using what you have counted.",
+        "fr": "Quelqu'un dit : « Le 6 sort plus difficilement que le 1. » Que lui répondrais-tu ? Convaincs cette personne avec ce que vous avez compté.",
+        "ar": "يقول شخص: «ظهور 6 أصعب من ظهور 1». ماذا تقولون له؟ أقنعوه بما عددتموه."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Tiene el dado más caras con un 1 que con un 6?».",
+        "va": "Si no sap per on començar: «Té el dau més cares amb un 1 que amb un 6?».",
+        "en": "If they don't know where to start: “Does the die have more faces with a 1 than with a 6?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Le dé a-t-il plus de faces avec un 1 qu'avec un 6 ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «هل في النرد أوجه تحمل 1 أكثر من التي تحمل 6؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si dice que cada número tiene una sola cara y que en pocas tiradas puede salir más uno que otro. Podéis preguntar: «¿Cómo lo comprobarías?».",
+          "va": "Val si diu que cada nombre té una sola cara i que en poques tirades en pot eixir un més que un altre. Podeu preguntar: «Com ho comprovaries?».",
+          "en": "It works if they say each number has just one face and that in a few rolls one may come up more than another. You can ask: “How would you check?”.",
+          "fr": "L'idée y est si votre enfant dit que chaque nombre n'a qu'une face et qu'en peu de lancers l'un peut sortir plus que l'autre. Demandez : « Comment le vérifier ? ».",
+          "ar": "يكفي أن يقال إن لكل عدد وجهًا واحدًا، وإنه في رميات قليلة قد يظهر عدد أكثر من آخر. ويمكنكم أن تسألوا: «كيف نتحقّق من ذلك؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "01cc777f6d38"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "01cc777f6d38"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "01cc777f6d38"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "01cc777f6d38"
+      }
+    }
+  }
+}

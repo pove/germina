@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s09",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 9,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Poner trozos del mismo tamaño",
+    "va": "Posar trossos de la mateixa mida",
+    "en": "Cutting pieces to the same size",
+    "fr": "Des morceaux de même taille",
+    "ar": "قطع من الحجم نفسه"
+  },
+  "objetivo": {
+    "es": "Esta semana comparan y ordenan fracciones como {{3/4}} y {{2/3}} cambiándoles el nombre, sin cambiar la cantidad, hasta que los dos enteros quedan partidos en trozos del mismo tamaño.",
+    "va": "Aquesta setmana comparen i ordenen fraccions (fracciones) com {{3/4}} i {{2/3}} canviant-los el nom, sense canviar la quantitat, fins que els dos enters queden partits en trossos de la mateixa mida.",
+    "en": "This week they compare and order fractions (fracciones) such as {{3/4}} and {{2/3}} by renaming them, without changing the amount, until both wholes are cut into pieces of the same size.",
+    "fr": "Cette semaine, on compare et on ordonne des fractions (fracciones) comme {{3/4}} et {{2/3}} en changeant leur nom, sans changer la quantité, jusqu'à couper les deux unités en morceaux de même taille.",
+    "ar": "هذا الأسبوع يقارنون كسورًا (fracciones) مثل {{3/4}} و{{2/3}} ويرتّبونها بتغيير اسمها دون تغيير الكمية، حتى يُقسم الكاملان إلى قطع من الحجم نفسه."
+  },
+  "comoAyudar": {
+    "es": "Antes de calcular, preguntad «¿cuál crees que es mayor y por qué?». Después, que lo compruebe con un dibujo.",
+    "va": "Abans de calcular, pregunteu «quina creus que és major i per què?». Després, que ho comprove amb un dibuix.",
+    "en": "Before any calculation, ask “Which do you think is bigger, and why?”. Then let them check it with a drawing.",
+    "fr": "Avant tout calcul, demandez « laquelle est la plus grande, à ton avis, et pourquoi ? ». Puis laissez votre enfant vérifier avec un dessin.",
+    "ar": "قبل أي حساب، اسألوا: «أي الكسرين أكبر في رأيكم ولماذا؟». ثم دعوهم يتحققون برسم."
+  },
+  "saberes": [
+    "matematicas.fracciones.equivalentes",
+    "matematicas.fracciones.comparar"
+  ],
+  "criterios": [
+    "matematicas.c3.2.2",
+    "matematicas.c3.5.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "¿Cuál es mayor?",
+      "va": "Quina és major?",
+      "en": "Which is bigger?",
+      "fr": "Laquelle est la plus grande ?",
+      "ar": "أيهما أكبر؟"
+    },
+    "material": [
+      {
+        "es": "Cartas del 1 al 6, dos de cada número",
+        "va": "Cartes de l'1 al 6, dos de cada nombre",
+        "en": "Cards from 1 to 6, two of each",
+        "fr": "Des cartes de 1 à 6, deux de chaque",
+        "ar": "أوراق لعب من 1 إلى 6، اثنتان من كل عدد"
+      },
+      {
+        "es": "Papel de cuadros",
+        "va": "Paper de quadrets",
+        "en": "Squared paper",
+        "fr": "Du papier à carreaux",
+        "ar": "ورقة مربعات"
+      },
+      {
+        "es": "Lápiz y dos colores",
+        "va": "Llapis i dos colors",
+        "en": "A pencil and two colours",
+        "fr": "Un crayon et deux couleurs",
+        "ar": "قلم رصاص ولونان"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "cartas",
+        "texto": {
+          "es": "Cada persona saca dos cartas y forma una fracción: la carta menor arriba y la mayor abajo. Antes de dibujar, decid cuál de las dos fracciones creéis que es mayor.",
+          "va": "Cada persona trau dues cartes i forma una fracció: la carta menor dalt i la major baix. Abans de dibuixar, digueu quina de les dues fraccions creieu que és major.",
+          "en": "Each person draws two cards and makes a fraction: the smaller card on top, the larger one below. Before drawing anything, say which of the two fractions you think is bigger.",
+          "fr": "Chaque personne tire deux cartes et forme une fraction : la plus petite carte en haut, la plus grande en bas. Avant de dessiner, dites laquelle des deux fractions vous semble la plus grande.",
+          "ar": "يسحب كل شخص ورقتين ويكوّن كسرًا: الورقة الأصغر في الأعلى والأكبر في الأسفل. قبل الرسم، قولوا أي الكسرين تظنون أنه أكبر."
+        }
+      },
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Buscad cuántos cuadritos se pueden partir justos por los dos denominadores; por ejemplo, 12 para cuartos y tercios. Dibujad dos tiras iguales de ese largo, una bajo la otra.",
+          "va": "Busqueu quants quadrets es poden partir justos pels dos denominadors; per exemple, 12 per a quarts i terços. Dibuixeu dues tires iguals d'eixa llargària, una davall de l'altra.",
+          "en": "Find a number of squares that both denominators split exactly; for example, 12 for quarters and thirds. Draw two equal strips of that length, one under the other.",
+          "fr": "Cherchez un nombre de carreaux que les deux dénominateurs partagent exactement ; par exemple 12 pour des quarts et des tiers. Dessinez deux bandes égales de cette longueur, l'une sous l'autre.",
+          "ar": "ابحثوا عن عدد من المربعات يقبل القسمة على المقامين تمامًا، مثل 12 للأرباع والأثلاث. ارسموا شريطين متساويين بهذا الطول، أحدهما تحت الآخر."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Cada persona colorea su fracción en su tira. Escribid debajo su nuevo nombre, con el denominador común: la tira más coloreada gana la ronda.",
+          "va": "Cada persona acoloreix la seua fracció en la seua tira. Escriviu davall el seu nom nou, amb el denominador comú: la tira més acolorida guanya la ronda.",
+          "en": "Each person colours their fraction on their strip. Write its new name underneath, with the common denominator: the strip with more colour wins the round.",
+          "fr": "Chaque personne colorie sa fraction sur sa bande. Écrivez dessous son nouveau nom, avec le dénominateur commun : la bande la plus coloriée gagne la manche.",
+          "ar": "يلوّن كل شخص كسره على شريطه. اكتبوا تحته اسمه الجديد بالمقام المشترك: الشريط الأكثر تلوينًا يفوز بالجولة."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Jugad varias rondas. Cuando salga un empate, explicad cómo cartas distintas pueden dar el mismo trozo.",
+          "va": "Jugueu unes quantes rondes. Quan isca un empat, expliqueu com cartes diferents poden donar el mateix tros.",
+          "en": "Play a few rounds. When there is a tie, explain how different cards can give the same amount.",
+          "fr": "Jouez plusieurs manches. En cas d'égalité, expliquez comment des cartes différentes peuvent donner le même morceau.",
+          "ar": "العبوا عدة جولات. وعند التعادل، اشرحوا كيف تعطي أوراق مختلفة الجزء نفسه."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad solo las cartas del 1 al 4.",
+      "va": "Useu només les cartes de l'1 al 4.",
+      "en": "Use only the cards from 1 to 4.",
+      "fr": "Utilisez seulement les cartes de 1 à 4.",
+      "ar": "استعملوا الأوراق من 1 إلى 4 فقط."
+    },
+    "masDificil": {
+      "es": "Sacad tres fracciones y ordenadlas sin dibujar, solo con un denominador común. Comprobad después con las tiras.",
+      "va": "Traieu tres fraccions i ordeneu-les sense dibuixar, només amb un denominador comú. Comproveu després amb les tires.",
+      "en": "Make three fractions and put them in order without drawing, just with a common denominator. Then check with the strips.",
+      "fr": "Formez trois fractions et ordonnez-les sans dessiner, seulement avec un dénominateur commun. Vérifiez ensuite avec les bandes.",
+      "ar": "كوّنوا ثلاثة كسور ورتّبوها دون رسم، بمقام مشترك فقط. ثم تحققوا بالأشرطة."
+    },
+    "paraQueSirve": {
+      "es": "Ver las dos tiras juntas explica por qué hace falta un denominador común: solo se pueden contar trozos iguales. Más adelante servirá para sumarlas.",
+      "va": "Veure les dues tires juntes explica per què fa falta un denominador comú: només es poden comptar trossos iguals. Més avant servirà per a sumar-les.",
+      "en": "Seeing the two strips side by side shows why a common denominator is useful: only equal pieces can be counted together. Later it will help to add fractions.",
+      "fr": "Voir les deux bandes ensemble explique pourquoi un dénominateur commun est utile : on ne peut compter que des morceaux égaux. Cela servira ensuite à additionner.",
+      "ar": "رؤية الشريطين معًا توضّح لماذا نحتاج إلى مقام مشترك: لا يمكن عدّ إلا القطع المتساوية. وسيفيد ذلك لاحقًا في جمع الكسور."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Nora lleva leídos {{2/3}} de un libro y su hermano, {{3/5}} del mismo libro. Para compararlos, escribe lo de Nora en quinceavos. ¿Cuántos son?",
+        "va": "Nora porta llegits {{2/3}} d'un llibre i son germà, {{3/5}} del mateix llibre. Per a comparar-los, escriu el de Nora en quinzens. Quants són?",
+        "en": "Nora has read {{2/3}} of a book and her brother {{3/5}} of the same book. To compare them, write Nora's share in fifteenths. How many is it?",
+        "fr": "Nora a lu {{2/3}} d'un livre et son frère {{3/5}} du même livre. Pour les comparer, écris la part de Nora en quinzièmes. Combien en a-t-elle ?",
+        "ar": "قرأت نورا {{2/3}} من كتاب، وقرأ أخوها {{3/5}} من الكتاب نفسه. للمقارنة، لنكتب ما قرأته نورا بأجزاء من خمسة عشر. كم جزءًا هو؟"
+      },
+      "pista": {
+        "es": "Cada tercio se puede partir en trozos más pequeños. ¿En cuántos, para que el entero quede en 15?",
+        "va": "Cada terç es pot partir en trossos més menuts. En quants, perquè l'enter quede en 15?",
+        "en": "Each third can be cut into smaller pieces. Into how many, so that the whole has 15?",
+        "fr": "Chaque tiers peut se couper en morceaux plus petits. En combien, pour que l'unité en ait 15 ?",
+        "ar": "يمكن تقسيم كل ثلث إلى قطع أصغر. إلى كم قطعة حتى يصير الكامل 15 جزءًا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2/3",
+        "resultado": "10/15",
+        "texto": {
+          "es": "Son 10 quinceavos: {{2/3 = 10/15}}. Su hermano lleva {{9/15}}, así que Nora ha leído más.",
+          "va": "Són 10 quinzens: {{2/3 = 10/15}}. Son germà en porta {{9/15}}, així que Nora ha llegit més.",
+          "en": "It is 10 fifteenths: {{2/3 = 10/15}}. Her brother has {{9/15}}, so Nora has read more.",
+          "fr": "Elle en a 10 : {{2/3 = 10/15}}. Son frère en est à {{9/15}} : Nora a lu davantage.",
+          "ar": "10 أجزاء من خمسة عشر: {{2/3 = 10/15}}. وأخوها قرأ {{9/15}}، إذن قرأت نورا أكثر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos personas que ven la misma serie y van por fracciones distintas.",
+        "va": "Inventa'n tu una amb dues persones que veuen la mateixa sèrie i van per fraccions diferents.",
+        "en": "Make one up with two people watching the same series who are at different fractions of it.",
+        "fr": "Invente une question avec deux personnes qui regardent la même série et n'en sont pas au même point.",
+        "ar": "لنخترع مسألة عن شخصين يشاهدان المسلسل نفسه ووصل كل منهما إلى جزء مختلف."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En una botella queda {{3/4}} de litro de zumo y en otra igual, {{5/8}}. ¿En cuál queda más? Di lo de la primera en octavos.",
+        "va": "En una botella queda {{3/4}} de litre de suc i en una altra igual, {{5/8}}. En quina en queda més? Digues el de la primera en huitens.",
+        "en": "One bottle has {{3/4}} of a litre of juice left and another like it has {{5/8}}. Which has more? Say the first amount in eighths.",
+        "fr": "Il reste {{3/4}} de litre de jus dans une bouteille et {{5/8}} dans une autre pareille. Laquelle en contient le plus ? Exprime la première quantité en huitièmes.",
+        "ar": "في قارورة بقي {{3/4}} لتر من العصير، وفي قارورة مثلها {{5/8}}. في أيهما أكثر؟ لنكتب كمية الأولى بالأثمان."
+      },
+      "pista": {
+        "es": "Imagina los cuartos dibujados en una tira. Parte cada uno por la mitad y cuenta.",
+        "va": "Imagina els quarts dibuixats en una tira. Partix cada un per la meitat i compta.",
+        "en": "Picture the quarters drawn on a strip. Cut each one in half and count.",
+        "fr": "Imagine les quarts dessinés sur une bande. Coupe chacun en deux et compte.",
+        "ar": "لنتخيّل الأرباع مرسومة على شريط. نقسم كل ربع إلى نصفين ونعدّ."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/4",
+        "resultado": "6/8",
+        "texto": {
+          "es": "En la primera: tiene {{6/8}} de litro, y {{6/8 > 5/8}}.",
+          "va": "En la primera: té {{6/8}} de litre, i {{6/8 > 5/8}}.",
+          "en": "The first one: it has {{6/8}} of a litre, and {{6/8 > 5/8}}.",
+          "fr": "La première : elle contient {{6/8}} de litre, et {{6/8 > 5/8}}.",
+          "ar": "الأولى: فيها {{6/8}} لتر، و{{6/8 > 5/8}}."
+        }
+      },
+      "inventala": {
+        "es": "Piensa dos fracciones con denominadores 5 y 10 y pregunta cuál es mayor.",
+        "va": "Pensa dues fraccions amb denominadors 5 i 10 i pregunta quina és major.",
+        "en": "Think of two fractions with denominators 5 and 10 and ask which is bigger.",
+        "fr": "Pense à deux fractions de dénominateurs 5 et 10 et demande laquelle est la plus grande.",
+        "ar": "لنفكّر في كسرين مقاماهما 5 و10 ونسأل أيهما أكبر."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "En un juego de puntería, Amal acierta {{1/2}} de sus tiros, Biel {{5/12}} y Sara {{2/3}}. ¿Quién tiene la fracción mayor? Escríbela en doceavos.",
+        "va": "En un joc de punteria, Amal encerta {{1/2}} dels seus tirs, Biel {{5/12}} i Sara {{2/3}}. Qui té la fracció major? Escriu-la en dotzens.",
+        "en": "In a target game, Amal hits with {{1/2}} of their throws, Biel with {{5/12}} and Sara with {{2/3}}. Who has the biggest fraction? Write it in twelfths.",
+        "fr": "À un jeu d'adresse, Amal réussit {{1/2}} de ses tirs, Biel {{5/12}} et Sara {{2/3}}. Qui a la plus grande fraction ? Écris-la en douzièmes.",
+        "ar": "في لعبة تصويب، تصيب أمل في {{1/2}} من رمياتها، وبيال في {{5/12}}، وسارة في {{2/3}}. من صاحب الكسر الأكبر؟ لنكتبه بأجزاء من اثني عشر."
+      },
+      "pista": {
+        "es": "Pasa las tres a doceavos. Entonces bastará con mirar los numeradores.",
+        "va": "Passa les tres a dotzens. Llavors n'hi haurà prou amb mirar els numeradors.",
+        "en": "Change all three into twelfths. Then looking at the numerators is enough.",
+        "fr": "Transforme les trois en douzièmes. Il suffira alors de regarder les numérateurs.",
+        "ar": "لنحوّل الكسور الثلاثة إلى أجزاء من اثني عشر. عندها يكفي أن ننظر إلى البسط."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2/3",
+        "resultado": "8/12",
+        "texto": {
+          "es": "Sara: {{2/3 = 8/12}}. Después van Amal, con {{6/12}}, y Biel, con {{5/12}}.",
+          "va": "Sara: {{2/3 = 8/12}}. Després van Amal, amb {{6/12}}, i Biel, amb {{5/12}}.",
+          "en": "Sara: {{2/3 = 8/12}}. Then come Amal, with {{6/12}}, and Biel, with {{5/12}}.",
+          "fr": "Sara : {{2/3 = 8/12}}. Viennent ensuite Amal, avec {{6/12}}, et Biel, avec {{5/12}}.",
+          "ar": "سارة: {{2/3 = 8/12}}. تليها أمل بـ {{6/12}} ثم بيال بـ {{5/12}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tres fracciones de denominadores 2, 4 y 8 para ordenar.",
+        "va": "Inventa'n tu una amb tres fraccions de denominadors 2, 4 i 8 per a ordenar.",
+        "en": "Make one up with three fractions with denominators 2, 4 and 8 to put in order.",
+        "fr": "Invente une question avec trois fractions de dénominateurs 2, 4 et 8 à ordonner.",
+        "ar": "لنخترع مسألة لترتيب ثلاثة كسور مقاماتها 2 و4 و8."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 7,
+      "tipoProblema": "escala-ascendente",
+      "texto": {
+        "es": "Para recordar: en el lanzamiento de un cohete, el 0 es el despegue. El reloj marcaba {{−6}} minutos y ahora marca 5. ¿Cuántos minutos han pasado?",
+        "va": "Per a recordar: en el llançament d'un coet, el 0 és l'enlairament. El rellotge marcava {{−6}} minuts i ara marca 5. Quants minuts han passat?",
+        "en": "Let's remember: in a rocket launch, 0 is lift-off. The clock showed {{−6}} minutes and now it shows 5. How many minutes have gone by?",
+        "fr": "Pour se souvenir : au lancement d'une fusée, le 0 est le décollage. L'horloge affichait {{−6}} minutes et elle affiche maintenant 5. Combien de minutes se sont écoulées ?",
+        "ar": "لنتذكّر: عند إطلاق صاروخ، الصفر هو لحظة الإقلاع. كانت الساعة تشير إلى {{−6}} دقائق وتشير الآن إلى 5. كم دقيقة مرّت؟"
+      },
+      "pista": {
+        "es": "Dibuja una recta y cuenta en dos saltos: primero hasta el 0 y después hasta el 5.",
+        "va": "Dibuixa una recta i compta en dos salts: primer fins al 0 i després fins al 5.",
+        "en": "Draw a number line and count in two jumps: first to 0 and then to 5.",
+        "fr": "Dessine une droite et compte en deux sauts : d'abord jusqu'à 0, puis jusqu'à 5.",
+        "ar": "لنرسم خط أعداد ونعدّ بقفزتين: أولًا إلى 0 ثم إلى 5."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 + 5",
+        "resultado": 11,
+        "unidad": "min",
+        "texto": {
+          "es": "Han pasado 11 minutos.",
+          "va": "Han passat 11 minuts.",
+          "en": "11 minutes have gone by.",
+          "fr": "11 minutes se sont écoulées.",
+          "ar": "مرّت 11 دقيقة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un ascensor que sube desde un sótano.",
+        "va": "Inventa'n tu una amb un ascensor que puja des d'un soterrani.",
+        "en": "Make one up with a lift going up from a basement.",
+        "fr": "Invente une question avec un ascenseur qui monte depuis un sous-sol.",
+        "ar": "لنخترع مسألة عن مصعد يصعد من طابق تحت الأرض."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "3 es mayor que 2. Entonces, ¿por qué {{1/3}} no es mayor que {{1/2}}? Explícamelo con un dibujo.",
+        "va": "3 és major que 2. Llavors, per què {{1/3}} no és major que {{1/2}}? Explica-m'ho amb un dibuix.",
+        "en": "3 is greater than 2. So why is {{1/3}} not greater than {{1/2}}? Explain it to me with a drawing.",
+        "fr": "3 est plus grand que 2. Alors pourquoi {{1/3}} n'est-il pas plus grand que {{1/2}} ? Explique-le-moi avec un dessin.",
+        "ar": "العدد 3 أكبر من 2. فلماذا ليس {{1/3}} أكبر من {{1/2}}؟ اشرحوا لي برسم."
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, dibujad dos tiras igual de largas y que parta una en dos trozos y otra en tres.",
+        "va": "Si no sap com començar, dibuixeu dues tires igual de llargues i que en partisca una en dos trossos i l'altra en tres.",
+        "en": "If they don't know how to start, draw two strips of the same length and let them cut one into two pieces and the other into three.",
+        "fr": "Si votre enfant ne sait pas par où commencer, dessinez deux bandes de même longueur, à couper l'une en deux et l'autre en trois.",
+        "ar": "إذا صعُبت البداية، ارسموا شريطين متساويي الطول، ليُقسم أحدهما إلى قطعتين والآخر إلى ثلاث."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que, cuantas más partes iguales se hacen de lo mismo, más pequeña es cada una. Podéis preguntar: «¿Y si los enteros no fueran iguales?».",
+          "va": "Val si conta que, com més parts iguals es fan del mateix, més menuda és cada una. Podeu preguntar: «I si els enters no foren iguals?».",
+          "en": "It works if they say that the more equal parts you cut the same thing into, the smaller each part is. You can ask: “What if the wholes were not the same size?”.",
+          "fr": "L'idée y est si votre enfant dit que plus on fait de parts égales dans la même chose, plus chacune est petite. Vous pouvez demander : « Et si les unités n'étaient pas de même taille ? ».",
+          "ar": "يكفي أن يقال إنه كلما زاد عدد الأجزاء المتساوية من الشيء نفسه صغر كل جزء. ويمكنكم أن تسألوا: «وماذا لو لم يكن الكاملان متساويين؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "a613871941f6"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "a613871941f6"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "a613871941f6"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "a613871941f6"
+      }
+    }
+  }
+}

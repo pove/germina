@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s17",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 17,
+  "tipo": "recordar",
+  "titulo": {
+    "es": "Semana de recordar: cartas y dados",
+    "va": "Setmana de recordar: cartes i daus",
+    "en": "Remembering week: cards and dice",
+    "fr": "Semaine de rappel : cartes et dés",
+    "ar": "أسبوع التذكّر: بطاقات ونرد"
+  },
+  "objetivo": {
+    "es": "Esta semana vuelven con cartas y dado al cálculo mental, a las potencias y a los decimales, primero con calma y después contra el reloj, en equipo.",
+    "va": "Aquesta setmana tornen amb cartes i dau al càlcul mental (cálculo mental), a les potències (potencias) i als decimals (decimales), primer amb calma i després contra el rellotge, en equip.",
+    "en": "This week they use cards and a die to return to mental calculation (cálculo mental), powers (potencias) and decimals (decimales), first calmly and then against the clock, as a team.",
+    "fr": "Cette semaine, on revient avec des cartes et un dé au calcul mental (cálculo mental), aux puissances (potencias) et aux nombres décimaux (decimales), d'abord tranquillement puis contre la montre, en équipe.",
+    "ar": "هذا الأسبوع يعودون بالبطاقات والنرد إلى الحساب الذهني (cálculo mental) والقوى (potencias) والأعداد العشرية (decimales)، أولًا بهدوء ثم مع الساعة، كفريق واحد."
+  },
+  "comoAyudar": {
+    "es": "No hace falta ser rápidos vosotros. Cuando no salga, preguntad «¿de qué otra cuenta que sí sabes está cerca?» y esperad.",
+    "va": "No cal que sigueu ràpids vosaltres. Quan no isca, pregunteu «de quin altre compte que sí que saps està prop?» i espereu.",
+    "en": "You don't need to be quick yourselves. When one won't come, ask “Which sum that you do know is close to it?” and wait.",
+    "fr": "Pas besoin d'être rapides vous-mêmes. Quand ça ne vient pas, demandez « de quel calcul que tu connais est-ce proche ? » et attendez.",
+    "ar": "لا داعي لأن تكونوا سريعين. وعندما لا تخرج النتيجة، اسألوا: «ما العملية التي تعرفونها وتقترب منها؟» ثم انتظروا."
+  },
+  "saberes": [
+    "matematicas.operaciones.calculo-mental",
+    "matematicas.operaciones.potencias",
+    "matematicas.fracciones.decimales"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La carta que se transforma",
+      "va": "La carta que es transforma",
+      "en": "The card that changes",
+      "fr": "La carte qui se transforme",
+      "ar": "البطاقة التي تتحوّل"
+    },
+    "material": [
+      {
+        "es": "12 tarjetas con los números del 1 al 12",
+        "va": "12 targetes amb els nombres de l'1 al 12",
+        "en": "12 cards with the numbers 1 to 12",
+        "fr": "12 cartes avec les nombres de 1 à 12",
+        "ar": "12 بطاقة عليها الأعداد من 1 إلى 12"
+      },
+      {
+        "es": "Un dado",
+        "va": "Un dau",
+        "en": "A die",
+        "fr": "Un dé",
+        "ar": "حجر نرد"
+      },
+      {
+        "es": "Un reloj o un cronómetro",
+        "va": "Un rellotge o un cronòmetre",
+        "en": "A clock or a timer",
+        "fr": "Une montre ou un chronomètre",
+        "ar": "ساعة أو مؤقّت"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Apuntad qué hace el dado: con 1 o 2, el cuadrado de la carta; con 3 o 4, su mitad; con 5 o 6, su décima parte.",
+          "va": "Apunteu què fa el dau: amb 1 o 2, el quadrat de la carta; amb 3 o 4, la meitat; amb 5 o 6, la dècima part.",
+          "en": "Write down what the die does: 1 or 2, square the card; 3 or 4, halve it; 5 or 6, take a tenth of it.",
+          "fr": "Notez ce que fait le dé : 1 ou 2, le carré de la carte ; 3 ou 4, sa moitié ; 5 ou 6, son dixième.",
+          "ar": "اكتبوا ما يفعله النرد: 1 أو 2 يعني مربّع البطاقة، و3 أو 4 نصفها، و5 أو 6 عُشرها."
+        }
+      },
+      {
+        "pictograma": "dado",
+        "texto": {
+          "es": "Sin reloj, sacad una carta, tirad el dado y decid el resultado. Entre todas las personas, comentad si tiene sentido.",
+          "va": "Sense rellotge, traieu una carta, tireu el dau i digueu el resultat. Entre totes les persones, comenteu si té sentit.",
+          "en": "With no clock, draw a card, roll the die and say the result. Talk together about whether it makes sense.",
+          "fr": "Sans chronomètre, tirez une carte, lancez le dé et dites le résultat. Discutez ensemble pour voir si c'est plausible.",
+          "ar": "دون مؤقّت، اسحبوا بطاقة وارموا النرد وقولوا النتيجة. وناقشوا معًا هل هي معقولة."
+        }
+      },
+      {
+        "pictograma": "cronometro",
+        "texto": {
+          "es": "Poned 2 minutos y contad las cartas que transforma bien el equipo. Antes, decid cuántas creéis que serán.",
+          "va": "Poseu 2 minuts i compteu les cartes que transforma bé l'equip. Abans, digueu quantes creieu que seran.",
+          "en": "Set 2 minutes and count the cards the team changes correctly. First, guess how many it will be.",
+          "fr": "Lancez 2 minutes et comptez les cartes que l'équipe transforme bien. Avant, dites combien à votre avis.",
+          "ar": "اضبطوا دقيقتين وعدّوا البطاقات التي يحوّلها الفريق بشكل صحيح. وقبل ذلك، قولوا كم تظنّون."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Qué cartas salen al instante y cuáles cuestan más? Elegid una difícil y contad dos caminos distintos para calcularla.",
+          "va": "Quines cartes ixen a l'instant i quines costen més? Trieu-ne una de difícil i conteu dos camins diferents per a calcular-la.",
+          "en": "Which cards come instantly and which take longer? Pick a hard one and describe two different ways to work it out.",
+          "fr": "Quelles cartes viennent tout de suite, lesquelles demandent plus de temps ? Choisissez-en une difficile et racontez deux façons de la calculer.",
+          "ar": "أي البطاقات تُحسب فورًا وأيها تحتاج إلى وقت؟ اختاروا واحدة صعبة واحكوا طريقتين مختلفتين لحسابها."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad las cartas del 1 al 10 y solo «cuadrado» y «mitad».",
+      "va": "Useu les cartes de l'1 al 10 i només «quadrat» i «meitat».",
+      "en": "Use cards 1 to 10 and only “square” and “half”.",
+      "fr": "Prenez les cartes de 1 à 10 et seulement « carré » et « moitié ».",
+      "ar": "استعملوا البطاقات من 1 إلى 10 و«المربّع» و«النصف» فقط."
+    },
+    "masDificil": {
+      "es": "Sacad dos cartas del 1 al 9, formad un número de dos cifras y decid su mitad y su décima parte.",
+      "va": "Traieu dues cartes de l'1 al 9, formeu un nombre de dues xifres i digueu-ne la meitat i la dècima part.",
+      "en": "Draw two cards from 1 to 9, make a two-digit number and say its half and its tenth.",
+      "fr": "Tirez deux cartes de 1 à 9, formez un nombre à deux chiffres et dites sa moitié et son dixième.",
+      "ar": "اسحبوا بطاقتين من 1 إلى 9 وكوّنوا عددًا من رقمين وقولوا نصفه وعُشره."
+    },
+    "paraQueSirve": {
+      "es": "Pasar de un número a su cuadrado, su mitad o su décima parte de cabeza ayuda a ver a ojo si un resultado es razonable.",
+      "va": "Passar d'un nombre al seu quadrat, la meitat o la dècima part de cap ajuda a veure a ull si un resultat és raonable.",
+      "en": "Going from a number to its square, half or tenth in your head helps you see at a glance whether a result is reasonable.",
+      "fr": "Passer de tête d'un nombre à son carré, à sa moitié ou à son dixième aide à voir d'un coup d'œil si un résultat est plausible.",
+      "ar": "الانتقال ذهنيًّا من العدد إلى مربّعه أو نصفه أو عُشره يساعد على معرفة ما إذا كانت النتيجة معقولة."
+    },
+    "rapidez": {
+      "segundos": 120
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Bilal saca un 12 y le toca «cuadrado». Después saca otro 12 y le toca «mitad». ¿Cuánto suman los dos resultados?",
+        "va": "Bilal trau un 12 i li toca «quadrat». Després trau un altre 12 i li toca «meitat». Quant sumen els dos resultats?",
+        "en": "Bilal draws a 12 and gets “square”. Then he draws another 12 and gets “half”. What do the two results add up to?",
+        "fr": "Bilal tire un 12 et tombe sur « carré ». Puis il tire un autre 12 et tombe sur « moitié ». Combien font les deux résultats ensemble ?",
+        "ar": "يسحب بلال العدد 12 ويظهر له «المربّع». ثم يسحب 12 مرّة أخرى ويظهر له «النصف». كم مجموع النتيجتين؟"
+      },
+      "pista": {
+        "es": "Para el cuadrado de 12, parte uno de los factores en 10 y 2.",
+        "va": "Per al quadrat de 12, partix un dels factors en 10 i 2.",
+        "en": "For the square of 12, split one of the factors into 10 and 2.",
+        "fr": "Pour le carré de 12, décompose l'un des facteurs en 10 et 2.",
+        "ar": "لحساب مربّع 12، لنفكّك أحد العاملين إلى 10 و2."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12² + 12 : 2",
+        "resultado": 150,
+        "unidad": "unidades",
+        "texto": {
+          "es": "{{12² + 12 : 2 = 150}}: suman 150.",
+          "va": "{{12² + 12 : 2 = 150}}: sumen 150.",
+          "en": "{{12² + 12 : 2 = 150}}: they add up to 150.",
+          "fr": "{{12² + 12 : 2 = 150}} : ils font 150 en tout.",
+          "ar": "{{12² + 12 : 2 = 150}}: المجموع 150."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una pareja de cartas cuyos resultados sumen cerca de 100.",
+        "va": "Inventa tu una parella de cartes amb resultats que sumen prop de 100.",
+        "en": "Make up a pair of cards whose results add up to about 100.",
+        "fr": "Invente une paire de cartes dont les résultats font environ 100 en tout.",
+        "ar": "لنخترع بطاقتين يكون مجموع نتيجتيهما قريبًا من 100."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para una ronda especial, Marc compara el cuadrado de 10 con el cubo de 5. ¿Cuál es mayor y por cuánto?",
+        "va": "Per a una ronda especial, Marc compara el quadrat de 10 amb el cub de 5. Quin és major i per quant?",
+        "en": "For a special round, Marc compares the square of 10 with the cube of 5. Which is greater, and by how much?",
+        "fr": "Pour une manche spéciale, Marc compare le carré de 10 et le cube de 5. Lequel est le plus grand, et de combien ?",
+        "ar": "في جولة خاصة، يقارن مارك بين مربّع 10 ومكعّب 5. أيهما أكبر وبكم؟"
+      },
+      "pista": {
+        "es": "Escribe cada uno como una multiplicación: ¿cuántas veces aparece el número?",
+        "va": "Escriu cada un com una multiplicació: quantes vegades apareix el nombre?",
+        "en": "Write each one as a multiplication: how many times does the number appear?",
+        "fr": "Écris chacun comme une multiplication : combien de fois le nombre apparaît-il ?",
+        "ar": "لنكتب كلًّا منهما على شكل ضرب: كم مرّة يظهر العدد؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5³ - 10²",
+        "resultado": 25,
+        "unidad": "unidades",
+        "texto": {
+          "es": "El cubo de 5 es mayor: {{5³ − 10² = 25}}.",
+          "va": "El cub de 5 és major: {{5³ − 10² = 25}}.",
+          "en": "The cube of 5 is greater: {{5³ − 10² = 25}}.",
+          "fr": "Le cube de 5 est le plus grand : {{5³ − 10² = 25}}.",
+          "ar": "مكعّب 5 أكبر: {{5³ − 10² = 25}}."
+        }
+      },
+      "inventala": {
+        "es": "Busca tú otro cubo y otro cuadrado que estén muy cerca.",
+        "va": "Busca tu un altre cub i un altre quadrat que estiguen molt prop.",
+        "en": "Find another cube and another square that are very close.",
+        "fr": "Cherche un autre cube et un autre carré très proches.",
+        "ar": "لنبحث عن مكعّب ومربّع آخرين متقاربين جدًّا."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Al sacar el cuadrado de una carta, Irene ha dicho 81. ¿Cuál es la décima parte de esa carta? Dilo con un decimal.",
+        "va": "En traure el quadrat d'una carta, Irene ha dit 81. Quina és la dècima part d'eixa carta? Digues-ho amb un decimal.",
+        "en": "Squaring a card, Irene said 81. What is a tenth of that card? Give it as a decimal.",
+        "fr": "En calculant le carré d'une carte, Irene a dit 81. Quel est le dixième de cette carte ? Réponds avec un nombre décimal.",
+        "ar": "عند حساب مربّع إحدى البطاقات، قالت إيريني 81. ما عُشر تلك البطاقة؟ لنكتبه عددًا عشريًّا."
+      },
+      "pista": {
+        "es": "Primero busca la carta: ¿qué número por sí mismo da 81?",
+        "va": "Primer busca la carta: quin nombre per ell mateix dona 81?",
+        "en": "First find the card: which number times itself gives 81?",
+        "fr": "Trouve d'abord la carte : quel nombre multiplié par lui-même donne 81 ?",
+        "ar": "لنبحث أولًا عن البطاقة: أي عدد إذا ضُرب في نفسه أعطى 81؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "9 : 10",
+        "resultado": "0,9",
+        "unidad": "unidades",
+        "texto": {
+          "es": "La carta es el 9, y su décima parte, 0,9.",
+          "va": "La carta és el 9, i la seua dècima part, 0,9.",
+          "en": "The card is 9, and a tenth of it is 0,9.",
+          "fr": "La carte est le 9, et son dixième est 0,9.",
+          "ar": "البطاقة هي 9، وعُشرها 0,9."
+        }
+      },
+      "inventala": {
+        "es": "Di un cuadrado y pide la mitad de la carta que lo ha dado.",
+        "va": "Digues un quadrat i demana la meitat de la carta que l'ha donat.",
+        "en": "Say a square number and ask for half of the card that made it.",
+        "fr": "Annonce un carré et demande la moitié de la carte qui l'a donné.",
+        "ar": "لنقل عددًا مربّعًا ونطلب نصف البطاقة التي أعطته."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 4,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar las potencias: doblas un papel por la mitad 5 veces seguidas. ¿Cuántas capas quedan?",
+        "va": "Per a recordar les potències: doblegues un paper per la meitat 5 vegades seguides. Quantes capes queden?",
+        "en": "Let's remember powers: you fold a sheet of paper in half 5 times in a row. How many layers are there?",
+        "fr": "Pour se souvenir des puissances : tu plies une feuille en deux 5 fois de suite. Combien d'épaisseurs obtiens-tu ?",
+        "ar": "لنتذكّر القوى: نطوي ورقة من المنتصف 5 مرّات متتالية. كم طبقة تصبح؟"
+      },
+      "pista": {
+        "es": "Con un doblez hay 2 capas. ¿Y con dos? Sigue la tabla sin doblar.",
+        "va": "Amb un doblec hi ha 2 capes. I amb dos? Seguix la taula sense doblegar.",
+        "en": "With one fold there are 2 layers. And with two? Carry on the table without folding.",
+        "fr": "Avec un pli, il y a 2 épaisseurs. Et avec deux ? Continue le tableau sans plier.",
+        "ar": "بطيّة واحدة تصبح طبقتين. وبطيّتين؟ لنكمل الجدول دون طيّ."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2⁵",
+        "resultado": 32,
+        "unidad": "unidades",
+        "texto": {
+          "es": "{{2⁵ = 32}}: quedan 32 capas.",
+          "va": "{{2⁵ = 32}}: queden 32 capes.",
+          "en": "{{2⁵ = 32}}: there are 32 layers.",
+          "fr": "{{2⁵ = 32}} : on obtient 32 épaisseurs.",
+          "ar": "{{2⁵ = 32}}: تصبح 32 طبقة."
+        }
+      },
+      "inventala": {
+        "es": "¿Cuántos dobleces hacen falta para pasar de 100 capas? Plantéalo en casa.",
+        "va": "Quants doblecs fan falta per a passar de 100 capes? Planteja-ho a casa.",
+        "en": "How many folds does it take to go past 100 layers? Put the question to someone at home.",
+        "fr": "Combien de plis faut-il pour dépasser 100 épaisseurs ? Pose la question à la maison.",
+        "ar": "كم طيّة نحتاج لنتجاوز 100 طبقة؟ لنطرح السؤال في البيت."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿El cuadrado de una carta es siempre mayor que su doble? Convénceme probando con varias cartas, también con las más pequeñas.",
+        "va": "El quadrat d'una carta és sempre major que el seu doble? Convenç-me amb diverses cartes, també amb les més xicotetes.",
+        "en": "Is the square of a card always greater than its double? Convince me by trying several cards, including the smallest ones.",
+        "fr": "Le carré d'une carte est-il toujours plus grand que son double ? Convaincs-moi avec plusieurs cartes, y compris les plus petites.",
+        "ar": "هل مربّع عدد البطاقة أكبر دائمًا من ضعفه؟ أقنعوني بتجربة عدة بطاقات، ومنها أصغرها."
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, proponed una tabla: la carta, su doble y su cuadrado.",
+        "va": "Si no sap com començar, proposeu una taula: la carta, el seu doble i el seu quadrat.",
+        "en": "If they don't know how to start, suggest a table: the card, its double and its square.",
+        "fr": "Si votre enfant ne sait pas comment commencer, proposez un tableau : la carte, son double et son carré.",
+        "ar": "إذا صعُبت البداية، اقترحوا جدولًا: البطاقة وضعفها ومربّعها."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que no siempre: con el 1 gana el doble, con el 2 empatan, {{2² = 2 × 2}}, y desde el 3 gana el cuadrado. Podéis preguntar: «¿Por qué cambia ahí?».",
+          "va": "Val si veu que no sempre: amb l'1 guanya el doble, amb el 2 empaten, {{2² = 2 × 2}}, i des del 3 guanya el quadrat. Podeu preguntar: «Per què canvia ací?».",
+          "en": "It works if they see that it is not: with 1 the double wins, with 2 they tie, {{2² = 2 × 2}}, and from 3 on the square wins. You can ask: “Why does it change there?”.",
+          "fr": "L'idée y est si votre enfant voit que non : avec 1, le double gagne ; avec 2, il y a égalité, {{2² = 2 × 2}} ; à partir de 3, le carré gagne. Demandez : « Pourquoi cela change-t-il là ? ».",
+          "ar": "يكفي أن يُلاحَظ أن ذلك ليس دائمًا: مع 1 يفوز الضعف، ومع 2 يتعادلان، {{2² = 2 × 2}}، ومن 3 فصاعدًا يفوز المربّع. ويمكنكم أن تسألوا: «لماذا يتغيّر الأمر هنا؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "9ab9bdea9231"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "9ab9bdea9231"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "9ab9bdea9231"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "9ab9bdea9231"
+      }
+    }
+  }
+}

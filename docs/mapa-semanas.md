@@ -405,3 +405,202 @@ Son sobre todo saberes de actitud, historia o herramientas digitales, que encaja
 - `geometria.usos`: Desarrollo y usos de la geometría, a nivel práctico y estético, incorporando la perspectiva de género
 - `datos.historia`: Contribución de la humanidad al desarrollo y evolución de la estadística, incorporando la perspectiva de género
 - `computacional.historia`: Valoración de la evolución del pensamiento computacional y su repercusión social, incorporando la perspectiva de género
+
+## 3.er ciclo (5.º y 6.º)
+
+Fuente: `contenido/ciclo-3/matematicas/mapa-semanas.json`.
+
+**Estado:** propuesta. Propuesta de Claude, pendiente de validar por el equipo de ciclo. El decreto asigna los saberes por ciclo; el reparto entre 5.º y 6.º es del centro. Sigue las reglas del 3.er ciclo de la especificación (4.5): en 5.º, números hasta el millón, fracciones con el mismo denominador, decimales por un número natural y porcentajes sencillos; en 6.º, hasta mil millones, fracciones con distinto denominador, operaciones entre decimales, porcentajes de cualquier cantidad, círculo, volumen y regla de Laplace. Las semanas 16 y 17 suelen coincidir con Navidad y llevan propuestas ligeras de juego; Pascua cambia de semana cada año y no se tiene en cuenta.
+
+### 1.º trimestre (semanas 1–15)
+
+| Sem. | 5.º | 6.º |
+| :-: | --- | --- |
+| 1 | **Hasta el millón**<br>Números de seis cifras y el millón: leer, escribir y saber cuánto vale cada cifra | **¡Un millón de granos!**<br>Números hasta mil millones: leer, escribir, comparar y redondear |
+| 2 | **¿Más o menos cuánto?**<br>Comparar, ordenar y redondear números grandes; estimar antes de calcular | **El orden sí importa**<br>Orden de las operaciones con paréntesis; propiedades para calcular mejor |
+| 3 | **Cada operación, a su turno**<br>Paréntesis y orden de las operaciones: ( ), después × y :, después + y − | **Cuando la división no acaba**<br>Dividir entre dos cifras con decimales en el cociente |
+| 4 | **Multiplicar a lo grande**<br>Multiplicar por dos y tres cifras: descomponer, estimar y comprobar | **Ceros que vuelan**<br>Cuadrados, cubos y potencias de 10 |
+| 5 | **Dividir entre dos cifras**<br>Dividir entre dos cifras: estimar el cociente y comprobar con la multiplicación | **Trenes que coinciden**<br>Criterios de divisibilidad, múltiplos y divisores comunes, descomponer en primos |
+| 6 | **Semana de recordar: números grandes y operaciones** ↺<br>Números hasta el millón, orden de las operaciones, multiplicar y dividir | **Semana de recordar: números y operaciones** ↺<br>Millones, orden de las operaciones, división, potencias y divisibilidad |
+| 7 | **¿Y lo que sobra?**<br>El resto en los problemas: cuándo se redondea hacia arriba, cuándo se deja y cuándo se reparte | **A los dos lados del cero**<br>Números negativos: comparar y ordenar en la recta; temperaturas, plantas y años antes de nuestra era |
+| 8 | **Cuando coinciden**<br>Múltiplos y divisores: múltiplos comunes de dos números | **Cuatro zonas en el plano**<br>Coordenadas en los cuatro cuadrantes; rectas y figuras en los ejes |
+| 9 | **Números que no se dejan repartir**<br>Números primos y compuestos; criterios de divisibilidad del 2, del 3, del 5 y del 10 | **Poner trozos del mismo tamaño**<br>Fracciones equivalentes para comparar y ordenar: buscar un denominador común |
+| 10 | **Cuadrados y cubos**<br>Potencias: cuadrados, cubos y su relación con el producto | **Sumar trozos distintos**<br>Sumar y restar dos fracciones con distinto denominador |
+| 11 | **Cálculo rápido en equipo** ⏱<br>Trucos para calcular de cabeza: × 5, × 11, × 25, dobles y mitades | **Cálculo rápido en equipo** ⏱<br>Trucos con decimales y fracciones: × 0,5, × 0,25, × 0,1 y × 1,5 |
+| 12 | **Semana de recordar: divisores, primos y potencias** ↺<br>El resto, múltiplos y divisores, primos, cuadrados y cálculo mental | **Semana de recordar: fracciones y negativos** ↺<br>Números negativos, coordenadas, comparar y sumar fracciones, cálculo mental |
+| 13 | **Más de un entero**<br>Fracciones mayores que 1; comparar y ordenar fracciones en la recta | **Multiplicar por menos de uno**<br>Multiplicar decimales entre sí: por qué el resultado puede ser más pequeño |
+| 14 | **Dos nombres para el mismo trozo**<br>Fracciones equivalentes: doblar, dibujar y comprobar | **¿Cuántas veces cabe?**<br>Dividir con decimales: cuántos vasos de 0,25 litros salen de 1,5 litros |
+| 15 | **La parte de una cantidad**<br>Fracción de una cantidad: dividir y multiplicar | **¿Tiene sentido?**<br>Estimar, redondear y revisar si un resultado con decimales es razonable |
+
+### 2.º trimestre (semanas 16–28)
+
+| Sem. | 5.º | 6.º |
+| :-: | --- | --- |
+| 16 | **Semana de recordar: juegos en familia** ↺<br>Números grandes, operaciones y fracciones con juegos de casa | **Semana de recordar: juegos en familia** ↺<br>Fracciones, decimales y negativos con juegos de casa |
+| 17 | **Semana de recordar: cartas y dados** ↺ ⏱<br>Cálculo mental, potencias y fracciones equivalentes con cartas | **Semana de recordar: cartas y dados** ↺ ⏱<br>Cálculo mental, potencias y decimales con cartas |
+| 18 | **Sumar trozos iguales**<br>Sumar y restar fracciones con el mismo denominador | **El tanto por ciento de todo**<br>Calcular porcentajes de una cantidad de varias maneras |
+| 19 | **Después de la coma**<br>Décimas, centésimas y milésimas: leer, comparar y ordenar decimales | **Rebajas y subidas**<br>Descuentos y aumentos: el precio final en un paso o en dos |
+| 20 | **Con la coma debajo de la coma**<br>Sumar y restar decimales | **De uno en uno**<br>Proporcionalidad directa: pasar por la unidad y tablas de proporciones |
+| 21 | **Redondear con coma**<br>Aproximar y redondear decimales a la unidad y a la décima | **El mundo en pequeño**<br>Escalas, planos y figuras semejantes |
+| 22 | **Semana de recordar: fracciones y decimales** ↺<br>Fracciones, decimales, sumas, restas y redondeo | **Semana de recordar: decimales, porcentajes y proporciones** ↺<br>Multiplicar y dividir decimales, estimar, porcentajes, proporciones y escalas |
+| 23 | **Multiplicar con coma**<br>Multiplicar un decimal por un número natural y por 10, 100 y 1000 | **Figuras partidas**<br>Áreas de polígonos: descomponer en rectángulos y triángulos; cóncavos y convexos |
+| 24 | **Dividir y que toque justo**<br>Dividir con decimales en el cociente: repartir euros y litros | **El número que hay en todos los círculos**<br>Longitud de la circunferencia y número π |
+| 25 | **Del kilómetro al milímetro**<br>Unidades de longitud: relación, estimación y cambio de unidad | **Un círculo que se vuelve rectángulo**<br>Área del círculo |
+| 26 | **Pesar, llenar y durar**<br>Masa, capacidad y tiempo: gramo, kilo y tonelada; mililitro y litro; horas y minutos | **Cajas desplegadas**<br>Prismas, pirámides y poliedros regulares: caras, vértices, aristas y desarrollos |
+| 27 | **Ángulos que se miden**<br>Medir ángulos en grados; clasificar triángulos por sus lados y sus ángulos | **¿Cuánto cabe?**<br>Volumen y capacidad: cm³, dm³ y litro |
+| 28 | **¿Qué es lo normal?**<br>Media, mediana y moda de unos datos sencillos | **Las tres esquinas**<br>Los ángulos de un triángulo suman 180°; ángulos de otros polígonos |
+
+### 3.º trimestre (semanas 29–41)
+
+| Sem. | 5.º | 6.º |
+| :-: | --- | --- |
+| 29 | **Semana de recordar: decimales, medidas y datos** ↺<br>Multiplicar y dividir con decimales, unidades de medida, ángulos y media | **Semana de recordar: figuras y espacio** ↺<br>Áreas, círculos, cuerpos, volumen y ángulos |
+| 30 | **Medio rectángulo**<br>Área del rectángulo, del paralelogramo y del triángulo | **¿Qué número lo cuenta mejor?**<br>Media, mediana, moda y rango: cuál elegir en cada caso |
+| 31 | **Un metro cuadrado**<br>Unidades de superficie: cm², dm² y m²; superficies de casa | **Preguntar a unos pocos**<br>Población y muestra: qué se puede decir de todo a partir de una parte |
+| 32 | **De cada cien**<br>Porcentajes sencillos: 50 %, 25 %, 75 % y 10 % como fracciones de 100 | **Datos por tramos**<br>Datos que se miden: agruparlos en intervalos y dibujar un histograma |
+| 33 | **Tres maneras de decirlo**<br>Fracción, decimal y porcentaje: 1/2 = 0,5 = 50 % | **Los que valen entre todos los que hay**<br>Regla de Laplace: casos favorables entre casos posibles |
+| 34 | **Semana de recordar: áreas y porcentajes** ↺ ⏱<br>Áreas, unidades de superficie, porcentajes y cálculo mental | **Semana de recordar: datos y azar** ↺ ⏱<br>Media y mediana, muestras, histogramas, probabilidad y cálculo mental |
+| 35 | **Recetas que crecen**<br>Proporcionalidad directa: tablas de doble, triple y mitad | **Dos a la vez**<br>Experimentos con dos pasos: tablas y diagramas de árbol |
+| 36 | **Bajo cero**<br>Introducción al número negativo: temperaturas y sótanos; comparar y ordenar | **Muchas, muchas tiradas**<br>Lo que se espera y lo que sale: la probabilidad y la frecuencia |
+| 37 | **El plano de casa**<br>Puntos en los ejes con coordenadas; puntos cardinales; rectas paralelas y perpendiculares | **El número que falta**<br>Igualdades con un dato desconocido: una letra en lugar del número |
+| 38 | **De imposible a seguro**<br>La probabilidad como medida: de 0 (imposible) a 1 (seguro); sucesos y espacio muestral | **¿Y la figura número cien?**<br>Patrones que crecen: de la tabla a la regla, y la hoja de cálculo hecha en papel |
+| 39 | **Gráficos que cuentan historias**<br>Leer e interpretar gráficos de sectores y de líneas; hacer una encuesta | **Problemas con plan**<br>Problemas de varios pasos: buscar datos, hacer un plan y explicar el resultado |
+| 40 | **Semana de recordar: todo el curso** ↺<br>Todo el curso: operaciones, fracciones, decimales, porcentajes, medida y probabilidad | **Semana de recordar: toda la Primaria** ↺<br>Toda la Primaria: números, fracciones, porcentajes, medida, figuras y azar |
+| 41 | **Juegos para pensar**<br>Estrategias ganadoras en juegos sin azar | **Juegos para pensar**<br>Estrategias ganadoras en juegos sin azar |
+
+### Verano
+
+| | 5.º (prepara 6.º) | 6.º (prepara la ESO) |
+| :-: | --- | --- |
+| 1 | **Cálculo al sol** ⏱<br>Trucos para multiplicar de cabeza al aire libre | **Cálculo de verano** ⏱<br>Fracciones, decimales y porcentajes de cabeza |
+| 2 | **La regla escondida**<br>Secuencias de números: descubrir la regla y seguirla | **Mensajes secretos**<br>Algoritmos para cifrar y descifrar mensajes |
+| 3 | **Fracciones que se beben**<br>Fracciones equivalentes y suma de fracciones con el mismo denominador | **La jarra de los sextos**<br>Sumar y restar fracciones con distinto denominador |
+| 4 | **Cenefas de azulejos**<br>Giros, traslaciones y simetrías en suelos y paredes | **Sombras que miden**<br>Semejanza: medir algo muy alto con su sombra |
+| 5 | **El mapa del paseo**<br>Mapas, puntos cardinales y distancias | **El viaje en el mapa**<br>Escalas, distancias y tiempos de un viaje |
+| 6 | **Cuerpos con palillos**<br>Poliedros: caras, vértices y aristas | **La caja que más guarda**<br>Desarrollos y volumen: con el mismo papel, distinta capacidad |
+| 7 | **El mercado de agosto**<br>Precio por kilo: multiplicar y dividir con decimales | **Un día fuera**<br>Presupuesto con decimales y porcentajes |
+| 8 | **El calor en números**<br>Media, mediana y un gráfico de temperaturas | **Flores con compás**<br>Circunferencias, polígonos regulares y simetrías |
+| 9 | **Bloques de papel**<br>Algoritmos con repeticiones, como en la programación por bloques | **La encuesta del verano**<br>Encuestas, muestras y gráficos de sectores |
+| 10 | **Sesenta tiradas**<br>Estimar probabilidades experimentando con un dado | **Vuestro propio juego**<br>Inventar un juego con reglas, azar y estrategia |
+
+### Detalle de 5.º
+
+| Sem. | Saberes | Criterios | Tipos de problema | Idea de reto |
+| :-: | --- | --- | --- | --- |
+| 1 | numeros.millar, numeros.usos-sociales | 5.1, 6.1 | comparar, combinar | Las seis casillas: con cartas de cifras del 0 al 9, sacar una carta, elegir su casilla antes de ver la siguiente y formar el número más grande posible. |
+| 2 | numeros.millar, fracciones.comparar, operaciones.calculo-mental | 5.3, 7.1 | comparar | Números de las noticias: buscar tres números grandes en un periódico, un folleto o la radio y decirlos redondeados, como quien los cuenta a una amiga. |
+| 3 | operaciones.igualdad, operaciones.propiedades, operaciones.calculo-mental | 2.4, 5.3 | combinar | Llegar al 24: con cuatro cartas y las cuatro operaciones, buscar maneras de llegar a 24 y escribirlas con sus paréntesis. |
+| 4 | operaciones.producto-cociente, operaciones.propiedades, operaciones.calculo-mental | 2.4, 1.3 | suma-repetida | Un año de…: calcular cuántos vasos de agua, minutos de lectura o rebanadas de pan salen en 365 días; primero a ojo y después la cuenta. |
+| 5 | operaciones.producto-cociente, operaciones.frustracion | 1.2, 1.3 | particion | Paquetes de 12: con un puñado grande de legumbres, adivinar cuántos paquetes salen, dividir y comprobarlo haciendo los montones. |
+| 6 | numeros.millar, operaciones.producto-cociente | 2.4, 8.2 | combinar, particion<br>Recupera: 1, 2, 3, 4, 5 | El número escondido: una persona piensa un número de cinco o seis cifras y la otra lo descubre con preguntas de sí o no. |
+| 7 | operaciones.producto-cociente, fracciones.perseverancia | 1.3, 3.4 | particion | Coches para la excursión: con legumbres y tapas que hacen de coches, repartir a 23, 34 y 41 viajeros y decidir en cada caso qué pasa con los que sobran. |
+| 8 | numeros.multiplos-divisores, numeros.cooperativo | 2.1, 2.3 | suma-repetida | Palmadas y golpes: una persona da una palmada cada 3 tiempos y otra un golpe en la mesa cada 4; ¿en qué números suenan a la vez? |
+| 9 | numeros.multiplos-divisores, numeros.usos-sociales | 2.1, 2.3 | particion | La criba de Eratóstenes: en una tabla del 1 al 50, tachar los múltiplos y descubrir qué números se quedan solos. |
+| 10 | operaciones.potencias, operaciones.producto-cociente | 5.2, 2.3 | suma-repetida | Cuadrados de legumbres: formar cuadrados de 1, 4, 9 y 16 y descubrir cuántas hay que añadir para pasar al siguiente. |
+| 11 | operaciones.calculo-mental, operaciones.propiedades | 2.4, 8.2 | suma-repetida | Dos minutos de trucos: con cartas, multiplicar por 5, por 11 o por 25 de cabeza; en equipo, a ver cuántas aciertan entre todas las personas. |
+| 12 | numeros.multiplos-divisores, operaciones.potencias, operaciones.calculo-mental | 2.3, 8.1 | particion, suma-repetida<br>Recupera: 7, 8, 9, 10, 11 | ¿Quién soy?: hacer tarjetas con números y descubrirlos con pistas como «soy múltiplo de 6», «soy primo» o «soy un cuadrado». |
+| 13 | fracciones.fraccion, fracciones.comparar | 5.2, 6.2 | fraccion, comparar | La cuerda de las fracciones: una cuerda del 0 al 3 en el suelo y pinzas con tarjetas como 1/2, 5/4 o 7/3 para colgarlas en su sitio. |
+| 14 | fracciones.equivalentes, fracciones.fraccion | 2.2, 5.2 | fraccion | Doblar y descubrir: doblar tiras de papel iguales en 2, 4, 8, 3 y 6 partes y buscar los dobleces que caen en el mismo sitio. |
+| 15 | fracciones.fraccion, fracciones.utilidad | 1.2, 5.3 | fraccion | El botín repartido: con 24 legumbres, separar 1/2, 1/3, 3/4 o 5/8 y contar cuántas son cada vez. |
+| 16 | numeros.millar, operaciones.calculo-mental, fracciones.fraccion | 4.4, 8.2 | combinar, comparar, fraccion<br>Recupera: 1, 3, 7, 8, 13, 15 | Juegos de mesa de casa con un cambio: las casillas múltiplo de 3 valen el doble, o los puntos se multiplican por lo que sale en el dado. |
+| 17 | operaciones.calculo-mental, operaciones.potencias, fracciones.equivalentes | 2.4, 8.2 | suma-repetida, comparar, fraccion<br>Recupera: 10, 11, 14 | Cartas rápidas: se saca una carta y se dice su cuadrado, su doble o su múltiplo de 25, con calma y en equipo. |
+| 18 | fracciones.suma-resta-fracciones, fracciones.fraccion | 1.2, 5.1 | fraccion | La pizza de octavos: con un círculo de papel cortado en 8 partes, sumar y restar trozos con un dado y completar enteros. |
+| 19 | fracciones.decimales, fracciones.comparar | 5.2, 6.1 | comparar | El decimal más grande: con cartas de cifras, formar números con tres cifras después de la coma y ordenarlos; ¿es mayor 0,5 o 0,125? |
+| 20 | fracciones.decimales, fracciones.utilidad | 1.2, 1.3 | dinero, medida | El ticket tapado: tapar el total de un ticket de la compra, estimarlo, sumarlo y destaparlo. |
+| 21 | fracciones.redondeo, fracciones.decimales, operaciones.calculo-mental | 1.3, 7.1 | dinero, comparar | La compra a ojo: con un folleto y 20 €, elegir productos redondeando cada precio y comprobar al final cuánto se ha ido la estimación. |
+| 22 | fracciones.fraccion, fracciones.decimales | 5.2, 8.1 | fraccion, comparar, dinero<br>Recupera: 13, 14, 15, 18, 19, 20, 21 | La recta de casa: en una cuerda del 0 al 2, colgar juntos fracciones y decimales y encontrar los que comparten sitio. |
+| 23 | fracciones.decimales, fracciones.por-10-100-1000 | 2.4, 1.3 | dinero, medida, suma-repetida | La merienda de la clase: con los precios de un folleto, calcular cuánto cuesta una merienda para 4, para 10 y para 25 personas. |
+| 24 | fracciones.decimales, operaciones.producto-cociente | 1.2, 3.4 | particion, dinero | ¿Cuál sale mejor?: comparar dos paquetes del mismo producto dividiendo el precio entre lo que traen. |
+| 25 | medida.unidades, medida.instrumentos, medida.magnitudes | 5.2, 2.4 | medida | Un kilómetro a pasos: medir en metros diez pasos, calcular cuántos hacen falta para 1 km y comprobar un trozo en el próximo paseo. |
+| 26 | medida.unidades, medida.magnitudes, medida.cooperativo | 3.1, 2.4 | medida, tiempo | La mochila ligera: pesar una mochila llena, estimar qué pesa cada cosa y comprobarlo pasando de gramos a kilos. |
+| 27 | geometria.angulos, medida.instrumentos | 5.1, 6.2 | medida | El medidor de papel: doblar un papel para tener 90°, 45° y 22,5° y buscar en casa ángulos agudos, rectos y obtusos. |
+| 28 | datos.medidas-centrales, datos.frecuencias, datos.encuestas | 3.2, 6.3 | particion, comparar | Torres iguales: levantar una torre de monedas o tapones por cada día de la semana e igualarlas para ver la media. |
+| 29 | fracciones.decimales, medida.unidades, datos.medidas-centrales | 1.4, 8.2 | medida, dinero, particion<br>Recupera: 23, 24, 25, 26, 27, 28 | La gymkana de las medidas: cinco puestos en casa (medir, pesar, llenar, durar y girar); en cada uno, primero estimar y después medir. |
+| 30 | geometria.perimetros-areas, geometria.poligonos | 2.1, 2.2 | medida | Cortar y mover: con papel cuadriculado y tijeras, convertir un paralelogramo en rectángulo y un rectángulo en dos triángulos iguales. |
+| 31 | medida.unidades, medida.magnitudes, geometria.perimetros-areas | 3.1, 5.2 | medida | Construir un metro cuadrado con papel de periódico y cinta: ¿cuántas personas caben de pie?, ¿cuántos hacen falta para cubrir la habitación? |
+| 32 | fracciones.porcentajes, fracciones.utilidad | 5.2, 7.1 | porcentaje | La batería de papel: colorear cuadrículas de 10 × 10 con el 50 %, el 25 % o el 10 % y buscar porcentajes en etiquetas y pantallas. |
+| 33 | fracciones.porcentajes, fracciones.equivalentes, fracciones.decimales | 5.2, 5.3 | porcentaje, fraccion | Tríos de cartas: hacer 24 tarjetas con fracciones, decimales y porcentajes, y jugar a juntar los tríos que valen lo mismo. |
+| 34 | geometria.perimetros-areas, fracciones.porcentajes, operaciones.calculo-mental | 2.4, 8.2 | medida, porcentaje, fraccion<br>Recupera: 11, 18, 30, 31, 32, 33 | Mitades y cuartos a toda vela: con tarjetas de números, decir de cabeza el 50 %, el 25 % o el 10 % en dos minutos, en equipo. |
+| 35 | fracciones.proporcionalidad, fracciones.utilidad | 3.1, 3.2 | proporcionalidad | La receta para más gente: pasar una receta de 4 personas a 2, a 8 y a 6, y descubrir por qué no vale sumar lo mismo a todo. |
+| 36 | numeros.negativos, numeros.usos-sociales | 5.1, 7.1 | comparar | El ascensor de papel: una tira vertical del −5 al 5 y un dado; subir y bajar plantas y decir quién está más abajo. |
+| 37 | geometria.localizacion, geometria.posiciones-rectas | 5.1, 6.2 | medida | El tesoro del plano: dibujar el plano de una habitación en papel cuadriculado, poner ejes y esconder un tesoro que se encuentra con coordenadas. |
+| 38 | probabilidad.concepto, probabilidad.suceso, probabilidad.espacio-muestral | 2.1, 6.3 | probabilidad | La bolsa de los calcetines: con calcetines de dos colores, decir qué es más probable, sacar 20 veces y comparar con lo que se esperaba. |
+| 39 | datos.representaciones, datos.interpretacion, datos.encuestas | 5.2, 6.1 | fraccion, comparar | El día en un círculo: repartir las 24 horas de un día en un círculo de papel y contar qué historia cuenta. |
+| 40 | fracciones.decimales, fracciones.fraccion, medida.unidades, fracciones.perseverancia | 1.4, 8.4 | fraccion, porcentaje, medida, proporcionalidad<br>Recupera: 14, 20, 24, 30, 33, 35, 36, 38 | El juego de vuestro año: hacer un tablero de 20 casillas en el que cada casilla sea una pregunta inventada con lo que más ha gustado del curso. |
+| 41 | computacional.juegos-estrategia, probabilidad.emociones | 4.4, 6.4 | abierta | La carrera al 21: por turnos se suma 1, 2 o 3 y gana quien dice 21; buscar los números que conviene pisar y explicar por qué. |
+| verano-01 | operaciones.calculo-mental, operaciones.propiedades | 2.4, 8.2 | suma-repetida | Cartas rápidas con los trucos del curso: por 5, por 11 y por 25, en equipo. |
+| verano-02 | computacional.secuencias-numericas, computacional.cooperativo | 2.3, 6.4 | suma-repetida | Una persona escribe los cuatro primeros números de una secuencia y la otra descubre la regla y dice el siguiente. |
+| verano-03 | fracciones.equivalentes, fracciones.suma-resta-fracciones | 5.1, 3.2 | fraccion | Zumos por cuartos: preparar una bebida midiendo en cuartos de vaso y descubrir cuándo se completa un vaso entero. |
+| verano-04 | geometria.transformaciones, geometria.usos | 7.2, 2.3 | abierta | Buscar una cenefa en la calle o en casa, copiar la pieza que se repite y diseñar una propia girándola y moviéndola. |
+| verano-05 | geometria.localizacion, medida.unidades | 5.1, 6.2 | medida | Dibujar de memoria el mapa de un paseo conocido, poner el norte y dar las indicaciones a quien no lo conoce. |
+| verano-06 | geometria.poliedros, geometria.vertices-lados | 2.1, 5.1 | combinar | Construir un cubo y una pirámide con palillos y plastilina, contar caras, vértices y aristas, y buscar qué relación hay. |
+| verano-07 | fracciones.decimales, fracciones.proporcionalidad | 1.2, 7.1 | dinero, proporcionalidad | La parada de fruta: poner precio por kilo a frutas de casa, pesarlas o estimar su peso y calcular cuánto se paga. |
+| verano-08 | datos.medidas-centrales, datos.interpretacion | 3.2, 6.3 | particion, comparar | Apuntar la temperatura máxima de cinco días, dibujar el gráfico de líneas y calcular la media. |
+| verano-09 | computacional.algoritmos, computacional.hojas-calculo | 4.1, 4.3 | abierta | Hacer bloques de papel (avanza, gira, repite) y montar un programa para que otra persona camine formando un cuadrado. |
+| verano-10 | probabilidad.estimacion, probabilidad.aleatorio, probabilidad.suceso | 2.1, 3.4 | probabilidad | Predecir cuántas veces saldrá el 6 en 60 tiradas, tirar entre todas las personas y comparar. |
+
+### Detalle de 6.º
+
+| Sem. | Saberes | Criterios | Tipos de problema | Idea de reto |
+| :-: | --- | --- | --- | --- |
+| 1 | numeros.millar, numeros.usos-sociales, operaciones.calculo-mental | 5.1, 3.2 | particion, comparar | Un millón de granos: contar los granos de arroz de una cucharita y calcular cuántas cucharitas harían falta para llegar a un millón. |
+| 2 | operaciones.igualdad, operaciones.propiedades | 5.3, 2.4 | combinar | Cuatro cuatros: con cuatro cuatros y las operaciones, escribir expresiones que den 0, 1, 2, 3… y ver hasta dónde se llega. |
+| 3 | operaciones.producto-cociente, fracciones.decimales | 1.2, 1.3 | particion, dinero | La cuenta entre todos: repartir gastos inventados de un viaje entre 12, 15 o 25 personas y decidir en qué decimal conviene parar. |
+| 4 | operaciones.potencias, numeros.usos-sociales | 5.2, 2.3 | suma-repetida | Doblar un papel: ¿cuántas capas hay después de 1, 2, 3… dobleces? Hacer la tabla y descubrir cómo crece. |
+| 5 | numeros.multiplos-divisores, numeros.cooperativo | 2.1, 1.4 | suma-repetida, particion | Bolsas iguales: con 24 legumbres y 36 pinzas, hacer el mayor número de bolsas iguales sin que sobre nada. |
+| 6 | numeros.millar, operaciones.producto-cociente, operaciones.potencias | 2.4, 8.2 | particion, combinar<br>Recupera: 1, 2, 3, 4, 5 | La máquina misteriosa: una persona piensa una regla, como «el cuadrado más 1», la otra le da números y descubre la regla. |
+| 7 | numeros.negativos, numeros.usos-sociales | 5.1, 7.1 | comparar | La línea del tiempo de la familia: el 0 es hoy; colocar a un lado lo que ya ha pasado y al otro lo que vendrá, y calcular distancias. |
+| 8 | geometria.localizacion, numeros.negativos, geometria.posiciones-rectas | 5.1, 6.2 | comparar | El dibujo por teléfono: una persona dicta coordenadas de los cuatro cuadrantes, sin enseñar el papel, y la otra dibuja la figura. |
+| 9 | fracciones.equivalentes, fracciones.comparar | 2.2, 5.2 | fraccion, comparar | ¿Cuál es mayor?: cada persona saca dos cartas, forma una fracción y se comparan con tiras de papel o con un denominador común. |
+| 10 | fracciones.suma-resta-fracciones, fracciones.equivalentes | 1.2, 1.3 | fraccion | Vasos y jarras: juntar 1/2 y 1/3 de vaso de agua, adivinar cuánto sale y comprobarlo con un vaso marcado en sextos. |
+| 11 | operaciones.calculo-mental, fracciones.fraccion | 2.4, 8.2 | fraccion | Mitades disfrazadas: con cartas, decir en dos minutos el resultado de multiplicar por 0,5, 0,25 o 1,5; en equipo. |
+| 12 | numeros.negativos, fracciones.suma-resta-fracciones, fracciones.comparar | 5.2, 8.1 | comparar, fraccion<br>Recupera: 7, 8, 9, 10, 11 | La cuerda del −2 al 2: colgar enteros, fracciones y decimales, y defender por qué cada uno va en su sitio. |
+| 13 | fracciones.decimales, fracciones.perseverancia | 2.1, 2.2 | medida, dinero | El cuadrado de cien: en una cuadrícula de 10 × 10 que vale 1, colorear un rectángulo de 0,6 por 0,4 y contar. |
+| 14 | fracciones.decimales, fracciones.por-10-100-1000, operaciones.producto-cociente | 1.2, 1.3 | particion, medida | Botellas y vasos: adivinar cuántos vasos de 0,2 litros llena una botella de 1,5 litros, comprobarlo con agua y escribir la división. |
+| 15 | fracciones.redondeo, operaciones.calculo-mental | 1.3, 3.4 | dinero, medida | Detectives de comas: la persona adulta escribe cuatro cuentas con la coma perdida y se coloca a ojo, sin volver a hacer la cuenta. |
+| 16 | fracciones.decimales, fracciones.comparar, numeros.negativos | 4.4, 8.2 | combinar, comparar, fraccion<br>Recupera: 2, 5, 7, 9, 13, 15 | Juegos de mesa de casa con un cambio: hay casillas que quitan y los puntos pueden bajar de cero. |
+| 17 | operaciones.calculo-mental, operaciones.potencias, fracciones.decimales | 2.4, 8.2 | suma-repetida, comparar, fraccion<br>Recupera: 4, 11, 14 | Cartas rápidas: cada carta se convierte en su cuadrado, su mitad o su décima parte, con calma y en equipo. |
+| 18 | fracciones.porcentajes, fracciones.decimales | 1.2, 2.4 | porcentaje | Porcentajes por piezas: calcular el 35 % o el 15 % de una cantidad juntando trozos de 10 %, 5 % y 25 % en una tira de papel. |
+| 19 | fracciones.porcentajes, fracciones.utilidad | 3.1, 1.3 | porcentaje, dinero | La tienda de las rebajas: poner precio y descuento a objetos de casa y averiguar cuál es la mejor oferta. ¿Qué pasa si sube un 10 % y después baja un 10 %? |
+| 20 | fracciones.proporcionalidad, operaciones.producto-cociente | 3.2, 3.3 | proporcionalidad | La mezcla perfecta: mezclar zumo y agua en la misma proporción para un vaso, para tres y para una jarra, y comprobar que saben igual. |
+| 21 | geometria.semejanza, fracciones.proporcionalidad, geometria.localizacion | 3.1, 3.2 | proporcionalidad, medida | La habitación a escala: medir una habitación y dibujarla de modo que 1 cm sea medio metro, con sus muebles recortados. |
+| 22 | fracciones.decimales, fracciones.porcentajes, fracciones.proporcionalidad | 1.4, 8.1 | porcentaje, proporcionalidad, dinero<br>Recupera: 13, 14, 15, 18, 19, 20, 21 | La fiesta para 20: con un folleto, preparar la compra de una fiesta, con cantidades en proporción y un descuento del 10 %. |
+| 23 | geometria.perimetros-areas, geometria.poligonos, geometria.concavidad | 1.2, 2.2 | medida | La casa de papel cuadriculado: dibujar una figura con entrantes, partirla de dos maneras distintas y ver si sale la misma área. |
+| 24 | geometria.pi, geometria.circunferencia | 2.1, 2.3 | medida | Rodar y medir: rodear con una cuerda tapas, platos y vasos, dividir entre su diámetro y descubrir qué sale siempre. |
+| 25 | geometria.pi, geometria.perimetros-areas | 2.2, 5.1 | medida | Cortar un círculo en 16 porciones, colocarlas una arriba y otra abajo y descubrir que casi forman un rectángulo. |
+| 26 | geometria.prismas-piramides, geometria.poliedros | 5.2, 6.2 | combinar | Abrir una caja: desmontar un envase de cartón, dibujar su desarrollo y comprobar si vuelve a cerrar. |
+| 27 | medida.unidades, medida.magnitudes | 3.1, 5.2 | medida | El litro con forma de cubo: construir con cartón un cubo de 10 cm de lado y comprobar, llenándolo de arroz, que cabe un litro. |
+| 28 | geometria.angulos, geometria.vertices-lados | 2.1, 6.4 | medida | Tres esquinas en línea: recortar un triángulo cualquiera, romper sus tres esquinas y juntarlas. ¿Pasa con todos? |
+| 29 | geometria.perimetros-areas, geometria.pi, medida.unidades | 1.4, 8.2 | medida<br>Recupera: 23, 24, 25, 26, 27, 28 | La caja de los retos: cada persona elige un objeto de casa y prepara una pregunta sobre su perímetro, su área o lo que cabe dentro. |
+| 30 | datos.medidas-centrales, datos.rango | 3.3, 6.3 | particion, comparar | El dato raro: escribir cinco edades parecidas, de la familia o inventadas, calcular media y mediana, y ver qué cambia cuando llega un bebé o la bisabuela. |
+| 31 | datos.poblacion-muestra, datos.respeto | 3.4, 6.4 | proporcionalidad, porcentaje | La muestra de legumbres: mezclar dos clases en una bolsa, sacar cucharadas y estimar, sin vaciarla, qué parte hay de cada una. |
+| 32 | datos.histogramas, datos.frecuencias, datos.representaciones | 5.2, 3.2 | comparar | Quince palmos de recorrido: lanzar un tapón 20 veces, medir hasta dónde llega y agrupar las distancias en tramos de 20 cm. |
+| 33 | probabilidad.laplace, probabilidad.concepto, probabilidad.espacio-muestral | 1.2, 5.3 | probabilidad | La bolsa a vuestra medida: preparar una bolsa en la que la probabilidad de sacar un botón rojo sea 1/2, 1/3 o 3/4. |
+| 34 | datos.medidas-centrales, probabilidad.laplace, operaciones.calculo-mental | 2.4, 8.2 | probabilidad, particion, porcentaje<br>Recupera: 11, 18, 30, 31, 32, 33 | Porcentajes al vuelo: con tarjetas, decir de cabeza el 10 %, el 20 %, el 25 % o el 50 % en dos minutos, en equipo. |
+| 35 | probabilidad.contingencia, probabilidad.espacio-muestral | 5.1, 5.2 | diagrama-arbol, probabilidad | La tabla de los dos dados: hacer la tabla de las 36 sumas y elegir, mirando la tabla, qué suma saldrá más veces; después, tirar y ver. |
+| 36 | probabilidad.laplace-estimacion, probabilidad.estimacion, probabilidad.aleatorio | 2.1, 3.4 | probabilidad | Cien monedas al aire: tirar 10 monedas 10 veces, apuntar las caras y ver cómo el total se acerca a la mitad. |
+| 37 | computacional.igualdades, operaciones.igualdad | 5.3, 1.2 | abierta, combinar | La balanza de los sobres: esconder el mismo número de legumbres en cada sobre, equilibrarlo con legumbres sueltas y descubrir cuántas hay dentro. |
+| 38 | computacional.secuencias-numericas, computacional.hojas-calculo | 2.3, 4.1 | suma-repetida | Escaleras de palillos: construir una fila de cuadrados pegados con palillos, hacer la tabla y encontrar la regla para 100 cuadrados. |
+| 39 | fracciones.perseverancia, operaciones.producto-cociente, fracciones.decimales | 1.1, 1.4 | combinar, proporcionalidad, dinero | ¿Cuánta agua gasta una ducha?: decidir qué datos hacen falta, medir con un cubo y un reloj, y calcular el gasto de una semana. |
+| 40 | fracciones.fraccion, fracciones.porcentajes, medida.unidades, operaciones.frustracion | 1.4, 8.4 | fraccion, porcentaje, medida, probabilidad<br>Recupera: 3, 10, 19, 20, 24, 27, 33, 37 | El museo de las mates: elegir cinco cosas aprendidas desde 1.º, preparar un objeto para cada una y hacer una visita guiada en casa. |
+| 41 | computacional.juegos-estrategia, probabilidad.emociones | 4.4, 6.4 | abierta | Los dos montones: hay dos montones de palillos y se quitan los que se quiera de uno solo; gana quien coge el último. Descubrir la estrategia y explicarla. |
+| verano-01 | operaciones.calculo-mental, fracciones.porcentajes | 2.4, 8.2 | porcentaje, fraccion | Cartas rápidas: decir la mitad, el 10 % o el 25 % de lo que sale, en equipo. |
+| verano-02 | computacional.algoritmos, computacional.historia | 4.1, 4.2 | abierta | La rueda de César: dos círculos de papel con el abecedario para escribir mensajes que solo se leen con la clave. |
+| verano-03 | fracciones.suma-resta-fracciones, fracciones.equivalentes | 1.2, 5.1 | fraccion | Con una jarra marcada en sextos, preparar una limonada juntando medios y tercios, y decir cuánto falta para llenarla. |
+| verano-04 | geometria.semejanza, fracciones.proporcionalidad | 3.1, 3.4 | proporcionalidad, medida | Medir la sombra de un palo y la de un árbol a la misma hora y calcular la altura del árbol, en compañía de una persona adulta. |
+| verano-05 | fracciones.proporcionalidad, geometria.localizacion, medida.unidades | 3.2, 6.2 | proporcionalidad, tiempo | Elegir un viaje en un mapa con escala, medirlo con una cuerda y calcular los kilómetros y lo que se tardaría. |
+| verano-06 | geometria.prismas-piramides, medida.unidades | 2.1, 2.2 | medida | Con folios iguales, recortar un cuadrado en cada esquina, doblar y hacer cajas; ¿en cuál caben más legumbres? |
+| verano-07 | fracciones.decimales, fracciones.porcentajes | 1.4, 1.3 | dinero, porcentaje | Planear un día fuera con 60 €: transporte, comida y entradas, con un descuento del 20 % y algo guardado para imprevistos. |
+| verano-08 | geometria.circunferencia, geometria.transformaciones, geometria.usos | 7.2, 5.1 | abierta | Con un compás o con un lápiz y una cuerda, dibujar la flor de seis pétalos y descubrir el hexágono que esconde. |
+| verano-09 | datos.encuestas, datos.poblacion-muestra, datos.representaciones | 3.2, 6.3 | porcentaje, fraccion | Preguntar a 10 personas por su helado preferido, dibujar los sectores y pensar si vale para todo el barrio. |
+| verano-10 | computacional.juegos-estrategia, probabilidad.concepto, computacional.cooperativo | 4.4, 6.4 | probabilidad, abierta | Inventar un juego de tablero, jugarlo, ver si es justo para todas las personas y cambiar una regla para mejorarlo. |
+
+### Saberes del ciclo que no aparecen en el mapa
+
+Son sobre todo saberes de actitud, historia o herramientas digitales, que encajan mejor en «Cómo ayudar» o en el aula que en un reto en casa.
+
+- `operaciones.genero`: Contribución de la humanidad al desarrollo numérico incorporando la perspectiva de género
+- `medida.historia`: Contribución de la humanidad a la unificación de sistemas de medida y magnitudes, y valoración de sus usos sociales y científicos
+- `geometria.programas`: Programas informáticos de geometría dinámica
+- `geometria.estrategias`: Estrategias de aprendizaje de conceptos geométricos y aceptación de dificultades
+- `datos.historia`: Contribución de la humanidad al desarrollo y evolución de la estadística, incorporando la perspectiva de género

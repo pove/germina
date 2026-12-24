@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s13",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 13,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Multiplicar por menos de uno",
+    "va": "Multiplicar per menys d'u",
+    "en": "Multiplying by less than one",
+    "fr": "Multiplier par moins de un",
+    "ar": "الضرب في أقل من واحد"
+  },
+  "objetivo": {
+    "es": "Esta semana multiplican decimales entre sí y ven en una cuadrícula por qué, al multiplicar por menos de uno, el resultado sale más pequeño.",
+    "va": "Aquesta setmana multipliquen decimals (decimales) entre si i veuen en una quadrícula per què, en multiplicar per menys d'u, el resultat ix més menut.",
+    "en": "This week they multiply decimals (decimales) by each other and see on a grid why multiplying by less than one gives a smaller result.",
+    "fr": "Cette semaine, on multiplie des nombres décimaux (decimales) entre eux et on voit sur un quadrillage pourquoi multiplier par moins de un donne un résultat plus petit.",
+    "ar": "هذا الأسبوع يضربون الأعداد العشرية (decimales) بعضها في بعض، ويرون على شبكة مربعات لماذا يصغر الناتج عند الضرب في أقل من واحد."
+  },
+  "comoAyudar": {
+    "es": "Dejad que se sorprenda: preguntad «¿qué esperabas que saliera y qué ha salido en el dibujo?».",
+    "va": "Deixeu que se sorprenga: pregunteu «què esperaves que isquera i què ha eixit en el dibuix?».",
+    "en": "Let the surprise happen: ask “What did you expect, and what came out in the drawing?”.",
+    "fr": "Laissez la surprise agir : demandez « à quoi t'attendais-tu, et qu'est-ce que le dessin a donné ? ».",
+    "ar": "دعوا المفاجأة تأخذ وقتها: اسألوا «ماذا توقعنا أن يكون الناتج، وماذا ظهر في الرسم؟»."
+  },
+  "saberes": [
+    "matematicas.fracciones.decimales",
+    "matematicas.fracciones.perseverancia"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.2.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El cuadrado de cien",
+      "va": "El quadrat de cent",
+      "en": "The hundred square",
+      "fr": "Le carré de cent",
+      "ar": "مربع المئة"
+    },
+    "material": [
+      {
+        "es": "Papel de cuadros",
+        "va": "Paper de quadrets",
+        "en": "Squared paper",
+        "fr": "Du papier à carreaux",
+        "ar": "ورقة مربعات"
+      },
+      {
+        "es": "Lápiz y dos colores",
+        "va": "Llapis i dos colors",
+        "en": "A pencil and two colours",
+        "fr": "Un crayon et deux couleurs",
+        "ar": "قلم رصاص ولونان"
+      },
+      {
+        "es": "Un dado",
+        "va": "Un dau",
+        "en": "A dice",
+        "fr": "Un dé",
+        "ar": "حجر نرد"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Dibujad un cuadrado de 10 por 10 cuadritos: entero vale 1. ¿Cuánto vale una columna? ¿Y un cuadrito?",
+          "va": "Dibuixeu un quadrat de 10 per 10 quadrets: sencer val 1. Quant val una columna? I un quadret?",
+          "en": "Draw a square of 10 by 10 small squares: the whole thing is worth 1. What is one column worth? And one small square?",
+          "fr": "Dessinez un carré de 10 carreaux sur 10 : en entier, il vaut 1. Que vaut une colonne ? Et un carreau ?",
+          "ar": "ارسموا مربعًا من 10 مربعات في 10: قيمته كاملًا 1. ما قيمة العمود الواحد؟ وما قيمة المربع الصغير؟"
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Coloread un rectángulo de {{0,6}} de ancho por {{0,4}} de alto. Antes de contar, adivinad si será más o menos que {{0,6}}. Después contad los cuadritos.",
+          "va": "Acoloriu un rectangle de {{0,6}} d'ample per {{0,4}} d'alt. Abans de comptar, endevineu si serà més o menys que {{0,6}}. Després compteu els quadrets.",
+          "en": "Colour a rectangle {{0,6}} wide by {{0,4}} high. Before counting, guess whether it will be more or less than {{0,6}}. Then count the small squares.",
+          "fr": "Coloriez un rectangle de {{0,6}} de large sur {{0,4}} de haut. Avant de compter, devinez si ce sera plus ou moins que {{0,6}}. Puis comptez les carreaux.",
+          "ar": "لوّنوا مستطيلًا عرضه {{0,6}} وارتفاعه {{0,4}}. قبل العدّ، خمّنوا هل سيكون أكثر من {{0,6}} أم أقل. ثم عدّوا المربعات الصغيرة."
+        }
+      },
+      {
+        "pictograma": "dado",
+        "texto": {
+          "es": "Tirad el dado dos veces para tener dos décimas, por ejemplo {{0,3}} y {{0,5}}. Cada persona colorea su rectángulo y escribe la multiplicación.",
+          "va": "Tireu el dau dos vegades per a tindre dues dècimes, per exemple {{0,3}} i {{0,5}}. Cada persona acoloreix el seu rectangle i escriu la multiplicació.",
+          "en": "Roll the dice twice to get two amounts in tenths, such as {{0,3}} and {{0,5}}. Each person colours their rectangle and writes the multiplication.",
+          "fr": "Lancez le dé deux fois pour obtenir deux nombres de dixièmes, par exemple {{0,3}} et {{0,5}}. Chaque personne colorie son rectangle et écrit la multiplication.",
+          "ar": "ارموا النرد مرتين للحصول على عددين من الأعشار، مثل {{0,3}} و{{0,5}}. يلوّن كل شخص مستطيله ويكتب عملية الضرب."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Comparad cada resultado con sus dos números. ¿Cómo se ve en el dibujo que {{0,6 × 0,4}} es una parte de una parte?",
+          "va": "Compareu cada resultat amb els seus dos nombres. Com es veu en el dibuix que {{0,6 × 0,4}} és una part d'una part?",
+          "en": "Compare each result with its two numbers. How does the drawing show that {{0,6 × 0,4}} is a part of a part?",
+          "fr": "Comparez chaque résultat à ses deux nombres. Comment le dessin montre-t-il que {{0,6 × 0,4}} est une partie d'une partie ?",
+          "ar": "قارنوا كل ناتج بعدديه. كيف يُظهر الرسم أن {{0,6 × 0,4}} جزء من جزء؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad {{0,5}} como uno de los dos números: es coger la mitad del otro.",
+      "va": "Useu {{0,5}} com un dels dos nombres: és agafar la meitat de l'altre.",
+      "en": "Use {{0,5}} as one of the two numbers: it means taking half of the other.",
+      "fr": "Prenez {{0,5}} comme l'un des deux nombres : c'est prendre la moitié de l'autre.",
+      "ar": "اجعلوا {{0,5}} أحد العددين: معناه أخذ نصف الآخر."
+    },
+    "masDificil": {
+      "es": "Dibujad dos cuadrados juntos y representad {{1,5 × 0,4}}. ¿El resultado es mayor o menor que {{1,5}}? ¿Y que {{0,4}}?",
+      "va": "Dibuixeu dos quadrats junts i representeu {{1,5 × 0,4}}. El resultat és major o menor que {{1,5}}? I que {{0,4}}?",
+      "en": "Draw two squares side by side and show {{1,5 × 0,4}}. Is the result greater or less than {{1,5}}? And than {{0,4}}?",
+      "fr": "Dessinez deux carrés côte à côte et représentez {{1,5 × 0,4}}. Le résultat est-il plus grand ou plus petit que {{1,5}} ? Et que {{0,4}} ?",
+      "ar": "ارسموا مربعين متجاورين ومثّلوا {{1,5 × 0,4}}. هل الناتج أكبر من {{1,5}} أم أصغر؟ وماذا عن {{0,4}}؟"
+    },
+    "paraQueSirve": {
+      "es": "El dibujo explica dónde va la coma: décimas por décimas dan centésimas. Así no depende de recordar un truco.",
+      "va": "El dibuix explica on va la coma: dècimes per dècimes donen centèsimes. Així no depén de recordar un truc.",
+      "en": "The drawing explains where the decimal comma goes: tenths times tenths give hundredths. No trick to remember.",
+      "fr": "Le dessin explique où va la virgule : des dixièmes par des dixièmes donnent des centièmes. Pas d'astuce à retenir.",
+      "ar": "الرسم يفسّر موضع الفاصلة: الأعشار في الأعشار تعطي أجزاءً من مئة، دون حاجة إلى حيلة محفوظة."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un estante rectangular mide 0,8 m de largo y 0,5 m de ancho. ¿Cuántos metros cuadrados tiene su superficie?",
+        "va": "Un prestatge rectangular mesura 0,8 m de llarg i 0,5 m d'ample. Quants metres quadrats té la seua superfície?",
+        "en": "A rectangular shelf is 0,8 m long and 0,5 m wide. How many square metres is its surface?",
+        "fr": "Une étagère rectangulaire mesure 0,8 m de long et 0,5 m de large. Quelle est sa surface en mètres carrés ?",
+        "ar": "رفّ مستطيل طوله 0,8 م وعرضه 0,5 م. كم مترًا مربعًا مساحة سطحه؟"
+      },
+      "pista": {
+        "es": "Piensa en un cuadrado de 1 m de lado partido en décimas. ¿Cuánto es la mitad de ocho décimas?",
+        "va": "Pensa en un quadrat d'1 m de costat partit en dècimes. Quant és la meitat de huit dècimes?",
+        "en": "Picture a square with 1 m sides split into tenths. What is half of eight tenths?",
+        "fr": "Imagine un carré de 1 m de côté découpé en dixièmes. Quelle est la moitié de huit dixièmes ?",
+        "ar": "لنتخيّل مربعًا ضلعه 1 م مقسمًا إلى أعشار. ما نصف ثمانية أعشار؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "0,8 × 0,5",
+        "resultado": "0,4",
+        "unidad": "m2",
+        "texto": {
+          "es": "0,4 m², menos que medio metro cuadrado.",
+          "va": "0,4 m², menys que mig metre quadrat.",
+          "en": "0,4 m², less than half a square metre.",
+          "fr": "0,4 m², moins qu'un demi-mètre carré.",
+          "ar": "0,4 م²، أي أقل من نصف متر مربع."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una alfombra o una ventana de menos de un metro por cada lado.",
+        "va": "Inventa'n tu una amb una estora o una finestra de menys d'un metre per cada costat.",
+        "en": "Make one up with a rug or a window less than a metre on each side.",
+        "fr": "Invente une question avec un tapis ou une fenêtre de moins d'un mètre de chaque côté.",
+        "ar": "لنخترع مسألة عن سجادة أو نافذة كل ضلع فيها أقل من متر."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Un kilo de cerezas cuesta 4,50 €. Sara compra {{0,6}} kg. ¿Cuánto paga? Antes, di si será más o menos que 4,50 €.",
+        "va": "Un quilo de cireres costa 4,50 €. Sara en compra {{0,6}} kg. Quant paga? Abans, digues si serà més o menys que 4,50 €.",
+        "en": "A kilo of cherries costs 4,50 €. Sara buys {{0,6}} kg. How much does she pay? First, say whether it will be more or less than 4,50 €.",
+        "fr": "Un kilo de cerises coûte 4,50 €. Sara en achète {{0,6}} kg. Combien paie-t-elle ? Dis d'abord si ce sera plus ou moins que 4,50 €.",
+        "ar": "ثمن كيلوغرام الكرز 4,50 €. تشتري سارة {{0,6}} كغ. كم تدفع؟ لنقل أولًا هل سيكون أكثر من 4,50 € أم أقل."
+      },
+      "pista": {
+        "es": "Calcula cuánto cuesta {{0,1}} kg y repítelo las veces que haga falta.",
+        "va": "Calcula quant costa {{0,1}} kg i repetix-ho les vegades que facen falta.",
+        "en": "Work out what {{0,1}} kg costs and repeat it as many times as needed.",
+        "fr": "Calcule le prix de {{0,1}} kg et répète-le autant de fois que nécessaire.",
+        "ar": "لنحسب ثمن {{0,1}} كغ ونكرره بعدد المرات اللازم."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4,5 × 0,6",
+        "resultado": "2,7",
+        "unidad": "euros",
+        "texto": {
+          "es": "Paga 2,70 €: menos que un kilo entero.",
+          "va": "Paga 2,70 €: menys que un quilo sencer.",
+          "en": "She pays 2,70 €: less than a whole kilo.",
+          "fr": "Elle paie 2,70 € : moins que pour un kilo entier.",
+          "ar": "تدفع 2,70 €: أقل من ثمن كيلوغرام كامل."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo que se venda al peso y compres menos de un kilo.",
+        "va": "Inventa'n tu una amb alguna cosa que es venga al pes i en compres menys d'un quilo.",
+        "en": "Make one up about something sold by weight where you buy less than a kilo.",
+        "fr": "Invente une question avec un produit vendu au poids, dont tu achètes moins d'un kilo.",
+        "ar": "لنخترع مسألة عن شيء يُباع بالوزن ونشتري منه أقل من كيلوغرام."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para envolver un regalo, Ibrahim tiene una cinta de {{1,2}} m y usa {{0,5}} de ella. ¿Cuántos metros de cinta usa?",
+        "va": "Per a embolicar un regal, Ibrahim té una cinta d'{{1,2}} m i n'usa {{0,5}}. Quants metres de cinta usa?",
+        "en": "To wrap a present, Ibrahim has a ribbon {{1,2}} m long and uses {{0,5}} of it. How many metres of ribbon does he use?",
+        "fr": "Pour emballer un cadeau, Ibrahim a un ruban de {{1,2}} m et en utilise {{0,5}}. Combien de mètres de ruban utilise-t-il ?",
+        "ar": "لتغليف هدية، لدى إبراهيم شريط طوله {{1,2}} م ويستعمل منه {{0,5}}. كم مترًا من الشريط يستعمل؟"
+      },
+      "pista": {
+        "es": "¿Qué parte de la cinta es {{0,5}}?",
+        "va": "Quina part de la cinta és {{0,5}}?",
+        "en": "What part of the ribbon is {{0,5}}?",
+        "fr": "Quelle partie du ruban représente {{0,5}} ?",
+        "ar": "ما الجزء الذي يمثله {{0,5}} من الشريط؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1,2 × 0,5",
+        "resultado": "0,6",
+        "unidad": "m",
+        "texto": {
+          "es": "Usa 0,6 m, es decir, 60 cm.",
+          "va": "Usa 0,6 m, és a dir, 60 cm.",
+          "en": "He uses 0,6 m, that is, 60 cm.",
+          "fr": "Il utilise 0,6 m, soit 60 cm.",
+          "ar": "يستعمل 0,6 م، أي 60 سم."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que se gaste {{0,25}} de una cuerda o un rollo.",
+        "va": "Inventa'n tu una en què es gaste {{0,25}} d'una corda o un rotllo.",
+        "en": "Make one up where {{0,25}} of a rope or a roll gets used.",
+        "fr": "Invente une question où l'on utilise {{0,25}} d'une corde ou d'un rouleau.",
+        "ar": "لنخترع مسألة نستعمل فيها {{0,25}} من حبل أو لفافة."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 5,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar: con 24 pinceles y 36 lápices se quiere hacer el mayor número de estuches iguales sin que sobre nada. ¿Cuántos estuches salen?",
+        "va": "Per a recordar: amb 24 pinzells i 36 llapis es vol fer el major nombre d'estoigs iguals sense que sobre res. Quants estoigs ixen?",
+        "en": "Let's remember: with 24 brushes and 36 pencils, you want to fill as many identical pencil cases as possible with nothing left over. How many is that?",
+        "fr": "Pour se souvenir : avec 24 pinceaux et 36 crayons, on veut remplir le plus grand nombre de trousses identiques sans rien laisser. Combien de trousses ?",
+        "ar": "لنتذكّر: لدينا 24 فرشاة و36 قلمًا ونريد ملء أكبر عدد من المقالم المتماثلة دون أن يبقى شيء. كم مقلمة نحصل عليها؟"
+      },
+      "pista": {
+        "es": "Escribe los divisores de 24 y los de 36. ¿Cuál es el mayor que está en las dos listas?",
+        "va": "Escriu els divisors de 24 i els de 36. Quin és el major que està en les dues llistes?",
+        "en": "Write the factors of 24 and of 36. Which is the greatest one in both lists?",
+        "fr": "Écris les diviseurs de 24 et ceux de 36. Quel est le plus grand présent dans les deux listes ?",
+        "ar": "لنكتب قواسم 24 وقواسم 36. ما أكبر عدد موجود في القائمتين؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "24 : 2",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Salen 12 estuches, con 2 pinceles y 3 lápices cada uno.",
+          "va": "Ixen 12 estoigs, amb 2 pinzells i 3 llapis cada un.",
+          "en": "12 pencil cases, with 2 brushes and 3 pencils in each.",
+          "fr": "12 trousses, avec 2 pinceaux et 3 crayons chacune.",
+          "ar": "نحصل على 12 مقلمة، في كل منها فرشاتان و3 أقلام."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos cantidades de cosas y lotes iguales.",
+        "va": "Inventa'n tu una amb dues quantitats de coses i lots iguals.",
+        "en": "Make one up with two amounts of things and identical sets.",
+        "fr": "Invente une question avec deux quantités d'objets et des lots identiques.",
+        "ar": "لنخترع مسألة بكميتين من الأشياء ومجموعات متماثلة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "{{0,5 × 0,5 = 0,25}}: el resultado es más pequeño que los dos números. ¿Cómo es posible? Explícamelo.",
+        "va": "{{0,5 × 0,5 = 0,25}}: el resultat és més menut que els dos nombres. Com és possible? Explica-m'ho.",
+        "en": "{{0,5 × 0,5 = 0,25}}: the result is smaller than both numbers. How can that be? Explain it to me.",
+        "fr": "{{0,5 × 0,5 = 0,25}} : le résultat est plus petit que les deux nombres. Comment est-ce possible ? Explique-le-moi.",
+        "ar": "{{0,5 × 0,5 = 0,25}}: الناتج أصغر من كلا العددين. كيف يمكن ذلك؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si le cuesta, preguntad cuánto es la mitad de media pizza y dejad que la dibuje.",
+        "va": "Si li costa, pregunteu quant és la meitat de mitja pizza i deixeu que la dibuixe.",
+        "en": "If it's hard, ask what half of half a pizza is and let them draw it.",
+        "fr": "Si c'est difficile, demandez ce que vaut la moitié d'une demi-pizza et laissez votre enfant la dessiner.",
+        "ar": "إذا صعُب الأمر، اسألوا: ما نصف نصف بيتزا؟ ودعوهم يرسمونه."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que multiplicar por {{0,5}} es coger la mitad, y la mitad de una mitad es un cuarto. Podéis preguntar: «¿Por qué número multiplicarías para que creciera?».",
+          "va": "Val si conta que multiplicar per {{0,5}} és agafar la meitat, i la meitat d'una meitat és un quart. Podeu preguntar: «Per quin nombre multiplicaries perquè cresquera?».",
+          "en": "It works if they say that multiplying by {{0,5}} means taking half, and half of a half is a quarter. You can ask: “What number would you multiply by to make it grow?”.",
+          "fr": "L'idée y est si votre enfant dit que multiplier par {{0,5}}, c'est prendre la moitié, et que la moitié d'une moitié est un quart. Vous pouvez demander : « Par quel nombre multiplier pour que cela grandisse ? ».",
+          "ar": "يكفي أن يقال إن الضرب في {{0,5}} هو أخذ النصف، ونصف النصف ربع. ويمكنكم أن تسألوا: «في أي عدد نضرب ليكبر الناتج؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "4b91d86049de"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "4b91d86049de"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "4b91d86049de"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "4b91d86049de"
+      }
+    }
+  }
+}

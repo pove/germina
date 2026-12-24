@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s19",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 19,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Después de la coma",
+    "va": "Després de la coma",
+    "en": "After the decimal point",
+    "fr": "Après la virgule",
+    "ar": "بعد الفاصلة"
+  },
+  "objetivo": {
+    "es": "Esta semana leen, comparan y ordenan decimales con décimas, centésimas y milésimas, y descubren que tener más cifras no hace más grande un número.",
+    "va": "Aquesta setmana lligen, comparen i ordenen decimals (decimales) amb dècimes (décimas), centèsimes (centésimas) i mil·lèsimes (milésimas), i descobrixen que tindre més xifres no fa més gran un nombre.",
+    "en": "This week they read, compare and order decimals (decimales) with tenths (décimas), hundredths (centésimas) and thousandths (milésimas), and find that more digits do not make a number bigger.",
+    "fr": "Cette semaine, on lit, on compare et on range des nombres décimaux (decimales) avec des dixièmes (décimas), des centièmes (centésimas) et des millièmes (milésimas), et on découvre qu'avoir plus de chiffres ne rend pas un nombre plus grand.",
+    "ar": "هذا الأسبوع يقرؤون الأعداد العشرية (decimales) بالأعشار (décimas) وأجزاء المئة (centésimas) وأجزاء الألف (milésimas) ويقارنونها ويرتّبونها، ويكتشفون أن كثرة الأرقام لا تجعل العدد أكبر."
+  },
+  "comoAyudar": {
+    "es": "Si dice que 0,45 es «cuarenta y cinco» y por eso es mayor, no lo digáis: preguntad «¿cuántas décimas tiene cada uno?».",
+    "va": "Si diu que 0,45 és «quaranta-cinc» i per això és major, no ho digueu vosaltres: pregunteu «quantes dècimes té cada un?».",
+    "en": "If they say 0,45 is “forty-five” and so it is bigger, don't correct it yourselves: ask “How many tenths does each one have?”.",
+    "fr": "Si votre enfant dit que 0,45, c'est « quarante-cinq » et que c'est donc plus grand, ne le reprenez pas : demandez « combien de dixièmes a chaque nombre ? ».",
+    "ar": "إذا قالوا إن 0,45 هو «خمسة وأربعون» ولذلك هو أكبر، لا تقولوا الجواب: اسألوا «كم عُشرًا في كل عدد؟»."
+  },
+  "saberes": [
+    "matematicas.fracciones.decimales",
+    "matematicas.fracciones.comparar"
+  ],
+  "criterios": [
+    "matematicas.c3.5.2",
+    "matematicas.c3.6.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El decimal más grande",
+      "va": "El decimal més gran",
+      "en": "The biggest decimal",
+      "fr": "Le plus grand nombre décimal",
+      "ar": "أكبر عدد عشري"
+    },
+    "material": [
+      {
+        "es": "Dos juegos de 10 tarjetas con las cifras del 0 al 9",
+        "va": "Dos jocs de 10 targetes amb les xifres del 0 al 9",
+        "en": "Two sets of 10 cards with the digits 0 to 9",
+        "fr": "Deux jeux de 10 cartes avec les chiffres de 0 à 9",
+        "ar": "مجموعتان من 10 بطاقات عليها الأرقام من 0 إلى 9"
+      },
+      {
+        "es": "Papel y lápiz para cada persona",
+        "va": "Paper i llapis per a cada persona",
+        "en": "Paper and a pencil for each person",
+        "fr": "Du papier et un crayon par personne",
+        "ar": "ورقة وقلم رصاص لكل شخص"
+      },
+      {
+        "es": "Una regla",
+        "va": "Un regle",
+        "en": "A ruler",
+        "fr": "Une règle",
+        "ar": "مسطرة"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Cada persona escribe «0,» y dibuja detrás tres casillas: las décimas, las centésimas y las milésimas. Mezclad las tarjetas boca abajo.",
+          "va": "Cada persona escriu «0,» i dibuixa darrere tres caselles: les dècimes, les centèsimes i les mil·lèsimes. Mescleu les targetes cap per avall.",
+          "en": "Each person writes “0,” and draws three boxes after it: tenths, hundredths and thousandths. Shuffle the cards face down.",
+          "fr": "Chaque personne écrit « 0, » et dessine trois cases derrière : les dixièmes, les centièmes et les millièmes. Mélangez les cartes face cachée.",
+          "ar": "يكتب كل شخص صفرًا وبعده فاصلة، ثم يرسم ثلاث خانات: الأعشار وأجزاء المئة وأجزاء الألف. اخلطوا البطاقات مقلوبة."
+        }
+      },
+      {
+        "pictograma": "cartas",
+        "texto": {
+          "es": "Por turnos, cada persona saca una tarjeta y elige casilla para su cifra antes de sacar otra. Cuando tengáis tres, leed vuestro número en voz alta.",
+          "va": "Per torns, cada persona trau una targeta i tria casella per a la seua xifra abans de traure'n una altra. Quan en tingueu tres, llegiu el vostre nombre en veu alta.",
+          "en": "Take turns: each person draws a card and chooses a box for their digit before drawing another. When you each have three, read your number out loud.",
+          "fr": "À tour de rôle, chaque personne tire une carte et choisit une case pour son chiffre avant d'en tirer une autre. Quand vous en avez trois, lisez votre nombre à voix haute.",
+          "ar": "بالتناوب، يسحب كل شخص بطاقة ويختار خانة لرقمها قبل أن يسحب أخرى. وعندما تصير لدى كل شخص ثلاث بطاقات، اقرؤوا أعدادكم بصوت عالٍ."
+        }
+      },
+      {
+        "pictograma": "recta",
+        "texto": {
+          "es": "Dibujad una recta del 0 al 1 partida en 10 y colocad vuestros números. ¿Quién tiene el más grande? Jugad tres rondas.",
+          "va": "Dibuixeu una recta del 0 a l'1 partida en 10 i col·loqueu els vostres nombres. Qui té el més gran? Jugueu tres rondes.",
+          "en": "Draw a number line from 0 to 1 split into 10 and place your numbers. Who has the biggest? Play three rounds.",
+          "fr": "Dessinez une droite de 0 à 1 partagée en 10 et placez vos nombres. Qui a le plus grand ? Jouez trois manches.",
+          "ar": "ارسموا خطًّا من 0 إلى 1 مقسومًا إلى 10 أجزاء وضعوا عليه أعدادكم. من لديه أكبر عدد؟ العبوا ثلاث جولات."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Para terminar: ¿qué es mayor, 0,5 o 0,125? Decidid primero, buscadlo en la recta y explicad qué cifra manda.",
+          "va": "Per a acabar: què és major, 0,5 o 0,125? Decidiu primer, busqueu-ho en la recta i expliqueu quina xifra mana.",
+          "en": "To finish: which is greater, 0,5 or 0,125? Decide first, find them on the line and explain which digit matters most.",
+          "fr": "Pour finir : qu'est-ce qui est plus grand, 0,5 ou 0,125 ? Décidez d'abord, cherchez-les sur la droite et expliquez quel chiffre compte le plus.",
+          "ar": "في الختام: أيهما أكبر، 0,5 أم 0,125؟ قرّروا أولًا، ثم ابحثوا عنهما على الخط، واشرحوا أيّ رقم هو الأهم."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad con dos casillas: décimas y centésimas.",
+      "va": "Jugueu amb dues caselles: dècimes i centèsimes.",
+      "en": "Play with two boxes: tenths and hundredths.",
+      "fr": "Jouez avec deux cases : dixièmes et centièmes.",
+      "ar": "العبوا بخانتين: الأعشار وأجزاء المئة."
+    },
+    "masDificil": {
+      "es": "Ahora gana quien se quede más cerca de 0,5. ¿Qué cifra conviene en las décimas?",
+      "va": "Ara guanya qui es quede més prop de 0,5. Quina xifra convé en les dècimes?",
+      "en": "Now the number closest to 0,5 wins. Which digit is best in the tenths?",
+      "fr": "Cette fois, le nombre le plus proche de 0,5 gagne. Quel chiffre vaut-il mieux mettre aux dixièmes ?",
+      "ar": "الآن يفوز العدد الأقرب إلى 0,5. ما الرقم الأنسب في خانة الأعشار؟"
+    },
+    "paraQueSirve": {
+      "es": "Elegir casilla obliga a pensar que una décima vale diez centésimas. Así se leen bien las marcas de una carrera o las cantidades de una etiqueta.",
+      "va": "Triar casella fa pensar que una dècima val deu centèsimes. Així es lligen bé les marques d'una carrera o les quantitats d'una etiqueta.",
+      "en": "Choosing a box makes them think that one tenth is worth ten hundredths. That is how to read race times or the amounts on a label properly.",
+      "fr": "Choisir une case fait réfléchir au fait qu'un dixième vaut dix centièmes. C'est ainsi qu'on lit bien les temps d'une course ou les quantités d'une étiquette.",
+      "ar": "اختيار الخانة يدفع إلى التفكير في أن العُشر يساوي عشرة أجزاء من المئة. وهكذا نقرأ أزمنة السباقات وكميات الملصقات قراءة صحيحة."
+    },
+    "aviso": {
+      "es": "Si las tarjetas son muy pequeñas, guardadlas lejos de hermanos o hermanas pequeños.",
+      "va": "Si les targetes són molt menudes, guardeu-les lluny de germans o germanes menuts.",
+      "en": "If the cards are very small, keep them away from younger brothers or sisters.",
+      "fr": "Si les cartes sont très petites, rangez-les loin des petits frères et sœurs.",
+      "ar": "إذا كانت البطاقات صغيرة جدًّا، أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Kai salta 0,8 m y Leire, 0,75 m. ¿Quién salta más lejos? ¿Por qué no basta con contar las cifras?",
+        "va": "Kai bota 0,8 m i Leire, 0,75 m. Qui bota més lluny? Per què no n'hi ha prou amb comptar les xifres?",
+        "en": "Kai jumps 0,8 m and Leire jumps 0,75 m. Who jumps further? Why is it not enough to count the digits?",
+        "fr": "Kai saute 0,8 m et Leire 0,75 m. Qui saute le plus loin ? Pourquoi ne suffit-il pas de compter les chiffres ?",
+        "ar": "قفز كاي 0,8 م وقفزت ليري 0,75 م. من قفز أبعد؟ ولماذا لا يكفي عدّ الأرقام؟"
+      },
+      "pista": {
+        "es": "Escribe los dos con dos cifras después de la coma. ¿Cuántas centésimas tiene cada salto?",
+        "va": "Escriu els dos amb dues xifres després de la coma. Quantes centèsimes té cada bot?",
+        "en": "Write both with two digits after the decimal point. How many hundredths does each jump have?",
+        "fr": "Écris les deux avec deux chiffres après la virgule. Combien de centièmes compte chaque saut ?",
+        "ar": "لنكتب العددين برقمين بعد الفاصلة. كم جزءًا من المئة في كل قفزة؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Salta más lejos Kai: 0,8 son 80 centésimas y 0,75 son 75, aunque tenga más cifras. Podéis dibujarlo en una regla y preguntar: «¿Dónde caería 0,79?».",
+          "va": "Bota més lluny Kai: 0,8 són 80 centèsimes i 0,75 en són 75, encara que tinga més xifres. Podeu dibuixar-ho en un regle i preguntar: «On cauria 0,79?».",
+          "en": "Kai jumps further: 0,8 is 80 hundredths and 0,75 is 75, even though it has more digits. You can draw it on a ruler and ask: “Where would 0,79 land?”.",
+          "fr": "C'est Kai qui saute le plus loin : 0,8, c'est 80 centièmes, et 0,75, 75 centièmes, même s'il a plus de chiffres. Vous pouvez le dessiner sur une règle et demander : « Où tomberait 0,79 ? ».",
+          "ar": "كاي قفز أبعد: 0,8 تساوي 80 جزءًا من المئة، و0,75 تساوي 75، مع أن أرقامها أكثر. يمكنكم رسمها على مسطرة والسؤال: «أين يقع 0,79؟»."
+        }
+      },
+      "inventala": {
+        "es": "Inventa dos saltos en los que gane el número con menos cifras.",
+        "va": "Inventa dos bots en què guanye el nombre amb menys xifres.",
+        "en": "Make up two jumps where the number with fewer digits wins.",
+        "fr": "Invente deux sauts où le nombre avec le moins de chiffres gagne.",
+        "ar": "لنخترع قفزتين يفوز فيهما العدد الأقل أرقامًا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "¿Qué número tiene 3 décimas y 7 milésimas? ¿Es mayor o menor que 0,4?",
+        "va": "Quin nombre té 3 dècimes i 7 mil·lèsimes? És major o menor que 0,4?",
+        "en": "Which number has 3 tenths and 7 thousandths? Is it greater or less than 0,4?",
+        "fr": "Quel nombre a 3 dixièmes et 7 millièmes ? Est-il plus grand ou plus petit que 0,4 ?",
+        "ar": "ما العدد الذي فيه 3 أعشار و7 أجزاء من الألف؟ وهل هو أكبر من 0,4 أم أصغر؟"
+      },
+      "pista": {
+        "es": "Dibuja las tres casillas. ¿Qué pones en la de las centésimas?",
+        "va": "Dibuixa les tres caselles. Què poses en la de les centèsimes?",
+        "en": "Draw the three boxes. What goes in the hundredths box?",
+        "fr": "Dessine les trois cases. Que mets-tu dans celle des centièmes ?",
+        "ar": "لنرسم الخانات الثلاث. ماذا نضع في خانة أجزاء المئة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/10 + 7/1000",
+        "resultado": "0,307",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Es 0,307, y es menor que 0,4.",
+          "va": "És 0,307, i és menor que 0,4.",
+          "en": "It is 0,307, and it is less than 0,4.",
+          "fr": "C'est 0,307, et il est plus petit que 0,4.",
+          "ar": "العدد هو 0,307، وهو أصغر من 0,4."
+        }
+      },
+      "inventala": {
+        "es": "Di un decimal por partes, con un cero escondido, para que otra persona lo escriba.",
+        "va": "Digues un decimal per parts, amb un zero amagat, perquè una altra persona l'escriga.",
+        "en": "Say a decimal in parts, with a hidden zero, for someone else to write down.",
+        "fr": "Dis un nombre décimal par morceaux, avec un zéro caché, pour que quelqu'un l'écrive.",
+        "ar": "لنقل عددًا عشريًّا على أجزاء، فيه صفر مخفيّ، ليكتبه شخص آخر."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Tres ranas de papel saltan 0,3 m, 0,25 m y 0,125 m. Ordena los saltos del más corto al más largo.",
+        "va": "Tres granotes de paper boten 0,3 m, 0,25 m i 0,125 m. Ordena els bots del més curt al més llarg.",
+        "en": "Three paper frogs jump 0,3 m, 0,25 m and 0,125 m. Put the jumps in order from shortest to longest.",
+        "fr": "Trois grenouilles en papier sautent 0,3 m, 0,25 m et 0,125 m. Range les sauts du plus court au plus long.",
+        "ar": "قفزت ثلاث ضفادع ورقية 0,3 م و0,25 م و0,125 م. لنرتّب القفزات من الأقصر إلى الأطول."
+      },
+      "pista": {
+        "es": "Mira primero las décimas de cada número. ¿Cuál tiene menos?",
+        "va": "Mira primer les dècimes de cada nombre. Quin en té menys?",
+        "en": "Look at the tenths of each number first. Which has the fewest?",
+        "fr": "Regarde d'abord les dixièmes de chaque nombre. Lequel en a le moins ?",
+        "ar": "لننظر أولًا إلى الأعشار في كل عدد. أيها أقلّها؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "El orden es 0,125 m, 0,25 m y 0,3 m. Vale si mira primero las décimas. Podéis preguntar: «¿Y dónde pondrías 0,2?».",
+          "va": "L'orde és 0,125 m, 0,25 m i 0,3 m. Val si mira primer les dècimes. Podeu preguntar: «I on posaries 0,2?».",
+          "en": "The order is 0,125 m, 0,25 m and 0,3 m. It works if they look at the tenths first. You can ask: “And where would 0,2 go?”.",
+          "fr": "L'ordre est 0,125 m, 0,25 m, puis 0,3 m. L'idée y est si votre enfant regarde d'abord les dixièmes. Vous pouvez demander : « Et où placerais-tu 0,2 ? ».",
+          "ar": "الترتيب: 0,125 م ثم 0,25 م ثم 0,3 م. يكفي أن يُنظر أولًا إلى الأعشار. ويمكنكم أن تسألوا: «وأين نضع 0,2؟»."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tres saltos que a primera vista cueste ordenar.",
+        "va": "Inventa tres bots que a primera vista coste ordenar.",
+        "en": "Make up three jumps that look tricky to order at first sight.",
+        "fr": "Invente trois sauts qui semblent difficiles à ranger à première vue.",
+        "ar": "لنخترع ثلاث قفزات يبدو ترتيبها محيّرًا من أول نظرة."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 14,
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Para recordar las fracciones equivalentes: escribe {{3/5}} como una fracción con denominador 10. ¿Cuántas décimas son?",
+        "va": "Per a recordar les fraccions equivalents (fracciones equivalentes): escriu {{3/5}} com una fracció amb denominador 10. Quantes dècimes són?",
+        "en": "Let's remember equivalent fractions (fracciones equivalentes): write {{3/5}} as a fraction with denominator (denominador) 10. How many tenths is it?",
+        "fr": "Pour se souvenir des fractions équivalentes (fracciones equivalentes) : écris {{3/5}} comme une fraction de dénominateur (denominador) 10. Combien de dixièmes cela fait-il ?",
+        "ar": "لنتذكّر الكسور المكافئة (fracciones equivalentes): لنكتب {{3/5}} كسرًا مقامه (denominador) 10. كم عُشرًا يساوي؟"
+      },
+      "pista": {
+        "es": "Dibuja una tira partida en 5 y parte cada trozo en dos.",
+        "va": "Dibuixa una tira partida en 5 i partix cada tros en dos.",
+        "en": "Draw a strip split into 5 and cut each piece in two.",
+        "fr": "Dessine une bande partagée en 5 et coupe chaque morceau en deux.",
+        "ar": "لنرسم شريطًا مقسومًا إلى 5 ونقسم كل جزء إلى اثنين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/5",
+        "resultado": "6/10",
+        "unidad": "unidades",
+        "texto": {
+          "es": "{{3/5 = 6/10}}: son 6 décimas, 0,6.",
+          "va": "{{3/5 = 6/10}}: són 6 dècimes, 0,6.",
+          "en": "{{3/5 = 6/10}}: that is 6 tenths, 0,6.",
+          "fr": "{{3/5 = 6/10}} : cela fait 6 dixièmes, 0,6.",
+          "ar": "{{3/5 = 6/10}}: أي 6 أعشار، 0,6."
+        }
+      },
+      "inventala": {
+        "es": "Elige otra fracción con denominador 2 o 5 y pásala a décimas.",
+        "va": "Tria una altra fracció amb denominador 2 o 5 i passa-la a dècimes.",
+        "en": "Pick another fraction with denominator 2 or 5 and turn it into tenths.",
+        "fr": "Choisis une autre fraction de dénominateur 2 ou 5 et transforme-la en dixièmes.",
+        "ar": "لنختر كسرًا آخر مقامه 2 أو 5 ونحوّله إلى أعشار."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que 0,125 es mayor que 0,5 porque 125 es mayor que 5. ¿Cómo le convencerías de que no?",
+        "va": "Algú diu que 0,125 és major que 0,5 perquè 125 és major que 5. Com el convenceries que no?",
+        "en": "Someone says 0,125 is greater than 0,5 because 125 is greater than 5. How would you convince them otherwise?",
+        "fr": "Quelqu'un dit que 0,125 est plus grand que 0,5 parce que 125 est plus grand que 5. Comment lui montrerais-tu que non ?",
+        "ar": "يقول أحدهم إن 0,125 أكبر من 0,5 لأن 125 أكبر من 5. كيف نقنعه بأن هذا غير صحيح؟"
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, sacad una regla o dibujad una tira partida en diez.",
+        "va": "Si no sap com començar, traieu un regle o dibuixeu una tira partida en deu.",
+        "en": "If they don't know how to start, get a ruler or draw a strip split into ten.",
+        "fr": "Si votre enfant ne sait pas comment commencer, prenez une règle ou dessinez une bande partagée en dix.",
+        "ar": "إذا صعُبت البداية، أحضروا مسطرة أو ارسموا شريطًا مقسومًا إلى عشرة."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si habla de décimas: 0,125 tiene 1 y 0,5 tiene 5; o si escribe 0,500 para comparar. Podéis preguntar: «¿Qué cambia si añades ceros al final?».",
+          "va": "Val si parla de dècimes: 0,125 en té 1 i 0,5 en té 5; o si escriu 0,500 per a comparar. Podeu preguntar: «Què canvia si afiges zeros al final?».",
+          "en": "It works if they talk about tenths: 0,125 has 1 and 0,5 has 5; or if they write 0,500 to compare. You can ask: “What changes if you add zeros at the end?”.",
+          "fr": "L'idée y est si votre enfant parle des dixièmes : 0,125 en a 1 et 0,5 en a 5 ; ou écrit 0,500 pour comparer. Vous pouvez demander : « Qu'est-ce qui change si tu ajoutes des zéros à la fin ? ».",
+          "ar": "يكفي أن يُذكر أن في 0,125 عُشرًا واحدًا وفي 0,5 خمسة أعشار، أو أن يُكتب 0,500 للمقارنة. ويمكنكم أن تسألوا: «ماذا يتغيّر إذا أضفنا أصفارًا في النهاية؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "aa8813ff7f72"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "aa8813ff7f72"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "aa8813ff7f72"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "aa8813ff7f72"
+      }
+    }
+  }
+}

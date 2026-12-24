@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s16",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 16,
+  "tipo": "recordar",
+  "titulo": {
+    "es": "Semana de recordar: juegos en familia",
+    "va": "Setmana de recordar: jocs en família",
+    "en": "Remembering week: family games",
+    "fr": "Semaine de rappel : jeux en famille",
+    "ar": "أسبوع التذكّر: ألعاب في العائلة"
+  },
+  "objetivo": {
+    "es": "Esta semana vuelven jugando a los números grandes, al orden de las operaciones y a las fracciones: un recorrido de casillas donde algunas valen el doble.",
+    "va": "Aquesta setmana tornen jugant als nombres grans, a l'orde de les operacions i a les fraccions (fracciones): un recorregut de caselles on algunes valen el doble.",
+    "en": "This week they play their way back to large numbers, the order of operations and fractions (fracciones): a track of squares where some are worth double (doble).",
+    "fr": "Cette semaine, on revient en jouant aux grands nombres, à l'ordre des opérations et aux fractions (fracciones) : un parcours de cases dont certaines valent le double (doble).",
+    "ar": "هذا الأسبوع يعودون باللعب إلى الأعداد الكبيرة وترتيب العمليات والكسور (fracciones): مسار من الخانات بعضها يساوي الضعف (doble)."
+  },
+  "comoAyudar": {
+    "es": "Jugad como una persona más y dejad que lleve las cuentas. Si dudáis de una, preguntad «¿cómo la has hecho?» antes de decir nada.",
+    "va": "Jugueu com una persona més i deixeu que porte els comptes. Si en dubteu d'un, pregunteu «com l'has fet?» abans de dir res.",
+    "en": "Play like any other player and let them keep count. If you are unsure about a sum, ask “How did you work it out?” before saying anything.",
+    "fr": "Jouez comme tout le monde et laissez votre enfant tenir les comptes. En cas de doute, demandez « comment tu l'as trouvé ? » avant de dire quoi que ce soit.",
+    "ar": "العبوا كأي لاعب آخر ودعوهم يتولّون الحساب. وإذا شككتم في عملية، اسألوا: «كيف حسبتموها؟» قبل أن تقولوا شيئًا."
+  },
+  "saberes": [
+    "matematicas.numeros.millar",
+    "matematicas.operaciones.calculo-mental",
+    "matematicas.fracciones.fraccion"
+  ],
+  "criterios": [
+    "matematicas.c3.4.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Casillas que valen el doble",
+      "va": "Caselles que valen el doble",
+      "en": "Squares worth double",
+      "fr": "Des cases qui valent le double",
+      "ar": "خانات تساوي الضعف"
+    },
+    "material": [
+      {
+        "es": "Una hoja de papel grande y rotuladores",
+        "va": "Un full de paper gran i retoladors",
+        "en": "A large sheet of paper and markers",
+        "fr": "Une grande feuille de papier et des feutres",
+        "ar": "ورقة كبيرة وأقلام تلوين"
+      },
+      {
+        "es": "Un dado",
+        "va": "Un dau",
+        "en": "A die",
+        "fr": "Un dé",
+        "ar": "حجر نرد"
+      },
+      {
+        "es": "Un botón o tapón por persona",
+        "va": "Un botó o tap per persona",
+        "en": "A button or bottle cap for each player",
+        "fr": "Un bouton ou un bouchon par personne",
+        "ar": "زرّ أو غطاء قارورة لكل شخص"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tablero",
+        "texto": {
+          "es": "Dibujad un camino de 30 casillas numeradas y rodead las que son múltiplo de 3. Antes de rodearlas, decid cuántas creéis que habrá.",
+          "va": "Dibuixeu un camí de 30 caselles numerades i encercleu les que són múltiple (múltiplo) de 3. Abans d'encerclar-les, digueu quantes creieu que n'hi haurà.",
+          "en": "Draw a track of 30 numbered squares and circle the multiples (múltiplo) of 3. Before circling them, say how many you think there will be.",
+          "fr": "Dessinez un chemin de 30 cases numérotées et entourez les multiples (múltiplo) de 3. Avant de les entourer, dites combien il y en aura d'après vous.",
+          "ar": "ارسموا مسارًا من 30 خانة مرقّمة وأحيطوا بدائرة مضاعفات (múltiplo) العدد 3. وقبل ذلك، قولوا كم خانة تظنّون أنها ستكون."
+        }
+      },
+      {
+        "pictograma": "dado",
+        "texto": {
+          "es": "Por turnos, tirad el dado y avanzad. Ganáis lo que marca el dado multiplicado por 1000. Si caéis en una casilla rodeada, el doble. Id apuntando lo que ganáis.",
+          "va": "Per torns, tireu el dau i avanceu. Guanyeu el que marca el dau multiplicat per 1000. Si caieu en una casella encerclada, el doble. Aneu apuntant el que guanyeu.",
+          "en": "Take turns to roll the die and move. You win the number on the die multiplied by 1000. Land on a circled square and you win double. Write down what you win as you go.",
+          "fr": "À tour de rôle, lancez le dé et avancez. Vous gagnez le nombre du dé multiplié par 1000. Sur une case entourée, vous gagnez le double. Notez vos gains au fur et à mesure.",
+          "ar": "بالتناوب، ارموا النرد وتقدّموا. تكسبون ما يظهر على النرد مضروبًا في 1000. ومن يقع على خانة محاطة بدائرة يكسب الضعف. واكتبوا ما تكسبونه أولًا بأول."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Cuando alguien llegue al 30, decid a ojo quién tiene más puntos. Después sumad y leed en voz alta cada total.",
+          "va": "Quan algú arribe al 30, digueu a ull qui té més punts. Després sumeu i llegiu en veu alta cada total.",
+          "en": "When someone reaches 30, guess who has more points. Then add them up and read each total out loud.",
+          "fr": "Quand quelqu'un arrive à 30, dites à vue d'œil qui a le plus de points. Ensuite, additionnez et lisez chaque total à voix haute.",
+          "ar": "عندما يصل أحدكم إلى 30، قدّروا بالنظر من لديه نقاط أكثر. ثم اجمعوا واقرؤوا كل مجموع بصوت عالٍ."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Habéis acertado? Contad cómo habéis sumado tan deprisa los miles y en qué casillas os habría gustado caer.",
+          "va": "Ho heu encertat? Conteu com heu sumat tan de pressa els milers i en quines caselles vos haguera agradat caure.",
+          "en": "Was your guess right? Explain how you added the thousands so quickly, and which squares you wish you had landed on.",
+          "fr": "Aviez-vous vu juste ? Expliquez comment vous avez additionné les milliers si vite, et sur quelles cases vous auriez aimé tomber.",
+          "ar": "هل أصاب تقديركم؟ احكوا كيف جمعتم الآلاف بسرعة، وعلى أي خانات كنتم تتمنّون الوقوع."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad con 20 casillas y ganad lo que marca el dado multiplicado por 100.",
+      "va": "Jugueu amb 20 caselles i guanyeu el que marca el dau multiplicat per 100.",
+      "en": "Play with 20 squares and win the number on the die multiplied by 100.",
+      "fr": "Jouez avec 20 cases et gagnez le nombre du dé multiplié par 100.",
+      "ar": "العبوا بـ20 خانة، واكسبوا ما يظهر على النرد مضروبًا في 100."
+    },
+    "masDificil": {
+      "es": "Las casillas que son múltiplo de 3 y de 4 a la vez valen el triple. ¿Cuáles son?",
+      "va": "Les caselles que són múltiple de 3 i de 4 alhora valen el triple. Quines són?",
+      "en": "Squares that are multiples of both 3 and 4 are worth triple. Which ones are they?",
+      "fr": "Les cases qui sont à la fois multiples de 3 et de 4 valent le triple. Lesquelles ?",
+      "ar": "الخانات التي هي مضاعفات للعددين 3 و4 معًا تساوي ثلاثة أمثال. ما هي؟"
+    },
+    "paraQueSirve": {
+      "es": "Jugando se vuelve sin darse cuenta a los miles, a multiplicar antes de sumar y a los múltiplos, y se practica llevar un total entre varias personas.",
+      "va": "Jugant es torna sense adonar-se'n als milers, a multiplicar abans de sumar i als múltiples, i es practica portar un total entre diverses persones.",
+      "en": "Playing brings back thousands, multiplying before adding and multiples without noticing, and gives practice in keeping a total together.",
+      "fr": "En jouant, on revient sans s'en apercevoir aux milliers, à multiplier avant d'additionner et aux multiples, et on s'entraîne à tenir un total à plusieurs.",
+      "ar": "باللعب يعودون دون أن يشعروا إلى الآلاف، وإلى الضرب قبل الجمع، وإلى المضاعفات، ويتدرّبون على متابعة المجموع معًا."
+    },
+    "aviso": {
+      "es": "Los botones y tapones son pequeños: guardadlos lejos de hermanos o hermanas pequeños.",
+      "va": "Els botons i els taps són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "Buttons and caps are small: keep them away from younger brothers or sisters.",
+      "fr": "Les boutons et les bouchons sont petits : rangez-les loin des petits frères et sœurs.",
+      "ar": "الأزرار وأغطية القوارير صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "En un juego, Amina lleva 24 500 puntos. Saca un 4, gana 1000 por cada punto del dado y, como cae en una casilla especial, el doble. ¿Cuántos puntos tiene ahora?",
+        "va": "En un joc, Amina porta 24 500 punts. Trau un 4, guanya 1000 per cada punt del dau i, com que cau en una casella especial, el doble. Quants punts té ara?",
+        "en": "In a game, Amina has 24 500 points. She rolls a 4, wins 1000 for each dot on the die and, landing on a special square, wins double. How many points does she have now?",
+        "fr": "Dans un jeu, Amina a 24 500 points. Elle fait un 4, gagne 1000 par point du dé et, comme elle tombe sur une case spéciale, le double. Combien de points a-t-elle maintenant ?",
+        "ar": "في لعبة، لدى أمينة 24 500 نقطة. يظهر لها الرقم 4، فتكسب 1000 عن كل نقطة على النرد، ولأنها تقع على خانة خاصة تكسب الضعف. كم نقطة لديها الآن؟"
+      },
+      "pista": {
+        "es": "Calcula primero lo que gana en esta tirada. Después júntalo con lo que ya tenía.",
+        "va": "Calcula primer el que guanya en aquesta tirada. Després ajunta-ho amb el que ja tenia.",
+        "en": "First work out what she wins on this roll. Then put it together with what she already had.",
+        "fr": "Calcule d'abord ce qu'elle gagne à ce lancer. Ensuite, ajoute-le à ce qu'elle avait déjà.",
+        "ar": "لنحسب أولًا ما تكسبه في هذه الرمية. ثم نضيفه إلى ما كان لديها."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "24500 + 4 × 1000 × 2",
+        "resultado": 32500,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Tiene 32 500 puntos.",
+          "va": "Té 32 500 punts.",
+          "en": "She has 32 500 points.",
+          "fr": "Elle a 32 500 points.",
+          "ar": "لديها 32 500 نقطة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una tirada con una casilla que valga el triple.",
+        "va": "Inventa tu una tirada amb una casella que valga el triple.",
+        "en": "Make up a roll with a square that is worth triple.",
+        "fr": "Invente un lancer avec une case qui vaut le triple.",
+        "ar": "لنخترع رمية فيها خانة تساوي ثلاثة أمثال."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Mateo tiene 48 700 puntos y su abuela, 50 200. ¿Quién va ganando y por cuántos puntos?",
+        "va": "Mateo té 48 700 punts i la seua àvia, 50 200. Qui va guanyant i per quants punts?",
+        "en": "Mateo has 48 700 points and his grandmother has 50 200. Who is winning, and by how many points?",
+        "fr": "Mateo a 48 700 points et sa grand-mère, 50 200. Qui mène, et de combien de points ?",
+        "ar": "لدى ماتيو 48 700 نقطة ولدى جدّته 50 200. من المتقدّم؟ وبكم نقطة؟"
+      },
+      "pista": {
+        "es": "Cuenta hacia arriba: de 48 700 a 50 000 y de 50 000 a 50 200.",
+        "va": "Compta cap amunt: de 48 700 a 50 000 i de 50 000 a 50 200.",
+        "en": "Count up: from 48 700 to 50 000, and from 50 000 to 50 200.",
+        "fr": "Compte en montant : de 48 700 à 50 000, puis de 50 000 à 50 200.",
+        "ar": "لنعدّ صعودًا: من 48 700 إلى 50 000، ثم من 50 000 إلى 50 200."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "50200 - 48700",
+        "resultado": 1500,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Va ganando su abuela, por 1500 puntos.",
+          "va": "Va guanyant la seua àvia, per 1500 punts.",
+          "en": "His grandmother is winning, by 1500 points.",
+          "fr": "C'est sa grand-mère qui mène, de 1500 points.",
+          "ar": "الجدّة هي المتقدّمة، بفارق 1500 نقطة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa dos marcadores en los que gane quien parece que pierde a primera vista.",
+        "va": "Inventa dos marcadors en què guanye qui a primera vista pareix que perd.",
+        "en": "Make up two scores where the winner looks like the loser at first sight.",
+        "fr": "Invente deux scores où la personne qui gagne semble perdre à première vue.",
+        "ar": "لنخترع نتيجتين يبدو فيهما الفائز خاسرًا من أول نظرة."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Un recorrido tiene 48 casillas. Iratxe ya ha avanzado {{3/4}} del camino. ¿Cuántas casillas le quedan?",
+        "va": "Un recorregut té 48 caselles. Iratxe ja ha avançat {{3/4}} del camí. Quantes caselles li queden?",
+        "en": "A track has 48 squares. Iratxe has already covered {{3/4}} of the way. How many squares are left?",
+        "fr": "Un parcours compte 48 cases. Iratxe a déjà parcouru {{3/4}} du chemin. Combien de cases lui reste-t-il ?",
+        "ar": "في مسار 48 خانة. قطعت إيراتشي {{3/4}} من الطريق. كم خانة بقيت لها؟"
+      },
+      "pista": {
+        "es": "Haz con el camino 4 partes iguales. ¿Cuántas partes le faltan?",
+        "va": "Fes amb el camí 4 parts iguals. Quantes parts li falten?",
+        "en": "Split the track into 4 equal parts. How many parts are still to go?",
+        "fr": "Partage le chemin en 4 parts égales. Combien de parts lui reste-t-il ?",
+        "ar": "لنقسم الطريق إلى 4 أجزاء متساوية. كم جزءًا بقي لها؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "48 : 4",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Le quedan 12 casillas.",
+          "va": "Li queden 12 caselles.",
+          "en": "She has 12 squares left.",
+          "fr": "Il lui reste 12 cases.",
+          "ar": "بقيت لها 12 خانة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un recorrido y otra fracción que salga justa.",
+        "va": "Inventa'n tu una amb un recorregut i una altra fracció que isca justa.",
+        "en": "Make one up with a track and another fraction that works out exactly.",
+        "fr": "Invente une question avec un parcours et une autre fraction qui tombe juste.",
+        "ar": "لنخترع مسألة عن مسار وكسر آخر يعطي عددًا تامًّا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 3,
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Para recordar el orden de las operaciones: Samir empieza con 200 puntos y pierde 3 veces 25. ¿Cuántos le quedan? Dilo con una sola operación.",
+        "va": "Per a recordar l'orde de les operacions: Samir comença amb 200 punts i perd 3 vegades 25. Quants li'n queden? Digues-ho amb una sola operació.",
+        "en": "Let's remember the order of operations: Samir starts with 200 points and loses 25 three times. How many are left? Say it as one calculation.",
+        "fr": "Pour se souvenir de l'ordre des opérations : Samir commence avec 200 points et perd 3 fois 25. Combien lui en reste-t-il ? Dis-le en une seule opération.",
+        "ar": "لنتذكّر ترتيب العمليات: يبدأ سمير بـ200 نقطة ويخسر 25 نقطة 3 مرّات. كم بقي له؟ لنقلها في عملية واحدة."
+      },
+      "pista": {
+        "es": "¿Qué calculas antes, lo que pierde en total o la resta?",
+        "va": "Què calcules abans, el que perd en total o la resta?",
+        "en": "What do you work out first, what he loses altogether or the subtraction?",
+        "fr": "Que calcules-tu d'abord, ce qu'il perd en tout ou la soustraction ?",
+        "ar": "ماذا نحسب أولًا: مجموع ما يخسره أم الطرح؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "200 - 3 × 25",
+        "resultado": 125,
+        "unidad": "unidades",
+        "texto": {
+          "es": "{{200 − 3 × 25 = 125}}: le quedan 125 puntos.",
+          "va": "{{200 − 3 × 25 = 125}}: li queden 125 punts.",
+          "en": "{{200 − 3 × 25 = 125}}: he has 125 points left.",
+          "fr": "{{200 − 3 × 25 = 125}} : il lui reste 125 points.",
+          "ar": "{{200 − 3 × 25 = 125}}: بقيت له 125 نقطة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de ganar y perder puntos que se escriba con una sola operación.",
+        "va": "Inventa'n tu una de guanyar i perdre punts que s'escriga amb una sola operació.",
+        "en": "Make one up about winning and losing points that can be written as one calculation.",
+        "fr": "Invente une question où l'on gagne et perd des points, à écrire en une seule opération.",
+        "ar": "لنخترع مسألة عن كسب النقاط وخسارتها تُكتب في عملية واحدة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Del 1 al 30, ¿cuántas casillas son múltiplo de 3? Convénceme de si son muchas o pocas para que valgan el doble.",
+        "va": "De l'1 al 30, quantes caselles són múltiple de 3? Convenç-me de si són moltes o poques perquè valguen el doble.",
+        "en": "From 1 to 30, how many squares are multiples of 3? Convince me whether that is a lot or a few to be worth double.",
+        "fr": "De 1 à 30, combien de cases sont des multiples de 3 ? Convaincs-moi : est-ce beaucoup ou peu pour des cases qui valent le double ?",
+        "ar": "من 1 إلى 30، كم خانة هي من مضاعفات 3؟ أقنعوني: هل هي كثيرة أم قليلة لتساوي الضعف؟"
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, mirad las seis primeras casillas: ¿cuántas son múltiplo de 3? ¿Y en las seis siguientes?",
+        "va": "Si no sap per on començar, mireu les sis primeres caselles: quantes són múltiple de 3? I en les sis següents?",
+        "en": "If they don't know where to start, look at the first six squares: how many are multiples of 3? And in the next six?",
+        "fr": "Si votre enfant ne sait pas par où commencer, regardez les six premières cases : combien sont des multiples de 3 ? Et dans les six suivantes ?",
+        "ar": "إذا صعُبت البداية، انظروا إلى الخانات الست الأولى: كم خانة منها من مضاعفات 3؟ وكم في الست التالية؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Son 10 casillas, una de cada tres. Vale cualquier opinión con su razón. Podéis preguntar: «¿Y si valieran el doble las de la tabla del 5?».",
+          "va": "Són 10 caselles, una de cada tres. Val qualsevol opinió amb la seua raó. Podeu preguntar: «I si valgueren el doble les de la taula del 5?».",
+          "en": "There are 10 squares, one in every three. Any opinion with a reason counts. You can ask: “What if the ones in the 5 times table were worth double?”.",
+          "fr": "Il y a 10 cases, une sur trois. Tout avis accompagné d'une raison convient. Vous pouvez demander : « Et si c'étaient les cases de la table de 5 qui valaient le double ? ».",
+          "ar": "هي 10 خانات، واحدة من كل ثلاث. يُقبل أي رأي مع سببه. ويمكنكم أن تسألوا: «وماذا لو كانت خانات جدول ضرب 5 هي التي تساوي الضعف؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "5bf469fb9f60"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "5bf469fb9f60"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "5bf469fb9f60"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "5bf469fb9f60"
+      }
+    }
+  }
+}

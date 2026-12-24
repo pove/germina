@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.v04",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "verano": 4,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Sombras que miden",
+    "va": "Ombres que mesuren",
+    "en": "Shadows that measure",
+    "fr": "Des ombres qui mesurent",
+    "ar": "ظلال تقيس"
+  },
+  "objetivo": {
+    "es": "En verano, las sombras permiten medir algo muy alto sin subirse: comparar la sombra de un palo con la de un árbol y usar la proporcionalidad.",
+    "va": "A l'estiu, les ombres permeten mesurar una cosa molt alta sense pujar-hi: comparar l'ombra d'un pal amb la d'un arbre i usar la proporcionalitat (proporcionalidad directa).",
+    "en": "In summer, shadows let you measure something very tall without climbing it: comparing the shadow of a stick with that of a tree and using direct proportion (proporcionalidad directa).",
+    "fr": "En été, les ombres permettent de mesurer quelque chose de très haut sans grimper : comparer l'ombre d'un bâton à celle d'un arbre et utiliser la proportionnalité (proporcionalidad directa).",
+    "ar": "في الصيف، تتيح الظلال قياس شيء عالٍ جدًا دون تسلّقه: مقارنة ظلّ عصا بظلّ شجرة واستعمال التناسب الطردي (proporcionalidad directa)."
+  },
+  "comoAyudar": {
+    "es": "Antes de calcular, preguntad «¿cuánto crees que mide?». Luego que os explique por qué su cuenta vale, señalando las dos sombras.",
+    "va": "Abans de calcular, pregunteu «quant creus que mesura?». Després que vos explique per què el seu compte val, assenyalant les dues ombres.",
+    "en": "Before calculating, ask “How tall do you think it is?”. Then have them explain why their calculation works, pointing at the two shadows.",
+    "fr": "Avant de calculer, demandez « combien penses-tu que ça mesure ? ». Puis que votre enfant explique pourquoi son calcul marche, en montrant les deux ombres.",
+    "ar": "قبل الحساب، اسألوا: «كم تظنّون أن ارتفاعه؟». ثم دعوهم يشرحون لماذا يصحّ حسابهم، بالإشارة إلى الظلّين."
+  },
+  "saberes": [
+    "matematicas.geometria.semejanza",
+    "matematicas.fracciones.proporcionalidad"
+  ],
+  "criterios": [
+    "matematicas.c3.3.1",
+    "matematicas.c3.3.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El árbol y el palo",
+      "va": "L'arbre i el pal",
+      "en": "The tree and the stick",
+      "fr": "L'arbre et le bâton",
+      "ar": "الشجرة والعصا"
+    },
+    "material": [
+      {
+        "es": "Un palo o el palo de una escoba",
+        "va": "Un pal o el pal d'una granera",
+        "en": "A stick or a broom handle",
+        "fr": "Un bâton ou un manche à balai",
+        "ar": "عصا أو يد مكنسة"
+      },
+      {
+        "es": "Una cinta métrica",
+        "va": "Una cinta mètrica",
+        "en": "A tape measure",
+        "fr": "Un mètre ruban",
+        "ar": "شريط قياس"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "sol",
+        "texto": {
+          "es": "Un día de sol, con una persona adulta, elegid algo alto con la sombra en el suelo: un árbol o una farola. Decid cuánto creéis que mide.",
+          "va": "Un dia de sol, amb una persona adulta, trieu una cosa alta amb l'ombra en terra: un arbre o un fanal. Digueu quant creieu que mesura.",
+          "en": "On a sunny day, with an adult, choose something tall that casts its shadow on the ground: a tree or a lamp post. Say how tall you think it is.",
+          "fr": "Un jour de soleil, avec une personne adulte, choisissez quelque chose de haut dont l'ombre est au sol : un arbre ou un lampadaire. Dites combien il mesure, à votre avis.",
+          "ar": "في يوم مشمس، وبرفقة شخص بالغ، اختاروا شيئًا عاليًا يقع ظلّه على الأرض: شجرة أو عمود إنارة. قولوا كم تظنّون ارتفاعه."
+        }
+      },
+      {
+        "pictograma": "cinta",
+        "texto": {
+          "es": "Poned el palo de pie, bien recto. Medid el palo y su sombra, y enseguida la sombra del árbol. Apuntad las tres medidas.",
+          "va": "Poseu el pal dret, ben recte. Mesureu el pal i la seua ombra, i de seguida l'ombra de l'arbre. Apunteu les tres mesures.",
+          "en": "Stand the stick up straight. Measure the stick and its shadow, and straight afterwards the shadow of the tree. Write down all three.",
+          "fr": "Placez le bâton bien droit. Mesurez le bâton et son ombre, puis aussitôt l'ombre de l'arbre. Notez les trois mesures.",
+          "ar": "أوقفوا العصا بشكل مستقيم. قيسوا العصا وظلّها، ثم ظلّ الشجرة مباشرة. دوّنوا القياسات الثلاثة."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Dibujad los dos triángulos. ¿Cuántas veces cabe la sombra del palo en la del árbol? Con eso, calculad la altura del árbol.",
+          "va": "Dibuixeu els dos triangles. Quantes vegades cap l'ombra del pal en la de l'arbre? Amb això, calculeu l'altura de l'arbre.",
+          "en": "Draw the two triangles. How many times does the stick's shadow fit into the tree's shadow? Use that to work out the height of the tree.",
+          "fr": "Dessinez les deux triangles. Combien de fois l'ombre du bâton tient-elle dans celle de l'arbre ? Trouvez ainsi la hauteur de l'arbre.",
+          "ar": "ارسموا المثلثين. كم مرة يدخل ظلّ العصا في ظلّ الشجرة؟ واحسبوا بذلك ارتفاع الشجرة."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Comparad el resultado con lo que dijisteis al principio. ¿Tiene sentido? ¿Qué puede haber hecho que no salga exacto?",
+          "va": "Compareu el resultat amb el que vau dir al principi. Té sentit? Què pot haver fet que no isca exacte?",
+          "en": "Compare the result with your first guess. Does it make sense? What might have stopped it being exact?",
+          "fr": "Comparez le résultat avec votre première idée. Est-ce que cela a du sens ? Qu'est-ce qui a pu empêcher d'être exact ?",
+          "ar": "قارنوا النتيجة بما قلتم في البداية. هل هي معقولة؟ وما الذي قد يجعلها غير دقيقة؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Elegid un momento en que la sombra del palo mida lo mismo que el palo, o casi, y pensad qué le pasa entonces a la del árbol.",
+      "va": "Trieu un moment en què l'ombra del pal mesure com el pal, o quasi, i penseu què li passa aleshores a la de l'arbre.",
+      "en": "Pick a time when the stick's shadow is about as long as the stick, and think what that means for the tree's shadow.",
+      "fr": "Choisissez un moment où l'ombre du bâton est presque aussi longue que le bâton, et pensez à ce que cela veut dire pour l'arbre.",
+      "ar": "اختاروا وقتًا يكون فيه طول ظلّ العصا مساويًا تقريبًا لطول العصا، وفكّروا فيما يعنيه ذلك لظلّ الشجرة."
+    },
+    "masDificil": {
+      "es": "Volved una hora más tarde y medid otra vez las dos sombras. ¿Cambian las sombras? ¿Cambia la altura que sale?",
+      "va": "Torneu una hora més tard i mesureu altra vegada les dues ombres. Canvien les ombres? Canvia l'altura que ix?",
+      "en": "Come back an hour later and measure both shadows again. Do the shadows change? Does the height you get change?",
+      "fr": "Revenez une heure plus tard et mesurez de nouveau les deux ombres. Les ombres changent-elles ? La hauteur trouvée change-t-elle ?",
+      "ar": "عودوا بعد ساعة وقيسوا الظلّين من جديد. هل تغيّر الظلّان؟ وهل تغيّر الارتفاع الناتج؟"
+    },
+    "paraQueSirve": {
+      "es": "Con dos triángulos de la misma forma se miden alturas que no alcanzamos. La misma idea sirve para planos, mapas y maquetas.",
+      "va": "Amb dos triangles de la mateixa forma es mesuren altures on no arribem. La mateixa idea servix per a plànols, mapes i maquetes.",
+      "en": "With two triangles of the same shape you can measure heights out of reach. The same idea works for plans, maps and scale models.",
+      "fr": "Avec deux triangles de même forme, on mesure des hauteurs hors d'atteinte. La même idée sert pour les plans, les cartes et les maquettes.",
+      "ar": "بمثلثين لهما الشكل نفسه نقيس ارتفاعات لا نصل إليها. والفكرة نفسها تنفع في المخططات والخرائط والمجسّمات المصغّرة."
+    },
+    "aviso": {
+      "es": "Salid con una persona adulta, lejos de los coches. El sol no se mira nunca.",
+      "va": "Eixiu amb una persona adulta, lluny dels cotxes. El sol no es mira mai.",
+      "en": "Go out with an adult, away from cars. Never look at the sun.",
+      "fr": "Sortez avec une personne adulte, loin des voitures. On ne regarde jamais le soleil.",
+      "ar": "اخرجوا مع شخص بالغ وبعيدًا عن السيارات. ولا تنظروا إلى الشمس أبدًا."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Un palo de 1 m hace una sombra de 2 m. A la misma hora, la sombra de un árbol mide 10 m. ¿Cuánto mide el árbol?",
+        "va": "Un pal d'1 m fa una ombra de 2 m. A la mateixa hora, l'ombra d'un arbre mesura 10 m. Quant mesura l'arbre?",
+        "en": "A 1 m stick casts a 2 m shadow. At the same time, a tree's shadow is 10 m long. How tall is the tree?",
+        "fr": "Un bâton de 1 m fait une ombre de 2 m. Au même moment, l'ombre d'un arbre mesure 10 m. Quelle est la hauteur de l'arbre ?",
+        "ar": "عصا طولها 1 م ظلّها 2 م. وفي الوقت نفسه طول ظلّ شجرة 10 م. ما ارتفاع الشجرة؟"
+      },
+      "pista": {
+        "es": "¿La sombra del palo es más larga o más corta que el palo? ¿Cuántas veces?",
+        "va": "L'ombra del pal és més llarga o més curta que el pal? Quantes vegades?",
+        "en": "Is the stick's shadow longer or shorter than the stick? How many times?",
+        "fr": "L'ombre du bâton est-elle plus longue ou plus courte que le bâton ? Combien de fois ?",
+        "ar": "هل ظلّ العصا أطول من العصا أم أقصر؟ وكم مرة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 : 2",
+        "resultado": 5,
+        "unidad": "m",
+        "texto": {
+          "es": "El árbol mide 5 m.",
+          "va": "L'arbre mesura 5 m.",
+          "en": "The tree is 5 m tall.",
+          "fr": "L'arbre mesure 5 m.",
+          "ar": "ارتفاع الشجرة 5 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que la sombra sea más corta que el objeto.",
+        "va": "Inventa'n tu una en què l'ombra siga més curta que l'objecte.",
+        "en": "Make one up where the shadow is shorter than the object.",
+        "fr": "Invente une question où l'ombre est plus courte que l'objet.",
+        "ar": "لنخترع مسألة يكون فيها الظلّ أقصر من الشيء."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Una regla de 0,5 m puesta de pie hace 0,3 m de sombra. Una farola hace 3 m de sombra a la misma hora. ¿Cuánto mide?",
+        "va": "Un regle de 0,5 m posat dret fa 0,3 m d'ombra. Un fanal fa 3 m d'ombra a la mateixa hora. Quant mesura?",
+        "en": "A 0,5 m ruler standing up casts a 0,3 m shadow. A lamp post casts a 3 m shadow at the same time. How tall is it?",
+        "fr": "Une règle de 0,5 m placée debout fait 0,3 m d'ombre. Un lampadaire fait 3 m d'ombre au même moment. Quelle est sa hauteur ?",
+        "ar": "مسطرة طولها 0,5 م موقوفة ظلّها 0,3 م. وظلّ عمود إنارة في الوقت نفسه 3 م. ما ارتفاعه؟"
+      },
+      "pista": {
+        "es": "Mira primero cuántas sombras de la regla caben en la de la farola.",
+        "va": "Mira primer quantes ombres del regle caben en la del fanal.",
+        "en": "First see how many ruler shadows fit into the lamp post's shadow.",
+        "fr": "Regarde d'abord combien d'ombres de la règle tiennent dans celle du lampadaire.",
+        "ar": "لننظر أولًا كم مرة يدخل ظلّ المسطرة في ظلّ العمود."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 : 0,3 × 0,5",
+        "resultado": 5,
+        "unidad": "m",
+        "texto": {
+          "es": "La farola mide 5 m.",
+          "va": "El fanal mesura 5 m.",
+          "en": "The lamp post is 5 m tall.",
+          "fr": "Le lampadaire mesure 5 m.",
+          "ar": "ارتفاع العمود 5 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con las medidas que habéis tomado.",
+        "va": "Inventa'n tu una amb les mesures que heu pres.",
+        "en": "Make one up with the measurements you took.",
+        "fr": "Invente une question avec les mesures que vous avez prises.",
+        "ar": "لنخترع مسألة بالقياسات التي أخذناها."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Una señal de 2 m hace una sombra de 3 m. A la misma hora, ¿qué sombra hace un mástil de 8 m?",
+        "va": "Un senyal de 2 m fa una ombra de 3 m. A la mateixa hora, quina ombra fa un pal de bandera de 8 m?",
+        "en": "A 2 m sign casts a 3 m shadow. At the same time, how long is the shadow of an 8 m flagpole?",
+        "fr": "Un panneau de 2 m fait une ombre de 3 m. Au même moment, quelle ombre fait un mât de 8 m ?",
+        "ar": "لافتة ارتفاعها 2 م ظلّها 3 م. ما طول ظلّ سارية ارتفاعها 8 م في الوقت نفسه؟"
+      },
+      "pista": {
+        "es": "Busca qué sombra hace 1 m, o cuántas señales apiladas hacen un mástil.",
+        "va": "Busca quina ombra fa 1 m, o quants senyals apilats fan un pal.",
+        "en": "Find the shadow of 1 m, or how many signs stacked up make a flagpole.",
+        "fr": "Cherche l'ombre de 1 m, ou combien de panneaux empilés font un mât.",
+        "ar": "لنجد ظلّ 1 م، أو كم لافتة فوق بعضها تساوي السارية."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "8 : 2 × 3",
+        "resultado": 12,
+        "unidad": "m",
+        "texto": {
+          "es": "La sombra mide 12 m.",
+          "va": "L'ombra mesura 12 m.",
+          "en": "The shadow is 12 m long.",
+          "fr": "L'ombre mesure 12 m.",
+          "ar": "طول الظلّ 12 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que sepas la altura y busques la sombra.",
+        "va": "Inventa'n tu una en què sàpies l'altura i busques l'ombra.",
+        "en": "Make one up where you know the height and look for the shadow.",
+        "fr": "Invente une question où tu connais la hauteur et cherches l'ombre.",
+        "ar": "لنخترع مسألة نعرف فيها الارتفاع ونبحث عن الظلّ."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 24,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: una cama elástica redonda mide 3 m de diámetro. Con {{π ≈ 3,14}}, ¿cuánto mide su borde, más o menos?",
+        "va": "Per a recordar: un llit elàstic redó mesura 3 m de diàmetre. Amb {{π ≈ 3,14}}, quant mesura la seua vora, més o menys?",
+        "en": "Let's remember: a round trampoline is 3 m across. With {{π ≈ 3,14}}, roughly how long is its rim?",
+        "fr": "Pour se souvenir : un trampoline rond mesure 3 m de diamètre. Avec {{π ≈ 3,14}}, quelle est à peu près la longueur de son bord ?",
+        "ar": "لنتذكّر: ترامبولين دائري قطره 3 م. باعتبار {{π ≈ 3,14}}، ما طول حافّته تقريبًا؟"
+      },
+      "pista": {
+        "es": "¿Cuántos diámetros, y un poco más, caben en el borde?",
+        "va": "Quants diàmetres, i una mica més, caben en la vora?",
+        "en": "How many diameters, and a bit more, fit round the rim?",
+        "fr": "Combien de diamètres, et un peu plus, tiennent sur le bord ?",
+        "ar": "كم قطرًا، وزيادة قليلة، يتسع في الحافة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3,14 × 3",
+        "resultado": "9,42",
+        "unidad": "m",
+        "texto": {
+          "es": "El borde mide unos 9,42 m.",
+          "va": "La vora mesura uns 9,42 m.",
+          "en": "The rim is about 9,42 m long.",
+          "fr": "Le bord mesure environ 9,42 m.",
+          "ar": "طول الحافة نحو 9,42 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo redondo que puedas medir en casa.",
+        "va": "Inventa'n tu una amb alguna cosa redona que pugues mesurar a casa.",
+        "en": "Make one up with something round you can measure at home.",
+        "fr": "Invente une question avec un objet rond que tu peux mesurer chez toi.",
+        "ar": "لنخترع مسألة عن شيء دائري يمكن قياسه في البيت."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué medimos la sombra del palo y la del árbol a la misma hora? Convénceme con un dibujo de lo que pasaría si no.",
+        "va": "Per què es mesuren l'ombra del pal i la de l'arbre a la mateixa hora? Convenç-me amb un dibuix del que passaria si no.",
+        "en": "Why do you measure the shadows of the stick and the tree at the same time? Convince me with a drawing of what would happen otherwise.",
+        "fr": "Pourquoi mesurer l'ombre du bâton et celle de l'arbre au même moment ? Convaincs-moi avec un dessin de ce qui arriverait sinon.",
+        "ar": "لماذا نقيس ظلّ العصا وظلّ الشجرة في الوقت نفسه؟ أقنعوني برسم لما يحدث لو لم نفعل ذلك."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Tu sombra es igual por la mañana que a mediodía?».",
+        "va": "Si no sap per on començar: «La teua ombra és igual al matí que al migdia?».",
+        "en": "If they don't know where to start: “Is your shadow the same in the morning as at midday?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Ton ombre est-elle pareille le matin et à midi ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «هل ظلّكم في الصباح مثل ظلّكم في الظهر؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que las sombras cambian según dónde está el sol y entonces los triángulos ya no tienen la misma forma. Preguntad: «¿Y con dos árboles?».",
+          "va": "Val si conta que les ombres canvien segons on està el sol i aleshores els triangles ja no tenen la mateixa forma. Pregunteu: «I amb dos arbres?».",
+          "en": "It works if they say shadows change with the sun's position, so the triangles no longer have the same shape. Ask: “And with two trees?”.",
+          "fr": "L'idée y est si votre enfant dit que les ombres changent avec la place du soleil et que les triangles n'ont plus la même forme. Demandez : « Et avec deux arbres ? ».",
+          "ar": "يكفي أن يقال إن الظلال تتغيّر بحسب موضع الشمس، فلا يبقى للمثلثين الشكل نفسه. واسألوا: «وماذا عن شجرتين؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "1f1217cced5a"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "1f1217cced5a"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "1f1217cced5a"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "1f1217cced5a"
+      }
+    }
+  }
+}

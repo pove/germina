@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s39",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 39,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Problemas con plan",
+    "va": "Problemes amb pla",
+    "en": "Problems with a plan",
+    "fr": "Des problèmes avec un plan",
+    "ar": "مسائل بخطة"
+  },
+  "objetivo": {
+    "es": "Esta semana resuelven problemas de varios pasos: deciden qué datos buscar, hacen un plan y explican lo que sale.",
+    "va": "Aquesta setmana resolen problemes de diversos passos: decidixen quines dades buscar, fan un pla i expliquen el que ix.",
+    "en": "This week they tackle problems with several steps: they decide what information to find, make a plan and explain the result.",
+    "fr": "Cette semaine, on résout des problèmes à plusieurs étapes : on choisit les données à chercher, on fait un plan et on explique le résultat.",
+    "ar": "هذا الأسبوع يحلّون مسائل من عدة خطوات: يقرّرون أي معطيات يبحثون عنها، ويضعون خطة، ويشرحون الناتج."
+  },
+  "comoAyudar": {
+    "es": "Antes de calcular, preguntad «¿qué necesitas saber?» y dejad que haga su plan, aunque vuestro camino fuera otro.",
+    "va": "Abans de calcular, pregunteu «què necessites saber?» i deixeu que faça el seu pla, encara que el vostre camí fora un altre.",
+    "en": "Before any calculating, ask “What information do you need?” and let them make their plan, even if you would go another way.",
+    "fr": "Avant de calculer, demandez « qu'as-tu besoin de savoir ? » et laissez votre enfant faire son plan, même si le vôtre serait différent.",
+    "ar": "قبل الحساب، اسألوا: «ما الذي تحتاجون إلى معرفته؟» ودعوهم يضعون خطتهم، ولو كانت طريقتكم مختلفة."
+  },
+  "saberes": [
+    "matematicas.fracciones.perseverancia",
+    "matematicas.operaciones.producto-cociente",
+    "matematicas.fracciones.decimales"
+  ],
+  "criterios": [
+    "matematicas.c3.1.1",
+    "matematicas.c3.1.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "¿Cuánta agua gasta una ducha?",
+      "va": "Quanta aigua gasta una dutxa?",
+      "en": "How much water does a shower use?",
+      "fr": "Combien d'eau consomme une douche ?",
+      "ar": "كم من الماء يستهلك الدش؟"
+    },
+    "material": [
+      {
+        "es": "Un cubo",
+        "va": "Un poal",
+        "en": "A bucket",
+        "fr": "Un seau",
+        "ar": "دلو"
+      },
+      {
+        "es": "Una botella de 1 litro",
+        "va": "Una botella d'1 litre",
+        "en": "A 1 litre bottle",
+        "fr": "Une bouteille d'1 litre",
+        "ar": "قنينة سعتها لتر واحد"
+      },
+      {
+        "es": "Un reloj con segundos",
+        "va": "Un rellotge amb segons",
+        "en": "A clock that shows seconds",
+        "fr": "Une montre qui indique les secondes",
+        "ar": "ساعة تُظهر الثواني"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced un plan: ¿qué datos necesitáis para saber cuánta agua gastan en casa las duchas de una semana? Decid también cuántos litros creéis que serán.",
+          "va": "Feu un pla: quines dades necessiteu per a saber quanta aigua gasten a casa les dutxes d'una setmana? Digueu també quants litres creieu que seran.",
+          "en": "Make a plan: which figures would tell you how much water a week of showers uses at home? Also guess how many litres it will be.",
+          "fr": "Faites un plan : quelles données sont nécessaires pour savoir combien d'eau consomment les douches d'une semaine chez vous ? Estimez aussi le nombre de litres.",
+          "ar": "ضعوا خطة: ما المعطيات اللازمة لمعرفة كمية الماء التي تستهلكها حمّامات أسبوع في البيت؟ وخمّنوا أيضًا عدد اللترات."
+        }
+      },
+      {
+        "pictograma": "botella",
+        "texto": {
+          "es": "Con una persona adulta, abrid la ducha como siempre sobre el cubo durante 30 segundos. Medid el agua con la botella y calculad cuánta sale en un minuto. Usadla después para regar o limpiar.",
+          "va": "Amb una persona adulta, obriu la dutxa com sempre sobre el poal durant 30 segons. Mesureu l'aigua amb la botella i calculeu quanta n'ix en un minut. Aprofiteu-la després per a regar o netejar.",
+          "en": "With an adult, run the shower as usual into the bucket for 30 seconds. Measure the water with the bottle and work out how much comes out in a minute. Use it later for plants or cleaning.",
+          "fr": "Avec un ou une adulte, ouvrez la douche comme d'habitude au-dessus du seau pendant 30 secondes. Mesurez l'eau avec la bouteille et calculez le débit par minute. Gardez-la pour arroser ou nettoyer.",
+          "ar": "مع شخص راشد، افتحوا الدش كالمعتاد فوق الدلو مدة 30 ثانية. قيسوا الماء بالقنينة واحسبوا كم يخرج في الدقيقة. ثم استعملوه للسقي أو التنظيف."
+        }
+      },
+      {
+        "pictograma": "calendario",
+        "texto": {
+          "es": "Pensad cuántos minutos dura una ducha y cuántas duchas hay en casa en una semana. Calculad el total y comparadlo con lo que dijisteis.",
+          "va": "Penseu quants minuts dura una dutxa i quantes dutxes hi ha a casa en una setmana. Calculeu el total i compareu-lo amb el que heu dit abans.",
+          "en": "Think how many minutes a shower lasts and how many showers there are at home in a week. Work out the total and compare it with your guess.",
+          "fr": "Estimez la durée d'une douche et le nombre de douches chez vous en une semaine. Calculez le total et comparez avec votre estimation.",
+          "ar": "فكّروا كم دقيقة يدوم الدش وكم مرة يُستعمل في البيت خلال الأسبوع. احسبوا المجموع وقارنوه بتخمينكم."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Que vuestro hijo o hija explique el plan de principio a fin. ¿Qué dato es menos seguro? ¿Qué pasaría si cada ducha durara un minuto menos?",
+          "va": "Que el vostre fill o filla explique el pla de principi a fi. Quina dada és menys segura? Què passaria si cada dutxa durara un minut menys?",
+          "en": "Let your child explain the plan from start to finish. Which figure is the least certain? What if every shower were a minute shorter?",
+          "fr": "Votre enfant explique le plan du début à la fin. Quelle donnée est la moins sûre ? Et si chaque douche durait une minute de moins ?",
+          "ar": "ليشرح ابنكم أو ابنتكم الخطة من أولها إلى آخرها. أي معطى أقلّ دقة؟ وماذا لو قصر كل حمّام دقيقة واحدة؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Calculad solo el agua de una ducha de 5 minutos.",
+      "va": "Calculeu només l'aigua d'una dutxa de 5 minuts.",
+      "en": "Work out the water for just one 5 minute shower.",
+      "fr": "Calculez seulement l'eau d'une douche de 5 minutes.",
+      "ar": "احسبوا ماء حمّام واحد مدته 5 دقائق فقط."
+    },
+    "masDificil": {
+      "es": "Estimad cuánta agua es en un año y decid cuántas bañeras de 150 litros llenaría.",
+      "va": "Estimeu quanta aigua és en un any i digueu quantes banyeres de 150 litres ompliria.",
+      "en": "Estimate how much water that is in a year and say how many 150 litre baths it would fill.",
+      "fr": "Estimez la quantité d'eau sur un an et dites combien de baignoires de 150 litres elle remplirait.",
+      "ar": "قدّروا كمية الماء في سنة، وقولوا كم حوض استحمام سعته 150 لترًا تملأ."
+    },
+    "paraQueSirve": {
+      "es": "Muchos problemas de la vida no traen los datos puestos. Decidir cuáles hacen falta y medirlos es parte de resolverlos.",
+      "va": "Molts problemes de la vida no porten les dades posades. Decidir quines calen i mesurar-les és part de resoldre'ls.",
+      "en": "Many real problems do not come with the figures supplied. Deciding which ones are needed and measuring them is part of solving them.",
+      "fr": "Beaucoup de problèmes de la vie n'arrivent pas avec leurs données. Choisir les bonnes et les mesurer fait partie de leur résolution.",
+      "ar": "كثير من مسائل الحياة لا تأتي بمعطياتها. وتحديد المطلوب منها وقياسه جزء من حلّها."
+    },
+    "aviso": {
+      "es": "El suelo mojado resbala: en el baño, siempre con una persona adulta y con el agua templada o fría.",
+      "va": "El sòl banyat rellisca: en el bany, sempre amb una persona adulta i amb l'aigua tèbia o freda.",
+      "en": "Wet floors are slippery: in the bathroom, always with an adult, and with lukewarm or cold water.",
+      "fr": "Un sol mouillé glisse : dans la salle de bains, toujours avec un ou une adulte, et avec de l'eau tiède ou froide.",
+      "ar": "الأرضية المبلّلة تسبّب الانزلاق: في الحمّام دائمًا مع شخص راشد، وبماء فاتر أو بارد."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "En casa de Noor, la ducha gasta 9 litros por minuto y Noor está 5 minutos. Si se ducha cada día, ¿cuántos litros gasta en una semana?",
+        "va": "A casa de Noor, la dutxa gasta 9 litres per minut i Noor hi està 5 minuts. Si es dutxa cada dia, quants litres gasta en una setmana?",
+        "en": "At Noor's home the shower uses 9 litres a minute and Noor takes 5 minutes. With a shower every day, how many litres does Noor use in a week?",
+        "fr": "Chez Noor, la douche consomme 9 litres par minute et Noor y reste 5 minutes. Avec une douche par jour, combien de litres en une semaine ?",
+        "ar": "في بيت نور يستهلك الدش 9 لترات في الدقيقة، ويستغرق حمّام نور 5 دقائق. إذا كان الحمّام كل يوم، فكم لترًا في الأسبوع؟"
+      },
+      "pista": {
+        "es": "Haz un plan en dos pasos: primero una ducha, después la semana.",
+        "va": "Fes un pla en dos passos: primer una dutxa, després la setmana.",
+        "en": "Plan two steps: one shower first, then the week.",
+        "fr": "Fais un plan en deux étapes : d'abord une douche, ensuite la semaine.",
+        "ar": "لنضع خطة من خطوتين: حمّام واحد أولًا ثم الأسبوع."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "9 × 5 × 7",
+        "resultado": 315,
+        "unidad": "l",
+        "texto": {
+          "es": "Gasta 315 litros en una semana.",
+          "va": "Gasta 315 litres en una setmana.",
+          "en": "Noor uses 315 litres in a week.",
+          "fr": "Noor consomme 315 litres en une semaine.",
+          "ar": "315 لترًا في الأسبوع."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un grifo que se queda abierto al lavarse los dientes.",
+        "va": "Inventa'n tu una amb una aixeta que es queda oberta en llavar-se les dents.",
+        "en": "Make one up about a tap left running while brushing teeth.",
+        "fr": "Invente une question avec un robinet ouvert pendant le brossage des dents.",
+        "ar": "لنخترع مسألة عن صنبور يبقى مفتوحًا أثناء تنظيف الأسنان."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Un grifo llena 6 litros en 30 segundos. Al mismo ritmo, ¿cuántos litros salen en 2 minutos y medio?",
+        "va": "Una aixeta ompli 6 litres en 30 segons. Al mateix ritme, quants litres ixen en 2 minuts i mig?",
+        "en": "A tap gives 6 litres in 30 seconds. At the same rate, how many litres come out in 2 and a half minutes?",
+        "fr": "Un robinet donne 6 litres en 30 secondes. À ce rythme, combien de litres coulent en 2 minutes et demie ?",
+        "ar": "يملأ صنبور 6 لترات في 30 ثانية. بالمعدّل نفسه، كم لترًا يخرج في دقيقتين ونصف؟"
+      },
+      "pista": {
+        "es": "Averigua primero cuánto sale en 1 minuto.",
+        "va": "Esbrina primer quant ix en 1 minut.",
+        "en": "First find how much comes out in 1 minute.",
+        "fr": "Cherche d'abord combien coule en 1 minute.",
+        "ar": "لنعرف أولًا كم يخرج في دقيقة واحدة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 × 2 × 2,5",
+        "resultado": 30,
+        "unidad": "l",
+        "texto": {
+          "es": "Salen 30 litros.",
+          "va": "Ixen 30 litres.",
+          "en": "30 litres come out.",
+          "fr": "Il coule 30 litres.",
+          "ar": "يخرج 30 لترًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo que llene o gaste siempre al mismo ritmo.",
+        "va": "Inventa'n tu una amb alguna cosa que òmpliga o gaste sempre al mateix ritme.",
+        "en": "Make one up about something that fills or uses at a steady rate.",
+        "fr": "Invente une question sur une chose qui remplit ou consomme au même rythme.",
+        "ar": "لنخترع مسألة عن شيء يملأ أو يستهلك بمعدّل ثابت."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Cuatro personas entran al acuario y cada entrada cuesta 3,75 €. Pagan con un billete de 20 €. ¿Cuánto les devuelven?",
+        "va": "Quatre persones entren a l'aquari i cada entrada costa 3,75 €. Paguen amb un bitllet de 20 €. Quant els tornen?",
+        "en": "Four people go into the aquarium and each ticket costs 3,75 €. They pay with a 20 € note. How much change do they get?",
+        "fr": "Quatre personnes entrent à l'aquarium et chaque entrée coûte 3,75 €. Elles paient avec un billet de 20 €. Combien leur rend-on ?",
+        "ar": "يدخل أربعة أشخاص حوض الأسماك، وثمن كل تذكرة 3,75 €. يدفعون بورقة من فئة 20 €. كم يُعاد إليهم؟"
+      },
+      "pista": {
+        "es": "¿Qué averiguas primero? Estima antes: cada entrada es casi 4 €.",
+        "va": "Què esbrines primer? Estima abans: cada entrada és quasi 4 €.",
+        "en": "What do you find first? Estimate before: each ticket is nearly 4 €.",
+        "fr": "Que cherches-tu en premier ? Estime avant : chaque entrée coûte presque 4 €.",
+        "ar": "ماذا نعرف أولًا؟ لنقدّر قبل الحساب: ثمن التذكرة 4 € تقريبًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "20 - 4 × 3,75",
+        "resultado": 5,
+        "unidad": "euros",
+        "texto": {
+          "es": "Les devuelven 5 €.",
+          "va": "Els tornen 5 €.",
+          "en": "They get 5 € change.",
+          "fr": "On leur rend 5 €.",
+          "ar": "يُعاد إليهم 5 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una salida en familia con entradas y la vuelta.",
+        "va": "Inventa tu una eixida en família amb entrades i el canvi.",
+        "en": "Make up a family outing with tickets and change.",
+        "fr": "Invente une sortie en famille avec des entrées et la monnaie.",
+        "ar": "لنخترع مسألة عن نزهة عائلية بتذاكر وباقي من المال."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 21,
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Para recordar: en un mapa, cada centímetro son 5 km de verdad. Dos pueblos están a 35 km en línea recta. ¿Cuántos centímetros los separan en el mapa?",
+        "va": "Per a recordar: en un mapa, cada centímetre són 5 km de veres. Dos pobles estan a 35 km en línia recta. Quants centímetres els separen en el mapa?",
+        "en": "Let's remember: on a map, each centimetre stands for 5 real km. Two villages are 35 km apart in a straight line. How many centimetres apart are they on the map?",
+        "fr": "Pour se souvenir : sur une carte, chaque centimètre représente 5 km réels. Deux villages sont à 35 km en ligne droite. Combien de centimètres les séparent sur la carte ?",
+        "ar": "لنتذكّر: على خريطة، كل سنتيمتر يمثّل 5 كم في الواقع. تبعد قريتان إحداهما عن الأخرى 35 كم على خط مستقيم. كم سنتيمترًا بينهما على الخريطة؟"
+      },
+      "pista": {
+        "es": "Si 1 cm son 5 km, ¿cuántos kilómetros son 2 cm? Sigue así.",
+        "va": "Si 1 cm són 5 km, quants quilòmetres són 2 cm? Continua així.",
+        "en": "If 1 cm is 5 km, how many kilometres is 2 cm? Carry on like that.",
+        "fr": "Si 1 cm représente 5 km, combien de kilomètres font 2 cm ? Continue ainsi.",
+        "ar": "إذا كان 1 سم يمثّل 5 كم، فكم كيلومترًا يمثّل 2 سم؟ لنتابع هكذا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "35 : 5",
+        "resultado": 7,
+        "unidad": "cm",
+        "texto": {
+          "es": "Los separan 7 cm.",
+          "va": "Els separen 7 cm.",
+          "en": "They are 7 cm apart.",
+          "fr": "7 cm les séparent.",
+          "ar": "بينهما 7 سم."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos sitios que conozcas y ese mismo mapa.",
+        "va": "Inventa'n tu una amb dos llocs que conegues i eixe mateix mapa.",
+        "en": "Make one up with two places you know and that same map.",
+        "fr": "Invente une question avec deux endroits que tu connais et cette même carte.",
+        "ar": "لنخترع مسألة عن مكانين نعرفهما بالخريطة نفسها."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Cuando un problema tiene varios pasos, ¿cómo decides por dónde empezar? Explícamelo con las duchas.",
+        "va": "Quan un problema té diversos passos, com decidixes per on començar? Explica-m'ho amb les dutxes.",
+        "en": "When a problem has several steps, how do you decide where to start? Explain it using the showers.",
+        "fr": "Quand un problème a plusieurs étapes, comment choisis-tu par où commencer ? Explique-le avec les douches.",
+        "ar": "حين تكون للمسألة عدة خطوات، كيف تقرّرون من أين تبدؤون؟ اشرحوا ذلك بمثال الحمّام."
+      },
+      "pista": {
+        "es": "Si le cuesta, preguntad: «¿qué quieres saber al final y qué necesitas tener antes?».",
+        "va": "Si li costa, pregunteu: «què vols saber al final i què necessites tindre abans?».",
+        "en": "If they find it hard, ask: “What do you want to know at the end, and what could you find out first?”.",
+        "fr": "Si votre enfant hésite, demandez : « que veux-tu savoir à la fin, et de quoi as-tu besoin avant ? ».",
+        "ar": "إذا صعُب الأمر، اسألوا: «ما الذي تريدون معرفته في النهاية، وما الذي تحتاجون إليه قبله؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale cualquier plan con sentido, por ejemplo: litros por minuto, después una ducha y después la semana. Podéis preguntar: «¿Se puede hacer en otro orden?».",
+          "va": "Val qualsevol pla amb sentit, per exemple: litres per minut, després una dutxa i després la setmana. Podeu preguntar: «Es pot fer en un altre orde?».",
+          "en": "Any sensible plan works, for example: litres per minute, then one shower, then the week. You can ask: “Could it be done in another order?”.",
+          "fr": "Tout plan sensé convient, par exemple : les litres par minute, puis une douche, puis la semaine. Vous pouvez demander : « Peut-on le faire dans un autre ordre ? ».",
+          "ar": "تُقبل أي خطة معقولة، مثلًا: اللترات في الدقيقة، ثم حمّام واحد، ثم الأسبوع. ويمكنكم أن تسألوا: «هل يمكن فعل ذلك بترتيب آخر؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "022dd79f7572"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "022dd79f7572"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "022dd79f7572"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "022dd79f7572"
+      }
+    }
+  }
+}

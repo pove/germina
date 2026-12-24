@@ -1,0 +1,333 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s21",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 21,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Redondear con coma",
+    "va": "Arrodonir amb coma",
+    "en": "Rounding decimals",
+    "fr": "Arrondir des nombres à virgule",
+    "ar": "التقريب مع الفاصلة"
+  },
+  "objetivo": {
+    "es": "Esta semana redondean decimales a la unidad y a la décima para hacer cuentas a ojo, como en una compra, y piensan cuándo redondear puede engañar.",
+    "va": "Aquesta setmana arrodonixen (redondear) decimals (decimales) a la unitat i a la dècima (décima) per a fer comptes a ull, com en una compra, i pensen quan arrodonir pot enganyar.",
+    "en": "This week they round (redondear) decimals (decimales) to the nearest whole and tenth (décima) to work things out roughly, as when shopping, and think about when rounding can mislead.",
+    "fr": "Cette semaine, on arrondit (redondear) des nombres décimaux (decimales) à l'unité et au dixième (décima) pour calculer à vue d'œil, comme en faisant des courses, et on réfléchit aux cas où l'arrondi peut tromper.",
+    "ar": "هذا الأسبوع يقرّبون (redondear) الأعداد العشرية (decimales) إلى الوحدة وإلى العُشر (décima) للحساب بالتقدير كما في التسوّق، ويفكّرون متى يمكن أن يخدع التقريب."
+  },
+  "comoAyudar": {
+    "es": "En la tienda o con un folleto, preguntad «¿más o menos cuánto llevamos?» y dejad que lo diga. No pidáis la cuenta exacta.",
+    "va": "En la tenda o amb un fullet, pregunteu «més o menys quant portem?» i deixeu que ho diga. No demaneu el compte exacte.",
+    "en": "In a shop or with a leaflet, ask “Roughly how much have we got so far?” and let them answer. Don't ask for the exact sum.",
+    "fr": "Au magasin ou avec un prospectus, demandez « on en est à combien, à peu près ? » et laissez répondre. Ne réclamez pas le calcul exact.",
+    "ar": "في المتجر أو أمام منشور إعلاني، اسألوا: «كم وصلنا تقريبًا؟» ودعوهم يجيبون. ولا تطلبوا الحساب الدقيق."
+  },
+  "saberes": [
+    "matematicas.fracciones.redondeo",
+    "matematicas.fracciones.decimales",
+    "matematicas.operaciones.calculo-mental"
+  ],
+  "criterios": [
+    "matematicas.c3.1.3",
+    "matematicas.c3.7.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La compra a ojo",
+      "va": "La compra a ull",
+      "en": "Shopping by estimate",
+      "fr": "Les courses à vue d'œil",
+      "ar": "التسوّق بالتقدير"
+    },
+    "material": [
+      {
+        "es": "Un folleto de la compra, o precios inventados",
+        "va": "Un fullet de la compra, o preus inventats",
+        "en": "A supermarket leaflet, or made-up prices",
+        "fr": "Un prospectus de magasin, ou des prix inventés",
+        "ar": "منشور إعلاني للتسوّق، أو أسعار من صنعكم"
+      },
+      {
+        "es": "20 € imaginarios",
+        "va": "20 € imaginaris",
+        "en": "An imaginary 20 €",
+        "fr": "20 € imaginaires",
+        "ar": "20 € من الخيال"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "folleto",
+        "texto": {
+          "es": "Entre todas las personas, elegid productos para una cena sin pasaros de 20 €. Id redondeando cada precio al euro y sumando de cabeza.",
+          "va": "Entre totes les persones, trieu productes per a un sopar sense passar-vos de 20 €. Aneu arrodonint cada preu a l'euro i sumant de cap.",
+          "en": "Together, pick things for a dinner without going over 20 €. Round each price to the nearest euro and add in your head as you go.",
+          "fr": "Ensemble, choisissez des produits pour un dîner sans dépasser 20 €. Arrondissez chaque prix à l'euro et additionnez de tête au fur et à mesure.",
+          "ar": "اختاروا معًا منتجات لعشاء دون تجاوز 20 €. قرّبوا كل سعر إلى أقرب يورو واجمعوا ذهنيًّا أولًا بأول."
+        }
+      },
+      {
+        "pictograma": "recta",
+        "texto": {
+          "es": "Para cada precio dudoso, dibujad una recta entre dos euros y colocadlo: ¿de qué euro está más cerca?",
+          "va": "Per a cada preu dubtós, dibuixeu una recta entre dos euros i col·loqueu-lo: de quin euro està més prop?",
+          "en": "For any price you are unsure of, draw a line between two euros and place it: which euro is it closer to?",
+          "fr": "Pour chaque prix qui fait douter, dessinez une droite entre deux euros et placez-le : de quel euro est-il le plus près ?",
+          "ar": "لكل سعر تشكّون فيه، ارسموا خطًّا بين يوروين وضعوه عليه: إلى أي يورو هو أقرب؟"
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Sumad ahora los precios exactos en columna. ¿En cuánto se ha ido la estimación? ¿Ha quedado por encima o por debajo?",
+          "va": "Sumeu ara els preus exactes en columna. En quant se n'ha anat l'estimació? Ha quedat per damunt o per davall?",
+          "en": "Now add the exact prices in a column. How far off was your estimate? Was it above or below?",
+          "fr": "Additionnez maintenant les prix exacts en colonne. De combien l'estimation s'est-elle écartée ? Au-dessus ou en dessous ?",
+          "ar": "اجمعوا الآن الأسعار الدقيقة في عمود. كم ابتعد التقدير؟ وهل جاء أعلى أم أقل؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Elegid solo tres productos.",
+      "va": "Trieu només tres productes.",
+      "en": "Pick only three items.",
+      "fr": "Choisissez seulement trois produits.",
+      "ar": "اختاروا ثلاثة منتجات فقط."
+    },
+    "masDificil": {
+      "es": "Redondead a la décima en vez de al euro. ¿Os acercáis más? ¿Compensa el trabajo?",
+      "va": "Arrodoniu a la dècima en lloc de a l'euro. Vos hi acosteu més? Val la pena la faena?",
+      "en": "Round to the nearest tenth instead of the euro. Do you get closer? Is it worth the effort?",
+      "fr": "Arrondissez au dixième au lieu de l'euro. Êtes-vous plus près ? Est-ce que ça vaut la peine ?",
+      "ar": "قرّبوا إلى أقرب عُشر بدل اليورو. هل تقتربون أكثر؟ وهل يستحقّ ذلك الجهد؟"
+    },
+    "paraQueSirve": {
+      "es": "Redondear permite saber si el dinero llega antes de pasar por caja, y sirve para descubrir una cuenta que ha salido rara.",
+      "va": "Arrodonir permet saber si els diners arriben abans de passar per caixa, i servix per a descobrir un compte que ha eixit estrany.",
+      "en": "Rounding lets you know whether the money will be enough before reaching the till, and helps spot a sum that has come out odd.",
+      "fr": "Arrondir permet de savoir si l'argent suffira avant de passer à la caisse, et aide à repérer un calcul bizarre.",
+      "ar": "التقريب يتيح معرفة هل يكفي المال قبل الوصول إلى الصندوق، ويساعد على اكتشاف حساب خرج غريبًا."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Redondea cada precio al euro: un queso de 2,95 € y unos tomates de 4,10 €. ¿Cuánto son, más o menos?",
+        "va": "Arrodonix cada preu a l'euro: un formatge de 2,95 € i unes tomaques de 4,10 €. Quant són, més o menys?",
+        "en": "Round each price to the nearest euro: cheese at 2,95 € and tomatoes at 4,10 €. Roughly how much is that?",
+        "fr": "Arrondis chaque prix à l'euro : un fromage à 2,95 € et des tomates à 4,10 €. Combien cela fait-il, à peu près ?",
+        "ar": "لنقرّب كل سعر إلى أقرب يورو: جبنة بـ2,95 € وطماطم بـ4,10 €. كم المجموع تقريبًا؟"
+      },
+      "pista": {
+        "es": "¿2,95 está más cerca de 2 o de 3? ¿Y 4,10, de 4 o de 5?",
+        "va": "2,95 està més prop de 2 o de 3? I 4,10, de 4 o de 5?",
+        "en": "Is 2,95 closer to 2 or to 3? And 4,10, to 4 or to 5?",
+        "fr": "2,95 est-il plus près de 2 ou de 3 ? Et 4,10, de 4 ou de 5 ?",
+        "ar": "هل 2,95 أقرب إلى 2 أم إلى 3؟ و4,10 إلى 4 أم إلى 5؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 + 4",
+        "resultado": 7,
+        "unidad": "euros",
+        "texto": {
+          "es": "Unos 7 €.",
+          "va": "Uns 7 €.",
+          "en": "About 7 €.",
+          "fr": "Environ 7 €.",
+          "ar": "نحو 7 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú dos precios que se redondeen uno hacia arriba y otro hacia abajo.",
+        "va": "Inventa tu dos preus que s'arrodonisquen un cap amunt i l'altre cap avall.",
+        "en": "Make up two prices, one that rounds up and one that rounds down.",
+        "fr": "Invente deux prix, l'un qui s'arrondit vers le haut et l'autre vers le bas.",
+        "ar": "لنخترع سعرين يُقرَّب أحدهما إلى الأعلى والآخر إلى الأسفل."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Zoe quiere tres cosas de 1,89 €, 5,95 € y 3,05 €. Redondea al euro: ¿le bastará con 12 €?",
+        "va": "Zoe vol tres coses d'1,89 €, 5,95 € i 3,05 €. Arrodonix a l'euro: en tindrà prou amb 12 €?",
+        "en": "Zoe wants three things costing 1,89 €, 5,95 € and 3,05 €. Round to the euro: will 12 € be enough?",
+        "fr": "Zoe veut trois articles à 1,89 €, 5,95 € et 3,05 €. Arrondis à l'euro : 12 € lui suffiront-ils ?",
+        "ar": "تريد زوي ثلاثة أشياء أسعارها 1,89 € و5,95 € و3,05 €. لنقرّب إلى أقرب يورو: هل تكفيها 12 €؟"
+      },
+      "pista": {
+        "es": "Redondea cada precio antes de sumar. ¿Cuánto margen queda hasta 12?",
+        "va": "Arrodonix cada preu abans de sumar. Quant de marge queda fins a 12?",
+        "en": "Round each price before adding. How much room is left up to 12?",
+        "fr": "Arrondis chaque prix avant d'additionner. Quelle marge reste-t-il jusqu'à 12 ?",
+        "ar": "لنقرّب كل سعر قبل الجمع. كم يبقى حتى 12؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2 + 6 + 3",
+        "resultado": 11,
+        "unidad": "euros",
+        "texto": {
+          "es": "Sí: son unos 11 €, y 12 € le bastan.",
+          "va": "Sí: són uns 11 €, i en té prou amb 12 €.",
+          "en": "Yes: it is about 11 €, so 12 € is enough.",
+          "fr": "Oui : cela fait environ 11 €, et 12 € suffisent.",
+          "ar": "نعم: المجموع نحو 11 €، وتكفيها 12 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa una compra en la que redondeando parezca que sí, pero muy justo.",
+        "va": "Inventa una compra en què arrodonint parega que sí, però molt just.",
+        "en": "Make up some shopping where rounding says yes, but only just.",
+        "fr": "Invente des courses où l'arrondi dit que oui, mais de très peu.",
+        "ar": "لنخترع مشتريات يقول فيها التقريب إن المال يكفي، لكن بالكاد."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Yuto salta 2,38 m y Vera, 2,43 m. Redondea los dos saltos a la décima. ¿Qué pasa?",
+        "va": "Yuto bota 2,38 m i Vera, 2,43 m. Arrodonix els dos bots a la dècima. Què passa?",
+        "en": "Yuto jumps 2,38 m and Vera jumps 2,43 m. Round both jumps to the nearest tenth. What happens?",
+        "fr": "Yuto saute 2,38 m et Vera 2,43 m. Arrondis les deux sauts au dixième. Que se passe-t-il ?",
+        "ar": "قفز يوتو 2,38 م وقفزت فيرا 2,43 م. لنقرّب القفزتين إلى أقرب عُشر. ماذا يحدث؟"
+      },
+      "pista": {
+        "es": "Dibuja una recta entre 2,3 y 2,5 y coloca los dos saltos. ¿De qué décima está más cerca cada uno?",
+        "va": "Dibuixa una recta entre 2,3 i 2,5 i col·loca els dos bots. De quina dècima està més prop cada un?",
+        "en": "Draw a line from 2,3 to 2,5 and place both jumps. Which tenth is each one closest to?",
+        "fr": "Dessine une droite de 2,3 à 2,5 et places-y les deux sauts. De quel dixième chacun est-il le plus près ?",
+        "ar": "لنرسم خطًّا من 2,3 إلى 2,5 ونضع عليه القفزتين. إلى أي عُشر يقترب كل منهما؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Los dos quedan en 2,4 m, aunque Vera saltó más. Vale si ve que redondear borra diferencias pequeñas. Podéis preguntar: «¿Cuándo importa esa diferencia?».",
+          "va": "Els dos queden en 2,4 m, encara que Vera va botar més. Val si veu que arrodonir esborra diferències menudes. Podeu preguntar: «Quan importa eixa diferència?».",
+          "en": "Both become 2,4 m, although Vera jumped further. It works if they see that rounding wipes out small differences. You can ask: “When does that difference matter?”.",
+          "fr": "Les deux deviennent 2,4 m, alors que Vera a sauté plus loin. L'idée y est si votre enfant voit que l'arrondi efface les petites différences. Vous pouvez demander : « Quand cette différence compte-t-elle ? ».",
+          "ar": "تصير القفزتان 2,4 م، مع أن فيرا قفزت أبعد. يكفي أن يُلاحَظ أن التقريب يمحو الفروق الصغيرة. ويمكنكم أن تسألوا: «متى يكون لهذا الفرق أهمية؟»."
+        }
+      },
+      "inventala": {
+        "es": "Inventa dos marcas distintas que al redondear parezcan iguales.",
+        "va": "Inventa dues marques diferents que en arrodonir pareguen iguals.",
+        "en": "Make up two different results that look the same once rounded.",
+        "fr": "Invente deux performances différentes qui semblent égales une fois arrondies.",
+        "ar": "لنخترع نتيجتين مختلفتين تبدوان متساويتين بعد التقريب."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 8,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar cuándo coinciden: una luz parpadea cada 4 segundos y otra, cada 6. Acaban de parpadear juntas. ¿Dentro de cuántos segundos volverán a hacerlo?",
+        "va": "Per a recordar quan coincidixen: una llum fa pampallugues cada 4 segons i una altra, cada 6. Les han fet juntes ara. D'ací a quants segons tornaran a fer-les juntes?",
+        "en": "Let's remember when things coincide: one light blinks every 4 seconds and another every 6. They have just blinked together. In how many seconds will they do it again?",
+        "fr": "Pour se souvenir des coïncidences : une lumière clignote toutes les 4 secondes, une autre toutes les 6. Elles viennent de clignoter ensemble. Dans combien de secondes recommenceront-elles ensemble ?",
+        "ar": "لنتذكّر متى تتوافق الأشياء: ضوء يومض كل 4 ثوانٍ وآخر كل 6. ومضا معًا للتوّ. بعد كم ثانية يومضان معًا من جديد؟"
+      },
+      "pista": {
+        "es": "Cuenta de 4 en 4 y de 6 en 6. ¿Cuál es el primer número que dices en las dos series?",
+        "va": "Compta de 4 en 4 i de 6 en 6. Quin és el primer nombre que dius en les dues sèries?",
+        "en": "Count in fours and in sixes. What is the first number you say in both?",
+        "fr": "Compte de 4 en 4 et de 6 en 6. Quel est le premier nombre que tu dis dans les deux suites ?",
+        "ar": "لنعدّ أربعة أربعة وستة ستة. ما أول عدد يظهر في المتتاليتين؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 × 3",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "A los 12 segundos.",
+          "va": "Als 12 segons.",
+          "en": "After 12 seconds.",
+          "fr": "Au bout de 12 secondes.",
+          "ar": "بعد 12 ثانية."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos sonidos que se repitan a distinto ritmo.",
+        "va": "Inventa'n tu una amb dos sons que es repetisquen a ritmes diferents.",
+        "en": "Make one up with two sounds that repeat at different rhythms.",
+        "fr": "Invente une question avec deux sons qui se répètent à des rythmes différents.",
+        "ar": "لنخترع مسألة عن صوتين يتكرّران بإيقاعين مختلفين."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Tienes 20 € y quieres 5 cosas de 4,40 € cada una. Redondeando al euro parece que llega. ¿Llega de verdad? Explícamelo.",
+        "va": "Tens 20 € i vols 5 coses de 4,40 € cada una. Arrodonint a l'euro pareix que arriba. Arriba de veritat? Explica-m'ho.",
+        "en": "You have 20 € and want 5 things at 4,40 € each. Rounding to the euro, it seems to be enough. Is it really? Explain it to me.",
+        "fr": "Tu as 20 € et tu veux 5 articles à 4,40 € chacun. En arrondissant à l'euro, cela semble suffire. Est-ce vraiment le cas ? Explique-le-moi.",
+        "ar": "لدينا 20 € ونريد 5 أشياء سعر كل منها 4,40 €. بالتقريب إلى اليورو يبدو المال كافيًا. فهل يكفي حقًّا؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, preguntad cuánto se ha dejado fuera en cada precio.",
+        "va": "Si no sap com començar, pregunteu quant s'ha deixat fora en cada preu.",
+        "en": "If they don't know how to start, ask how much was left out of each price.",
+        "fr": "Si votre enfant ne sait pas comment commencer, demandez ce qu'on a laissé de côté à chaque prix.",
+        "ar": "إذا صعُبت البداية، اسألوا: كم أسقطنا من كل سعر؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No llega: son 22 €. Vale si cuenta que en cada precio se han quitado 40 céntimos y se acumulan. Podéis preguntar: «¿Cuándo conviene redondear hacia arriba?».",
+          "va": "No arriba: són 22 €. Val si conta que en cada preu s'han llevat 40 cèntims i s'acumulen. Podeu preguntar: «Quan convé arrodonir cap amunt?».",
+          "en": "It is not enough: it comes to 22 €. It works if they say 40 cents was dropped from each price and it adds up. You can ask: “When is it better to round up?”.",
+          "fr": "Cela ne suffit pas : il y en a pour 22 €. L'idée y est si votre enfant dit qu'on a enlevé 40 centimes à chaque prix et que cela s'accumule. Vous pouvez demander : « Quand vaut-il mieux arrondir au-dessus ? ».",
+          "ar": "لا يكفي: المجموع 22 €. يكفي أن يُقال إننا أسقطنا 40 سنتًا من كل سعر وإنها تتراكم. ويمكنكم أن تسألوا: «متى يكون التقريب إلى الأعلى أفضل؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "c857ff1d8518"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "c857ff1d8518"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "c857ff1d8518"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "c857ff1d8518"
+      }
+    }
+  }
+}

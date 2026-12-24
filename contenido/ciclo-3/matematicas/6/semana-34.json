@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s34",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 34,
+  "tipo": "recordar",
+  "titulo": {
+    "es": "Semana de recordar: datos y azar",
+    "va": "Setmana de recordar: dades i atzar",
+    "en": "Remembering week: data and chance",
+    "fr": "Semaine de rappel : données et hasard",
+    "ar": "أسبوع التذكّر: المعطيات والصدفة"
+  },
+  "objetivo": {
+    "es": "Esta semana vuelven a la media y la mediana, a las muestras, a la probabilidad y al cálculo de cabeza. No hay nada nuevo: es para que se asiente.",
+    "va": "Aquesta setmana tornen a la mitjana (media) i la mediana, a les mostres (muestras), a la probabilitat (probabilidad) i al càlcul mental (cálculo mental). No hi ha res nou: és perquè s'assente.",
+    "en": "This week they go back to the mean (media) and median (mediana), samples (muestras), probability (probabilidad) and mental calculation (cálculo mental). There is nothing new: it's so it all settles in.",
+    "fr": "Cette semaine, on revient à la moyenne (media) et à la médiane (mediana), aux échantillons (muestras), à la probabilité (probabilidad) et au calcul mental (cálculo mental). Rien de nouveau : c'est pour que tout se mette bien en place.",
+    "ar": "هذا الأسبوع يعودون إلى المتوسّط (media) والوسيط (mediana) والعيّنات (muestras) والاحتمال (probabilidad) والحساب الذهني (cálculo mental). لا جديد: الهدف أن يترسّخ ما تعلّموه."
+  },
+  "comoAyudar": {
+    "es": "Cuando responda de cabeza, preguntad de vez en cuando «¿por dónde has empezado?». Escuchar otro camino ayuda a todo el equipo.",
+    "va": "Quan responga de cap, pregunteu de tant en tant «per on has començat?». Escoltar un altre camí ajuda tot l'equip.",
+    "en": "When they answer in their head, now and then ask “Where did you start?”. Hearing another route helps the whole team.",
+    "fr": "Quand votre enfant répond de tête, demandez de temps en temps « par où as-tu commencé ? ». Entendre un autre chemin aide toute l'équipe.",
+    "ar": "حين يجيبون ذهنيًا، اسألوا من حين لآخر: «من أين بدأتم؟». سماع طريقة أخرى يفيد الفريق كله."
+  },
+  "saberes": [
+    "matematicas.datos.medidas-centrales",
+    "matematicas.probabilidad.laplace",
+    "matematicas.operaciones.calculo-mental"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Porcentajes al vuelo",
+      "va": "Percentatges al vol",
+      "en": "Percentages on the fly",
+      "fr": "Pourcentages à la volée",
+      "ar": "نسب مئوية بسرعة البرق"
+    },
+    "material": [
+      {
+        "es": "16 trozos de cartulina o papel",
+        "va": "16 trossos de cartolina o paper",
+        "en": "16 pieces of card or paper",
+        "fr": "16 morceaux de carton ou de papier",
+        "ar": "16 قطعة من الورق المقوّى أو الورق"
+      },
+      {
+        "es": "Lápiz",
+        "va": "Llapis",
+        "en": "A pencil",
+        "fr": "Un crayon",
+        "ar": "قلم رصاص"
+      },
+      {
+        "es": "El cronómetro de Germina",
+        "va": "El cronòmetre de Germina",
+        "en": "The Germina stopwatch",
+        "fr": "Le chronomètre de Germina",
+        "ar": "مؤقّت Germina"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "tarjetas",
+        "texto": {
+          "es": "Haced 12 tarjetas de precios: 20, 40, 60, 80, 100, 120, 160, 200, 240, 300, 400 y 600 euros. Y 4 etiquetas de rebaja: {{10 %}}, {{20 %}}, {{25 %}} y {{50 %}}.",
+          "va": "Feu 12 targetes de preus: 20, 40, 60, 80, 100, 120, 160, 200, 240, 300, 400 i 600 euros. I 4 etiquetes de rebaixa: {{10 %}}, {{20 %}}, {{25 %}} i {{50 %}}.",
+          "en": "Make 12 price cards: 20, 40, 60, 80, 100, 120, 160, 200, 240, 300, 400 and 600 euros. And 4 sale tags: {{10 %}}, {{20 %}}, {{25 %}} and {{50 %}}.",
+          "fr": "Préparez 12 cartes de prix : 20, 40, 60, 80, 100, 120, 160, 200, 240, 300, 400 et 600 euros. Et 4 étiquettes de soldes : {{10 %}}, {{20 %}}, {{25 %}} et {{50 %}}.",
+          "ar": "أعدّوا 12 بطاقة أسعار: 20، 40، 60، 80، 100، 120، 160، 200، 240، 300، 400 و600 يورو. و4 بطاقات تخفيض: {{10 %}} و{{20 %}} و{{25 %}} و{{50 %}}."
+        }
+      },
+      {
+        "pictograma": "cronometro",
+        "texto": {
+          "es": "Con el cronómetro en 2 minutos: una persona enseña un precio y una rebaja, y el equipo dice cuántos euros se descuentan. Cada acierto, la tarjeta del precio va a un montón.",
+          "va": "Amb el cronòmetre en 2 minuts: una persona ensenya un preu i una rebaixa, i l'equip diu quants euros es descompten. A cada encert, la targeta del preu va a un munt.",
+          "en": "With the stopwatch at 2 minutes: one person shows a price and a discount, and the team says how many euros come off. Each correct answer puts the price card on a pile.",
+          "fr": "Avec le chrono sur 2 minutes : une personne montre un prix et une réduction, et l'équipe dit combien d'euros sont enlevés. À chaque bonne réponse, la carte du prix va sur un tas.",
+          "ar": "مع ضبط المؤقّت على دقيقتين: يعرض شخص سعرًا وتخفيضًا، ويقول الفريق كم يورو يُخصم. مع كل إجابة صحيحة توضع بطاقة السعر في كومة."
+        }
+      },
+      {
+        "pictograma": "manos",
+        "texto": {
+          "es": "Cambiad quién enseña las tarjetas y jugad otra ronda. Ahora el equipo dice el precio que queda por pagar.",
+          "va": "Canvieu qui ensenya les targetes i jugueu una altra ronda. Ara l'equip diu el preu que queda per pagar.",
+          "en": "Swap who shows the cards and play another round. Now the team says the price left to pay.",
+          "fr": "Changez la personne qui montre les cartes et jouez une autre manche. Maintenant, l'équipe dit le prix qui reste à payer.",
+          "ar": "غيّروا من يعرض البطاقات والعبوا جولة أخرى. الآن يقول الفريق السعر الباقي للدفع."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Contad cómo sacáis el {{20 %}} a partir del {{10 %}}. ¿Qué otra rebaja se puede construir así?",
+          "va": "Conteu com traieu el {{20 %}} a partir del {{10 %}}. Quina altra rebaixa es pot construir així?",
+          "en": "Explain how you get {{20 %}} from {{10 %}}. What other discount can you build that way?",
+          "fr": "Expliquez comment vous trouvez {{20 %}} à partir de {{10 %}}. Quelle autre réduction peut-on construire ainsi ?",
+          "ar": "اشرحوا كيف تصلون إلى {{20 %}} انطلاقًا من {{10 %}}. ما التخفيض الآخر الذي يمكن بناؤه هكذا؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad solo con las rebajas del {{10 %}} y del {{50 %}}, y decid siempre lo que se descuenta.",
+      "va": "Jugueu només amb les rebaixes del {{10 %}} i del {{50 %}}, i digueu sempre el que es descompta.",
+      "en": "Play only with the {{10 %}} and {{50 %}} discounts, and always say what comes off.",
+      "fr": "Jouez seulement avec les réductions de {{10 %}} et de {{50 %}}, et dites toujours ce qu'on enlève.",
+      "ar": "العبوا بتخفيضي {{10 %}} و{{50 %}} فقط، وقولوا دائمًا مقدار الخصم."
+    },
+    "masDificil": {
+      "es": "Añadid etiquetas del {{15 %}}, del {{30 %}} y del {{75 %}}, y contad con qué piezas calculáis cada una.",
+      "va": "Afegiu etiquetes del {{15 %}}, del {{30 %}} i del {{75 %}}, i conteu amb quines peces calculeu cada una.",
+      "en": "Add tags for {{15 %}}, {{30 %}} and {{75 %}}, and explain which pieces you use to work out each one.",
+      "fr": "Ajoutez des étiquettes de {{15 %}}, {{30 %}} et {{75 %}}, et expliquez avec quels morceaux vous calculez chacune.",
+      "ar": "أضيفوا بطاقات {{15 %}} و{{30 %}} و{{75 %}}، واشرحوا من أي أجزاء تحسبون كلًّا منها."
+    },
+    "paraQueSirve": {
+      "es": "Calcular rebajas de cabeza, apoyándose en el {{10 %}} y el {{50 %}}, ayuda a comprobar si una oferta es lo que parece.",
+      "va": "Calcular rebaixes de cap, recolzant-se en el {{10 %}} i el {{50 %}}, ajuda a comprovar si una oferta és el que sembla.",
+      "en": "Working out discounts in your head, building on {{10 %}} and {{50 %}}, helps check whether an offer is what it seems.",
+      "fr": "Calculer des réductions de tête, à partir de {{10 %}} et {{50 %}}, aide à vérifier si une promotion est bien ce qu'elle paraît.",
+      "ar": "حساب التخفيضات ذهنيًا انطلاقًا من {{10 %}} و{{50 %}} يساعد على التحقّق من أن العرض كما يبدو."
+    },
+    "rapidez": {
+      "segundos": 120
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Una ruleta de cartón tiene 8 partes iguales y 3 son amarillas. ¿Qué probabilidad hay de que salga amarillo?",
+        "va": "Una ruleta de cartó té 8 parts iguals i 3 són grogues. Quina probabilitat hi ha que isca groc?",
+        "en": "A cardboard spinner has 8 equal parts and 3 are yellow. What is the probability of landing on yellow?",
+        "fr": "Une roue en carton a 8 parts égales dont 3 sont jaunes. Quelle est la probabilité de tomber sur le jaune ?",
+        "ar": "عجلة دوّارة من الكرتون فيها 8 أقسام متساوية، 3 منها صفراء. ما احتمال أن تقف على الأصفر؟"
+      },
+      "pista": {
+        "es": "¿Cuántas partes te sirven? ¿Y cuántas hay en total?",
+        "va": "Quantes parts et servixen? I quantes n'hi ha en total?",
+        "en": "How many parts work for you? And how many are there altogether?",
+        "fr": "Combien de parts te conviennent ? Et combien y en a-t-il en tout ?",
+        "ar": "كم قسمًا يناسبنا؟ وكم قسمًا في المجموع؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 : 8",
+        "resultado": "3/8",
+        "unidad": "unidades",
+        "texto": {
+          "es": "{{3/8}}: tres de cada ocho.",
+          "va": "{{3/8}}: tres de cada huit.",
+          "en": "{{3/8}}: three out of every eight.",
+          "fr": "{{3/8}} : trois sur huit.",
+          "ar": "{{3/8}}: ثلاثة من كل ثمانية."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una ruleta y pregunta por un color.",
+        "va": "Inventa tu una ruleta i pregunta per un color.",
+        "en": "Make up a spinner and ask about one colour.",
+        "fr": "Invente une roue et pose une question sur une couleur.",
+        "ar": "لنخترع عجلة ونسأل عن لون."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "En cuatro partidas de un juego de mesa, Leire ha hecho 6, 8, 7 y 11 puntos. ¿Cuál es su media?",
+        "va": "En quatre partides d'un joc de taula, Leire ha fet 6, 8, 7 i 11 punts. Quina és la seua mitjana?",
+        "en": "In four rounds of a board game, Leire scored 6, 8, 7 and 11 points. What is her mean?",
+        "fr": "En quatre parties d'un jeu de société, Leire a marqué 6, 8, 7 et 11 points. Quelle est sa moyenne ?",
+        "ar": "في أربع جولات من لعبة لوحية سجّلت ليري 6 و8 و7 و11 نقطة. ما متوسّطها؟"
+      },
+      "pista": {
+        "es": "Imagina que reparte sus puntos para tener los mismos en cada partida.",
+        "va": "Imagina que repartix els punts per a tindre'n els mateixos en cada partida.",
+        "en": "Imagine she shares out her points to have the same number in each round.",
+        "fr": "Imagine qu'elle répartit ses points pour en avoir autant à chaque partie.",
+        "ar": "لنتخيّل أنها توزّع نقاطها لتكون متساوية في كل جولة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(6 + 8 + 7 + 11) : 4",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Su media es 8 puntos.",
+          "va": "La seua mitjana és 8 punts.",
+          "en": "Her mean is 8 points.",
+          "fr": "Sa moyenne est de 8 points.",
+          "ar": "متوسّطها 8 نقاط."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú cuatro resultados cuya media sea 10.",
+        "va": "Inventa tu quatre resultats la mitjana dels quals siga 10.",
+        "en": "Make up four scores whose mean is 10.",
+        "fr": "Invente quatre scores dont la moyenne est 10.",
+        "ar": "لنخترع أربع نتائج متوسّطها 10."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "En una muestra de 40 vecinos y vecinas, 8 van a pie al trabajo. ¿Qué tanto por ciento es?",
+        "va": "En una mostra de 40 veïns i veïnes, 8 van a peu a la faena. Quin tant per cent és?",
+        "en": "In a sample of 40 neighbours, 8 walk to work. What percentage is that?",
+        "fr": "Dans un échantillon de 40 personnes d'un quartier, 8 vont au travail à pied. Quel pourcentage cela fait-il ?",
+        "ar": "في عيّنة من 40 من سكّان الحي، يذهب 8 إلى عملهم مشيًا. ما النسبة المئوية؟"
+      },
+      "pista": {
+        "es": "¿Qué fracción de 40 son 8? Piensa después en esa parte de 100.",
+        "va": "Quina fracció de 40 són 8? Pensa després en eixa part de 100.",
+        "en": "What fraction of 40 is 8? Then think of that share of 100.",
+        "fr": "Quelle fraction de 40 représentent 8 ? Pense ensuite à cette part de 100.",
+        "ar": "أي كسر من 40 تمثّل 8؟ ثم لنفكّر في هذا الجزء من 100."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "8 : 40 × 100",
+        "resultado": 20,
+        "unidad": "por-ciento",
+        "texto": {
+          "es": "El {{20 %}}.",
+          "va": "El {{20 %}}.",
+          "en": "{{20 %}}.",
+          "fr": "{{20 %}}.",
+          "ar": "{{20 %}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otra muestra y otro medio de transporte.",
+        "va": "Inventa'n tu una amb una altra mostra i un altre mitjà de transport.",
+        "en": "Make one up with another sample and another way of travelling.",
+        "fr": "Invente une question avec un autre échantillon et un autre moyen de transport.",
+        "ar": "لنخترع مسألة بعيّنة أخرى ووسيلة تنقّل أخرى."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 11,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para una fiesta llenas 36 vasos de 0,25 litros cada uno. Antes de calcular, di si pasarás de 18 litros. ¿Cuántos litros de limonada usas?",
+        "va": "Per a una festa omplis 36 gots de 0,25 litres cada un. Abans de calcular, digues si passaràs de 18 litres. Quants litres de llimonada uses?",
+        "en": "For a party you fill 36 glasses with 0,25 litres each. Before working it out, say whether you will go over 18 litres. How many litres of lemonade do you use?",
+        "fr": "Pour une fête, tu remplis 36 verres de 0,25 litre chacun. Avant de calculer, dis si tu dépasseras 18 litres. Combien de litres de limonade utilises-tu ?",
+        "ar": "لحفلة تملؤون 36 كأسًا في كل منها 0,25 لتر. قبل الحساب، قولوا هل ستتجاوزون 18 لترًا. كم لترًا من عصير الليمون تستعملون؟"
+      },
+      "pista": {
+        "es": "¿Cuántos vasos de esos hacen 1 litro? Agrupa los 36.",
+        "va": "Quants gots d'eixos fan 1 litre? Agrupa els 36.",
+        "en": "How many of those glasses make 1 litre? Group the 36.",
+        "fr": "Combien de ces verres font 1 litre ? Regroupe les 36.",
+        "ar": "كم كأسًا من هذه تساوي لترًا واحدًا؟ لنجمّع الكؤوس الـ36."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "36 × 0,25",
+        "resultado": 9,
+        "unidad": "l",
+        "texto": {
+          "es": "9 litros: no llegas a 18.",
+          "va": "9 litres: no arribes a 18.",
+          "en": "9 litres: you stay under 18.",
+          "fr": "9 litres : moins de 18.",
+          "ar": "9 لترات: أي أقل من 18."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que multiplicar por 0,5 ayude a calcular de cabeza.",
+        "va": "Inventa'n tu una en què multiplicar per 0,5 ajude a calcular de cap.",
+        "en": "Make one up where multiplying by 0,5 helps you work it out in your head.",
+        "fr": "Invente une question où multiplier par 0,5 aide à calculer de tête.",
+        "ar": "لنخترع مسألة يساعد فيها الضرب في 0,5 على الحساب الذهني."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "La media de un equipo es de 10 puntos por persona. ¿Quiere decir que todas han hecho 10? Explícamelo con un ejemplo.",
+        "va": "La mitjana d'un equip és de 10 punts per persona. Vol dir que totes n'han fet 10? Explica-m'ho amb un exemple.",
+        "en": "A team's mean is 10 points per person. Does that mean everyone scored 10? Explain it to me with an example.",
+        "fr": "La moyenne d'une équipe est de 10 points par personne. Cela veut-il dire que chaque personne a marqué 10 ? Explique-le-moi avec un exemple.",
+        "ar": "متوسّط فريق 10 نقاط للشخص. هل يعني ذلك أن كل واحد سجّل 10؟ اشرحوا لي بمثال."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, proponed repartir 30 legumbres entre tres personas de maneras distintas.",
+        "va": "Si no sap per on començar, proposeu repartir 30 llegums entre tres persones de maneres distintes.",
+        "en": "If they don't know where to start, suggest sharing 30 pulses among three people in different ways.",
+        "fr": "Si votre enfant ne sait pas par où commencer, proposez de répartir 30 légumes secs entre trois personnes de différentes façons.",
+        "ar": "إذا صعُبت البداية، اقترحوا توزيع 30 حبة بقوليات على ثلاثة أشخاص بطرق مختلفة."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si da un ejemplo como 5, 10 y 15: la media es 10 aunque no todo el mundo tenga 10. Podéis seguir: «¿puede que nadie haya hecho 10?».",
+          "va": "Val si dona un exemple com 5, 10 i 15: la mitjana és 10 encara que no tot el món tinga 10. Podeu continuar: «pot ser que ningú haja fet 10?».",
+          "en": "It works if they give an example like 5, 10 and 15: the mean is 10 even though not everyone has 10. You can carry on: “Could it be that nobody scored 10?”.",
+          "fr": "L'idée y est si votre enfant donne un exemple comme 5, 10 et 15 : la moyenne est 10 alors que tout le monde n'a pas 10. Vous pouvez continuer : « se peut-il que personne n'ait marqué 10 ? ».",
+          "ar": "يكفي أن يُعطى مثال مثل 5 و10 و15: المتوسّط 10 مع أنه ليس لكل واحد 10. ويمكنكم المتابعة: «هل يمكن ألا يكون أحد قد سجّل 10؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "5492c4ab86cb"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "5492c4ab86cb"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "5492c4ab86cb"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "5492c4ab86cb"
+      }
+    }
+  }
+}

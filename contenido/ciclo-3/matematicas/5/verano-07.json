@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.v07",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "verano": 7,
+  "tipo": "verano",
+  "titulo": {
+    "es": "El mercado de agosto",
+    "va": "El mercat d'agost",
+    "en": "The August market",
+    "fr": "Le marché d'août",
+    "ar": "سوق شهر أغسطس"
+  },
+  "objetivo": {
+    "es": "En verano, montar una parada de fruta en casa deja practicar con precios por kilo: cuánto cuesta medio kilo, 1 kilo o 3, y si la cuenta tiene sentido.",
+    "va": "A l'estiu, muntar una parada de fruita a casa deixa practicar amb preus per quilo (kilo): quant costa mig quilo, 1 quilo o 3, i si el compte té sentit.",
+    "en": "In summer, setting up a fruit stall at home is a chance to practise with prices per kilo: what half a kilo, 1 kilo or 3 cost, and whether the amount makes sense.",
+    "fr": "En été, installer un étal de fruits à la maison permet de manier des prix au kilo : combien coûtent un demi-kilo, 1 kilo ou 3, et si le résultat a du sens.",
+    "ar": "في الصيف، يتيح نصب بسطة فواكه في البيت التدرّب على الأسعار بالكيلو (kilo): كم ثمن نصف كيلو أو كيلو أو 3، وهل النتيجة معقولة."
+  },
+  "comoAyudar": {
+    "es": "Haced de clientela y preguntad antes de pagar «¿más o menos cuánto será?». Después dejad que explique cómo ha sacado el precio.",
+    "va": "Feu de clientela i pregunteu abans de pagar «més o menys quant serà?». Després deixeu que explique com ha tret el preu.",
+    "en": "Play the customers and ask before paying “Roughly how much will it be?”. Then let them explain how they got the price.",
+    "fr": "Jouez la clientèle et demandez avant de payer « ça fera à peu près combien ? ». Laissez ensuite votre enfant expliquer comment il ou elle a trouvé le prix.",
+    "ar": "تقمّصوا دور الزبائن واسألوا قبل الدفع: «كم سيكون الثمن تقريبًا؟». ثم دعوهم يشرحون كيف وجدوا السعر."
+  },
+  "saberes": [
+    "matematicas.fracciones.decimales",
+    "matematicas.fracciones.proporcionalidad"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.7.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La parada de fruta",
+      "va": "La parada de fruita",
+      "en": "The fruit stall",
+      "fr": "L'étal de fruits",
+      "ar": "بسطة الفواكه"
+    },
+    "material": [
+      {
+        "es": "Algunas frutas o verduras de casa",
+        "va": "Algunes fruites o verdures de casa",
+        "en": "Some fruit or vegetables you have at home",
+        "fr": "Quelques fruits ou légumes de la maison",
+        "ar": "بعض الفواكه أو الخضراوات الموجودة في البيت"
+      },
+      {
+        "es": "Un paquete de 1 kg (de arroz o de legumbres) para comparar pesos",
+        "va": "Un paquet d'1 kg (d'arròs o de llegums) per a comparar pesos",
+        "en": "A 1 kg packet (of rice or pulses) to compare weights",
+        "fr": "Un paquet de 1 kg (de riz ou de légumes secs) pour comparer les poids",
+        "ar": "كيس وزنه 1 كغ (من الأرز أو البقول) لمقارنة الأوزان"
+      },
+      {
+        "es": "Una balanza de cocina, si tenéis",
+        "va": "Una balança de cuina, si en teniu",
+        "en": "Kitchen scales, if you have them",
+        "fr": "Une balance de cuisine, si vous en avez une",
+        "ar": "ميزان مطبخ، إن وُجد"
+      },
+      {
+        "es": "Papel, lápiz y papelitos para los carteles",
+        "va": "Paper, llapis i paperets per als cartells",
+        "en": "Paper, a pencil and small pieces of paper for the signs",
+        "fr": "Du papier, un crayon et des petits papiers pour les étiquettes",
+        "ar": "ورق وقلم رصاص وأوراق صغيرة للافتات"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "fruta",
+        "texto": {
+          "es": "Poned tres tipos de fruta o verdura en la mesa y haced un cartel para cada uno con un precio inventado por kilo, como 1,60 € o 3 €.",
+          "va": "Poseu tres tipus de fruita o verdura en la taula i feu un cartell per a cada un amb un preu inventat per quilo, com 1,60 € o 3 €.",
+          "en": "Put three kinds of fruit or vegetable on the table and make a sign for each with a made-up price per kilo, such as 1,60 € or 3 €.",
+          "fr": "Posez trois sortes de fruits ou de légumes sur la table et faites une étiquette avec un prix au kilo inventé, comme 1,60 € ou 3 €.",
+          "ar": "ضعوا ثلاثة أنواع من الفواكه أو الخضراوات على الطاولة، واصنعوا لكل نوع لافتة بسعر متخيَّل للكيلو، مثل 1,60 € أو 3 €."
+        }
+      },
+      {
+        "pictograma": "balanza",
+        "texto": {
+          "es": "Juntad lo que creéis que pesa 1 kilo, comparando en las manos con el paquete. Comprobad con la balanza, si la hay.",
+          "va": "Ajunteu el que creieu que pesa 1 quilo, comparant amb les mans amb el paquet. Comproveu-ho amb la balança, si n'hi ha.",
+          "en": "Gather what you think weighs 1 kilo, comparing it in your hands with the packet. Check with the scales, if you have them.",
+          "fr": "Réunissez ce qui, selon vous, pèse 1 kilo, en comparant à la main avec le paquet. Vérifiez avec la balance, si vous en avez une.",
+          "ar": "اجمعوا ما تظنّون أن وزنه كيلو واحد، بمقارنته في اليدين بالكيس. وتحقّقوا بالميزان إن وُجد."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced una tabla para cada fruta: cuánto cuestan medio kilo, 1 kilo, 2 kilos y 4 kilos.",
+          "va": "Feu una taula per a cada fruita: quant costen mig quilo, 1 quilo, 2 quilos i 4 quilos.",
+          "en": "Make a table for each fruit: what half a kilo, 1 kilo, 2 kilos and 4 kilos cost.",
+          "fr": "Faites un tableau pour chaque fruit : le prix d'un demi-kilo, de 1 kilo, de 2 kilos et de 4 kilos.",
+          "ar": "اعملوا جدولًا لكل نوع: ثمن نصف كيلو وكيلو واحد وكيلوغرامين و4 كيلوغرامات."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Alguien pide fruta por valor de unos 5 €. Quien vende propone cuánta poner y explica por qué.",
+          "va": "Algú demana fruita per valor d'uns 5 €. Qui ven proposa quanta posar-ne i explica per què.",
+          "en": "Someone asks for about 5 € worth of fruit. The seller suggests how much to give and explains why.",
+          "fr": "Quelqu'un demande pour environ 5 € de fruits. La personne qui vend propose une quantité et explique pourquoi.",
+          "ar": "يطلب أحدهم فواكه بنحو 5 €. يقترح البائع الكمية ويشرح السبب."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad precios enteros, como 2 € o 4 € el kilo, y calculad solo medio kilo, 1 kilo y 2 kilos.",
+      "va": "Useu preus sencers, com 2 € o 4 € el quilo, i calculeu només mig quilo, 1 quilo i 2 quilos.",
+      "en": "Use whole prices, such as 2 € or 4 € a kilo, and work out only half a kilo, 1 kilo and 2 kilos.",
+      "fr": "Utilisez des prix entiers, comme 2 € ou 4 € le kilo, et calculez seulement pour un demi-kilo, 1 kilo et 2 kilos.",
+      "ar": "استعملوا أسعارًا صحيحة، مثل 2 € أو 4 € للكيلو، واحسبوا فقط نصف كيلو وكيلو وكيلوغرامين."
+    },
+    "masDificil": {
+      "es": "Haced una oferta: «4 kilos por el precio de 3». ¿A cuánto sale entonces cada kilo?",
+      "va": "Feu una oferta: «4 quilos pel preu de 3». A quant ix aleshores cada quilo?",
+      "en": "Make a special offer: “4 kilos for the price of 3”. How much does each kilo cost then?",
+      "fr": "Faites une offre : « 4 kilos pour le prix de 3 ». À combien revient alors le kilo ?",
+      "ar": "قدّموا عرضًا: «4 كيلوغرامات بثمن 3». بكم يصبح الكيلو الواحد حينها؟"
+    },
+    "paraQueSirve": {
+      "es": "En el mercado casi todo se vende por kilos. Saber sacar el precio de una cantidad y estimarlo antes ayuda a comprar con la cabeza.",
+      "va": "En el mercat quasi tot es ven per quilos. Saber traure el preu d'una quantitat i estimar-lo abans ajuda a comprar amb el cap.",
+      "en": "At a market almost everything is sold by the kilo. Working out the price of an amount, and estimating it first, helps you shop wisely.",
+      "fr": "Au marché, presque tout se vend au kilo. Savoir trouver le prix d'une quantité et l'estimer avant aide à acheter avec réflexion.",
+      "ar": "يُباع معظم الأشياء في السوق بالكيلو. ومعرفة حساب ثمن كمية ما وتقديره مسبقًا تساعد على التسوّق بتفكير."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Las peras cuestan 2,40 € el kilo. ¿Cuánto pagas por 3 kilos?",
+        "va": "Les peres costen 2,40 € el quilo. Quant pagues per 3 quilos?",
+        "en": "Pears cost 2,40 € a kilo. How much do you pay for 3 kilos?",
+        "fr": "Les poires coûtent 2,40 € le kilo. Combien paies-tu pour 3 kilos ?",
+        "ar": "ثمن كيلو الإجاص 2,40 €. كم تدفعون ثمن 3 كيلوغرامات؟"
+      },
+      "pista": {
+        "es": "Calcula primero los euros y después los céntimos.",
+        "va": "Calcula primer els euros i després els cèntims.",
+        "en": "Work out the euros first and then the cents.",
+        "fr": "Calcule d'abord les euros, puis les centimes.",
+        "ar": "لنحسب اليورو أولًا ثم السنتات."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2,4 × 3",
+        "resultado": "7,2",
+        "unidad": "euros",
+        "texto": {
+          "es": "Pagas 7,20 €.",
+          "va": "Pagues 7,20 €.",
+          "en": "You pay 7,20 €.",
+          "fr": "Tu paies 7,20 €.",
+          "ar": "تدفعون 7,20 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con el precio de otra fruta y 4 kilos.",
+        "va": "Inventa'n tu una amb el preu d'una altra fruita i 4 quilos.",
+        "en": "Make one up with the price of another fruit and 4 kilos.",
+        "fr": "Invente une question avec le prix d'un autre fruit et 4 kilos.",
+        "ar": "لنخترع مسألة بسعر فاكهة أخرى و4 كيلوغرامات."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "El melón está a 1,80 € el kilo. ¿Cuánto cuesta un trozo que pesa medio kilo?",
+        "va": "El meló està a 1,80 € el quilo. Quant costa un tros que pesa mig quilo?",
+        "en": "Melon is 1,80 € a kilo. How much does a piece weighing half a kilo cost?",
+        "fr": "Le melon est à 1,80 € le kilo. Combien coûte un morceau d'un demi-kilo ?",
+        "ar": "ثمن كيلو الشمّام 1,80 €. كم ثمن قطعة وزنها نصف كيلو؟"
+      },
+      "pista": {
+        "es": "Si el peso es la mitad, ¿qué le pasa al precio?",
+        "va": "Si el pes és la meitat, què li passa al preu?",
+        "en": "If the weight is half, what happens to the price?",
+        "fr": "Si le poids est la moitié, que devient le prix ?",
+        "ar": "إذا كان الوزن النصف، فماذا يحدث للثمن؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1,8 : 2",
+        "resultado": "0,9",
+        "unidad": "euros",
+        "texto": {
+          "es": "Cuesta 0,90 €.",
+          "va": "Costa 0,90 €.",
+          "en": "It costs 0,90 €.",
+          "fr": "Il coûte 0,90 €.",
+          "ar": "ثمنها 0,90 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con medio kilo y un kilo y medio de algo que te guste.",
+        "va": "Inventa'n tu una amb mig quilo i un quilo i mig d'alguna cosa que t'agrade.",
+        "en": "Make one up with half a kilo and a kilo and a half of something you like.",
+        "fr": "Invente une question avec un demi-kilo et un kilo et demi de quelque chose que tu aimes.",
+        "ar": "لنخترع مسألة بنصف كيلو وكيلو ونصف من شيء نحبّه."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Por 2 kilos de tomates has pagado 3,50 €. Al mismo precio, ¿cuánto cuestan 6 kilos?",
+        "va": "Per 2 quilos de tomaques has pagat 3,50 €. Al mateix preu, quant costen 6 quilos?",
+        "en": "You paid 3,50 € for 2 kilos of tomatoes. At the same price, how much do 6 kilos cost?",
+        "fr": "Tu as payé 3,50 € pour 2 kilos de tomates. Au même prix, combien coûtent 6 kilos ?",
+        "ar": "دفعتم 3,50 € ثمن كيلوغرامين من الطماطم. بالسعر نفسه، كم ثمن 6 كيلوغرامات؟"
+      },
+      "pista": {
+        "es": "¿Cuántas veces caben 2 kilos en 6 kilos?",
+        "va": "Quantes vegades caben 2 quilos en 6 quilos?",
+        "en": "How many times do 2 kilos fit into 6 kilos?",
+        "fr": "Combien de fois 2 kilos tiennent-ils dans 6 kilos ?",
+        "ar": "كم مرة يدخل كيلوغرامان في 6 كيلوغرامات؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3,5 × 3",
+        "resultado": "10,5",
+        "unidad": "euros",
+        "texto": {
+          "es": "Cuestan 10,50 €.",
+          "va": "Costen 10,50 €.",
+          "en": "They cost 10,50 €.",
+          "fr": "Ils coûtent 10,50 €.",
+          "ar": "ثمنها 10,50 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que sepas el precio de 3 kilos y quieras el de 9.",
+        "va": "Inventa'n tu una en què sàpies el preu de 3 quilos i vulgues el de 9.",
+        "en": "Make one up where you know the price of 3 kilos and want the price of 9.",
+        "fr": "Invente une question où tu connais le prix de 3 kilos et cherches celui de 9.",
+        "ar": "لنخترع مسألة نعرف فيها ثمن 3 كيلوغرامات ونريد ثمن 9."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 32,
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Para recordar: en una caja hay 40 melocotones y el {{25 %}} ya están muy maduros. ¿Cuántos son?",
+        "va": "Per a recordar: en una caixa hi ha 40 bresquilles i el {{25 %}} ja estan molt madures. Quantes són?",
+        "en": "Let's remember: a box has 40 peaches and {{25 %}} of them are already very ripe. How many is that?",
+        "fr": "Pour se souvenir : une caisse contient 40 pêches et {{25 %}} sont déjà très mûres. Combien cela fait-il ?",
+        "ar": "لنتذكّر: في صندوق 40 حبة دُرّاق، و{{25 %}} منها ناضجة جدًا. كم حبة هي؟"
+      },
+      "pista": {
+        "es": "El {{25 %}} es lo mismo que una de cada cuatro.",
+        "va": "El {{25 %}} és el mateix que una de cada quatre.",
+        "en": "{{25 %}} is the same as one in every four.",
+        "fr": "{{25 %}}, c'est la même chose qu'une sur quatre.",
+        "ar": "{{25 %}} هو نفسه واحدة من كل أربع."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "40 × 25 %",
+        "resultado": 10,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son 10 melocotones.",
+          "va": "Són 10 bresquilles.",
+          "en": "That is 10 peaches.",
+          "fr": "Cela fait 10 pêches.",
+          "ar": "إنها 10 حبات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con el {{50 %}} o el {{10 %}} de las frutas de una caja.",
+        "va": "Inventa'n tu una amb el {{50 %}} o el {{10 %}} de les fruites d'una caixa.",
+        "en": "Make one up with {{50 %}} or {{10 %}} of the fruit in a box.",
+        "fr": "Invente une question avec {{50 %}} ou {{10 %}} des fruits d'une caisse.",
+        "ar": "لنخترع مسألة عن {{50 %}} أو {{10 %}} من فواكه صندوق."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Una sandía está a 1 € el kilo y unas cerezas, a 5 € el kilo. ¿Se paga siempre más por las cerezas? Explícame tu respuesta con un ejemplo.",
+        "va": "Un meló d'Alger està a 1 € el quilo i unes cireres, a 5 € el quilo. Es paga sempre més per les cireres? Explica'm la teua resposta amb un exemple.",
+        "en": "A watermelon is 1 € a kilo and cherries are 5 € a kilo. Do you always pay more for the cherries? Explain your answer with an example.",
+        "fr": "Une pastèque est à 1 € le kilo et des cerises à 5 € le kilo. Paie-t-on toujours plus pour les cerises ? Explique ta réponse avec un exemple.",
+        "ar": "ثمن كيلو البطيخ 1 € وكيلو الكرز 5 €. هل ندفع دائمًا أكثر عند شراء الكرز؟ اشرحوا جوابكم بمثال."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Cuánto pesa una sandía entera? ¿Y un puñado de cerezas?».",
+        "va": "Si no sap per on començar: «Quant pesa un meló d'Alger sencer? I un grapat de cireres?».",
+        "en": "If they don't know where to start: “How much does a whole watermelon weigh? And a handful of cherries?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Combien pèse une pastèque entière ? Et une poignée de cerises ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «كم تزن بطيخة كاملة؟ وكم تزن حفنة كرز؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que depende de la cantidad: el precio por kilo no es lo que se paga. Podéis preguntar: «¿Cuántas cerezas cuestan como la sandía?».",
+          "va": "Val si veu que depén de la quantitat: el preu per quilo no és el que es paga. Podeu preguntar: «Quantes cireres costen com el meló d'Alger?».",
+          "en": "It works if they see that it depends on the amount: the price per kilo is not what you pay. You can ask: “How many cherries cost the same as the watermelon?”.",
+          "fr": "L'idée y est si votre enfant voit que cela dépend de la quantité : le prix au kilo n'est pas ce qu'on paie. Demandez : « Combien de cerises coûtent autant que la pastèque ? ».",
+          "ar": "يكفي أن يُلاحَظ أن الأمر يتوقّف على الكمية: سعر الكيلو ليس ما ندفعه. ويمكنكم أن تسألوا: «كم من الكرز يساوي ثمن البطيخة؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "97fa80f1d385"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "97fa80f1d385"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "97fa80f1d385"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "97fa80f1d385"
+      }
+    }
+  }
+}

@@ -4,7 +4,7 @@ import { claveCurso, leerClaveCurso, type Curso, type Datos } from './tipos';
 
 export interface Pendiente {
   curso: Curso;
-  /** El curso al que podría haber pasado, o `null` si era el último del ciclo (el ciclo ha terminado). */
+  /** El curso al que podría haber pasado, o `null` si era el último (con 6.º termina la Primaria). */
   siguiente: Curso | null;
 }
 
@@ -23,7 +23,7 @@ export function pendientes(datos: Datos, catalogo: Catalogo): Pendiente[] {
 
 /**
  * Aplica las respuestas: `pasaron` son los cursos (por clave) que han pasado al siguiente.
- * Los que no pasan se quedan como estaban; los del último curso del ciclo dejan de estar activos.
+ * Los que no pasan se quedan como estaban; los del último curso dejan de estar activos.
  * El progreso de años anteriores no se toca.
  */
 export function aplicarCambio(datos: Datos, lista: Pendiente[], pasaron: ReadonlySet<string>, anoCurso: number): Datos {

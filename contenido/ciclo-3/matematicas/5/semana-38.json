@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s38",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 38,
+  "tipo": "tema",
+  "titulo": {
+    "es": "De imposible a seguro",
+    "va": "D'impossible a segur",
+    "en": "From impossible to certain",
+    "fr": "D'impossible à certain",
+    "ar": "من المستحيل إلى المؤكّد"
+  },
+  "objetivo": {
+    "es": "Esta semana piensan qué puede pasar en un juego de azar y lo colocan en una línea que va del 0, imposible, al 1, seguro.",
+    "va": "Aquesta setmana pensen què pot passar en un joc d'atzar (azar) i ho col·loquen en una línia que va del 0, impossible (imposible), a l'1, segur (seguro).",
+    "en": "This week they think about what can happen in a game of chance (azar) and place it on a line that goes from 0, impossible (imposible), to 1, certain (seguro).",
+    "fr": "Cette semaine, on réfléchit à ce qui peut arriver dans un jeu de hasard (azar) et on le place sur une ligne qui va de 0, impossible (imposible), à 1, certain (seguro).",
+    "ar": "هذا الأسبوع يفكّرون فيما يمكن أن يحدث في لعبة صدفة (azar)، ويضعونه على خط يبدأ من 0، مستحيل (imposible)، وينتهي عند 1، مؤكّد (seguro)."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿por qué crees que puede pasar?». Si sale lo menos probable, disfrutad de la sorpresa: con el azar ocurre.",
+    "va": "Pregunteu «per què creus que pot passar?». Si ix el menys probable, gaudiu de la sorpresa: amb l'atzar passa.",
+    "en": "Ask “Why do you think that can happen?”. If the less likely thing comes up, enjoy the surprise: that is how chance works.",
+    "fr": "Demandez « pourquoi penses-tu que cela peut arriver ? ». Si le moins probable sort, profitez de la surprise : c'est le hasard.",
+    "ar": "اسألوا: «لماذا تظنون أن ذلك يمكن أن يحدث؟». وإذا حدث الأقل احتمالًا، استمتعوا بالمفاجأة: هكذا هي الصدفة."
+  },
+  "saberes": [
+    "matematicas.probabilidad.concepto",
+    "matematicas.probabilidad.suceso",
+    "matematicas.probabilidad.espacio-muestral"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.6.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La bolsa de los calcetines",
+      "va": "La bossa dels calcetins",
+      "en": "The sock bag",
+      "fr": "Le sac à chaussettes",
+      "ar": "كيس الجوارب"
+    },
+    "material": [
+      {
+        "es": "Una bolsa de tela o una funda de almohada",
+        "va": "Una bossa de tela o una funda de coixí",
+        "en": "A cloth bag or a pillowcase",
+        "fr": "Un sac en tissu ou une taie d'oreiller",
+        "ar": "كيس قماش أو غطاء وسادة"
+      },
+      {
+        "es": "6 calcetines oscuros y 2 claros, hechos una bola",
+        "va": "6 calcetins foscos i 2 clars, fets una bola",
+        "en": "6 dark socks and 2 light ones, rolled into balls",
+        "fr": "6 chaussettes foncées et 2 claires, roulées en boule",
+        "ar": "6 جوارب داكنة وجوربان فاتحان، ملفوفة على شكل كرات"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "calcetin",
+        "texto": {
+          "es": "Meted los ocho calcetines en la bolsa. Decid todos los colores que pueden salir y pensad un suceso imposible, uno posible y uno seguro.",
+          "va": "Fiqueu els huit calcetins en la bossa. Digueu tots els colors que poden eixir i penseu un succés (suceso) impossible, un de possible (posible) i un de segur.",
+          "en": "Put the eight socks in the bag. Say all the colours that can come out, and think of an impossible event (suceso), a possible (posible) one and a certain one.",
+          "fr": "Mettez les huit chaussettes dans le sac. Dites toutes les couleurs qui peuvent sortir et trouvez un évènement (suceso) impossible, un possible (posible) et un certain.",
+          "ar": "ضعوا الجوارب الثمانية في الكيس. قولوا كل الألوان التي يمكن أن تخرج، وفكّروا في حدث (suceso) مستحيل وآخر ممكن (posible) وآخر مؤكّد."
+        }
+      },
+      {
+        "pictograma": "bolsa",
+        "texto": {
+          "es": "Antes de sacar, cada persona dice qué espera: de 20 veces, ¿cuántas creéis que saldrá un calcetín claro?",
+          "va": "Abans de traure, cada persona diu el que espera: de 20 vegades, quantes creieu que eixirà un calcetí clar?",
+          "en": "Before drawing, each person says what they expect: out of 20 times, how many do you think a light sock will come out?",
+          "fr": "Avant de tirer, chaque personne dit ce qu'elle attend : sur 20 fois, combien de fois pensez-vous tirer une chaussette claire ?",
+          "ar": "قبل السحب، يقول كل شخص ما يتوقّعه: من بين 20 مرة، كم مرة تظنون أن يخرج جورب فاتح؟"
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Sacad uno sin mirar, haced una rayita en «oscuro» o «claro», devolvedlo y agitad la bolsa. Repetidlo hasta 20 veces, por turnos.",
+          "va": "Traieu-ne un sense mirar, feu una ratlleta en «fosc» o «clar», torneu-lo i sacsegeu la bossa. Repetiu-ho fins a 20 vegades, per torns.",
+          "en": "Draw one without looking, make a tally mark under “dark” or “light”, put it back and shake the bag. Repeat until you reach 20, taking turns.",
+          "fr": "Tirez-en une sans regarder, faites un trait sous « foncée » ou « claire », remettez-la et secouez le sac. Recommencez jusqu'à 20, chacun son tour.",
+          "ar": "اسحبوا جوربًا دون النظر، وضعوا خطًّا صغيرًا تحت «داكن» أو «فاتح»، ثم أعيدوه وهزّوا الكيس. كرّروا ذلك بالتناوب حتى 20 مرة."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Comparad con lo que esperabais. ¿Por qué se parece o no? ¿Qué cambiaríais en la bolsa para que sacar oscuro fuera seguro?",
+          "va": "Compareu amb el que esperàveu. Per què s'hi assembla o no? Què canviaríeu en la bossa perquè traure fosc fora segur?",
+          "en": "Compare with what you expected. Why is it similar or not? What would you change in the bag to make drawing a dark one certain?",
+          "fr": "Comparez avec ce que vous attendiez. Pourquoi est-ce proche ou non ? Que changeriez-vous dans le sac pour qu'il soit certain de tirer une foncée ?",
+          "ar": "قارنوا بما توقّعتموه. لماذا جاء قريبًا منه أو بعيدًا؟ وماذا تغيّرون في الكيس ليصير سحب جورب داكن مؤكّدًا؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad 7 calcetines oscuros y 1 claro, y sacad 10 veces.",
+      "va": "Useu 7 calcetins foscos i 1 de clar, i traieu 10 vegades.",
+      "en": "Use 7 dark socks and 1 light one, and draw 10 times.",
+      "fr": "Prenez 7 chaussettes foncées et 1 claire, et tirez 10 fois.",
+      "ar": "استعملوا 7 جوارب داكنة وجوربًا فاتحًا واحدًا، واسحبوا 10 مرات."
+    },
+    "masDificil": {
+      "es": "Preparad en secreto una bolsa con 8 calcetines. La otra persona saca 20 veces y dice cuántos cree que hay de cada color.",
+      "va": "Prepareu en secret una bossa amb 8 calcetins. L'altra persona trau 20 vegades i diu quants creu que en conté de cada color.",
+      "en": "Secretly fill a bag with 8 socks. The other person draws 20 times and says how many of each colour they think there are.",
+      "fr": "Préparez en secret un sac avec 8 chaussettes. L'autre personne tire 20 fois et dit combien il y en a de chaque couleur, à son avis.",
+      "ar": "حضّروا سرًّا كيسًا فيه 8 جوارب. يسحب الشخص الآخر 20 مرة ويقول كم جوربًا يظن أن فيه من كل لون."
+    },
+    "paraQueSirve": {
+      "es": "Distinguir lo posible de lo seguro ayuda a entender el parte del tiempo o las reglas de un juego de dados.",
+      "va": "Distingir el possible del segur ajuda a entendre la previsió del temps o les regles d'un joc de daus.",
+      "en": "Telling possible from certain helps with understanding the weather forecast or the rules of a dice game.",
+      "fr": "Distinguer le possible du certain aide à comprendre la météo ou les règles d'un jeu de dés.",
+      "ar": "التمييز بين الممكن والمؤكّد يساعد على فهم نشرة الطقس أو قواعد لعبة النرد."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "En una bolsa hay 5 botones rojos y 1 azul. Sacas uno sin mirar. ¿Qué color es más probable? ¿Es seguro que salga ese?",
+        "va": "En una bossa hi ha 5 botons rojos i 1 de blau. En traus un sense mirar. Quin color és més probable? És segur que isca eixe?",
+        "en": "A bag holds 5 red buttons and 1 blue one. You draw one without looking. Which colour is more likely? Is it certain to come out?",
+        "fr": "Un sac contient 5 boutons rouges et 1 bleu. Tu en tires un sans regarder. Quelle couleur est la plus probable ? Est-il certain qu'elle sorte ?",
+        "ar": "في كيس 5 أزرار حمراء وزر أزرق واحد. تسحبون زرًّا دون النظر. أي لون أكثر احتمالًا؟ وهل خروجه مؤكّد؟"
+      },
+      "pista": {
+        "es": "Imagina que sacas muchas veces. ¿Puede salir alguna vez el otro color?",
+        "va": "Imagina que en traus moltes vegades. Pot eixir alguna vegada l'altre color?",
+        "en": "Imagine drawing many times. Could the other colour ever come out?",
+        "fr": "Imagine que tu tires beaucoup de fois. L'autre couleur peut-elle sortir parfois ?",
+        "ar": "لنتخيّل أننا نسحب مرات كثيرة. هل يمكن أن يخرج اللون الآخر أحيانًا؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "El rojo es más probable, pero no es seguro, porque el azul también puede salir. Si dice «seguro», preguntad qué pasa con el botón azul.",
+          "va": "El roig és més probable, però no és segur, perquè el blau també pot eixir. Si diu «segur», pregunteu què passa amb el botó blau.",
+          "en": "Red is more likely but not certain, because blue can come out too. If they say “certain”, ask what about the blue button.",
+          "fr": "Le rouge est plus probable, mais pas certain, car le bleu peut aussi sortir. Si votre enfant dit « certain », demandez ce que devient le bouton bleu.",
+          "ar": "الأحمر أكثر احتمالًا لكنه ليس مؤكّدًا، لأن الأزرق يمكن أن يخرج أيضًا. وإذا قيل «مؤكّد»، اسألوا: وماذا عن الزر الأزرق؟"
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una bolsa en la que un color sea imposible y otro, seguro.",
+        "va": "Inventa tu una bossa en què un color siga impossible i un altre, segur.",
+        "en": "Make up a bag where one colour is impossible and another is certain.",
+        "fr": "Invente un sac où une couleur est impossible et une autre certaine.",
+        "ar": "لنخترع كيسًا يكون فيه لون مستحيلًا ولون آخر مؤكّدًا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Tiras un dado de seis caras. ¿Cuántos de los resultados posibles son mayores que 4?",
+        "va": "Tires un dau de sis cares. Quants dels resultats possibles són majors que 4?",
+        "en": "You roll a six-sided die. How many of the possible results are greater than 4?",
+        "fr": "Tu lances un dé à six faces. Combien de résultats possibles sont plus grands que 4 ?",
+        "ar": "ترمون حجر نرد بستة أوجه. كم من النتائج الممكنة أكبر من 4؟"
+      },
+      "pista": {
+        "es": "Escribe primero todo lo que puede salir y rodea los que cumplen. ¿El 4 cuenta?",
+        "va": "Escriu primer tot el que pot eixir i encercla els que complixen. El 4 compta?",
+        "en": "First write everything that can come up and circle the ones that fit. Does 4 count?",
+        "fr": "Écris d'abord tout ce qui peut sortir et entoure ce qui convient. Le 4 compte-t-il ?",
+        "ar": "لنكتب أولًا كل ما يمكن أن يظهر ونضع دائرة حول ما يناسب. هل يُحسب العدد 4؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 - 4",
+        "resultado": 2,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Dos: el 5 y el 6.",
+          "va": "Dos: el 5 i el 6.",
+          "en": "Two: 5 and 6.",
+          "fr": "Deux : le 5 et le 6.",
+          "ar": "نتيجتان: 5 و6."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un suceso del dado que tenga tres resultados.",
+        "va": "Inventa tu un succés del dau que tinga tres resultats.",
+        "en": "Make up an event with a die that has three results.",
+        "fr": "Invente un évènement avec un dé qui a trois résultats.",
+        "ar": "لنخترع حدثًا في رمي النرد له ثلاث نتائج."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Al tirar un dado, coloca en la línea del 0 al 1: sacar un 7, sacar menos de 7 y sacar un número par.",
+        "va": "En tirar un dau, col·loca en la línia del 0 a l'1: traure un 7, traure menys de 7 i traure un nombre parell.",
+        "en": "For one roll of a die, place these on the line from 0 to 1: getting a 7, getting less than 7, and getting an even number.",
+        "fr": "Pour un lancer de dé, place sur la ligne de 0 à 1 : obtenir 7, obtenir moins de 7 et obtenir un nombre pair.",
+        "ar": "عند رمي حجر النرد، ضعوا على الخط من 0 إلى 1: الحصول على 7، والحصول على أقل من 7، والحصول على عدد زوجي."
+      },
+      "pista": {
+        "es": "Empieza por lo que no puede pasar y lo que pasa siempre. Después cuenta cuántas caras son pares.",
+        "va": "Comença pel que no pot passar i el que passa sempre. Després compta quantes cares són parelles.",
+        "en": "Start with what cannot happen and what always happens. Then count how many faces are even.",
+        "fr": "Commence par ce qui ne peut pas arriver et ce qui arrive toujours. Compte ensuite les faces paires.",
+        "ar": "لنبدأ بما لا يمكن أن يحدث وبما يحدث دائمًا. ثم نعدّ الأوجه الزوجية."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Sacar un 7 va en el 0; menos de 7, en el 1; y par, justo en el medio, porque son 3 de las 6 caras. Preguntad «¿por qué ahí?».",
+          "va": "Traure un 7 va en el 0; menys de 7, en l'1; i parell, just al mig, perquè són 3 de les 6 cares. Pregunteu «per què ahí?».",
+          "en": "Getting a 7 goes at 0; less than 7 at 1; and even right in the middle, because it is 3 of the 6 faces. Ask “Why there?”.",
+          "fr": "Obtenir 7 va sur le 0 ; moins de 7 sur le 1 ; et pair juste au milieu, car cela fait 3 faces sur 6. Demandez « pourquoi là ? ».",
+          "ar": "الحصول على 7 مكانه 0، وأقل من 7 مكانه 1، والعدد الزوجي في المنتصف تمامًا لأنه 3 أوجه من 6. اسألوا: «لماذا هناك؟»."
+        }
+      },
+      "inventala": {
+        "es": "Piensa un suceso de tu día para cada extremo de la línea.",
+        "va": "Pensa un succés del teu dia per a cada extrem de la línia.",
+        "en": "Think of one event from your day for each end of the line.",
+        "fr": "Trouve un évènement de ta journée pour chaque bout de la ligne.",
+        "ar": "لنفكّر في حدث من يومنا لكل طرف من طرفي الخط."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 33,
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Para recordar: Kofi ya ha montado {{3/5}} de un puzle. ¿Qué porcentaje del puzle ha montado?",
+        "va": "Per a recordar: Kofi ja ha muntat {{3/5}} d'un puzle. Quin percentatge (porcentaje) del puzle ha muntat?",
+        "en": "Let's remember: Kofi has put together {{3/5}} of a jigsaw. What percentage (porcentaje) of it is done?",
+        "fr": "Pour se souvenir : Kofi a assemblé les {{3/5}} d'un puzzle. Quel pourcentage (porcentaje) du puzzle est assemblé ?",
+        "ar": "لنتذكّر: ركّب كوفي {{3/5}} من أحجية الصور. ما النسبة المئوية (porcentaje) التي ركّبها؟"
+      },
+      "pista": {
+        "es": "Imagina el puzle partido en cinco trozos iguales. ¿Qué porcentaje es uno de ellos?",
+        "va": "Imagina el puzle partit en cinc trossos iguals. Quin percentatge és un d'ells?",
+        "en": "Imagine the jigsaw split into five equal parts. What percentage is one of them?",
+        "fr": "Imagine le puzzle partagé en cinq parts égales. Quel pourcentage représente l'une d'elles ?",
+        "ar": "لنتخيّل الأحجية مقسّمة إلى خمسة أجزاء متساوية. ما النسبة المئوية لجزء واحد منها؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/5 × 100",
+        "resultado": 60,
+        "unidad": "por-ciento",
+        "texto": {
+          "es": "Ha montado el {{60 %}}.",
+          "va": "N'ha muntat el {{60 %}}.",
+          "en": "{{60 %}} of it is done.",
+          "fr": "Kofi en a assemblé {{60 %}}.",
+          "ar": "ركّب {{60 %}} منها."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otra fracción fácil y pregunta el porcentaje.",
+        "va": "Inventa'n tu una amb una altra fracció fàcil i pregunta el percentatge.",
+        "en": "Make one up with another easy fraction and ask for the percentage.",
+        "fr": "Invente une question avec une autre fraction facile et demande le pourcentage.",
+        "ar": "لنخترع مسألة بكسر سهل آخر ونسأل عن النسبة المئوية."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Qué diferencia hay entre que algo sea posible y que sea seguro? Explícamelo con un ejemplo de casa.",
+        "va": "Quina diferència hi ha entre que una cosa siga possible i que siga segura? Explica-m'ho amb un exemple de casa.",
+        "en": "What is the difference between something being possible and being certain? Explain it to me with an example from home.",
+        "fr": "Quelle différence y a-t-il entre quelque chose de possible et quelque chose de certain ? Explique-le-moi avec un exemple de la maison.",
+        "ar": "ما الفرق بين أن يكون الأمر ممكنًا وأن يكون مؤكّدًا؟ اشرحوا لي بمثال من البيت."
+      },
+      "pista": {
+        "es": "Si le cuesta, preguntad: «¿podría no pasar?». Buscad algo que hoy puede pasar o no.",
+        "va": "Si li costa, pregunteu: «podria no passar?». Busqueu alguna cosa que hui pot passar o no.",
+        "en": "If they find it hard, ask: “Could it not happen?”. Look for something that may or may not happen today.",
+        "fr": "Si votre enfant hésite, demandez : « est-ce que cela pourrait ne pas arriver ? ». Cherchez quelque chose qui peut arriver ou non aujourd'hui.",
+        "ar": "إذا صعُب الأمر، اسألوا: «هل يمكن ألّا يحدث؟». ابحثوا عن شيء قد يحدث اليوم أو لا يحدث."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que lo seguro pasa siempre y lo posible puede pasar o no. Podéis preguntar: «¿Y puede haber algo posible pero muy poco probable?».",
+          "va": "Val si conta que el segur passa sempre i el possible pot passar o no. Podeu preguntar: «I pot haver-hi alguna cosa possible però molt poc probable?».",
+          "en": "It works if they say that certain things always happen and possible things may or may not. You can ask: “Can something be possible but very unlikely?”.",
+          "fr": "L'idée y est si votre enfant dit que le certain arrive toujours et que le possible peut arriver ou non. Vous pouvez demander : « Peut-il y avoir une chose possible mais très peu probable ? ».",
+          "ar": "يكفي أن يقال إن المؤكّد يحدث دائمًا، أما الممكن فقد يحدث وقد لا يحدث. ويمكنكم أن تسألوا: «وهل يوجد شيء ممكن لكن احتماله ضعيف جدًا؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "c33206ab0085"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "c33206ab0085"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "c33206ab0085"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "c33206ab0085"
+      }
+    }
+  }
+}

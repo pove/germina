@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.v04",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "verano": 4,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Cenefas de azulejos",
+    "va": "Sanefes de taulells",
+    "en": "Tile borders",
+    "fr": "Frises de carrelage",
+    "ar": "أشرطة من البلاط"
+  },
+  "objetivo": {
+    "es": "En verano, las cenefas de suelos y paredes sirven para mirar cómo una pieza se repite al moverla, girarla o reflejarla, y para inventar una propia.",
+    "va": "A l'estiu, les sanefes de sòls i parets servixen per a mirar com una peça es repetix en moure-la, girar-la o reflectir-la, i per a inventar-ne una pròpia.",
+    "en": "In summer, the borders on floors and walls are a chance to see how a piece repeats when you slide, turn or flip it, and to invent your own.",
+    "fr": "En été, les frises des sols et des murs permettent d'observer comment un motif se répète quand on le glisse, le tourne ou le retourne, et d'en inventer un.",
+    "ar": "في الصيف، تتيح الأشرطة المزخرفة على الأرضيات والجدران ملاحظة كيف تتكرّر القطعة حين نسحبها أو ندوّرها أو نعكسها، وابتكار شريط خاص بنا."
+  },
+  "comoAyudar": {
+    "es": "Pedidle que os enseñe con las manos lo que hace la pieza y preguntad «¿la has movido, girado o reflejado?». No hace falta que sepáis los nombres.",
+    "va": "Demaneu-li que vos ensenye amb les mans el que fa la peça i pregunteu «l'has moguda, girada o reflectida?». No cal que sapieu els noms.",
+    "en": "Ask them to show you with their hands what the piece does, and ask “Did you slide it, turn it or flip it?”. You don't need to know the names.",
+    "fr": "Demandez à votre enfant de montrer avec les mains ce que fait le motif, puis « l'as-tu glissé, tourné ou retourné ? ». Inutile de connaître les noms.",
+    "ar": "اطلبوا منهم أن يُروكم بأيديهم ما يحدث للقطعة، واسألوا: «هل سُحبت أم دُوّرت أم عُكست؟». لا يلزم أن تعرفوا الأسماء."
+  },
+  "saberes": [
+    "matematicas.geometria.transformaciones",
+    "matematicas.geometria.usos"
+  ],
+  "criterios": [
+    "matematicas.c3.7.2",
+    "matematicas.c3.2.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Una pieza que viaja",
+      "va": "Una peça que viatja",
+      "en": "A travelling piece",
+      "fr": "Un motif qui voyage",
+      "ar": "قطعة تسافر"
+    },
+    "material": [
+      {
+        "es": "Papel de cuadritos",
+        "va": "Paper de quadrets",
+        "en": "Squared paper",
+        "fr": "Du papier quadrillé",
+        "ar": "ورق مربّعات"
+      },
+      {
+        "es": "Un trozo de cartón fino (de una caja de cereales, por ejemplo)",
+        "va": "Un tros de cartó fi (d'una caixa de cereals, per exemple)",
+        "en": "A piece of thin card (from a cereal box, for example)",
+        "fr": "Un morceau de carton fin (d'une boîte de céréales, par exemple)",
+        "ar": "قطعة من الورق المقوّى الرقيق (من علبة حبوب مثلًا)"
+      },
+      {
+        "es": "Tijeras",
+        "va": "Tisores",
+        "en": "Scissors",
+        "fr": "Des ciseaux",
+        "ar": "مقص"
+      },
+      {
+        "es": "Lápiz y colores",
+        "va": "Llapis i colors",
+        "en": "A pencil and colouring pencils",
+        "fr": "Un crayon et des crayons de couleur",
+        "ar": "قلم رصاص وأقلام تلوين"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Buscad una cenefa en un suelo, una pared, una tela o un plato. Señalad la pieza más pequeña que se repite. Si no encontráis, imaginad una entre todos.",
+          "va": "Busqueu una sanefa en un sòl, una paret, una tela o un plat. Assenyaleu la peça més xicoteta que es repetix. Si no en trobeu, imagineu-ne una entre tots.",
+          "en": "Look for a border on a floor, a wall, a fabric or a plate. Point to the smallest piece that repeats. If you can't find one, imagine one together.",
+          "fr": "Cherchez une frise sur un sol, un mur, un tissu ou une assiette. Montrez le plus petit motif qui se répète. Si vous n'en trouvez pas, imaginez-en une ensemble.",
+          "ar": "ابحثوا عن شريط مزخرف على أرضية أو جدار أو قماش أو صحن. أشيروا إلى أصغر قطعة تتكرّر. وإذا لم تجدوا، فتخيّلوا واحدًا معًا."
+        }
+      },
+      {
+        "pictograma": "tijeras",
+        "texto": {
+          "es": "Recortad un cuadrado de cartón de 4 cm de lado y haced una muesca o un dibujo que no sea igual por todos los lados.",
+          "va": "Retalleu un quadrat de cartó de 4 cm de costat i feu-hi una osca o un dibuix que no siga igual per tots els costats.",
+          "en": "Cut out a card square with 4 cm sides and give it a notch or a drawing that is not the same on every side.",
+          "fr": "Découpez un carré de carton de 4 cm de côté et faites-y une encoche ou un dessin qui n'est pas pareil de tous les côtés.",
+          "ar": "قصّوا مربّعًا من الورق المقوّى طول ضلعه 4 سم، واصنعوا فيه فتحة أو رسمًا لا يتشابه من كل الجهات."
+        }
+      },
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Antes de dibujar, decid cuántas piezas cabrán en una tira del ancho de la hoja. Calcadla una al lado de otra, moviéndola, girándola o dándole la vuelta siempre igual.",
+          "va": "Abans de dibuixar, digueu quantes peces cabran en una tira de l'amplària del full. Calqueu-la una al costat de l'altra, movent-la, girant-la o donant-li la volta sempre igual.",
+          "en": "Before drawing, say how many pieces will fit in a strip across the page. Trace it side by side, sliding, turning or flipping it the same way each time.",
+          "fr": "Avant de dessiner, dites combien de motifs tiendront sur une bande large comme la feuille. Tracez-le côte à côte, en le glissant, tournant ou retournant toujours pareil.",
+          "ar": "قبل الرسم، قولوا كم قطعة ستتسع في شريط بعرض الورقة. ارسموا حدودها قطعة بجانب أخرى، بسحبها أو تدويرها أو قلبها بالطريقة نفسها دائمًا."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Intercambiad las tiras. Cada persona explica qué le ha pasado a la pieza de una casilla a la siguiente.",
+          "va": "Intercanvieu les tires. Cada persona explica què li ha passat a la peça d'una casella a la següent.",
+          "en": "Swap strips. Each person explains what happened to the piece from one space to the next.",
+          "fr": "Échangez les bandes. Chaque personne explique ce qui est arrivé au motif d'une case à la suivante.",
+          "ar": "تبادلوا الأشرطة. يشرح كل شخص ما حدث للقطعة من موضع إلى الذي يليه."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Calcad la pieza moviéndola de lado, sin girarla, y coloread alternando dos colores.",
+      "va": "Calqueu la peça movent-la de costat, sense girar-la, i pinteu alternant dos colors.",
+      "en": "Trace the piece by sliding it sideways, without turning it, and colour it alternating two colours.",
+      "fr": "Tracez le motif en le glissant sur le côté, sans le tourner, et coloriez en alternant deux couleurs.",
+      "ar": "ارسموا القطعة بسحبها جانبيًا دون تدويرها، ولوّنوا بلونين بالتناوب."
+    },
+    "masDificil": {
+      "es": "Haced una segunda fila que sea el reflejo de la primera, como en un espejo puesto debajo.",
+      "va": "Feu una segona fila que siga el reflex de la primera, com amb un espill posat davall.",
+      "en": "Make a second row that is a reflection of the first, as if a mirror were placed underneath.",
+      "fr": "Faites une deuxième rangée qui soit le reflet de la première, comme avec un miroir placé dessous.",
+      "ar": "اصنعوا صفًا ثانيًا يكون انعكاسًا للأول، كأن مرآة وُضعت تحته."
+    },
+    "paraQueSirve": {
+      "es": "Deslizar, girar y reflejar figuras ayuda a imaginar formas en la cabeza. Los usan quienes diseñan telas, azulejos o videojuegos.",
+      "va": "Lliscar, girar i reflectir figures ajuda a imaginar formes dins del cap. Ho fan els qui dissenyen teles, taulells o videojocs.",
+      "en": "Sliding, turning and flipping shapes helps to picture them in your head. People who design fabrics, tiles or video games use these moves.",
+      "fr": "Glisser, tourner et retourner des figures aide à les imaginer dans sa tête. On s'en sert pour créer des tissus, du carrelage ou des jeux vidéo.",
+      "ar": "سحب الأشكال وتدويرها وعكسها يساعد على تخيّلها في الذهن. ويستعمل ذلك من يصمّم الأقمشة والبلاط وألعاب الفيديو."
+    },
+    "aviso": {
+      "es": "Las tijeras, con cuidado.",
+      "va": "Les tisores, amb compte.",
+      "en": "Take care with the scissors.",
+      "fr": "Attention avec les ciseaux.",
+      "ar": "انتبهوا عند استعمال المقص."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Dibuja la letra F. ¿Cómo queda reflejada en un espejo puesto a su lado? ¿Y girada media vuelta? ¿Salen iguales?",
+        "va": "Dibuixa la lletra F. Com queda reflectida en un espill posat al costat? I girada mitja volta? Ixen iguals?",
+        "en": "Draw the letter F. What does it look like in a mirror placed beside it? And after half a turn? Do they look the same?",
+        "fr": "Dessine la lettre F. Comment est son reflet dans un miroir placé à côté ? Et après un demi-tour ? Est-ce pareil ?",
+        "ar": "لنرسم الحرف اللاتيني F. كيف يبدو في مرآة موضوعة بجانبه؟ وكيف يبدو بعد تدويره نصف دورة؟ هل الشكلان متطابقان؟"
+      },
+      "pista": {
+        "es": "Dibuja la F en un papel fino. Para el espejo, dale la vuelta a la hoja y mira la F por detrás. Para la media vuelta, gira la hoja sobre la mesa.",
+        "va": "Dibuixa la F en un paper fi. Per a l'espill, dona la volta al full i mira la F per darrere. Per a la mitja volta, gira el full damunt de la taula.",
+        "en": "Draw the F on thin paper. For the mirror, flip the sheet over and look at the F from behind. For the half turn, rotate the sheet on the table.",
+        "fr": "Dessine le F sur du papier fin. Pour le miroir, retourne la feuille et regarde le F au dos. Pour le demi-tour, fais tourner la feuille sur la table.",
+        "ar": "لنرسم F على ورقة رقيقة. للمرآة، نقلب الورقة وننظر إلى الحرف من الخلف. ولنصف الدورة، ندوّر الورقة على الطاولة."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No salen iguales. Reflejada, los brazos miran a la izquierda y siguen arriba; girada, miran a la izquierda y quedan abajo.",
+          "va": "No ixen iguals. Reflectida, els braços miren a l'esquerra i continuen dalt; girada, miren a l'esquerra i queden baix.",
+          "en": "They are not the same. In the mirror, the arms point left and stay at the top; after the half turn, they point left and end up at the bottom.",
+          "fr": "Ce n'est pas pareil. Dans le miroir, les barres vont vers la gauche et restent en haut ; après le demi-tour, elles vont vers la gauche et se retrouvent en bas.",
+          "ar": "ليسا متطابقين. في المرآة تتجه الذراعان إلى اليسار وتبقيان في الأعلى، وبعد نصف دورة تتجهان إلى اليسار وتصيران في الأسفل."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú otra con una letra que sí quede igual en el espejo.",
+        "va": "Inventa'n tu una altra amb una lletra que sí que quede igual en l'espill.",
+        "en": "Make up another one with a letter that does look the same in the mirror.",
+        "fr": "Invente une autre question avec une lettre qui reste pareille dans le miroir.",
+        "ar": "لنخترع مسألة أخرى بحرف يبقى كما هو في المرآة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una cenefa repite un grupo de 3 azulejos de 15 cm de ancho cada uno. ¿Cuántos grupos enteros caben en una pared de 360 cm?",
+        "va": "Una sanefa repetix un grup de 3 taulells de 15 cm d'ample cada un. Quants grups sencers caben en una paret de 360 cm?",
+        "en": "A border repeats a group of 3 tiles, each 15 cm wide. How many whole groups fit on a wall 360 cm long?",
+        "fr": "Une frise répète un groupe de 3 carreaux de 15 cm de large chacun. Combien de groupes entiers tiennent sur un mur de 360 cm ?",
+        "ar": "شريط يكرّر مجموعة من 3 بلاطات عرض كل منها 15 سم. كم مجموعة كاملة تتسع على جدار طوله 360 سم؟"
+      },
+      "pista": {
+        "es": "Calcula primero cuánto mide un grupo entero.",
+        "va": "Calcula primer quant mesura un grup sencer.",
+        "en": "First work out how long one whole group is.",
+        "fr": "Calcule d'abord la longueur d'un groupe entier.",
+        "ar": "لنحسب أولًا طول مجموعة كاملة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "360 : (15 × 3)",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Caben 8 grupos.",
+          "va": "En caben 8 grups.",
+          "en": "8 groups fit.",
+          "fr": "Il tient 8 groupes.",
+          "ar": "تتسع لـ8 مجموعات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una pared de tu casa: estima primero cuánto mide.",
+        "va": "Inventa'n tu una amb una paret de casa teua: estima primer quant mesura.",
+        "en": "Make one up with a wall in your home: estimate its length first.",
+        "fr": "Invente une question avec un mur de chez toi : estime d'abord sa longueur.",
+        "ar": "لنخترع مسألة عن جدار في بيتنا: نقدّر طوله أولًا."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Escribe tu nombre en mayúsculas. ¿Qué letras se ven igual si las partes por el medio con un espejo, de arriba abajo?",
+        "va": "Escriu el teu nom en majúscules. Quines lletres es veuen igual si les partixes pel mig amb un espill, de dalt a baix?",
+        "en": "Write your name in capital letters. Which letters look the same if you cut them down the middle with a mirror?",
+        "fr": "Écris ton prénom en majuscules. Quelles lettres restent pareilles si on les coupe au milieu avec un miroir, de haut en bas ?",
+        "ar": "لنكتب اسمنا بالحروف اللاتينية الكبيرة، فهي تُكتب منفصلة ولبعضها نصفان متطابقان. أي الحروف تبدو كما هي إذا وضعنا مرآة في وسطها من الأعلى إلى الأسفل؟"
+      },
+      "pista": {
+        "es": "Imagina que doblas la letra por una raya vertical: ¿coinciden las dos mitades?",
+        "va": "Imagina que doblegues la lletra per una ratlla vertical: coincidixen les dues meitats?",
+        "en": "Imagine folding the letter along a vertical line: do the two halves match?",
+        "fr": "Imagine que tu plies la lettre le long d'un trait vertical : les deux moitiés se superposent-elles ?",
+        "ar": "لنتخيّل أننا نطوي الحرف على خط عمودي: هل يتطابق النصفان؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Depende del nombre. Coinciden letras como A, H, I, M, O, T, U, V, W, X o Y. Escuchad cómo lo comprueba.",
+          "va": "Depén del nom. Coincidixen lletres com A, H, I, M, O, T, U, V, W, X o Y. Escolteu com ho comprova.",
+          "en": "It depends on the name. Letters such as A, H, I, M, O, T, U, V, W, X or Y match. Listen to how they check it.",
+          "fr": "Cela dépend du prénom. Des lettres comme A, H, I, M, O, T, U, V, W, X ou Y se superposent. Écoutez comment votre enfant le vérifie.",
+          "ar": "يعتمد ذلك على الاسم. تتطابق حروف مثل A وH وI وM وO وT وU وV وW وX وY. استمعوا إلى طريقة التحقّق."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una palabra que se vea igual entera en el espejo.",
+        "va": "Inventa tu una paraula que es veja igual sencera en l'espill.",
+        "en": "Make up a word that looks the same, whole, in the mirror.",
+        "fr": "Trouve un mot qui reste le même en entier dans le miroir.",
+        "ar": "لنبتكر كلمة بالحروف اللاتينية الكبيرة تبدو كاملةً كما هي في المرآة."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 27,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: un cuarto de vuelta son 90 grados. ¿Cuántos grados giras si das tres cuartos de vuelta?",
+        "va": "Per a recordar: un quart de volta són 90 graus. Quants graus gires si fas tres quarts de volta?",
+        "en": "Let's remember: a quarter turn is 90 degrees. How many degrees do you turn in three quarter turns?",
+        "fr": "Pour se souvenir : un quart de tour fait 90 degrés. De combien de degrés tournes-tu avec trois quarts de tour ?",
+        "ar": "لنتذكّر: ربع الدورة 90 درجة. كم درجة ندور في ثلاثة أرباع الدورة؟"
+      },
+      "pista": {
+        "es": "Ponte de pie y gira de cuarto en cuarto, contando los grados.",
+        "va": "Posa't dret o dreta i gira de quart en quart, comptant els graus.",
+        "en": "Stand up and turn a quarter at a time, counting the degrees.",
+        "fr": "Mets-toi debout et tourne quart par quart, en comptant les degrés.",
+        "ar": "لنقف وندور ربعًا بعد ربع ونعدّ الدرجات."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "90 × 3",
+        "resultado": 270,
+        "unidad": "grados",
+        "texto": {
+          "es": "Giras 270 grados.",
+          "va": "Gires 270 graus.",
+          "en": "You turn 270 degrees.",
+          "fr": "Tu tournes de 270 degrés.",
+          "ar": "ندور 270 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con vueltas y medias vueltas en un baile.",
+        "va": "Inventa'n tu una amb voltes i mitges voltes en un ball.",
+        "en": "Make one up with turns and half turns in a dance.",
+        "fr": "Invente une question avec des tours et des demi-tours dans une danse.",
+        "ar": "لنخترع مسألة عن دورات وأنصاف دورات في رقصة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Una pieza se ha movido de sitio. ¿Cómo puedes saber si solo se ha deslizado, si se ha girado o si se ha reflejado? Explícamelo con la tuya.",
+        "va": "Una peça ha canviat de lloc. Com pots saber si només ha lliscat, si s'ha girat o si s'ha reflectit? Explica-m'ho amb la teua.",
+        "en": "A piece has moved. How can you tell whether it has just slid, turned or been flipped? Explain it to me with your own piece.",
+        "fr": "Un motif a changé de place. Comment savoir s'il a seulement glissé, tourné ou été retourné ? Explique-le-moi avec le tien.",
+        "ar": "انتقلت قطعة من مكانها. كيف نعرف هل سُحبت فقط أم دُوّرت أم عُكست؟ اشرحوا لي بقطعتكم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «Fíjate en la muesca: ¿hacia dónde mira ahora?».",
+        "va": "Si no sap per on començar: «Fixa't en l'osca: cap on mira ara?».",
+        "en": "If they don't know where to start: “Look at the notch: which way does it face now?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Regarde l'encoche : de quel côté est-elle maintenant ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «انظروا إلى الفتحة: إلى أين تتجه الآن؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si usa una marca de la pieza para distinguirlo. Podéis preguntar: «¿Puedes volver al principio solo girando?».",
+          "va": "Val si usa una marca de la peça per a distingir-ho. Podeu preguntar: «Pots tornar al principi només girant?».",
+          "en": "It works if they use a mark on the piece to tell the difference. You can ask: “Can you get back to the start just by turning it?”.",
+          "fr": "L'idée y est si votre enfant se sert d'un repère sur le motif. Vous pouvez demander : « Peux-tu revenir au départ seulement en tournant ? ».",
+          "ar": "يكفي أن يستعينوا بعلامة على القطعة للتمييز. ويمكنكم أن تسألوا: «هل يمكن العودة إلى البداية بالتدوير فقط؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "d6c57c37b89d"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "d6c57c37b89d"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "d6c57c37b89d"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "d6c57c37b89d"
+      }
+    }
+  }
+}

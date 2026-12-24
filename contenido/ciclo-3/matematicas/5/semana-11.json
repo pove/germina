@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s11",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 11,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Cálculo rápido en equipo",
+    "va": "Càlcul ràpid en equip",
+    "en": "Quick calculation as a team",
+    "fr": "Calcul rapide en équipe",
+    "ar": "حساب سريع ضمن فريق"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren atajos para multiplicar de cabeza por 5, por 11 y por 25, usando dobles, mitades y el 10 o el 100, y explican por qué funcionan.",
+    "va": "Aquesta setmana descobrixen dreceres per a multiplicar de cap per 5, per 11 i per 25, usant dobles, meitats (mitades) i el 10 o el 100, i expliquen per què funcionen.",
+    "en": "This week they discover shortcuts for multiplying by 5, 11 and 25 in their heads, using doubles, halves (mitades) and 10 or 100, and explain why they work.",
+    "fr": "Cette semaine, on découvre des raccourcis pour multiplier de tête par 5, 11 et 25 avec les doubles, les moitiés (mitades) et 10 ou 100, et on explique pourquoi ils marchent.",
+    "ar": "هذا الأسبوع يكتشفون طرقًا مختصرة للضرب ذهنيًا في 5 و11 و25 باستعمال الضعف والنصف (mitad) و10 أو 100، ويشرحون لماذا تنجح."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿cómo lo has pensado?» también cuando acierte: contarlo afianza el atajo y a veces aparece otro distinto.",
+    "va": "Pregunteu «com ho has pensat?» també quan encerte: contar-ho afiança la drecera i a vegades n'apareix una altra.",
+    "en": "Ask “How did you think about it?” even when they get it right: saying it helps the shortcut stick, and sometimes another one appears.",
+    "fr": "Demandez « comment as-tu fait ? » même quand c'est juste : le raconter ancre le raccourci, et parfois un autre apparaît.",
+    "ar": "اسألوا «كيف فكّرنا؟» حتى عند الإصابة: فالشرح يثبّت الطريقة، وأحيانًا تظهر طريقة أخرى."
+  },
+  "saberes": [
+    "matematicas.operaciones.calculo-mental",
+    "matematicas.operaciones.propiedades"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Dos minutos de trucos",
+      "va": "Dos minuts de trucs",
+      "en": "Two minutes of tricks",
+      "fr": "Deux minutes d'astuces",
+      "ar": "دقيقتان من الحيل"
+    },
+    "material": [
+      {
+        "es": "Cartas del 1 al 9",
+        "va": "Cartes de l'1 al 9",
+        "en": "Cards from 1 to 9",
+        "fr": "Des cartes de 1 à 9",
+        "ar": "أوراق لعب من 1 إلى 9"
+      },
+      {
+        "es": "Tres papelitos con {{× 5}}, {{× 11}} y {{× 25}}",
+        "va": "Tres paperets amb {{× 5}}, {{× 11}} i {{× 25}}",
+        "en": "Three slips with {{× 5}}, {{× 11}} and {{× 25}}",
+        "fr": "Trois petits papiers avec {{× 5}}, {{× 11}} et {{× 25}}",
+        "ar": "ثلاث أوراق صغيرة عليها {{× 5}} و{{× 11}} و{{× 25}}"
+      },
+      {
+        "es": "Papel, lápiz y un cronómetro",
+        "va": "Paper, llapis i un cronòmetre",
+        "en": "Paper, a pencil and a stopwatch",
+        "fr": "Du papier, un crayon et un chronomètre",
+        "ar": "ورقة وقلم رصاص ومؤقّت"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Calculad {{14 × 10}} y {{14 × 5}}, y después {{14 × 100}} y {{14 × 25}}. Buscad la relación y pensad cómo sacar {{14 × 11}} a partir de {{14 × 10}}.",
+          "va": "Calculeu {{14 × 10}} i {{14 × 5}}, i després {{14 × 100}} i {{14 × 25}}. Busqueu la relació i penseu com traure {{14 × 11}} a partir de {{14 × 10}}.",
+          "en": "Work out {{14 × 10}} and {{14 × 5}}, then {{14 × 100}} and {{14 × 25}}. Find the link and think how to get {{14 × 11}} from {{14 × 10}}.",
+          "fr": "Calculez {{14 × 10}} et {{14 × 5}}, puis {{14 × 100}} et {{14 × 25}}. Cherchez le lien et trouvez comment obtenir {{14 × 11}} à partir de {{14 × 10}}.",
+          "ar": "احسبوا {{14 × 10}} و{{14 × 5}}، ثم {{14 × 100}} و{{14 × 25}}. ابحثوا عن العلاقة، وفكّروا كيف نصل إلى {{14 × 11}} انطلاقًا من {{14 × 10}}."
+        }
+      },
+      {
+        "pictograma": "cartas",
+        "texto": {
+          "es": "Sacad dos cartas para formar un número y un papelito para saber por cuánto se multiplica. Probad unos cuantos sin reloj, diciendo en voz alta cómo lo hacéis.",
+          "va": "Traieu dues cartes per a formar un nombre i un paperet per a saber per quant es multiplica. Proveu-ne uns quants sense rellotge, dient en veu alta com ho feu.",
+          "en": "Draw two cards to make a number and a slip to see what to multiply by. Try a few without the clock, saying out loud how you do them.",
+          "fr": "Tirez deux cartes pour former un nombre et un papier pour savoir par combien multiplier. Essayez-en quelques-uns sans chronomètre, en disant tout haut comment vous faites.",
+          "ar": "اسحبوا ورقتين لتكوين عدد، وورقة صغيرة لمعرفة العدد الذي نضرب فيه. جرّبوا بعضها دون مؤقّت مع قول الطريقة بصوت عالٍ."
+        }
+      },
+      {
+        "pictograma": "cronometro",
+        "texto": {
+          "es": "Ahora, dos minutos en equipo: una persona saca, otra calcula y otra comprueba; cambiad de papel cada vez. Si sois dos, quien saca también comprueba. Sumad las respuestas acertadas entre todas las personas.",
+          "va": "Ara, dos minuts en equip: una persona trau, una altra calcula i una altra comprova; canvieu de paper cada vegada. Si sou dos, qui trau també comprova. Sumeu les respostes encertades entre totes les persones.",
+          "en": "Now two minutes as a team: one person draws, another calculates and another checks; swap roles each time. If there are two of you, whoever draws also checks. Add up the right answers of the whole team.",
+          "fr": "Maintenant, deux minutes en équipe : une personne tire, une autre calcule, une autre vérifie ; changez de rôle à chaque fois. À deux, qui tire vérifie aussi. Additionnez les bonnes réponses de toute l'équipe.",
+          "ar": "والآن دقيقتان ضمن فريق: شخص يسحب، وآخر يحسب، وثالث يتحقق، مع تبديل الأدوار كل مرة. وإذا كنتم اثنين، فمن يسحب يتحقق أيضًا. اجمعوا الإجابات الصحيحة للفريق كله."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Cuál de los tres atajos os ha salido más fácil? ¿Con qué números cuesta más el de {{× 25}}?",
+          "va": "Quina de les tres dreceres vos ha resultat més fàcil? Amb quins nombres costa més la de {{× 25}}?",
+          "en": "Which of the three shortcuts did you find easiest? With which numbers is the {{× 25}} one harder?",
+          "fr": "Lequel des trois raccourcis avez-vous trouvé le plus facile ? Avec quels nombres celui de {{× 25}} est-il plus difficile ?",
+          "ar": "أي الطرق الثلاث كانت أسهل؟ ومع أي الأعداد تكون طريقة {{× 25}} أصعب؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad solo con {{× 5}} y números pares de una o dos cifras.",
+      "va": "Jugueu només amb {{× 5}} i nombres parells d'una o dues xifres.",
+      "en": "Play only with {{× 5}} and even numbers of one or two digits.",
+      "fr": "Jouez seulement avec {{× 5}} et des nombres pairs d'un ou deux chiffres.",
+      "ar": "العبوا بـ {{× 5}} فقط وبأعداد زوجية من رقم أو رقمين."
+    },
+    "masDificil": {
+      "es": "Añadid un papelito con {{× 50}} y formad números de tres cifras. Antes, inventad su atajo.",
+      "va": "Afegiu un paperet amb {{× 50}} i formeu nombres de tres xifres. Abans, inventeu la seua drecera.",
+      "en": "Add a slip with {{× 50}} and make three-digit numbers. First, invent its shortcut.",
+      "fr": "Ajoutez un papier avec {{× 50}} et formez des nombres à trois chiffres. Inventez d'abord son raccourci.",
+      "ar": "أضيفوا ورقة عليها {{× 50}} وكوّنوا أعدادًا من ثلاثة أرقام. ولكن ابتكروا طريقتها أولًا."
+    },
+    "paraQueSirve": {
+      "es": "Con el 10 y el 100, las mitades y los dobles se puede calcular deprisa sin hacer la cuenta entera, y sirve para revisar otras cuentas.",
+      "va": "Amb el 10 i el 100, les meitats i els dobles es pot calcular de pressa sense fer el compte sencer, i servix per a revisar altres comptes.",
+      "en": "With 10 and 100, halves and doubles they can calculate quickly without doing the whole written method, and check other calculations.",
+      "fr": "Avec 10 et 100, les moitiés et les doubles, on calcule vite sans poser l'opération, et on peut vérifier d'autres calculs.",
+      "ar": "باستعمال 10 و100 والنصف والضعف يمكن الحساب بسرعة دون إجراء العملية كاملة، ومراجعة حسابات أخرى."
+    },
+    "rapidez": {
+      "segundos": 120
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Sofia compra 5 entradas de 16 € para un festival. Calcúlalo de cabeza: ¿cuánto paga?",
+        "va": "Sofia compra 5 entrades de 16 € per a un festival. Calcula-ho de cap: quant paga?",
+        "en": "Sofia buys 5 tickets at 16 € each for a festival. Work it out in your head: how much does she pay?",
+        "fr": "Sofia achète 5 billets à 16 € pour un festival. Calcule de tête : combien paie-t-elle ?",
+        "ar": "تشتري صوفيا 5 تذاكر لمهرجان بسعر 16 € للتذكرة. لنحسب ذهنيًا: كم تدفع؟"
+      },
+      "pista": {
+        "es": "¿Cuánto serían 10 entradas? Ella compra la mitad.",
+        "va": "Quant serien 10 entrades? Ella en compra la meitat.",
+        "en": "How much would 10 tickets be? She buys half as many.",
+        "fr": "Combien coûteraient 10 billets ? Elle en achète la moitié.",
+        "ar": "كم ثمن 10 تذاكر؟ هي تشتري النصف."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "16 × 5",
+        "resultado": 80,
+        "unidad": "euros",
+        "texto": {
+          "es": "Paga 80 €: la mitad de 160 €.",
+          "va": "Paga 80 €: la meitat de 160 €.",
+          "en": "She pays 80 €: half of 160 €.",
+          "fr": "Elle paie 80 € : la moitié de 160 €.",
+          "ar": "تدفع 80 €: نصف 160 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de comprar 5 cosas iguales y explica tu atajo.",
+        "va": "Inventa'n tu una de comprar 5 coses iguals i explica la teua drecera.",
+        "en": "Make one up about buying 5 identical things and explain your shortcut.",
+        "fr": "Invente une question avec l'achat de 5 objets identiques et explique ton raccourci.",
+        "ar": "لنخترع مسألة عن شراء 5 أشياء متماثلة ونشرح طريقتنا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "En un huerto del barrio hay 11 filas con 23 lechugas cada una. ¿Cuántas lechugas hay? Hazlo de cabeza.",
+        "va": "En un hort del barri hi ha 11 files amb 23 encisams cada una. Quants encisams hi ha? Fes-ho de cap.",
+        "en": "A neighbourhood vegetable garden has 11 rows with 23 lettuces in each. How many lettuces are there? Do it in your head.",
+        "fr": "Dans un potager de quartier, il y a 11 rangées de 23 salades. Combien y a-t-il de salades ? Calcule de tête.",
+        "ar": "في بستان الحي 11 صفًا في كل صف 23 خسّة. كم خسّة فيه؟ لنحسب ذهنيًا."
+      },
+      "pista": {
+        "es": "Calcula primero 10 filas y añade la que falta.",
+        "va": "Calcula primer 10 files i afig la que falta.",
+        "en": "First work out 10 rows and add the one that is missing.",
+        "fr": "Calcule d'abord 10 rangées et ajoute celle qui manque.",
+        "ar": "لنحسب أولًا 10 صفوف ثم نضيف الصف الباقي."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "23 × 11",
+        "resultado": 253,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 253 lechugas: {{230 + 23 = 253}}.",
+          "va": "Hi ha 253 encisams: {{230 + 23 = 253}}.",
+          "en": "There are 253 lettuces: {{230 + 23 = 253}}.",
+          "fr": "Il y a 253 salades : {{230 + 23 = 253}}.",
+          "ar": "فيه 253 خسّة: {{230 + 23 = 253}}."
+        }
+      },
+      "inventala": {
+        "es": "Elige un número de dos cifras, multiplícalo por 11 de cabeza y reta a alguien.",
+        "va": "Tria un nombre de dues xifres, multiplica'l per 11 de cap i repta algú.",
+        "en": "Choose a two-digit number, multiply it by 11 in your head and challenge someone.",
+        "fr": "Choisis un nombre de deux chiffres, multiplie-le par 11 de tête et défie quelqu'un.",
+        "ar": "لنختر عددًا من رقمين ونضربه في 11 ذهنيًا ونتحدّى شخصًا آخر."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para una fiesta del barrio se preparan 36 bandejas con 25 croquetas cada una. ¿Serán más o menos de 1000? Calcula después cuántas son.",
+        "va": "Per a una festa del barri es preparen 36 safates amb 25 croquetes cada una. Seran més o menys de 1000? Calcula després quantes són.",
+        "en": "For a neighbourhood party, 36 trays are prepared with 25 croquettes on each. Will there be more or fewer than 1000? Then work out how many there are.",
+        "fr": "Pour une fête de quartier, on prépare 36 plateaux de 25 croquettes. Y en aura-t-il plus ou moins de 1000 ? Calcule ensuite combien il y en a.",
+        "ar": "لحفلة في الحي تُحضَّر 36 صينية في كل منها 25 قطعة كروكيت. هل ستكون أكثر من 1000 أم أقل؟ لنحسب بعد ذلك كم قطعة هي."
+      },
+      "pista": {
+        "es": "4 bandejas juntan 100 croquetas. ¿Cuántos grupos de 4 bandejas hay?",
+        "va": "4 safates ajunten 100 croquetes. Quants grups de 4 safates hi ha?",
+        "en": "4 trays make 100 croquettes. How many groups of 4 trays are there?",
+        "fr": "4 plateaux font 100 croquettes. Combien de groupes de 4 plateaux y a-t-il ?",
+        "ar": "4 صواني فيها 100 قطعة. كم مجموعة من 4 صوانٍ لدينا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "36 × 25",
+        "resultado": 900,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son 900 croquetas, menos de 1000.",
+          "va": "Són 900 croquetes, menys de 1000.",
+          "en": "There are 900 croquettes, fewer than 1000.",
+          "fr": "Cela fait 900 croquettes, moins de 1000.",
+          "ar": "المجموع 900 قطعة، أي أقل من 1000."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con grupos de 25 en la que el otro número esté en la tabla del 4.",
+        "va": "Inventa'n tu una amb grups de 25 en què l'altre nombre estiga en la taula del 4.",
+        "en": "Make one up with groups of 25 where the other number is in the 4 times table.",
+        "fr": "Invente une question avec des groupes de 25 où l'autre nombre est dans la table de 4.",
+        "ar": "لنخترع مسألة بمجموعات من 25 يكون العدد الآخر فيها من جدول ضرب 4."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 5,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar: una panadería guarda 156 magdalenas en cajas de 12. ¿Cuántas cajas llena?",
+        "va": "Per a recordar: un forn guarda 156 magdalenes en caixes de 12. Quantes caixes ompli?",
+        "en": "Let's remember: a bakery packs 156 muffins into boxes of 12. How many boxes does it fill?",
+        "fr": "Pour se souvenir : une boulangerie range 156 madeleines dans des boîtes de 12. Combien de boîtes remplit-elle ?",
+        "ar": "لنتذكّر: يضع مخبز 156 كعكة في علب تتسع كل منها لـ 12. كم علبة تمتلئ؟"
+      },
+      "pista": {
+        "es": "¿Cuántas magdalenas caben en 10 cajas? Reparte después las que quedan.",
+        "va": "Quantes magdalenes caben en 10 caixes? Repartix després les que queden.",
+        "en": "How many muffins fit into 10 boxes? Then share out the ones left.",
+        "fr": "Combien de madeleines tiennent dans 10 boîtes ? Répartis ensuite celles qui restent.",
+        "ar": "كم كعكة تتسع لها 10 علب؟ ثم نوزّع الباقي."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "156 : 12",
+        "resultado": 13,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Llena 13 cajas justas.",
+          "va": "Ompli 13 caixes justes.",
+          "en": "It fills exactly 13 boxes.",
+          "fr": "Elle remplit exactement 13 boîtes.",
+          "ar": "تمتلئ 13 علبة تمامًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de guardar cosas en cajas y compruébala multiplicando.",
+        "va": "Inventa'n tu una de guardar coses en caixes i comprova-la multiplicant.",
+        "en": "Make one up about packing things into boxes and check it by multiplying.",
+        "fr": "Invente une question de rangement en boîtes et vérifie-la en multipliant.",
+        "ar": "لنخترع مسألة عن توضيب أشياء في علب ونتحقق منها بالضرب."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Multiplicar por 5 es como multiplicar por 10 y quedarse con la mitad. ¿Por qué funciona? Explícamelo con un ejemplo o un dibujo.",
+        "va": "Multiplicar per 5 és com multiplicar per 10 i quedar-se amb la meitat. Per què funciona? Explica-m'ho amb un exemple o un dibuix.",
+        "en": "Multiplying by 5 is like multiplying by 10 and keeping half. Why does it work? Explain it to me with an example or a drawing.",
+        "fr": "Multiplier par 5, c'est multiplier par 10 et garder la moitié. Pourquoi cela marche-t-il ? Explique-le-moi avec un exemple ou un dessin.",
+        "ar": "الضرب في 5 يشبه الضرب في 10 ثم أخذ النصف. لماذا تنجح هذه الطريقة؟ اشرحوا لي بمثال أو برسم."
+      },
+      "pista": {
+        "es": "Si no sale, dibujad 10 filas de puntos, tapad la mitad de las filas y preguntad qué queda.",
+        "va": "Si no ix, dibuixeu 10 files de punts, tapeu la meitat de les files i pregunteu què queda.",
+        "en": "If it doesn't come, draw 10 rows of dots, cover half of the rows and ask what is left.",
+        "fr": "Si cela ne vient pas, dessinez 10 rangées de points, cachez la moitié des rangées et demandez ce qui reste.",
+        "ar": "إذا تعذّر الأمر، ارسموا 10 صفوف من النقاط وغطّوا نصف الصفوف واسألوا: ماذا بقي؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que 5 veces un número es la mitad de 10 veces ese número, porque 5 es la mitad de 10. Podéis preguntar: «¿Qué atajo saldría para el 50?».",
+          "va": "Val si conta que 5 vegades un nombre és la meitat de 10 vegades eixe nombre, perquè 5 és la meitat de 10. Podeu preguntar: «Quina drecera eixiria per al 50?».",
+          "en": "It works if they say that 5 times a number is half of 10 times that number, because 5 is half of 10. You can ask: “What shortcut would work for 50?”.",
+          "fr": "L'idée y est si votre enfant dit que 5 fois un nombre est la moitié de 10 fois ce nombre, parce que 5 est la moitié de 10. Vous pouvez demander : « Quel raccourci trouver pour 50 ? ».",
+          "ar": "يكفي أن يقال إن 5 أمثال أي عدد هي نصف 10 أمثاله، لأن 5 نصف 10. ويمكنكم أن تسألوا: «ما الطريقة المناسبة للضرب في 50؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "0f91bb889c5c"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "0f91bb889c5c"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "0f91bb889c5c"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "0f91bb889c5c"
+      }
+    }
+  }
+}

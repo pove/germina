@@ -1,6 +1,6 @@
 import { expect, test, type Browser, type Page } from '@playwright/test';
 import { qrSvg } from '../src/nucleo/qr';
-import { CURSO_3, CURSO_4, T, guardado, objetivosTactiles, preparar, sinProblemasDeAccesibilidad, type Almacen } from './ayudas';
+import { CURSO_3, CURSO_4, CURSO_5, T, guardado, objetivosTactiles, preparar, sinProblemasDeAccesibilidad, type Almacen } from './ayudas';
 
 /** Otro móvil: un contexto del navegador distinto, sin nada guardado. */
 async function otroMovil(browser: Browser, baseURL: string, almacen?: Almacen): Promise<Page> {
@@ -14,6 +14,8 @@ const PROGRESO_A = {
   [`2026/${CURSO_3}`]: { s07: { hecho: ['reto', 'p1'] }, s08: { hecho: ['p2'] } },
   [`2025/${CURSO_3}`]: { s02: { hecho: ['p3'] } },
 };
+/** Lo mismo con un curso del 3.er ciclo: el enlace lleva los tres ciclos. */
+const PROGRESO_5 = { [`2026/${CURSO_5}`]: { s01: { hecho: ['reto', 'p5'] } } };
 
 /** Abre «Llevar el jardín» en el móvil de partida y devuelve el enlace y el código en texto. */
 async function enlaceDe(page: Page): Promise<{ enlace: string; texto: string }> {
@@ -25,7 +27,7 @@ async function enlaceDe(page: Page): Promise<{ enlace: string; texto: string }> 
 
 test.describe('llevar el jardín a otro móvil', () => {
   test('el enlace lleva lo marcado a otro móvil, que pregunta y lo añade', async ({ page, browser, baseURL }) => {
-    await preparar(page, { almacen: { idioma: 'es', cursos: [CURSO_3, CURSO_4], progreso: PROGRESO_A } });
+    await preparar(page, { almacen: { idioma: 'es', cursos: [CURSO_3, CURSO_5], progreso: { ...PROGRESO_A, ...PROGRESO_5 } } });
     const { enlace } = await enlaceDe(page);
     expect(enlace.startsWith(`${baseURL}#/recibir/`)).toBe(true);
     expect(enlace).not.toContain('%'); // nada que escapar
@@ -34,7 +36,7 @@ test.describe('llevar el jardín a otro móvil', () => {
     await otro.goto(enlace);
     await expect(otro.getByRole('heading', { level: 1 })).toHaveText(T('recibir.titulo', 'es'));
     await expect(otro.getByText('3.º', { exact: true })).toBeVisible();
-    await expect(otro.getByText('4.º', { exact: true })).toBeVisible();
+    await expect(otro.getByText('5.º', { exact: true })).toBeVisible();
     // Todavía no se ha añadido nada.
     expect(await guardado(otro)).toEqual({});
 
@@ -46,7 +48,7 @@ test.describe('llevar el jardín a otro móvil', () => {
     await expect(otro.getByRole('link', { name: `${T('semana.titulo', 'es', { n: 7 })}: ${T('jardin.estado.flor', 'es')}` })).toBeVisible();
     await expect(otro.getByRole('link', { name: `${T('semana.titulo', 'es', { n: 8 })}: ${T('jardin.estado.brote', 'es')}` })).toBeVisible();
     const datos = await guardado(otro);
-    expect(datos).toMatchObject({ cursos: [CURSO_3, CURSO_4], cursoActivo: CURSO_3, ultimoAnoCurso: 2026, progreso: PROGRESO_A });
+    expect(datos).toMatchObject({ cursos: [CURSO_3, CURSO_5], cursoActivo: CURSO_3, ultimoAnoCurso: 2026, progreso: { ...PROGRESO_A, ...PROGRESO_5 } });
     await otro.context().close();
   });
 

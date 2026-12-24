@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s05",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 5,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Dividir entre dos cifras",
+    "va": "Dividir entre dues xifres",
+    "en": "Dividing by two digits",
+    "fr": "Diviser par un nombre à deux chiffres",
+    "ar": "القسمة على عدد من رقمين"
+  },
+  "objetivo": {
+    "es": "Esta semana dividen entre números de dos cifras: primero estiman cuántas veces cabe, después calculan y lo comprueban multiplicando.",
+    "va": "Aquesta setmana dividixen entre nombres de dues xifres: primer estimen (estimar) quantes vegades hi cap, després calculen i ho comproven multiplicant.",
+    "en": "This week they divide by two-digit numbers: first they estimate (estimar) how many times it fits, then they calculate and check by multiplying.",
+    "fr": "Cette semaine, on divise par des nombres à deux chiffres : on estime (estimar) d'abord combien de fois ça rentre, puis on calcule et on vérifie en multipliant.",
+    "ar": "هذا الأسبوع يقسمون على أعداد من رقمين: يقدّرون (estimar) أولًا كم مرة يدخل العدد، ثم يحسبون ويتحقّقون بالضرب."
+  },
+  "comoAyudar": {
+    "es": "Probar un número, ver que se pasa y cambiarlo es parte de la división. Preguntad «¿cabe más veces o menos?» y dad tiempo.",
+    "va": "Provar un nombre, veure que es passa i canviar-lo és part de la divisió. Pregunteu «hi cap més vegades o menys?» i doneu temps.",
+    "en": "Trying a number, finding it is too big and changing it is part of dividing. Ask “Does it fit more times or fewer?” and give it time.",
+    "fr": "Essayer un nombre, voir qu'il est trop grand et en changer fait partie de la division. Demandez « ça rentre plus de fois ou moins ? » et laissez du temps.",
+    "ar": "تجريب عدد ثم اكتشاف أنه كبير وتغييره جزء من القسمة. اسألوا: «هل يدخل مرات أكثر أم أقل؟» وامنحوهم الوقت."
+  },
+  "saberes": [
+    "matematicas.operaciones.producto-cociente",
+    "matematicas.operaciones.frustracion"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.1.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Paquetes de 12",
+      "va": "Paquets de 12",
+      "en": "Packs of 12",
+      "fr": "Des paquets de 12",
+      "ar": "رزم من 12"
+    },
+    "material": [
+      {
+        "es": "Un buen puñado de legumbres secas",
+        "va": "Un bon grapat de llegums secs",
+        "en": "A good handful of dried beans or chickpeas",
+        "fr": "Une bonne poignée de légumes secs",
+        "ar": "حفنة كبيرة من البقوليات اليابسة"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "legumbres",
+        "texto": {
+          "es": "Poned las legumbres en la mesa. Antes de contar nada, cada persona dice cuántos paquetes de 12 cree que saldrán.",
+          "va": "Poseu els llegums en la taula. Abans de comptar res, cada persona diu quants paquets de 12 creu que eixiran.",
+          "en": "Put the beans on the table. Before counting anything, each person says how many packs of 12 they think there will be.",
+          "fr": "Posez les légumes secs sur la table. Avant de compter, chaque personne dit combien de paquets de 12 on pourra faire, à son avis.",
+          "ar": "ضعوا البقوليات على الطاولة. قبل عدّ أي شيء، يقول كل شخص كم رزمة من 12 يظن أنها ستتكوّن."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Contadlas en grupos de 10 y apuntad el total. Pensad cuántas hacen falta para 10 paquetes y, con eso, haced la división entre 12.",
+          "va": "Compteu-los en grups de 10 i apunteu el total. Penseu quants fan falta per a 10 paquets i, amb això, feu la divisió entre 12.",
+          "en": "Count them in groups of 10 and write down the total. Think how many 10 packs need, and use that to divide by 12.",
+          "fr": "Comptez-les par groupes de 10 et notez le total. Cherchez combien il en faut pour 10 paquets puis, avec cela, divisez par 12.",
+          "ar": "عدّوها في مجموعات من 10 واكتبوا المجموع. فكّروا كم حبة تلزم لـ 10 رزم، واستعينوا بذلك للقسمة على 12."
+        }
+      },
+      {
+        "pictograma": "manos",
+        "texto": {
+          "es": "Ahora haced los montones de 12. ¿Salen los que decía la cuenta? ¿Cuántas legumbres sobran?",
+          "va": "Ara feu els munts de 12. Ixen els que deia el compte? Quants llegums sobren?",
+          "en": "Now make the piles of 12. Do you get as many as the calculation said? How many are left over?",
+          "fr": "Maintenant, faites les tas de 12. En trouvez-vous autant que le calcul l'annonçait ? Combien en reste-t-il ?",
+          "ar": "والآن كوّنوا أكوامًا من 12. هل خرج العدد الذي قاله الحساب؟ وكم حبة تبقى؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Multiplicad los montones por 12 y sumad las que sobran. ¿Volvéis al total? Si no, buscad juntos dónde se ha colado una de más o de menos.",
+          "va": "Multipliqueu els munts per 12 i sumeu els que sobren. Torneu al total? Si no, busqueu junts on se n'ha colat un de més o de menys.",
+          "en": "Multiply the number of piles by 12 and add the leftovers. Do you get back to the total? If not, look together for one too many or too few.",
+          "fr": "Multipliez le nombre de tas par 12 et ajoutez le reste. Retrouvez-vous le total ? Sinon, cherchez ensemble où il y en a un de trop ou de moins.",
+          "ar": "اضربوا عدد الأكوام في 12 وأضيفوا الباقي. هل رجعتم إلى المجموع؟ إن لم يكن كذلك، فابحثوا معًا أين زادت حبة أو نقصت."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced paquetes de 10 o de 6, con menos legumbres.",
+      "va": "Feu paquets de 10 o de 6, amb menys llegums.",
+      "en": "Make packs of 10 or 6, with fewer beans.",
+      "fr": "Faites des paquets de 10 ou de 6, avec moins de légumes secs.",
+      "ar": "كوّنوا رزمًا من 10 أو من 6، بعدد أقل من الحبات."
+    },
+    "masDificil": {
+      "es": "Sin mover ningún montón, calculad cuántos paquetes de 15 saldrían con las mismas legumbres y cuántas sobrarían.",
+      "va": "Sense moure cap munt, calculeu quants paquets de 15 eixirien amb els mateixos llegums i quants en sobrarien.",
+      "en": "Without moving any pile, work out how many packs of 15 the same beans would make and how many would be left.",
+      "fr": "Sans toucher aux tas, calculez combien de paquets de 15 on ferait avec les mêmes légumes secs et combien il en resterait.",
+      "ar": "من دون تحريك أي كومة، احسبوا كم رزمة من 15 تتكوّن من الحبات نفسها وكم يبقى."
+    },
+    "paraQueSirve": {
+      "es": "Ver los montones ayuda a entender qué dice la división: cuántas veces cabe el 12 y qué queda fuera. Multiplicar sirve para comprobarlo.",
+      "va": "Veure els munts ajuda a entendre què diu la divisió: quantes vegades hi cap el 12 i què queda fora. Multiplicar servix per a comprovar-ho.",
+      "en": "Seeing the piles helps to understand what a division says: how many times 12 fits and what is left out. Multiplying checks it.",
+      "fr": "Voir les tas aide à comprendre ce que dit la division : combien de fois 12 rentre et ce qui reste dehors. La multiplication sert à vérifier.",
+      "ar": "رؤية الأكوام تساعد على فهم ما تقوله القسمة: كم مرة يدخل 12 وما يبقى خارجها. والضرب يساعد على التحقّق."
+    },
+    "aviso": {
+      "es": "Las legumbres son pequeñas: guardadlas lejos de hermanos o hermanas pequeños.",
+      "va": "Els llegums són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "Dried beans are small: keep them away from younger brothers and sisters.",
+      "fr": "Les légumes secs sont petits : gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "البقوليات صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "En un vivero hay 180 plantas y se ponen 15 en cada bandeja. ¿Cuántas bandejas se llenan?",
+        "va": "En un viver hi ha 180 plantes i se'n posen 15 en cada safata. Quantes safates s'omplin?",
+        "en": "A garden centre has 180 plants and puts 15 in each tray. How many trays are filled?",
+        "fr": "Une pépinière a 180 plants et en met 15 par plateau. Combien de plateaux remplit-on ?",
+        "ar": "في مشتل 180 نبتة، وتوضع 15 في كل صينية. كم صينية تمتلئ؟"
+      },
+      "pista": {
+        "es": "¿Cuántas plantas caben en 10 bandejas? Mira cuántas quedan después.",
+        "va": "Quantes plantes caben en 10 safates? Mira quantes en queden després.",
+        "en": "How many plants fit in 10 trays? See how many are left after that.",
+        "fr": "Combien de plants tiennent dans 10 plateaux ? Regarde combien il en reste ensuite.",
+        "ar": "كم نبتة تتسع لها 10 صوانٍ؟ لننظر كم يبقى بعد ذلك."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "180 : 15",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Se llenan 12 bandejas.",
+          "va": "S'omplin 12 safates.",
+          "en": "12 trays are filled.",
+          "fr": "On remplit 12 plateaux.",
+          "ar": "تمتلئ 12 صينية."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de colocar cosas en cajas en las que quepan más de 10.",
+        "va": "Inventa'n tu una de col·locar coses en caixes on càpien més de 10.",
+        "en": "Make one up about putting things into boxes that hold more than 10.",
+        "fr": "Invente une question où l'on range des objets dans des boîtes de plus de 10.",
+        "ar": "لنخترع مسألة عن وضع أشياء في علب تتسع لأكثر من 10."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Una biblioteca coloca 312 libros en 24 estantes, los mismos en cada uno. ¿Cuántos libros van en cada estante?",
+        "va": "Una biblioteca col·loca 312 llibres en 24 prestatges, els mateixos en cada un. Quants llibres van en cada prestatge?",
+        "en": "A library puts 312 books on 24 shelves, the same number on each. How many books go on each shelf?",
+        "fr": "Une bibliothèque range 312 livres sur 24 étagères, le même nombre sur chacune. Combien de livres par étagère ?",
+        "ar": "تضع مكتبة 312 كتابًا على 24 رفًا، العدد نفسه على كل رف. كم كتابًا على كل رف؟"
+      },
+      "pista": {
+        "es": "Si pones 10 en cada estante, ¿cuántos libros has colocado? ¿Qué haces con el resto?",
+        "va": "Si en poses 10 en cada prestatge, quants llibres has col·locat? Què fas amb els altres?",
+        "en": "If you put 10 on each shelf, how many books have you placed? What do you do with the others?",
+        "fr": "Si tu en mets 10 sur chaque étagère, combien de livres as-tu rangés ? Que fais-tu des autres ?",
+        "ar": "إذا وضعنا 10 على كل رف، كم كتابًا نكون قد رتّبنا؟ وماذا نفعل بالباقي؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "312 : 24",
+        "resultado": 13,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Van 13 libros en cada estante.",
+          "va": "Van 13 llibres en cada prestatge.",
+          "en": "13 books go on each shelf.",
+          "fr": "13 livres par étagère.",
+          "ar": "على كل رف 13 كتابًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de repartir en partes iguales con libros, fotos o macetas.",
+        "va": "Inventa'n tu una de repartir a parts iguals amb llibres, fotos o cossiols.",
+        "en": "Make one up about sharing equally with books, photos or plant pots.",
+        "fr": "Invente une question de partage en parts égales avec des livres, des photos ou des pots.",
+        "ar": "لنخترع مسألة توزيع بالتساوي لكتب أو صور أو أصص."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para una fiesta del barrio hay 336 globos en bolsas de 16. Antes de calcular, di si serán más o menos de 20 bolsas. ¿Cuántas son?",
+        "va": "Per a una festa del barri hi ha 336 globus en bosses de 16. Abans de calcular, digues si seran més o menys de 20 bosses. Quantes són?",
+        "en": "For a neighbourhood party there are 336 balloons in bags of 16. Before working it out, say if there are more or fewer than 20 bags. How many?",
+        "fr": "Pour une fête de quartier, il y a 336 ballons en sachets de 16. Avant de calculer, dis s'il y a plus ou moins de 20 sachets. Combien ?",
+        "ar": "لحفلة الحي 336 بالونًا في أكياس، في كل كيس 16. قبل الحساب، لنقُل هل الأكياس أكثر من 20 أم أقل. كم عددها؟"
+      },
+      "pista": {
+        "es": "¿Cuántos globos hay en 20 bolsas? Compáralo con los que tienes.",
+        "va": "Quants globus hi ha en 20 bosses? Compara-ho amb els que tens.",
+        "en": "How many balloons are there in 20 bags? Compare that with what you have.",
+        "fr": "Combien de ballons y a-t-il dans 20 sachets ? Compare avec ceux que tu as.",
+        "ar": "كم بالونًا في 20 كيسًا؟ لنقارن ذلك بما لدينا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "336 : 16",
+        "resultado": 21,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son 21 bolsas, más de 20: {{21 × 16 = 336}}.",
+          "va": "Són 21 bosses, més de 20: {{21 × 16 = 336}}.",
+          "en": "There are 21 bags, more than 20: {{21 × 16 = 336}}.",
+          "fr": "Il y a 21 sachets, plus de 20 : {{21 × 16 = 336}}.",
+          "ar": "عددها 21 كيسًا، أكثر من 20: {{21 × 16 = 336}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de bolsas y comprueba la respuesta multiplicando.",
+        "va": "Inventa'n tu una de bosses i comprova la resposta multiplicant.",
+        "en": "Make one up about bags and check the answer by multiplying.",
+        "fr": "Invente une question avec des sachets et vérifie la réponse en multipliant.",
+        "ar": "لنخترع مسألة عن أكياس ونتحقّق من الجواب بالضرب."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 4,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar cómo multiplicar: un mosaico tiene 18 filas de 25 azulejos. ¿Cuántos azulejos tiene?",
+        "va": "Per a recordar com multiplicar: un mosaic té 18 files de 25 taulellets. Quants taulellets té?",
+        "en": "Let's remember multiplying: a mosaic has 18 rows of 25 tiles. How many tiles does it have?",
+        "fr": "Pour se souvenir de la multiplication : une mosaïque a 18 rangées de 25 carreaux. Combien de carreaux a-t-elle ?",
+        "ar": "لنتذكّر الضرب: في لوحة فسيفساء 18 صفًا في كل صف 25 بلاطة. كم بلاطة فيها؟"
+      },
+      "pista": {
+        "es": "Cuatro veces 25 son 100. ¿Cuántos grupos de cuatro filas puedes hacer, y cuántas sobran?",
+        "va": "Quatre vegades 25 són 100. Quants grups de quatre files pots fer, i quantes en sobren?",
+        "en": "Four lots of 25 make 100. How many groups of four rows can you make, and how many are left?",
+        "fr": "Quatre fois 25 font 100. Combien de groupes de quatre rangées peux-tu faire, et combien en reste-t-il ?",
+        "ar": "أربع مرات 25 تساوي 100. كم مجموعة من أربعة صفوف يمكننا تكوينها، وكم صفًا يبقى؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "18 × 25",
+        "resultado": 450,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Tiene 450 azulejos.",
+          "va": "Té 450 taulellets.",
+          "en": "It has 450 tiles.",
+          "fr": "Elle a 450 carreaux.",
+          "ar": "فيها 450 بلاطة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una multiplicación que se pueda hacer de cabeza usando que {{4 × 25 = 100}}.",
+        "va": "Inventa una multiplicació que es puga fer de cap usant que {{4 × 25 = 100}}.",
+        "en": "Make up a multiplication that can be done in your head using {{4 × 25 = 100}}.",
+        "fr": "Invente une multiplication faisable de tête en utilisant {{4 × 25 = 100}}.",
+        "ar": "لنخترع عملية ضرب نحسبها ذهنيًا بالاستعانة بأن {{4 × 25 = 100}}."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Al repartir entre 12 te sobran 15. ¿Qué ha pasado? Explícamelo y di cómo lo arreglarías.",
+        "va": "En repartir entre 12 te'n sobren 15. Què ha passat? Explica-m'ho i digues com ho arreglaries.",
+        "en": "You share between 12 and have 15 left over. What has happened? Explain it to me and say how you would put it right.",
+        "fr": "En partageant entre 12, il te reste 15. Que s'est-il passé ? Explique-le-moi et dis comment tu arrangerais cela.",
+        "ar": "عند التوزيع على 12 بقي 15. ماذا حدث؟ اشرحوا لي وقولوا كيف نعدّل ذلك."
+      },
+      "pista": {
+        "es": "Si cuesta verlo, repartid de verdad unas legumbres en 12 montones y mirad lo que queda en la mano.",
+        "va": "Si costa veure-ho, repartiu de veritat uns llegums en 12 munts i mireu el que queda en la mà.",
+        "en": "If it is hard to see, share some beans into 12 piles and look at what is left in your hand.",
+        "fr": "Si c'est difficile à voir, répartissez vraiment des légumes secs en 12 tas et regardez ce qui reste dans la main.",
+        "ar": "إذا صعُب فهم ذلك، وزّعوا فعلًا حبات على 12 كومة وانظروا ما يبقى في اليد."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que con 15 todavía se puede dar una más a cada parte y sobran 3. Podéis preguntar: «¿Cuánto puede sobrar como mucho?».",
+          "va": "Val si veu que amb 15 encara es pot donar un més a cada part i en sobren 3. Podeu preguntar: «Quant pot sobrar com a màxim?».",
+          "en": "It works if they see that with 15 each part can still get one more, leaving 3. You can ask: “What is the most that can be left over?”.",
+          "fr": "L'idée y est si votre enfant voit qu'avec 15 on peut encore donner un de plus à chaque part et qu'il reste 3. Vous pouvez demander : « Combien peut-il rester au maximum ? ».",
+          "ar": "يكفي أن يلاحظ أن 15 تسمح بإعطاء واحدة أخرى لكل حصة ويبقى 3. ويمكنكم أن تسألوا: «ما أكبر باقٍ ممكن؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "a294bddf4b2b"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "a294bddf4b2b"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "a294bddf4b2b"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "a294bddf4b2b"
+      }
+    }
+  }
+}

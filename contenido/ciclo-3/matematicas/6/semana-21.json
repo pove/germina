@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s21",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 21,
+  "tipo": "tema",
+  "titulo": {
+    "es": "El mundo en pequeño",
+    "va": "El món en xicotet",
+    "en": "The world in miniature",
+    "fr": "Le monde en petit",
+    "ar": "العالم مصغّرًا"
+  },
+  "objetivo": {
+    "es": "Esta semana dibujan una habitación a escala y entienden que un plano mantiene la forma: todo se encoge las mismas veces.",
+    "va": "Aquesta setmana dibuixen una habitació a escala (escala) i entenen que un plànol manté la forma: tot s'encongix les mateixes vegades.",
+    "en": "This week they draw a room to scale (escala) and understand that a plan keeps the shape: everything shrinks the same number of times.",
+    "fr": "Cette semaine, on dessine une pièce à l'échelle (escala) et on comprend qu'un plan garde la forme : tout rétrécit le même nombre de fois.",
+    "ar": "هذا الأسبوع يرسمون غرفة بمقياس الرسم (escala)، ويفهمون أن المخطط يحافظ على الشكل: كل شيء يصغر عدد المرّات نفسه."
+  },
+  "comoAyudar": {
+    "es": "Si un mueble sale enorme o diminuto en el plano, preguntad «¿cabe así en la habitación de verdad?» y dejad que lo mida otra vez.",
+    "va": "Si un moble ix enorme o diminut en el plànol, pregunteu «cap així en l'habitació de veritat?» i deixeu que el torne a mesurar.",
+    "en": "If a piece of furniture comes out huge or tiny on the plan, ask “Would it fit like that in the real room?” and let them measure again.",
+    "fr": "Si un meuble paraît énorme ou minuscule sur le plan, demandez « est-ce qu'il tiendrait comme ça dans la vraie pièce ? » et laissez mesurer à nouveau.",
+    "ar": "إذا بدت قطعة أثاث ضخمة أو صغيرة جدًّا في المخطط، اسألوا: «هل تتّسع لها الغرفة هكذا في الواقع؟» ودعوهم يقيسون من جديد."
+  },
+  "saberes": [
+    "matematicas.geometria.semejanza",
+    "matematicas.fracciones.proporcionalidad",
+    "matematicas.geometria.localizacion"
+  ],
+  "criterios": [
+    "matematicas.c3.3.1",
+    "matematicas.c3.3.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La habitación a escala",
+      "va": "L'habitació a escala",
+      "en": "The room to scale",
+      "fr": "La chambre à l'échelle",
+      "ar": "الغرفة بمقياس الرسم"
+    },
+    "material": [
+      {
+        "es": "Una cinta métrica",
+        "va": "Una cinta mètrica",
+        "en": "A tape measure",
+        "fr": "Un mètre ruban",
+        "ar": "شريط قياس"
+      },
+      {
+        "es": "Papel cuadriculado",
+        "va": "Paper quadriculat",
+        "en": "Squared paper",
+        "fr": "Du papier quadrillé",
+        "ar": "ورق مربّعات"
+      },
+      {
+        "es": "Regla y lápiz",
+        "va": "Regle i llapis",
+        "en": "A ruler and pencil",
+        "fr": "Une règle et un crayon",
+        "ar": "مسطرة وقلم رصاص"
+      },
+      {
+        "es": "Tijeras",
+        "va": "Tisores",
+        "en": "Scissors",
+        "fr": "Des ciseaux",
+        "ar": "مقصّ"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "cinta",
+        "texto": {
+          "es": "Medid el largo y el ancho de una habitación y dos muebles. Redondead a medios metros para que sea fácil.",
+          "va": "Mesureu el llarg i l'ample d'una habitació i dos mobles. Arrodoniu a mitjos metres perquè siga fàcil.",
+          "en": "Measure the length and width of a room and two pieces of furniture. Round to the nearest half metre to keep it easy.",
+          "fr": "Mesurez la longueur et la largeur d'une pièce et de deux meubles. Arrondissez au demi-mètre pour que ce soit facile.",
+          "ar": "قيسوا طول غرفة وعرضها وقطعتين من الأثاث. قرّبوا إلى أنصاف الأمتار ليسهل العمل."
+        }
+      },
+      {
+        "pictograma": "regla",
+        "texto": {
+          "es": "Dibujad la habitación con esta escala: 1 cm del papel son 50 cm de verdad. Antes, decid a ojo si cabrá en la hoja.",
+          "va": "Dibuixeu l'habitació amb esta escala: 1 cm del paper són 50 cm de veritat. Abans, digueu a ull si cabrà en el full.",
+          "en": "Draw the room to this scale: 1 cm on paper is 50 cm in real life. First, guess whether it will fit on the page.",
+          "fr": "Dessinez la pièce à cette échelle : 1 cm sur le papier vaut 50 cm en vrai. Avant, dites à vue d'œil si elle tiendra sur la feuille.",
+          "ar": "ارسموا الغرفة بهذا المقياس: كل 1 سم على الورق يساوي 50 سم في الواقع. وقبل ذلك، قدّروا هل ستتّسع لها الورقة."
+        }
+      },
+      {
+        "pictograma": "tijeras",
+        "texto": {
+          "es": "Recortad los muebles a la misma escala y movedlos por el plano. ¿Se podrían colocar de otra forma?",
+          "va": "Retalleu els mobles a la mateixa escala i moveu-los pel plànol. Es podrien col·locar d'una altra manera?",
+          "en": "Cut out the furniture at the same scale and move it around the plan. Could it be arranged differently?",
+          "fr": "Découpez les meubles à la même échelle et déplacez-les sur le plan. Pourrait-on les disposer autrement ?",
+          "ar": "قصّوا الأثاث بالمقياس نفسه وحرّكوه على المخطط. هل يمكن ترتيبه بطريقة أخرى؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Señalad dos puntos del plano, calculad a qué distancia están de verdad y comprobadlo con la cinta. Como habéis redondeado, puede variar un poco.",
+          "va": "Assenyaleu dos punts del plànol, calculeu a quina distància estan de veritat i comproveu-ho amb la cinta. Com que heu arrodonit, pot variar un poc.",
+          "en": "Pick two points on the plan, work out how far apart they really are and check with the tape measure. You rounded, so it may differ a little.",
+          "fr": "Choisissez deux points du plan, calculez à quelle distance ils sont en vrai et vérifiez avec le mètre. Comme vous avez arrondi, il peut y avoir un petit écart.",
+          "ar": "اختاروا نقطتين في المخطط، واحسبوا المسافة الحقيقية بينهما وتأكّدوا بشريط القياس. وبما أنكم قرّبتم القياسات، قد يختلف الناتج قليلًا."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad un cuadradito de la hoja para cada medio metro y contad cuadraditos.",
+      "va": "Useu un quadradet del full per a cada mig metre i compteu quadradets.",
+      "en": "Use one square of the paper for each half metre and count squares.",
+      "fr": "Prenez un carreau pour chaque demi-mètre et comptez les carreaux.",
+      "ar": "خذوا مربّعًا من الورقة لكل نصف متر وعدّوا المربّعات."
+    },
+    "masDificil": {
+      "es": "Dibujad la misma habitación con 1 cm para 25 cm. ¿Cuántas veces más grande queda cada lado?",
+      "va": "Dibuixeu la mateixa habitació amb 1 cm per a 25 cm. Quantes vegades més gran queda cada costat?",
+      "en": "Draw the same room with 1 cm for 25 cm. How many times longer is each side?",
+      "fr": "Dessinez la même pièce avec 1 cm pour 25 cm. Combien de fois plus long est chaque côté ?",
+      "ar": "ارسموا الغرفة نفسها بمقياس 1 سم لكل 25 سم. كم مرّة صار كل ضلع أطول؟"
+    },
+    "paraQueSirve": {
+      "es": "Leer una escala sirve para moverse con un mapa, saber si un mueble cabe o entender el dibujo de una casa.",
+      "va": "Llegir una escala servix per a moure's amb un mapa, saber si un moble cap o entendre el dibuix d'una casa.",
+      "en": "Reading a scale helps you find your way with a map, know whether furniture will fit or understand the drawing of a house.",
+      "fr": "Lire une échelle sert à se repérer sur une carte, à savoir si un meuble rentre ou à comprendre le dessin d'une maison.",
+      "ar": "قراءة مقياس الرسم تفيد في التنقّل بخريطة، ومعرفة هل يتّسع المكان لقطعة أثاث، وفهم رسم منزل."
+    },
+    "aviso": {
+      "es": "Tijeras siempre con cuidado. Para medir en alto, que lo haga una persona adulta.",
+      "va": "Les tisores, sempre amb compte. Per a mesurar en alt, que ho faça una persona adulta.",
+      "en": "Take care with scissors. Leave measuring up high to an adult.",
+      "fr": "Attention avec les ciseaux. Pour mesurer en hauteur, laissez faire un adulte.",
+      "ar": "استعملوا المقصّ بحذر، واتركوا القياس في الأماكن العالية لشخص بالغ."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "En un plano, 1 cm son 50 cm de verdad. La cama mide 4 cm en el plano. ¿Cuántos metros mide?",
+        "va": "En un plànol, 1 cm són 50 cm de veritat. El llit fa 4 cm en el plànol. Quants metres fa?",
+        "en": "On a plan, 1 cm is 50 cm in real life. The bed is 4 cm long on the plan. How many metres long is it?",
+        "fr": "Sur un plan, 1 cm vaut 50 cm en vrai. Le lit mesure 4 cm sur le plan. Combien de mètres mesure-t-il ?",
+        "ar": "في مخطط، كل 1 سم يساوي 50 سم في الواقع. طول السرير في المخطط 4 سم. كم مترًا طوله؟"
+      },
+      "pista": {
+        "es": "Cada centímetro del plano es medio metro. ¿Cuántos medios metros hay?",
+        "va": "Cada centímetre del plànol és mig metre. Quants mitjos metres hi ha?",
+        "en": "Each centimetre on the plan is half a metre. How many half metres are there?",
+        "fr": "Chaque centimètre du plan vaut un demi-mètre. Combien de demi-mètres y a-t-il ?",
+        "ar": "كل سنتيمتر في المخطط نصف متر. كم نصف متر لدينا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 × 0,5",
+        "resultado": 2,
+        "unidad": "m",
+        "texto": {
+          "es": "La cama mide 2 m.",
+          "va": "El llit fa 2 m.",
+          "en": "The bed is 2 m long.",
+          "fr": "Le lit mesure 2 m.",
+          "ar": "طول السرير 2 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otro mueble de tu habitación.",
+        "va": "Inventa'n tu una amb un altre moble de la teua habitació.",
+        "en": "Make one up with another piece of furniture in your room.",
+        "fr": "Invente une question avec un autre meuble de ta chambre.",
+        "ar": "لنخترع مسألة عن قطعة أثاث أخرى في الغرفة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una pared mide 3,5 m. En un plano donde 1 cm son 0,5 m, ¿cuántos centímetros se dibujan?",
+        "va": "Una paret fa 3,5 m. En un plànol on 1 cm són 0,5 m, quants centímetres es dibuixen?",
+        "en": "A wall is 3,5 m long. On a plan where 1 cm is 0,5 m, how many centimetres do you draw?",
+        "fr": "Un mur mesure 3,5 m. Sur un plan où 1 cm vaut 0,5 m, combien de centimètres dessine-t-on ?",
+        "ar": "طول جدار 3,5 م. في مخطط كل 1 سم فيه يساوي 0,5 م، كم سنتيمترًا نرسم؟"
+      },
+      "pista": {
+        "es": "¿Cuántos trozos de medio metro caben en la pared?",
+        "va": "Quants trossos de mig metre caben en la paret?",
+        "en": "How many half-metre pieces fit along the wall?",
+        "fr": "Combien de morceaux d'un demi-mètre tiennent dans le mur ?",
+        "ar": "كم قطعة طولها نصف متر تتّسع على الجدار؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3,5 : 0,5",
+        "resultado": 7,
+        "unidad": "cm",
+        "texto": {
+          "es": "Se dibujan 7 cm.",
+          "va": "Es dibuixen 7 cm.",
+          "en": "You draw 7 cm.",
+          "fr": "On dessine 7 cm.",
+          "ar": "نرسم 7 سم."
+        }
+      },
+      "inventala": {
+        "es": "Mide algo de casa y pregunta cuánto ocuparía en el plano.",
+        "va": "Mesura alguna cosa de casa i pregunta quant ocuparia en el plànol.",
+        "en": "Measure something at home and ask how long it would be on the plan.",
+        "fr": "Mesure un objet de la maison et demande sa longueur sur le plan.",
+        "ar": "لنقس شيئًا في البيت ونسأل كم يشغل في المخطط."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "En un mapa, 1 cm son 2 km. Entre dos pueblos hay 6,5 cm en línea recta. ¿Cuántos kilómetros son?",
+        "va": "En un mapa, 1 cm són 2 km. Entre dos pobles hi ha 6,5 cm en línia recta. Quants quilòmetres són?",
+        "en": "On a map, 1 cm is 2 km. Two villages are 6,5 cm apart in a straight line. How many kilometres is that?",
+        "fr": "Sur une carte, 1 cm vaut 2 km. Deux villages sont à 6,5 cm l'un de l'autre en ligne droite. Combien de kilomètres cela fait-il ?",
+        "ar": "على خريطة، كل 1 سم يساوي 2 كم. المسافة المستقيمة بين قريتين 6,5 سم. كم كيلومترًا تساوي؟"
+      },
+      "pista": {
+        "es": "¿Cuántos kilómetros son 6 cm? ¿Y el medio centímetro que queda?",
+        "va": "Quants quilòmetres són 6 cm? I el mig centímetre que queda?",
+        "en": "How many kilometres is 6 cm? And the half centimetre left over?",
+        "fr": "Combien de kilomètres font 6 cm ? Et le demi-centimètre qui reste ?",
+        "ar": "كم كيلومترًا تساوي 6 سم؟ وماذا عن نصف السنتيمتر الباقي؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6,5 × 2",
+        "resultado": 13,
+        "unidad": "km",
+        "texto": {
+          "es": "Son 13 km.",
+          "va": "Són 13 km.",
+          "en": "That is 13 km.",
+          "fr": "Cela fait 13 km.",
+          "ar": "المسافة 13 كم."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de un mapa de excursión con otra escala.",
+        "va": "Inventa'n tu una d'un mapa d'excursió amb una altra escala.",
+        "en": "Make one up about a hiking map with a different scale.",
+        "fr": "Invente une question avec une carte de randonnée à une autre échelle.",
+        "ar": "لنخترع مسألة عن خريطة رحلة بمقياس آخر."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 8,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para recordar las coordenadas: un barco está en el punto {{(−2, 5)}} y baja 8 cuadritos en vertical. ¿En qué punto queda?",
+        "va": "Per a recordar les coordenades (coordenadas): un vaixell està en el punt {{(−2, 5)}} i baixa 8 quadrets en vertical. En quin punt queda?",
+        "en": "Let's remember coordinates (coordenadas): a ship is at the point {{(−2, 5)}} and moves 8 squares straight down. Which point does it end up at?",
+        "fr": "Pour se souvenir des coordonnées (coordenadas) : un bateau est au point {{(−2, 5)}} et descend de 8 carreaux à la verticale. À quel point arrive-t-il ?",
+        "ar": "لنتذكّر الإحداثيات (coordenadas): سفينة في النقطة {{(−2, 5)}} تنزل 8 مربّعات عموديًّا. في أي نقطة تصبح؟"
+      },
+      "pista": {
+        "es": "Dibuja los ejes. Al bajar, ¿cuál de los dos números cambia? Cuenta primero hasta el eje.",
+        "va": "Dibuixa els eixos. En baixar, quin dels dos nombres canvia? Compta primer fins a l'eix.",
+        "en": "Draw the axes. When it moves down, which of the two numbers changes? Count to the axis first.",
+        "fr": "Dessine les axes. En descendant, lequel des deux nombres change ? Compte d'abord jusqu'à l'axe.",
+        "ar": "لنرسم المحورين. عند النزول، أي العددين يتغيّر؟ لنعدّ أولًا حتى المحور."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 - 8",
+        "resultado": -3,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Queda en {{(−2, −3)}}.",
+          "va": "Queda en {{(−2, −3)}}.",
+          "en": "It ends up at {{(−2, −3)}}.",
+          "fr": "Il arrive en {{(−2, −3)}}.",
+          "ar": "تصبح في {{(−2, −3)}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un barco que cruce uno de los ejes.",
+        "va": "Inventa'n tu una amb un vaixell que creue un dels eixos.",
+        "en": "Make one up with a ship that crosses one of the axes.",
+        "fr": "Invente une question avec un bateau qui traverse un des axes.",
+        "ar": "لنخترع مسألة عن سفينة تعبر أحد المحورين."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Si dibujas la misma habitación con 1 cm para 1 m, ¿el plano sale más grande o más pequeño que con 1 cm para 50 cm? Convénceme.",
+        "va": "Si dibuixes la mateixa habitació amb 1 cm per a 1 m, el plànol ix més gran o més menut que amb 1 cm per a 50 cm? Convenç-me.",
+        "en": "If you draw the same room with 1 cm for 1 m, does the plan come out bigger or smaller than with 1 cm for 50 cm? Convince me.",
+        "fr": "Si tu dessines la même pièce avec 1 cm pour 1 m, le plan sera-t-il plus grand ou plus petit qu'avec 1 cm pour 50 cm ? Convaincs-moi.",
+        "ar": "إذا رسمنا الغرفة نفسها بمقياس 1 سم لكل 1 م، هل يكون المخطط أكبر أم أصغر مما لو كان 1 سم لكل 50 سم؟ أقنعوني."
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, dibujad con las dos escalas una sola pared de 4 m.",
+        "va": "Si no sap com començar, dibuixeu amb les dues escales una sola paret de 4 m.",
+        "en": "If they don't know how to start, draw a single 4 m wall at both scales.",
+        "fr": "Si votre enfant ne sait pas comment commencer, dessinez un seul mur de 4 m aux deux échelles.",
+        "ar": "إذا صعُبت البداية، ارسموا بالمقياسين جدارًا واحدًا طوله 4 م."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Más pequeño: cada lado mide la mitad. Vale si lo explica con una pared o con un dibujo. Podéis preguntar: «¿Caben dos planos pequeños dentro del grande?, ¿o más?».",
+          "va": "Més menut: cada costat fa la meitat. Val si ho explica amb una paret o amb un dibuix. Podeu preguntar: «Caben dos plànols menuts dins del gran?, o més?».",
+          "en": "Smaller: each side is half as long. It works if they explain it with a wall or a drawing. You can ask: “Do two small plans fit inside the big one, or more?”.",
+          "fr": "Plus petit : chaque côté mesure la moitié. L'idée y est si votre enfant l'explique avec un mur ou un dessin. Vous pouvez demander : « Deux petits plans tiennent-ils dans le grand, ou davantage ? ».",
+          "ar": "أصغر: طول كل ضلع نصف ما كان. يكفي أن يُشرح ذلك بجدار أو برسم. ويمكنكم أن تسألوا: «هل يتّسع المخطط الكبير لمخططين صغيرين أم لأكثر؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "e9edbfc121c0"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "e9edbfc121c0"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "e9edbfc121c0"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "e9edbfc121c0"
+      }
+    }
+  }
+}

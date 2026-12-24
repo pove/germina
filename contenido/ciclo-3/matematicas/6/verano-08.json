@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.v08",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "verano": 8,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Flores con compás",
+    "va": "Flors amb compàs",
+    "en": "Compass flowers",
+    "fr": "Fleurs au compas",
+    "ar": "زهور بالفرجار"
+  },
+  "objetivo": {
+    "es": "En verano, dibujar la flor de seis pétalos con un compás deja descubrir el hexágono que esconde y mirar sus simetrías y giros.",
+    "va": "A l'estiu, dibuixar la flor de sis pètals amb un compàs deixa descobrir l'hexàgon que amaga i mirar les seues simetries (simetrías) i girs.",
+    "en": "In summer, drawing the six-petal flower with a pair of compasses lets them discover the hexagon hidden inside and look at its symmetries (simetrías) and turns.",
+    "fr": "En été, dessiner la fleur à six pétales au compas permet de découvrir l'hexagone qu'elle cache et d'observer ses symétries (simetrías) et ses rotations.",
+    "ar": "في الصيف، يتيح رسم الزهرة ذات البتلات الست بالفرجار اكتشاف السداسي المختبئ فيها وملاحظة تناظراتها (simetrías) ودوراناتها."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿qué crees que va a salir antes de unir los puntos?». Después, que os enseñe dónde ve algo que se repite.",
+    "va": "Pregunteu «què creus que eixirà abans d'unir els punts?». Després, que vos ensenye on veu alguna cosa que es repetix.",
+    "en": "Ask “What do you think will appear before you join the points?”. Then have them show you where they see something repeating.",
+    "fr": "Demandez « qu'est-ce qui va apparaître, à ton avis, avant de relier les points ? ». Ensuite, que votre enfant vous montre ce qui se répète.",
+    "ar": "اسألوا: «ماذا تظنّون أنه سيظهر قبل وصل النقاط؟». ثم دعوهم يُرونكم أين يرون شيئًا يتكرّر."
+  },
+  "saberes": [
+    "matematicas.geometria.circunferencia",
+    "matematicas.geometria.transformaciones",
+    "matematicas.geometria.usos"
+  ],
+  "criterios": [
+    "matematicas.c3.7.2",
+    "matematicas.c3.5.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La flor de seis pétalos",
+      "va": "La flor de sis pètals",
+      "en": "The six-petal flower",
+      "fr": "La fleur à six pétales",
+      "ar": "الزهرة ذات البتلات الست"
+    },
+    "material": [
+      {
+        "es": "Un compás (o un lápiz atado a una cuerda)",
+        "va": "Un compàs (o un llapis lligat a una corda)",
+        "en": "A pair of compasses (or a pencil tied to a string)",
+        "fr": "Un compas (ou un crayon attaché à une ficelle)",
+        "ar": "فرجار (أو قلم مربوط بخيط)"
+      },
+      {
+        "es": "Papel",
+        "va": "Paper",
+        "en": "Paper",
+        "fr": "Du papier",
+        "ar": "ورق"
+      },
+      {
+        "es": "Regla y lápices de colores",
+        "va": "Regle i llapis de colors",
+        "en": "A ruler and colouring pencils",
+        "fr": "Une règle et des crayons de couleur",
+        "ar": "مسطرة وأقلام تلوين"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "compas",
+        "texto": {
+          "es": "Dibujad un círculo. Sin cambiar la abertura, pinchad en un punto del borde y trazad un arco que cruce el círculo de lado a lado.",
+          "va": "Dibuixeu un cercle. Sense canviar l'obertura, punxeu en un punt de la vora i traceu un arc que creue el cercle de costat a costat.",
+          "en": "Draw a circle. Without changing the opening, put the point on the edge and draw an arc that crosses the circle from side to side.",
+          "fr": "Tracez un cercle. Sans changer l'écartement, piquez sur le bord et tracez un arc qui traverse le cercle d'un côté à l'autre.",
+          "ar": "ارسموا دائرة. ودون تغيير فتحة الفرجار، ضعوا سنّه على نقطة من الحافة وارسموا قوسًا يقطع الدائرة من جهة إلى أخرى."
+        }
+      },
+      {
+        "pictograma": "formas",
+        "texto": {
+          "es": "Poned la punta donde el arco corta el borde y haced otro. Antes de seguir, decid cuántas veces podréis repetirlo hasta volver al principio.",
+          "va": "Poseu la punta on l'arc talla la vora i feu-ne un altre. Abans de continuar, digueu quantes vegades podreu repetir-ho fins a tornar al principi.",
+          "en": "Put the point where the arc cuts the edge and draw another. Before going on, say how many times you can repeat this before you are back at the start.",
+          "fr": "Placez la pointe là où l'arc coupe le bord et tracez-en un autre. Avant de continuer, dites combien de fois vous pourrez recommencer avant de revenir au départ.",
+          "ar": "ضعوا السنّ حيث يقطع القوس الحافة وارسموا قوسًا آخر. قبل المتابعة، قولوا كم مرة يمكن تكرار ذلك حتى نعود إلى البداية."
+        }
+      },
+      {
+        "pictograma": "regla",
+        "texto": {
+          "es": "Unid con la regla los seis puntos del borde, uno tras otro. Medid los lados y comparadlos con la abertura del compás.",
+          "va": "Uniu amb el regle els sis punts de la vora, un darrere de l'altre. Mesureu els costats i compareu-los amb l'obertura del compàs.",
+          "en": "Join the six points on the edge one after another with the ruler. Measure the sides and compare them with the opening of the compasses.",
+          "fr": "Reliez à la règle les six points du bord, l'un après l'autre. Mesurez les côtés et comparez-les à l'écartement du compas.",
+          "ar": "صِلوا بالمسطرة النقاط الست على الحافة واحدة تلو الأخرى. قيسوا الأضلاع وقارنوها بفتحة الفرجار."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Coloread la flor para que quede igual al girarla. ¿Qué giro hace que coincida?",
+          "va": "Pinteu la flor perquè quede igual en girar-la. Quin gir fa que coincidisca?",
+          "en": "Colour the flower so that it still looks the same when turned. What turn makes it match?",
+          "fr": "Coloriez la fleur pour qu'elle reste pareille en tournant. Quelle rotation la fait coïncider ?",
+          "ar": "لوّنوا الزهرة بحيث تبقى كما هي عند تدويرها. ما الدوران الذي يجعلها تتطابق؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Dibujad la flor a medias: una persona sujeta la punta y otra gira el lápiz. Después, coloread los pétalos con dos colores.",
+      "va": "Dibuixeu la flor a mitges: una persona subjecta la punta i una altra gira el llapis. Després, pinteu els pètals amb dos colors.",
+      "en": "Draw the flower in pairs: one person holds the point still and the other turns the pencil. Then colour the petals in two colours.",
+      "fr": "Dessinez la fleur à deux : une personne tient la pointe et l'autre fait tourner le crayon. Puis coloriez les pétales en deux couleurs.",
+      "ar": "ارسموا الزهرة بالتعاون: شخص يثبّت السنّ وآخر يدير القلم. ثم لوّنوا البتلات بلونين."
+    },
+    "masDificil": {
+      "es": "Seguid haciendo círculos desde cada punto nuevo para cubrir la hoja. ¿Qué figuras aparecen?",
+      "va": "Continueu fent cercles des de cada punt nou per a cobrir el full. Quines figures apareixen?",
+      "en": "Keep drawing circles from every new point to cover the page. What shapes appear?",
+      "fr": "Continuez à tracer des cercles à partir de chaque nouveau point pour couvrir la feuille. Quelles figures apparaissent ?",
+      "ar": "واصلوا رسم دوائر من كل نقطة جديدة حتى تغطّوا الورقة. ما الأشكال التي تظهر؟"
+    },
+    "paraQueSirve": {
+      "es": "Con solo un compás se construyen figuras exactas. Aparecen en rosetones, mosaicos y logotipos, y dejan ver cómo se relacionan círculo y polígono.",
+      "va": "Només amb un compàs es construïxen figures exactes. Apareixen en rosetons, mosaics i logotips, i deixen veure com es relacionen cercle i polígon.",
+      "en": "With just a pair of compasses you can build exact shapes. They appear in rose windows, mosaics and logos, and show how circles and polygons are linked.",
+      "fr": "Avec un simple compas, on construit des figures exactes. On les retrouve dans les rosaces, les mosaïques et les logos, et elles relient cercle et polygone.",
+      "ar": "بالفرجار وحده تُبنى أشكال دقيقة. نجدها في النوافذ الوردية والفسيفساء والشعارات، وتبيّن العلاقة بين الدائرة والمضلّع."
+    },
+    "aviso": {
+      "es": "El compás pincha: usadlo con cuidado y con algo debajo del papel.",
+      "va": "El compàs punxa: feu-lo servir amb compte i amb alguna cosa davall del paper.",
+      "en": "The compass point is sharp: use it carefully, with something under the paper.",
+      "fr": "La pointe du compas pique : utilisez-le avec soin, avec quelque chose sous la feuille.",
+      "ar": "سنّ الفرجار حادّ: استعملوه بحذر وضعوا شيئًا تحت الورقة."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Has dibujado un hexágono regular con el compás abierto 5 cm. ¿Cuánto mide todo su borde?",
+        "va": "Has dibuixat un hexàgon regular amb el compàs obert 5 cm. Quant mesura tota la seua vora?",
+        "en": "You have drawn a regular hexagon with the compasses opened to 5 cm. How long is its whole outline?",
+        "fr": "Tu as tracé un hexagone régulier avec le compas ouvert à 5 cm. Quelle est la longueur de tout son contour ?",
+        "ar": "رسمتم سداسيًا منتظمًا بفرجار فتحته 5 سم. ما طول محيطه كله؟"
+      },
+      "pista": {
+        "es": "Compara un lado del hexágono con la abertura del compás.",
+        "va": "Compara un costat de l'hexàgon amb l'obertura del compàs.",
+        "en": "Compare one side of the hexagon with the opening of the compasses.",
+        "fr": "Compare un côté de l'hexagone avec l'écartement du compas.",
+        "ar": "لنقارن ضلعًا من السداسي بفتحة الفرجار."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 × 5",
+        "resultado": 30,
+        "unidad": "cm",
+        "texto": {
+          "es": "Mide 30 cm.",
+          "va": "Mesura 30 cm.",
+          "en": "It is 30 cm.",
+          "fr": "Il mesure 30 cm.",
+          "ar": "طوله 30 سم."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otra abertura del compás.",
+        "va": "Inventa'n tu una amb una altra obertura del compàs.",
+        "en": "Make one up with another opening of the compasses.",
+        "fr": "Invente une question avec un autre écartement.",
+        "ar": "لنخترع مسألة بفتحة أخرى للفرجار."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Cuántos ejes de simetría tiene la flor de seis pétalos sin colorear? Estímalo y después búscalos doblando el papel.",
+        "va": "Quants eixos de simetria té la flor de sis pètals sense pintar? Estima-ho i després busca'ls doblegant el paper.",
+        "en": "How many lines of symmetry does the uncoloured six-petal flower have? Estimate, then find them by folding the paper.",
+        "fr": "Combien d'axes de symétrie la fleur à six pétales non coloriée a-t-elle ? Estime, puis cherche-les en pliant la feuille.",
+        "ar": "كم محور تناظر للزهرة ذات البتلات الست قبل تلوينها؟ قدّروا ثم ابحثوا عنها بطيّ الورقة."
+      },
+      "pista": {
+        "es": "Algunos pliegues pasan por dos pétalos y otros, entre ellos.",
+        "va": "Alguns plecs passen per dos pètals i altres, entre ells.",
+        "en": "Some folds go through two petals and others go between them.",
+        "fr": "Certains plis passent par deux pétales, d'autres entre eux.",
+        "ar": "بعض الطيّات تمر ببتلتين وبعضها يمر بين البتلات."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Tiene 6: tres pasan por pétalos opuestos y tres entre pétalos.",
+          "va": "En té 6: tres passen per pètals oposats i tres entre pètals.",
+          "en": "It has 6: three go through opposite petals and three go between petals.",
+          "fr": "Elle en a 6 : trois passent par des pétales opposés et trois entre les pétales.",
+          "ar": "لها 6 محاور: ثلاثة تمر ببتلتين متقابلتين وثلاثة بين البتلات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una flor con otro número de pétalos y busca sus ejes.",
+        "va": "Inventa tu una flor amb un altre nombre de pètals i busca'n els eixos.",
+        "en": "Invent a flower with another number of petals and find its lines of symmetry.",
+        "fr": "Invente une fleur avec un autre nombre de pétales et cherche ses axes.",
+        "ar": "لنبتكر زهرة بعدد آخر من البتلات ونبحث عن محاورها."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Los seis pétalos están repartidos por igual en una vuelta de 360 grados. ¿Cuántos grados hay de un pétalo al siguiente?",
+        "va": "Els sis pètals estan repartits per igual en una volta de 360 graus. Quants graus hi ha d'un pètal al següent?",
+        "en": "The six petals are spread evenly round a full turn of 360 degrees. How many degrees are there from one petal to the next?",
+        "fr": "Les six pétales sont répartis régulièrement sur un tour de 360 degrés. Combien de degrés y a-t-il d'un pétale au suivant ?",
+        "ar": "البتلات الست موزّعة بالتساوي على دورة كاملة قدرها 360 درجة. كم درجة بين بتلة والتي تليها؟"
+      },
+      "pista": {
+        "es": "Reparte la vuelta entera entre los huecos que hay.",
+        "va": "Repartix la volta sencera entre els buits que hi ha.",
+        "en": "Share the full turn among the gaps.",
+        "fr": "Partage le tour complet entre les écarts.",
+        "ar": "لنوزّع الدورة الكاملة على الفراغات."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "360 : 6",
+        "resultado": 60,
+        "unidad": "grados",
+        "texto": {
+          "es": "Hay 60 grados.",
+          "va": "Hi ha 60 graus.",
+          "en": "There are 60 degrees.",
+          "fr": "Il y a 60 degrés.",
+          "ar": "بينهما 60 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una flor de ocho pétalos.",
+        "va": "Inventa'n tu una amb una flor de huit pètals.",
+        "en": "Make one up with an eight-petal flower.",
+        "fr": "Invente une question avec une fleur à huit pétales.",
+        "ar": "لنخترع مسألة عن زهرة بثماني بتلات."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 25,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: una bandeja redonda tiene 20 cm de radio. Con {{π ≈ 3,14}}, ¿cuál es su área, más o menos?",
+        "va": "Per a recordar: una safata redona té 20 cm de radi. Amb {{π ≈ 3,14}}, quina és la seua àrea, més o menys?",
+        "en": "Let's remember: a round tray has a radius of 20 cm. With {{π ≈ 3,14}}, roughly what is its area?",
+        "fr": "Pour se souvenir : un plateau rond a 20 cm de rayon. Avec {{π ≈ 3,14}}, quelle est à peu près son aire ?",
+        "ar": "لنتذكّر: صينية دائرية نصف قطرها 20 سم. باعتبار {{π ≈ 3,14}}، ما مساحتها تقريبًا؟"
+      },
+      "pista": {
+        "es": "¿Cuántos cuadrados de 20 cm de lado, y un poco más, hacen falta para igualar el círculo?",
+        "va": "Quants quadrats de 20 cm de costat, i una mica més, fan falta per a igualar el cercle?",
+        "en": "How many squares with 20 cm sides, and a bit more, does it take to match the circle?",
+        "fr": "Combien de carrés de 20 cm de côté, et un peu plus, faut-il pour égaler le disque ?",
+        "ar": "كم مربّعًا ضلعه 20 سم، وزيادة قليلة، نحتاج لنساوي الدائرة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3,14 × 20²",
+        "resultado": 1256,
+        "unidad": "cm2",
+        "texto": {
+          "es": "Unos 1256 cm².",
+          "va": "Uns 1256 cm².",
+          "en": "About 1256 cm².",
+          "fr": "Environ 1256 cm².",
+          "ar": "نحو 1256 سم²."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un plato o una tapa que midas en casa.",
+        "va": "Inventa'n tu una amb un plat o una tapa que mesures a casa.",
+        "en": "Make one up with a plate or a lid you measure at home.",
+        "fr": "Invente une question avec une assiette ou un couvercle que tu mesures chez toi.",
+        "ar": "لنخترع مسألة عن صحن أو غطاء نقيسه في البيت."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué, con la misma abertura, caben justo seis arcos alrededor del círculo? Explícamelo uniendo cada punto con el centro.",
+        "va": "Per què, amb la mateixa obertura, caben just sis arcs al voltant del cercle? Explica-m'ho unint cada punt amb el centre.",
+        "en": "With the same opening, why do exactly six arcs fit round the circle? Explain it by joining each point to the centre.",
+        "fr": "Pourquoi, avec le même écartement, tient-il exactement six arcs autour du cercle ? Explique-le en reliant chaque point au centre.",
+        "ar": "لماذا تتسع حافة الدائرة لستة أقواس بالضبط بالفتحة نفسها؟ اشرحوا بوصل كل نقطة بالمركز."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Cuánto miden los tres lados de uno de esos triángulos?».",
+        "va": "Si no sap per on començar: «Quant mesuren els tres costats d'un d'eixos triangles?».",
+        "en": "If they don't know where to start: “How long are the three sides of one of those triangles?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Combien mesurent les trois côtés d'un de ces triangles ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «ما أطوال الأضلاع الثلاثة لأحد تلك المثلثات؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que salen triángulos de tres lados iguales y seis llenan la vuelta. Podéis preguntar: «¿Cuánto mide cada ángulo del centro?».",
+          "va": "Val si veu que ixen triangles de tres costats iguals i que sis omplin la volta. Podeu preguntar: «Quant mesura cada angle del centre?».",
+          "en": "It works if they see triangles with three equal sides, and six of them fill the turn. You can ask: “How big is each angle at the centre?”.",
+          "fr": "L'idée y est si votre enfant voit des triangles à trois côtés égaux, dont six remplissent le tour. Demandez : « Combien mesure chaque angle au centre ? ».",
+          "ar": "يكفي أن يلاحظوا ظهور مثلثات متساوية الأضلاع، وأن ستة منها تملأ الدورة. ويمكنكم أن تسألوا: «ما قياس كل زاوية عند المركز؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "ba549c962584"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "ba549c962584"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "ba549c962584"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "ba549c962584"
+      }
+    }
+  }
+}

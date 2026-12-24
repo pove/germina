@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s07",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 7,
+  "tipo": "tema",
+  "titulo": {
+    "es": "¿Y lo que sobra?",
+    "va": "I el que sobra?",
+    "en": "And what about the remainder?",
+    "fr": "Et ce qui reste ?",
+    "ar": "وماذا عن الباقي؟"
+  },
+  "objetivo": {
+    "es": "Esta semana piensan qué hacer con lo que sobra al dividir: unas veces pide uno más, otras se deja fuera y otras se puede seguir repartiendo.",
+    "va": "Aquesta setmana pensen què fer amb el que sobra en dividir: unes vegades demana un més, altres es deixa fora i altres es pot continuar repartint.",
+    "en": "This week they think about what to do with the remainder (resto): sometimes it calls for one more, sometimes it is left out and sometimes it can still be shared.",
+    "fr": "Cette semaine, on réfléchit à ce qu'on fait du reste (resto) : parfois il demande un de plus, parfois on le laisse, parfois on peut encore le partager.",
+    "ar": "هذا الأسبوع يفكّرون ماذا نفعل بالباقي (resto): أحيانًا يقتضي واحدًا إضافيًا، وأحيانًا نتركه، وأحيانًا يمكن توزيعه."
+  },
+  "comoAyudar": {
+    "es": "Antes de la cuenta, preguntad «¿qué está pasando en la historia?». Y después: «¿qué hacemos con lo que sobra?, ¿por qué?».",
+    "va": "Abans del compte, pregunteu «què està passant en la història?». I després: «què fem amb el que sobra?, per què?».",
+    "en": "Before calculating, ask “What is happening in the story?”. Then: “What do we do with what is left over, and why?”.",
+    "fr": "Avant le calcul, demandez « que se passe-t-il dans l'histoire ? ». Puis : « que fait-on de ce qui reste, et pourquoi ? ».",
+    "ar": "قبل الحساب، اسألوا: «ماذا يحدث في القصة؟». وبعده: «ماذا نفعل بما يبقى؟ ولماذا؟»."
+  },
+  "saberes": [
+    "matematicas.operaciones.producto-cociente",
+    "matematicas.fracciones.perseverancia"
+  ],
+  "criterios": [
+    "matematicas.c3.1.3",
+    "matematicas.c3.3.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Coches para la excursión",
+      "va": "Cotxes per a l'excursió",
+      "en": "Cars for the trip",
+      "fr": "Des voitures pour la sortie",
+      "ar": "سيارات للرحلة"
+    },
+    "material": [
+      {
+        "es": "41 legumbres",
+        "va": "41 llegums",
+        "en": "41 dried beans or chickpeas",
+        "fr": "41 légumes secs",
+        "ar": "41 حبة من البقوليات"
+      },
+      {
+        "es": "11 tapas o redondeles de papel",
+        "va": "11 taps o cercles de paper",
+        "en": "11 lids or paper circles",
+        "fr": "11 couvercles ou ronds de papier",
+        "ar": "11 غطاءً أو دائرة من الورق"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "legumbres",
+        "texto": {
+          "es": "Las legumbres son viajeros y las tapas, coches con sitio para 4. Contad 23 viajeros y decid cuántos coches harán falta.",
+          "va": "Els llegums són viatgers i els taps, cotxes amb lloc per a 4. Compteu 23 viatgers i digueu quants cotxes faran falta.",
+          "en": "The beans are travellers and the lids are cars with room for 4. Count out 23 travellers and say how many cars you will use.",
+          "fr": "Les légumes secs sont les voyageurs et les couvercles des voitures de 4 places. Comptez 23 voyageurs et dites combien de voitures vous prendrez.",
+          "ar": "الحبات هي المسافرون والأغطية سيارات تتسع لـ 4. عدّوا 23 مسافرًا وقولوا كم سيارة نحتاج."
+        }
+      },
+      {
+        "pictograma": "manos",
+        "texto": {
+          "es": "Llenad los coches. ¿Cuántos van llenos? ¿Cuántos viajeros sobran y qué hacéis con ellos?",
+          "va": "Ompliu els cotxes. Quants van plens? Quants viatgers sobren i què feu amb ells?",
+          "en": "Fill the cars. How many are full? How many travellers are left and what do you do with them?",
+          "fr": "Remplissez les voitures. Combien sont pleines ? Combien de voyageurs reste-t-il et que faites-vous d'eux ?",
+          "ar": "املؤوا السيارات. كم سيارة امتلأت؟ وكم مسافرًا بقي وماذا تفعلون بهم؟"
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Repetid con 34 y con 41 viajeros. Apuntad cada reparto así: {{23 = 5 × 4 + 3}}.",
+          "va": "Repetiu-ho amb 34 i amb 41 viatgers. Apunteu cada repartiment així: {{23 = 5 × 4 + 3}}.",
+          "en": "Repeat with 34 and with 41 travellers. Write each sharing out like this: {{23 = 5 × 4 + 3}}.",
+          "fr": "Recommencez avec 34 puis 41 voyageurs. Notez chaque partage ainsi : {{23 = 5 × 4 + 3}}.",
+          "ar": "أعيدوا ذلك مع 34 ثم 41 مسافرًا. اكتبوا كل توزيع هكذا: {{23 = 5 × 4 + 3}}."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Y si fueran 23 yogures en paquetes de 4? ¿O 23 € a repartir entre 4 personas? Decid qué pasa en cada caso con lo que sobra.",
+          "va": "I si foren 23 iogurts en paquets de 4? O 23 € per a repartir entre 4 persones? Digueu què passa en cada cas amb el que sobra.",
+          "en": "What if it were 23 yoghurts in packs of 4? Or 23 € shared between 4 people? Say what happens to the leftovers in each case.",
+          "fr": "Et si c'étaient 23 yaourts en paquets de 4 ? Ou 23 € à partager entre 4 personnes ? Dites ce que devient le reste dans chaque cas.",
+          "ar": "وماذا لو كانت 23 علبة زبادي في رزم من 4؟ أو 23 € تُقسم على 4 أشخاص؟ قولوا ماذا يحدث للباقي في كل حالة."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Empezad con 9 y con 14 viajeros.",
+      "va": "Comenceu amb 9 i amb 14 viatgers.",
+      "en": "Start with 9 and with 14 travellers.",
+      "fr": "Commencez avec 9 puis 14 voyageurs.",
+      "ar": "ابدؤوا بـ 9 مسافرين ثم بـ 14."
+    },
+    "masDificil": {
+      "es": "Si en cada coche caben 5, ¿cuántos coches os ahorráis con 23, con 34 y con 41 viajeros? Decidlo antes de mover las legumbres.",
+      "va": "Si en cada cotxe caben 5, quants cotxes vos estalvieu amb 23, amb 34 i amb 41 viatgers? Digueu-ho abans de moure els llegums.",
+      "en": "If each car takes 5, how many cars do you save with 23, 34 and 41 travellers? Say before moving the beans.",
+      "fr": "Si chaque voiture a 5 places, combien de voitures économisez-vous avec 23, 34 et 41 voyageurs ? Dites-le avant de déplacer les légumes secs.",
+      "ar": "إذا كانت كل سيارة تتسع لـ 5، فكم سيارة توفّرون مع 23 و34 و41 مسافرًا؟ قولوا قبل تحريك الحبات."
+    },
+    "paraQueSirve": {
+      "es": "La misma división puede dar respuestas distintas según la historia. Mirar qué es cada número evita contestar sin pensar.",
+      "va": "La mateixa divisió pot donar respostes diferents segons la història. Mirar què és cada nombre evita respondre sense pensar.",
+      "en": "The same division can lead to different answers depending on the story. Looking at what each number stands for avoids answering without thinking.",
+      "fr": "La même division peut donner des réponses différentes selon l'histoire. Regarder ce que représente chaque nombre évite de répondre sans réfléchir.",
+      "ar": "القسمة نفسها قد تعطي أجوبة مختلفة حسب القصة. والانتباه إلى معنى كل عدد يجنّبنا الإجابة دون تفكير."
+    },
+    "aviso": {
+      "es": "Las legumbres y las tapas son pequeñas: guardadlas lejos de hermanos o hermanas pequeños.",
+      "va": "Els llegums i els taps són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "Beans and lids are small: keep them away from younger brothers and sisters.",
+      "fr": "Les légumes secs et les couvercles sont petits : gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "الحبات والأغطية صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Un grupo de 50 personas va al aeropuerto en taxis de 4 plazas. ¿Cuántos taxis hacen falta para que vayan todas?",
+        "va": "Un grup de 50 persones va a l'aeroport en taxis de 4 places. Quants taxis fan falta perquè vagen totes?",
+        "en": "A group of 50 people goes to the airport in taxis with 4 passenger seats. How many taxis does it take for everyone to go?",
+        "fr": "Un groupe de 50 personnes va à l'aéroport en taxis de 4 places. Combien de taxis doit-on réserver pour que tout le monde parte ?",
+        "ar": "تذهب مجموعة من 50 شخصًا إلى المطار في سيارات أجرة تتسع كل منها لـ 4 ركاب. كم سيارة نحتاج ليذهب الجميع؟"
+      },
+      "pista": {
+        "es": "Cuando hayas llenado todos los taxis que puedas, mira quién se queda en la acera.",
+        "va": "Quan hages omplit tots els taxis que pugues, mira qui es queda a la vorera.",
+        "en": "When you have filled all the taxis you can, see who is still on the pavement.",
+        "fr": "Quand tu as rempli tous les taxis possibles, regarde qui reste sur le trottoir.",
+        "ar": "بعد ملء كل السيارات الممكنة، لننظر من بقي على الرصيف."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(50 - 2) : 4 + 1",
+        "resultado": 13,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hacen falta 13 taxis: con 12 se quedan 2 personas fuera.",
+          "va": "Fan falta 13 taxis: amb 12 es queden 2 persones fora.",
+          "en": "13 taxis: with 12, 2 people are left behind.",
+          "fr": "13 taxis : avec 12, il reste 2 personnes.",
+          "ar": "نحتاج 13 سيارة: مع 12 يبقى شخصان."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que lo que sobra haga pedir uno más.",
+        "va": "Inventa'n tu una en què el que sobra faça demanar-ne un més.",
+        "en": "Make one up where the leftovers mean getting one more.",
+        "fr": "Invente une question où le reste oblige à en prendre un de plus.",
+        "ar": "لنخترع مسألة يجعلنا فيها الباقي نطلب واحدًا إضافيًا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "En una granja hay 100 huevos y se guardan en cajas de 6. ¿Cuántas cajas se llenan del todo?",
+        "va": "En una granja hi ha 100 ous i es guarden en caixes de 6. Quantes caixes s'omplin del tot?",
+        "en": "A farm has 100 eggs and packs them in boxes of 6. How many boxes are completely filled?",
+        "fr": "Une ferme a 100 œufs et les range par boîtes de 6. Combien de boîtes sont entièrement remplies ?",
+        "ar": "في مزرعة 100 بيضة تُوضع في علب من 6. كم علبة تمتلئ تمامًا؟"
+      },
+      "pista": {
+        "es": "Busca en la tabla del 6 y piensa: ¿cuántos huevos hay en 10 cajas?",
+        "va": "Busca en la taula del 6 i pensa: quants ous hi ha en 10 caixes?",
+        "en": "Use the 6 times table: how many eggs are there in 10 boxes?",
+        "fr": "Sers-toi de la table de 6 : combien d'œufs y a-t-il dans 10 boîtes ?",
+        "ar": "لنستعن بجدول ضرب 6: كم بيضة في 10 علب؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(100 - 4) : 6",
+        "resultado": 16,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Se llenan 16 cajas; los 4 huevos que sobran no llenan otra.",
+          "va": "S'omplin 16 caixes; els 4 ous que sobren no n'omplin una altra.",
+          "en": "16 boxes; the 4 eggs left over do not fill another.",
+          "fr": "16 boîtes ; les 4 œufs restants n'en remplissent pas une autre.",
+          "ar": "تمتلئ 16 علبة، والبيضات الأربع الباقية لا تملأ علبة أخرى."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que lo que sobra se quede fuera.",
+        "va": "Inventa'n tu una en què el que sobra es quede fora.",
+        "en": "Make one up where the leftovers are left out.",
+        "fr": "Invente une question où le reste est laissé de côté.",
+        "ar": "لنخترع مسألة يبقى فيها الباقي خارجًا."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Mateo reparte 38 cromos entre 5 amistades, los mismos a cada una y todos los que pueda. ¿Cuántos cromos le quedan sin repartir?",
+        "va": "Mateo repartix 38 cromos entre 5 amistats, els mateixos a cada una i tants com puga. Quants cromos li queden sense repartir?",
+        "en": "Mateo shares 38 cards among 5 friends, the same to each and as many as he can. How many cards are left over?",
+        "fr": "Mateo partage 38 images entre 5 amis et amies, autant à chacun et le plus possible. Combien d'images lui reste-t-il ?",
+        "ar": "يوزّع ماتيو 38 بطاقة صور على 5 أصدقاء وصديقات بالتساوي، أكبر عدد ممكن. كم بطاقة تبقى دون توزيع؟"
+      },
+      "pista": {
+        "es": "¿Cuál es el número de la tabla del 5 más cercano a 38 sin pasarse?",
+        "va": "Quin és el nombre de la taula del 5 més pròxim a 38 sense passar-se?",
+        "en": "Which number in the 5 times table is closest to 38 without going over?",
+        "fr": "Quel nombre de la table de 5 est le plus proche de 38 sans le dépasser ?",
+        "ar": "ما أقرب عدد إلى 38 في جدول ضرب 5 دون أن يتجاوزه؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "38 - 5 × 7",
+        "resultado": 3,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Le quedan 3: {{38 = 5 × 7 + 3}}.",
+          "va": "Li'n queden 3: {{38 = 5 × 7 + 3}}.",
+          "en": "3 are left over: {{38 = 5 × 7 + 3}}.",
+          "fr": "Il lui en reste 3 : {{38 = 5 × 7 + 3}}.",
+          "ar": "تبقى 3 بطاقات: {{38 = 5 × 7 + 3}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que se pregunte justo por lo que sobra.",
+        "va": "Inventa'n tu una en què es pregunte justament pel que sobra.",
+        "en": "Make one up that asks exactly about what is left over.",
+        "fr": "Invente une question qui porte justement sur ce qui reste.",
+        "ar": "لنخترع مسألة يكون السؤال فيها عن الباقي بالذات."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 3,
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Para recordar el orden de las operaciones: tienes 30 € y, con otras dos personas, compras un regalo de 12 € a partes iguales. ¿Cuánto te queda?",
+        "va": "Per a recordar l'orde de les operacions (operaciones): tens 30 € i, amb dues persones més, compreu un regal de 12 € a parts iguals. Quant et queda?",
+        "en": "Let's remember the order of operations (operaciones): you have 30 € and, with two other people, you buy a 12 € present, sharing equally. How much do you have left?",
+        "fr": "Pour se souvenir de l'ordre des opérations (operaciones) : tu as 30 € et, avec deux autres personnes, vous achetez un cadeau de 12 € à parts égales. Combien te reste-t-il ?",
+        "ar": "لنتذكّر ترتيب العمليات (operaciones): معك 30 €، وتشترون أنت وشخصان آخران هدية بـ 12 € بالتساوي. كم يبقى معك؟"
+      },
+      "pista": {
+        "es": "¿Entre cuántas personas se paga el regalo? Calcula tu parte primero.",
+        "va": "Entre quantes persones es paga el regal? Calcula primer la teua part.",
+        "en": "How many people are paying for the present? Work out your share first.",
+        "fr": "Combien de personnes paient le cadeau ? Calcule d'abord ta part.",
+        "ar": "كم شخصًا يدفع ثمن الهدية؟ لنحسب حصتك أولًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "30 - 12 : 3",
+        "resultado": 26,
+        "unidad": "euros",
+        "texto": {
+          "es": "Te quedan 26 €: {{30 − 12 : 3 = 26}}.",
+          "va": "Et queden 26 €: {{30 − 12 : 3 = 26}}.",
+          "en": "You have 26 € left: {{30 − 12 : 3 = 26}}.",
+          "fr": "Il te reste 26 € : {{30 − 12 : 3 = 26}}.",
+          "ar": "يبقى معك 26 €: {{30 − 12 : 3 = 26}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de pagar algo entre varias personas y ver cuánto queda.",
+        "va": "Inventa'n tu una de pagar alguna cosa entre diverses persones i veure quant queda.",
+        "en": "Make one up about several people paying for something and what is left.",
+        "fr": "Invente une question où plusieurs personnes paient quelque chose et il reste de l'argent.",
+        "ar": "لنخترع مسألة يدفع فيها عدة أشخاص ثمن شيء ونرى كم يبقى."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Si sobran viajeros, se pide otro coche; si sobran huevos, no se llena otra caja. ¿Por qué? Explícamelo.",
+        "va": "Si sobren viatgers, es demana un altre cotxe; si sobren ous, no s'omple una altra caixa. Per què? Explica-m'ho.",
+        "en": "If travellers are left over, you get another car; if eggs are left over, you don't fill another box. Why? Explain it to me.",
+        "fr": "S'il reste des voyageurs, on prend une autre voiture ; s'il reste des œufs, on ne remplit pas une autre boîte. Pourquoi ? Explique-le-moi.",
+        "ar": "إذا بقي مسافرون طلبنا سيارة أخرى، وإذا بقي بيض لم نملأ علبة أخرى. لماذا؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Volved a las preguntas: ¿qué se quiere saber en cada una?",
+        "va": "Torneu a les preguntes: què es vol saber en cada una?",
+        "en": "Go back to the questions: what does each one want to know?",
+        "fr": "Revenez aux questions : que cherche-t-on à savoir dans chacune ?",
+        "ar": "عودوا إلى السؤالين: ماذا يُراد معرفته في كل منهما؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si distingue entre que nadie se quede fuera y contar solo lo completo. Podéis pedir: «Ponme un caso en el que lo que sobra se pueda partir».",
+          "va": "Val si distingix entre que ningú es quede fora i comptar només el que està complet. Podeu demanar: «Posa'm un cas en què el que sobra es puga partir».",
+          "en": "It works if they tell apart leaving nobody behind from counting only what is complete. You can ask: “Give me a case where the leftover can be split”.",
+          "fr": "L'idée y est si votre enfant distingue ne laisser personne et ne compter que ce qui est complet. Vous pouvez demander : « Donne-moi un cas où le reste peut se partager ».",
+          "ar": "يكفي أن يميّزوا بين ألا يبقى أحد وبين عدّ الكامل فقط. ويمكنكم أن تطلبوا: «أعطوني حالة يمكن فيها تقسيم الباقي»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "79ef61ff9440"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "79ef61ff9440"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "79ef61ff9440"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "79ef61ff9440"
+      }
+    }
+  }
+}

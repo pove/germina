@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s41",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 41,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Juegos para pensar",
+    "va": "Jocs per a pensar",
+    "en": "Games to make you think",
+    "fr": "Des jeux pour réfléchir",
+    "ar": "ألعاب للتفكير"
+  },
+  "objetivo": {
+    "es": "Esta semana juegan a un juego sin azar, piensan desde el final y descubren una manera de ganar que pueden explicar: una estrategia.",
+    "va": "Aquesta setmana juguen a un joc sense atzar, pensen des del final i descobrixen una manera de guanyar que poden explicar: una estratègia (estrategia).",
+    "en": "This week they play a game with no chance involved, think backwards from the end and discover a way to win that they can explain: a strategy (estrategia).",
+    "fr": "Cette semaine, on joue à un jeu sans hasard, on réfléchit à partir de la fin et on découvre une façon de gagner qu'on peut expliquer : une stratégie (estrategia).",
+    "ar": "هذا الأسبوع يلعبون لعبة لا صدفة فيها، ويفكّرون انطلاقًا من النهاية، ويكتشفون طريقة للفوز يمكنهم شرحها: استراتيجية (estrategia)."
+  },
+  "comoAyudar": {
+    "es": "Jugad de verdad, sin dejaros ganar. Si pierde y se enfada, es normal: preguntad «¿en qué momento cambió la partida?» y echad otra.",
+    "va": "Jugueu de veres, sense deixar-vos guanyar. Si perd i s'enfada, és normal: pregunteu «en quin moment va canviar la partida?» i feu-ne una altra.",
+    "en": "Play for real, without letting them win. It is normal to get cross after losing: ask “When did the game turn?” and play another.",
+    "fr": "Jouez pour de vrai, sans laisser gagner. Il est normal d'être fâché après une défaite : demandez « à quel moment la partie a-t-elle basculé ? » et rejouez.",
+    "ar": "العبوا بجدّ دون أن تتعمّدوا الخسارة. من الطبيعي أن ينزعج من يخسر: اسألوا «متى انقلبت اللعبة؟» وابدؤوا جولة أخرى."
+  },
+  "saberes": [
+    "matematicas.computacional.juegos-estrategia",
+    "matematicas.probabilidad.emociones"
+  ],
+  "criterios": [
+    "matematicas.c3.4.4",
+    "matematicas.c3.6.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La carrera al 21",
+      "va": "La carrera al 21",
+      "en": "The race to 21",
+      "fr": "La course jusqu'à 21",
+      "ar": "السباق إلى 21"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      },
+      {
+        "es": "21 legumbres, si os apetece",
+        "va": "21 llegums, si vos ve de gust",
+        "en": "21 dried beans, if you like",
+        "fr": "21 légumes secs, si vous voulez",
+        "ar": "21 حبة بقول، إن أحببتم"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Jugad por turnos desde 0: cada persona suma 1, 2 o 3 al total y lo dice en voz alta. Gana quien dice 21. Echad tres partidas.",
+          "va": "Jugueu per torns des de 0: cada persona suma 1, 2 o 3 al total i el diu en veu alta. Guanya qui diu 21. Feu tres partides.",
+          "en": "Take turns starting from 0: each person adds 1, 2 or 3 to the total and says it out loud. Whoever says 21 wins. Play three games.",
+          "fr": "Jouez chacun son tour à partir de 0 : on ajoute 1, 2 ou 3 au total et on le dit à voix haute. La personne qui dit 21 gagne. Faites trois parties.",
+          "ar": "العبوا بالتناوب ابتداءً من 0: يضيف كل شخص 1 أو 2 أو 3 إلى المجموع ويقوله بصوت عالٍ. يفوز من يقول 21. العبوا ثلاث جولات."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Pensad desde el final: ¿qué número, si lo decís, hace que podáis llegar a 21 pase lo que pase? ¿Y antes de ese?",
+          "va": "Penseu des del final: quin nombre, si el dieu, fa que pugueu arribar a 21 passe el que passe? I abans d'eixe?",
+          "en": "Think backwards: which number, if you say it, means you can reach 21 whatever happens? And before that one?",
+          "fr": "Réfléchissez à partir de la fin : quel nombre, si vous le dites, vous permet d'arriver à 21 quoi qu'il arrive ? Et avant celui-là ?",
+          "ar": "فكّروا من النهاية: أي عدد إذا قلتموه استطعتم الوصول إلى 21 مهما حدث؟ وما العدد الذي قبله؟"
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Escribid del 1 al 21 y rodead los números que conviene pisar. Jugad otra vez, mirando la lista, y explicad por qué funciona.",
+          "va": "Escriviu de l'1 al 21 i encercleu els nombres que convé xafar. Jugueu una altra vegada, mirant la llista, i expliqueu per què funciona.",
+          "en": "Write the numbers 1 to 21 and circle the ones worth landing on. Play again, looking at the list, and explain why it works.",
+          "fr": "Écrivez les nombres de 1 à 21 et entourez ceux qu'il vaut la peine d'atteindre. Rejouez en regardant la liste et expliquez pourquoi ça marche.",
+          "ar": "اكتبوا الأعداد من 1 إلى 21 وضعوا دائرة حول الأعداد التي يحسُن الوقوف عليها. العبوا مجددًا مع النظر إلى القائمة، واشرحوا لماذا تنجح."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad la carrera al 10 sumando 1 o 2.",
+      "va": "Jugueu la carrera al 10 sumant 1 o 2.",
+      "en": "Play the race to 10, adding 1 or 2.",
+      "fr": "Jouez à la course jusqu'à 10 en ajoutant 1 ou 2.",
+      "ar": "العبوا السباق إلى 10 بإضافة 1 أو 2."
+    },
+    "masDificil": {
+      "es": "Jugad al 30 sumando de 1 a 4. Antes de empezar, decidid: ¿conviene salir primero o segundo?",
+      "va": "Jugueu al 30 sumant d'1 a 4. Abans de començar, decidiu: convé eixir primer o segon?",
+      "en": "Play to 30, adding 1 to 4. Before starting, decide: is it better to go first or second?",
+      "fr": "Jouez jusqu'à 30 en ajoutant de 1 à 4. Avant de commencer, décidez : vaut-il mieux jouer en premier ou en second ?",
+      "ar": "العبوا إلى 30 بإضافة 1 إلى 4. قبل البدء، قرّروا: هل الأفضل أن تبدؤوا أولًا أم ثانيًا؟"
+    },
+    "paraQueSirve": {
+      "es": "Pensar desde el final sirve para planear muchas cosas. Perder una partida también enseña dónde mirar la próxima vez.",
+      "va": "Pensar des del final servix per a planejar moltes coses. Perdre una partida també ensenya on mirar la pròxima vegada.",
+      "en": "Thinking backwards helps with planning many things. Losing a game also shows where to look next time.",
+      "fr": "Réfléchir à partir de la fin aide à préparer beaucoup de choses. Perdre une partie montre aussi où regarder la fois suivante.",
+      "ar": "التفكير من النهاية يفيد في التخطيط لأمور كثيرة. وخسارة جولة تعلّمنا أيضًا أين ننظر في المرة القادمة."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "En la carrera al 21 acabas de decir 17. La otra persona suma 1, 2 o 3. ¿Puedes llegar siempre a 21? Explica los tres casos.",
+        "va": "En la carrera al 21 acabes de dir 17. L'altra persona suma 1, 2 o 3. Pots arribar sempre a 21? Explica els tres casos.",
+        "en": "In the race to 21 you have just said 17. The other person adds 1, 2 or 3. Can you always reach 21? Explain the three cases.",
+        "fr": "Dans la course à 21, tu viens de dire 17. L'autre personne ajoute 1, 2 ou 3. Peux-tu toujours atteindre 21 ? Explique les trois cas.",
+        "ar": "في السباق إلى 21 قلتم للتو 17. يضيف الشخص الآخر 1 أو 2 أو 3. هل يمكنكم دائمًا بلوغ 21؟ اشرحوا الحالات الثلاث."
+      },
+      "pista": {
+        "es": "Escribe qué dice la otra persona en cada caso y cuánto falta desde ahí hasta 21.",
+        "va": "Escriu què diu l'altra persona en cada cas i quant falta des d'ahí fins a 21.",
+        "en": "Write what the other person says in each case and how far it is from there to 21.",
+        "fr": "Écris ce que dit l'autre personne dans chaque cas et combien il manque ensuite pour arriver à 21.",
+        "ar": "لنكتب ما يقوله الشخص الآخر في كل حالة وكم يبقى من هناك إلى 21."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Sí: si dice 18, sumas 3; si dice 19, sumas 2; si dice 20, sumas 1. Preguntad: «¿Cuánto suman entre las dos jugadas?».",
+          "va": "Sí: si diu 18, sumes 3; si diu 19, sumes 2; si diu 20, sumes 1. Pregunteu: «Quant sumen entre les dues jugades?».",
+          "en": "Yes: if they say 18, you add 3; if 19, you add 2; if 20, you add 1. Ask: “How much do the two moves add up to?”.",
+          "fr": "Oui : si l'autre dit 18, on ajoute 3 ; 19, on ajoute 2 ; 20, on ajoute 1. Demandez : « combien font les deux coups ensemble ? ».",
+          "ar": "نعم: إذا قال 18 نضيف 3، وإذا قال 19 نضيف 2، وإذا قال 20 نضيف 1. اسألوا: «كم مجموع الحركتين معًا؟»."
+        }
+      },
+      "inventala": {
+        "es": "Elige tú otro número seguro y pide a alguien que explique por qué lo es.",
+        "va": "Tria tu un altre nombre segur i demana a algú que explique per què ho és.",
+        "en": "Choose another safe number and ask someone to explain why it is safe.",
+        "fr": "Choisis un autre nombre gagnant et demande à quelqu'un d'expliquer pourquoi.",
+        "ar": "لنختر عددًا مضمونًا آخر ونطلب من شخص أن يشرح لماذا هو كذلك."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Juegas la carrera al 10 sumando 1 o 2. ¿Qué número conviene decir justo antes para asegurarte de llegar tú a 10?",
+        "va": "Jugues la carrera al 10 sumant 1 o 2. Quin nombre convé dir just abans per a assegurar-te d'arribar tu a 10?",
+        "en": "You are playing the race to 10, adding 1 or 2. Which number should you say just before, to make sure that you reach 10?",
+        "fr": "Tu joues à la course jusqu'à 10 en ajoutant 1 ou 2. Quel nombre vaut-il mieux dire juste avant pour t'assurer d'atteindre 10 ?",
+        "ar": "تلعبون السباق إلى 10 بإضافة 1 أو 2. أي عدد يحسُن أن تقولوه قبل ذلك مباشرة لتضمنوا أن تبلغوا أنتم 10؟"
+      },
+      "pista": {
+        "es": "Busca un número desde el que la otra persona no pueda llegar a 10, haga lo que haga.",
+        "va": "Busca un nombre des del qual l'altra persona no puga arribar a 10, faça el que faça.",
+        "en": "Look for a number from which the other person cannot reach 10, whatever they do.",
+        "fr": "Cherche un nombre à partir duquel l'autre personne ne peut pas atteindre 10, quoi qu'elle fasse.",
+        "ar": "لنبحث عن عدد لا يستطيع الشخص الآخر انطلاقًا منه أن يبلغ 10 مهما فعل."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 - 3",
+        "resultado": 7,
+        "unidad": "unidades",
+        "texto": {
+          "es": "El 7: la otra persona dice 8 o 9 y tú llegas a 10.",
+          "va": "El 7: l'altra persona diu 8 o 9 i tu arribes a 10.",
+          "en": "7: the other person says 8 or 9 and you reach 10.",
+          "fr": "Le 7 : l'autre personne dit 8 ou 9 et tu atteins 10.",
+          "ar": "العدد 7: يقول الشخص الآخر 8 أو 9 ثم تبلغون 10."
+        }
+      },
+      "inventala": {
+        "es": "Sigue hacia atrás: ¿qué número asegura el 7? Pregúntaselo a alguien.",
+        "va": "Continua cap arrere: quin nombre assegura el 7? Pregunta-ho a algú.",
+        "en": "Keep going backwards: which number guarantees 7? Ask someone.",
+        "fr": "Continue à reculons : quel nombre permet d'assurer le 7 ? Pose la question à quelqu'un.",
+        "ar": "لنتابع إلى الوراء: أي عدد يضمن الوصول إلى 7؟ ولنسأل شخصًا."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Hay 9 botones. Por turnos se cogen 1 o 2 y gana quien coge el último. Si empiezas tú, ¿puedes ganar siempre?",
+        "va": "Hi ha 9 botons. Per torns se n'agafen 1 o 2 i guanya qui agafa l'últim. Si comences tu, pots guanyar sempre?",
+        "en": "There are 9 buttons. Take turns picking up 1 or 2, and whoever takes the last one wins. If you start, can you always win?",
+        "fr": "Il y a 9 boutons. Chacun son tour, on en prend 1 ou 2, et qui prend le dernier gagne. Si tu commences, peux-tu toujours gagner ?",
+        "ar": "هناك 9 أزرار. بالتناوب يأخذ كل لاعب زرًّا أو زرّين، ويفوز من يأخذ الأخير. إذا بدأتم أنتم، هل يمكنكم الفوز دائمًا؟"
+      },
+      "pista": {
+        "es": "Juega con 3 botones y después con 6. ¿Quién gana si las dos personas juegan bien?",
+        "va": "Juga amb 3 botons i després amb 6. Qui guanya si les dues persones juguen bé?",
+        "en": "Try with 3 buttons and then with 6. Who wins if both play well?",
+        "fr": "Essaie avec 3 boutons puis avec 6. Qui gagne si les deux jouent bien ?",
+        "ar": "لنجرّب مع 3 أزرار ثم مع 6. من يفوز إذا أحسن الطرفان اللعب؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No: si la otra persona juega bien, gana. Cuando tú coges 1, coge 2, y al revés: cada ronda salen 3 y {{9 = 3 × 3}}. Probadlo juntos.",
+          "va": "No: si l'altra persona juga bé, guanya. Quan tu n'agafes 1, n'agafa 2, i al revés: cada ronda se'n van 3 i {{9 = 3 × 3}}. Proveu-ho junts.",
+          "en": "No: if the other person plays well, they win. When you take 1 they take 2, and the other way round: 3 go each round and {{9 = 3 × 3}}. Try it together.",
+          "fr": "Non : si l'autre personne joue bien, elle gagne. Quand tu prends 1, elle prend 2, et inversement : 3 partent à chaque tour et {{9 = 3 × 3}}. Essayez ensemble.",
+          "ar": "لا: إذا أحسن الشخص الآخر اللعب فاز. إذا أخذتم 1 أخذ 2، والعكس: تخرج 3 أزرار في كل دورة و{{9 = 3 × 3}}. جرّبوا ذلك معًا."
+        }
+      },
+      "inventala": {
+        "es": "Cambia el número de botones y pregunta a alguien si quiere salir primero.",
+        "va": "Canvia el nombre de botons i pregunta a algú si vol eixir primer.",
+        "en": "Change the number of buttons and ask someone whether they want to go first.",
+        "fr": "Change le nombre de boutons et demande à quelqu'un s'il veut jouer en premier.",
+        "ar": "لنغيّر عدد الأزرار ونسأل شخصًا هل يريد أن يبدأ أولًا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 5,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar: hay 100 legumbres y haces paquetes de 12. ¿Cuántos paquetes completos salen y cuántas legumbres sobran?",
+        "va": "Per a recordar: hi ha 100 llegums i fas paquets de 12. Quants paquets complets ixen i quants llegums sobren?",
+        "en": "Let's remember: there are 100 beans and you make packets of 12. How many full packets do you get and how many beans are left over?",
+        "fr": "Pour se souvenir : il y a 100 légumes secs et tu fais des paquets de 12. Combien de paquets complets obtiens-tu et combien en reste-t-il ?",
+        "ar": "لنتذكّر: لدينا 100 حبة بقول ونصنع منها أكياسًا في كل منها 12. كم كيسًا كاملًا نحصل عليه وكم حبة تبقى؟"
+      },
+      "pista": {
+        "es": "Piensa primero cuántas legumbres gastan 10 paquetes. ¿Te pasas o te quedas corto?",
+        "va": "Pensa primer quants llegums gasten 10 paquets. Et passes o et quedes curt?",
+        "en": "First think how many beans 10 packets would use. Is that too many or too few?",
+        "fr": "Pense d'abord au nombre de légumes secs dans 10 paquets. Est-ce trop ou pas assez ?",
+        "ar": "لنفكّر أولًا كم حبة تحتاج 10 أكياس. هل هي أكثر من اللازم أم أقل؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "100 - 12 × 8",
+        "resultado": 4,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Salen 8 paquetes y sobran 4: {{100 = 12 × 8 + 4}}.",
+          "va": "Ixen 8 paquets i en sobren 4: {{100 = 12 × 8 + 4}}.",
+          "en": "You get 8 packets and 4 are left over: {{100 = 12 × 8 + 4}}.",
+          "fr": "On obtient 8 paquets et il en reste 4 : {{100 = 12 × 8 + 4}}.",
+          "ar": "نحصل على 8 أكياس وتبقى 4 حبات: {{100 = 12 × 8 + 4}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de hacer paquetes en la que sobre algo.",
+        "va": "Inventa'n tu una de fer paquets en què en sobre alguna cosa.",
+        "en": "Make one up about packing where something is left over.",
+        "fr": "Invente une question de paquets où il reste quelque chose.",
+        "ar": "لنخترع مسألة تعبئة يبقى فيها شيء."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Explícame tu truco para la carrera al 21 como si no conociera el juego. ¿Por qué funciona hasta el final?",
+        "va": "Explica'm el teu truc per a la carrera al 21 com si no coneguera el joc. Per què funciona fins al final?",
+        "en": "Explain your trick for the race to 21 as if I did not know the game. Why does it work right to the end?",
+        "fr": "Explique-moi ton astuce pour la course à 21 comme si je ne connaissais pas le jeu. Pourquoi marche-t-elle jusqu'au bout ?",
+        "ar": "اشرحوا لي حيلتكم في السباق إلى 21 كأنني لا أعرف اللعبة. لماذا تنجح حتى النهاية؟"
+      },
+      "pista": {
+        "es": "Si le cuesta, pedid que juegue una partida contando en voz alta lo que piensa antes de cada turno.",
+        "va": "Si li costa, demaneu que jugue una partida contant en veu alta què pensa abans de cada torn.",
+        "en": "If they find it hard, ask them to play a game saying aloud what they think before each turn.",
+        "fr": "Si votre enfant a du mal, demandez-lui de jouer une partie en disant à voix haute ce qu'il ou elle pense avant chaque tour.",
+        "ar": "إذا صعُب الشرح، اطلبوا لعب جولة مع قول ما يدور في الذهن قبل كل دور."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "La idea es empezar diciendo 1 y pisar 5, 9, 13, 17 y 21: a lo que sume la otra persona, se le añade lo que falte hasta 4. Vale con otras palabras.",
+          "va": "La idea és començar dient 1 i xafar 5, 9, 13, 17 i 21: al que sume l'altra persona, s'hi afig el que falte fins a 4. Val amb altres paraules.",
+          "en": "The idea is to start by saying 1 and land on 5, 9, 13, 17 and 21: whatever the other adds, you add what makes it up to 4. Other wording is fine.",
+          "fr": "L'idée est de commencer par 1 puis d'atteindre 5, 9, 13, 17 et 21 : on complète à 4 ce que l'autre ajoute. D'autres mots conviennent aussi.",
+          "ar": "الفكرة أن نبدأ بقول 1 ثم نقف على 5 و9 و13 و17 و21: نكمل ما يضيفه الآخر حتى يصير المجموع 4. وتُقبل أي صياغة أخرى."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "0f7096ef3c48"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "0f7096ef3c48"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "0f7096ef3c48"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "0f7096ef3c48"
+      }
+    }
+  }
+}

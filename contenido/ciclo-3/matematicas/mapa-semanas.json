@@ -1,0 +1,2152 @@
+{
+  "version": 2,
+  "ciclo": 3,
+  "area": "matematicas",
+  "estado": "propuesta",
+  "nota": "Propuesta de Claude, pendiente de validar por el equipo de ciclo. El decreto asigna los saberes por ciclo; el reparto entre 5.º y 6.º es del centro. Sigue las reglas del 3.er ciclo de la especificación (4.5): en 5.º, números hasta el millón, fracciones con el mismo denominador, decimales por un número natural y porcentajes sencillos; en 6.º, hasta mil millones, fracciones con distinto denominador, operaciones entre decimales, porcentajes de cualquier cantidad, círculo, volumen y regla de Laplace. Las semanas 16 y 17 suelen coincidir con Navidad y llevan propuestas ligeras de juego; Pascua cambia de semana cada año y no se tiene en cuenta.",
+  "cursos": {
+    "5": [
+      {
+        "semana": 1,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Números de seis cifras y el millón: leer, escribir y saber cuánto vale cada cifra",
+        "titulo": "Hasta el millón",
+        "saberes": [
+          "matematicas.numeros.millar",
+          "matematicas.numeros.usos-sociales"
+        ],
+        "criterios": [
+          "matematicas.c3.5.1",
+          "matematicas.c3.6.1"
+        ],
+        "tiposProblema": [
+          "comparar",
+          "combinar"
+        ],
+        "reto": "Las seis casillas: con cartas de cifras del 0 al 9, sacar una carta, elegir su casilla antes de ver la siguiente y formar el número más grande posible."
+      },
+      {
+        "semana": 2,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Comparar, ordenar y redondear números grandes; estimar antes de calcular",
+        "titulo": "¿Más o menos cuánto?",
+        "saberes": [
+          "matematicas.numeros.millar",
+          "matematicas.fracciones.comparar",
+          "matematicas.operaciones.calculo-mental"
+        ],
+        "criterios": [
+          "matematicas.c3.5.3",
+          "matematicas.c3.7.1"
+        ],
+        "tiposProblema": [
+          "comparar"
+        ],
+        "reto": "Números de las noticias: buscar tres números grandes en un periódico, un folleto o la radio y decirlos redondeados, como quien los cuenta a una amiga."
+      },
+      {
+        "semana": 3,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Paréntesis y orden de las operaciones: ( ), después × y :, después + y −",
+        "titulo": "Cada operación, a su turno",
+        "saberes": [
+          "matematicas.operaciones.igualdad",
+          "matematicas.operaciones.propiedades",
+          "matematicas.operaciones.calculo-mental"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.5.3"
+        ],
+        "tiposProblema": [
+          "combinar"
+        ],
+        "reto": "Llegar al 24: con cuatro cartas y las cuatro operaciones, buscar maneras de llegar a 24 y escribirlas con sus paréntesis."
+      },
+      {
+        "semana": 4,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Multiplicar por dos y tres cifras: descomponer, estimar y comprobar",
+        "titulo": "Multiplicar a lo grande",
+        "saberes": [
+          "matematicas.operaciones.producto-cociente",
+          "matematicas.operaciones.propiedades",
+          "matematicas.operaciones.calculo-mental"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.1.3"
+        ],
+        "tiposProblema": [
+          "suma-repetida"
+        ],
+        "reto": "Un año de…: calcular cuántos vasos de agua, minutos de lectura o rebanadas de pan salen en 365 días; primero a ojo y después la cuenta."
+      },
+      {
+        "semana": 5,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Dividir entre dos cifras: estimar el cociente y comprobar con la multiplicación",
+        "titulo": "Dividir entre dos cifras",
+        "saberes": [
+          "matematicas.operaciones.producto-cociente",
+          "matematicas.operaciones.frustracion"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.1.3"
+        ],
+        "tiposProblema": [
+          "particion"
+        ],
+        "reto": "Paquetes de 12: con un puñado grande de legumbres, adivinar cuántos paquetes salen, dividir y comprobarlo haciendo los montones."
+      },
+      {
+        "semana": 6,
+        "trimestre": 1,
+        "tipo": "recordar",
+        "tema": "Números hasta el millón, orden de las operaciones, multiplicar y dividir",
+        "titulo": "Semana de recordar: números grandes y operaciones",
+        "saberes": [
+          "matematicas.numeros.millar",
+          "matematicas.operaciones.producto-cociente"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "combinar",
+          "particion"
+        ],
+        "recupera": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reto": "El número escondido: una persona piensa un número de cinco o seis cifras y la otra lo descubre con preguntas de sí o no."
+      },
+      {
+        "semana": 7,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "El resto en los problemas: cuándo se redondea hacia arriba, cuándo se deja y cuándo se reparte",
+        "titulo": "¿Y lo que sobra?",
+        "saberes": [
+          "matematicas.operaciones.producto-cociente",
+          "matematicas.fracciones.perseverancia"
+        ],
+        "criterios": [
+          "matematicas.c3.1.3",
+          "matematicas.c3.3.4"
+        ],
+        "tiposProblema": [
+          "particion"
+        ],
+        "reto": "Coches para la excursión: con legumbres y tapas que hacen de coches, repartir a 23, 34 y 41 viajeros y decidir en cada caso qué pasa con los que sobran."
+      },
+      {
+        "semana": 8,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Múltiplos y divisores: múltiplos comunes de dos números",
+        "titulo": "Cuando coinciden",
+        "saberes": [
+          "matematicas.numeros.multiplos-divisores",
+          "matematicas.numeros.cooperativo"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.2.3"
+        ],
+        "tiposProblema": [
+          "suma-repetida"
+        ],
+        "reto": "Palmadas y golpes: una persona da una palmada cada 3 tiempos y otra un golpe en la mesa cada 4; ¿en qué números suenan a la vez?"
+      },
+      {
+        "semana": 9,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Números primos y compuestos; criterios de divisibilidad del 2, del 3, del 5 y del 10",
+        "titulo": "Números que no se dejan repartir",
+        "saberes": [
+          "matematicas.numeros.multiplos-divisores",
+          "matematicas.numeros.usos-sociales"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.2.3"
+        ],
+        "tiposProblema": [
+          "particion"
+        ],
+        "reto": "La criba de Eratóstenes: en una tabla del 1 al 50, tachar los múltiplos y descubrir qué números se quedan solos."
+      },
+      {
+        "semana": 10,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Potencias: cuadrados, cubos y su relación con el producto",
+        "titulo": "Cuadrados y cubos",
+        "saberes": [
+          "matematicas.operaciones.potencias",
+          "matematicas.operaciones.producto-cociente"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.2.3"
+        ],
+        "tiposProblema": [
+          "suma-repetida"
+        ],
+        "reto": "Cuadrados de legumbres: formar cuadrados de 1, 4, 9 y 16 y descubrir cuántas hay que añadir para pasar al siguiente."
+      },
+      {
+        "semana": 11,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Trucos para calcular de cabeza: × 5, × 11, × 25, dobles y mitades",
+        "titulo": "Cálculo rápido en equipo",
+        "saberes": [
+          "matematicas.operaciones.calculo-mental",
+          "matematicas.operaciones.propiedades"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "suma-repetida"
+        ],
+        "rapidez": true,
+        "reto": "Dos minutos de trucos: con cartas, multiplicar por 5, por 11 o por 25 de cabeza; en equipo, a ver cuántas aciertan entre todas las personas."
+      },
+      {
+        "semana": 12,
+        "trimestre": 1,
+        "tipo": "recordar",
+        "tema": "El resto, múltiplos y divisores, primos, cuadrados y cálculo mental",
+        "titulo": "Semana de recordar: divisores, primos y potencias",
+        "saberes": [
+          "matematicas.numeros.multiplos-divisores",
+          "matematicas.operaciones.potencias",
+          "matematicas.operaciones.calculo-mental"
+        ],
+        "criterios": [
+          "matematicas.c3.2.3",
+          "matematicas.c3.8.1"
+        ],
+        "tiposProblema": [
+          "particion",
+          "suma-repetida"
+        ],
+        "recupera": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "reto": "¿Quién soy?: hacer tarjetas con números y descubrirlos con pistas como «soy múltiplo de 6», «soy primo» o «soy un cuadrado»."
+      },
+      {
+        "semana": 13,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Fracciones mayores que 1; comparar y ordenar fracciones en la recta",
+        "titulo": "Más de un entero",
+        "saberes": [
+          "matematicas.fracciones.fraccion",
+          "matematicas.fracciones.comparar"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.6.2"
+        ],
+        "tiposProblema": [
+          "fraccion",
+          "comparar"
+        ],
+        "reto": "La cuerda de las fracciones: una cuerda del 0 al 3 en el suelo y pinzas con tarjetas como 1/2, 5/4 o 7/3 para colgarlas en su sitio."
+      },
+      {
+        "semana": 14,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Fracciones equivalentes: doblar, dibujar y comprobar",
+        "titulo": "Dos nombres para el mismo trozo",
+        "saberes": [
+          "matematicas.fracciones.equivalentes",
+          "matematicas.fracciones.fraccion"
+        ],
+        "criterios": [
+          "matematicas.c3.2.2",
+          "matematicas.c3.5.2"
+        ],
+        "tiposProblema": [
+          "fraccion"
+        ],
+        "reto": "Doblar y descubrir: doblar tiras de papel iguales en 2, 4, 8, 3 y 6 partes y buscar los dobleces que caen en el mismo sitio."
+      },
+      {
+        "semana": 15,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Fracción de una cantidad: dividir y multiplicar",
+        "titulo": "La parte de una cantidad",
+        "saberes": [
+          "matematicas.fracciones.fraccion",
+          "matematicas.fracciones.utilidad"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.5.3"
+        ],
+        "tiposProblema": [
+          "fraccion"
+        ],
+        "reto": "El botín repartido: con 24 legumbres, separar 1/2, 1/3, 3/4 o 5/8 y contar cuántas son cada vez."
+      },
+      {
+        "semana": 16,
+        "trimestre": 2,
+        "tipo": "recordar",
+        "tema": "Números grandes, operaciones y fracciones con juegos de casa",
+        "titulo": "Semana de recordar: juegos en familia",
+        "saberes": [
+          "matematicas.numeros.millar",
+          "matematicas.operaciones.calculo-mental",
+          "matematicas.fracciones.fraccion"
+        ],
+        "criterios": [
+          "matematicas.c3.4.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "combinar",
+          "comparar",
+          "fraccion"
+        ],
+        "recupera": [
+          1,
+          3,
+          7,
+          8,
+          13,
+          15
+        ],
+        "reto": "Juegos de mesa de casa con un cambio: las casillas múltiplo de 3 valen el doble, o los puntos se multiplican por lo que sale en el dado."
+      },
+      {
+        "semana": 17,
+        "trimestre": 2,
+        "tipo": "recordar",
+        "tema": "Cálculo mental, potencias y fracciones equivalentes con cartas",
+        "titulo": "Semana de recordar: cartas y dados",
+        "saberes": [
+          "matematicas.operaciones.calculo-mental",
+          "matematicas.operaciones.potencias",
+          "matematicas.fracciones.equivalentes"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "suma-repetida",
+          "comparar",
+          "fraccion"
+        ],
+        "recupera": [
+          10,
+          11,
+          14
+        ],
+        "rapidez": true,
+        "reto": "Cartas rápidas: se saca una carta y se dice su cuadrado, su doble o su múltiplo de 25, con calma y en equipo."
+      },
+      {
+        "semana": 18,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Sumar y restar fracciones con el mismo denominador",
+        "titulo": "Sumar trozos iguales",
+        "saberes": [
+          "matematicas.fracciones.suma-resta-fracciones",
+          "matematicas.fracciones.fraccion"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.5.1"
+        ],
+        "tiposProblema": [
+          "fraccion"
+        ],
+        "reto": "La pizza de octavos: con un círculo de papel cortado en 8 partes, sumar y restar trozos con un dado y completar enteros."
+      },
+      {
+        "semana": 19,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Décimas, centésimas y milésimas: leer, comparar y ordenar decimales",
+        "titulo": "Después de la coma",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.fracciones.comparar"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.6.1"
+        ],
+        "tiposProblema": [
+          "comparar"
+        ],
+        "reto": "El decimal más grande: con cartas de cifras, formar números con tres cifras después de la coma y ordenarlos; ¿es mayor 0,5 o 0,125?"
+      },
+      {
+        "semana": 20,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Sumar y restar decimales",
+        "titulo": "Con la coma debajo de la coma",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.fracciones.utilidad"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.1.3"
+        ],
+        "tiposProblema": [
+          "dinero",
+          "medida"
+        ],
+        "reto": "El ticket tapado: tapar el total de un ticket de la compra, estimarlo, sumarlo y destaparlo."
+      },
+      {
+        "semana": 21,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Aproximar y redondear decimales a la unidad y a la décima",
+        "titulo": "Redondear con coma",
+        "saberes": [
+          "matematicas.fracciones.redondeo",
+          "matematicas.fracciones.decimales",
+          "matematicas.operaciones.calculo-mental"
+        ],
+        "criterios": [
+          "matematicas.c3.1.3",
+          "matematicas.c3.7.1"
+        ],
+        "tiposProblema": [
+          "dinero",
+          "comparar"
+        ],
+        "reto": "La compra a ojo: con un folleto y 20 €, elegir productos redondeando cada precio y comprobar al final cuánto se ha ido la estimación."
+      },
+      {
+        "semana": 22,
+        "trimestre": 2,
+        "tipo": "recordar",
+        "tema": "Fracciones, decimales, sumas, restas y redondeo",
+        "titulo": "Semana de recordar: fracciones y decimales",
+        "saberes": [
+          "matematicas.fracciones.fraccion",
+          "matematicas.fracciones.decimales"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.8.1"
+        ],
+        "tiposProblema": [
+          "fraccion",
+          "comparar",
+          "dinero"
+        ],
+        "recupera": [
+          13,
+          14,
+          15,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reto": "La recta de casa: en una cuerda del 0 al 2, colgar juntos fracciones y decimales y encontrar los que comparten sitio."
+      },
+      {
+        "semana": 23,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Multiplicar un decimal por un número natural y por 10, 100 y 1000",
+        "titulo": "Multiplicar con coma",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.fracciones.por-10-100-1000"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.1.3"
+        ],
+        "tiposProblema": [
+          "dinero",
+          "medida",
+          "suma-repetida"
+        ],
+        "reto": "La merienda de la clase: con los precios de un folleto, calcular cuánto cuesta una merienda para 4, para 10 y para 25 personas."
+      },
+      {
+        "semana": 24,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Dividir con decimales en el cociente: repartir euros y litros",
+        "titulo": "Dividir y que toque justo",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.operaciones.producto-cociente"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.3.4"
+        ],
+        "tiposProblema": [
+          "particion",
+          "dinero"
+        ],
+        "reto": "¿Cuál sale mejor?: comparar dos paquetes del mismo producto dividiendo el precio entre lo que traen."
+      },
+      {
+        "semana": 25,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Unidades de longitud: relación, estimación y cambio de unidad",
+        "titulo": "Del kilómetro al milímetro",
+        "saberes": [
+          "matematicas.medida.unidades",
+          "matematicas.medida.instrumentos",
+          "matematicas.medida.magnitudes"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.2.4"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "Un kilómetro a pasos: medir en metros diez pasos, calcular cuántos hacen falta para 1 km y comprobar un trozo en el próximo paseo."
+      },
+      {
+        "semana": 26,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Masa, capacidad y tiempo: gramo, kilo y tonelada; mililitro y litro; horas y minutos",
+        "titulo": "Pesar, llenar y durar",
+        "saberes": [
+          "matematicas.medida.unidades",
+          "matematicas.medida.magnitudes",
+          "matematicas.medida.cooperativo"
+        ],
+        "criterios": [
+          "matematicas.c3.3.1",
+          "matematicas.c3.2.4"
+        ],
+        "tiposProblema": [
+          "medida",
+          "tiempo"
+        ],
+        "reto": "La mochila ligera: pesar una mochila llena, estimar qué pesa cada cosa y comprobarlo pasando de gramos a kilos."
+      },
+      {
+        "semana": 27,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Medir ángulos en grados; clasificar triángulos por sus lados y sus ángulos",
+        "titulo": "Ángulos que se miden",
+        "saberes": [
+          "matematicas.geometria.angulos",
+          "matematicas.medida.instrumentos"
+        ],
+        "criterios": [
+          "matematicas.c3.5.1",
+          "matematicas.c3.6.2"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "El medidor de papel: doblar un papel para tener 90°, 45° y 22,5° y buscar en casa ángulos agudos, rectos y obtusos."
+      },
+      {
+        "semana": 28,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Media, mediana y moda de unos datos sencillos",
+        "titulo": "¿Qué es lo normal?",
+        "saberes": [
+          "matematicas.datos.medidas-centrales",
+          "matematicas.datos.frecuencias",
+          "matematicas.datos.encuestas"
+        ],
+        "criterios": [
+          "matematicas.c3.3.2",
+          "matematicas.c3.6.3"
+        ],
+        "tiposProblema": [
+          "particion",
+          "comparar"
+        ],
+        "reto": "Torres iguales: levantar una torre de monedas o tapones por cada día de la semana e igualarlas para ver la media."
+      },
+      {
+        "semana": 29,
+        "trimestre": 3,
+        "tipo": "recordar",
+        "tema": "Multiplicar y dividir con decimales, unidades de medida, ángulos y media",
+        "titulo": "Semana de recordar: decimales, medidas y datos",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.medida.unidades",
+          "matematicas.datos.medidas-centrales"
+        ],
+        "criterios": [
+          "matematicas.c3.1.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "medida",
+          "dinero",
+          "particion"
+        ],
+        "recupera": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "reto": "La gymkana de las medidas: cinco puestos en casa (medir, pesar, llenar, durar y girar); en cada uno, primero estimar y después medir."
+      },
+      {
+        "semana": 30,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Área del rectángulo, del paralelogramo y del triángulo",
+        "titulo": "Medio rectángulo",
+        "saberes": [
+          "matematicas.geometria.perimetros-areas",
+          "matematicas.geometria.poligonos"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.2.2"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "Cortar y mover: con papel cuadriculado y tijeras, convertir un paralelogramo en rectángulo y un rectángulo en dos triángulos iguales."
+      },
+      {
+        "semana": 31,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Unidades de superficie: cm², dm² y m²; superficies de casa",
+        "titulo": "Un metro cuadrado",
+        "saberes": [
+          "matematicas.medida.unidades",
+          "matematicas.medida.magnitudes",
+          "matematicas.geometria.perimetros-areas"
+        ],
+        "criterios": [
+          "matematicas.c3.3.1",
+          "matematicas.c3.5.2"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "Construir un metro cuadrado con papel de periódico y cinta: ¿cuántas personas caben de pie?, ¿cuántos hacen falta para cubrir la habitación?"
+      },
+      {
+        "semana": 32,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Porcentajes sencillos: 50 %, 25 %, 75 % y 10 % como fracciones de 100",
+        "titulo": "De cada cien",
+        "saberes": [
+          "matematicas.fracciones.porcentajes",
+          "matematicas.fracciones.utilidad"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.7.1"
+        ],
+        "tiposProblema": [
+          "porcentaje"
+        ],
+        "reto": "La batería de papel: colorear cuadrículas de 10 × 10 con el 50 %, el 25 % o el 10 % y buscar porcentajes en etiquetas y pantallas."
+      },
+      {
+        "semana": 33,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Fracción, decimal y porcentaje: 1/2 = 0,5 = 50 %",
+        "titulo": "Tres maneras de decirlo",
+        "saberes": [
+          "matematicas.fracciones.porcentajes",
+          "matematicas.fracciones.equivalentes",
+          "matematicas.fracciones.decimales"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.5.3"
+        ],
+        "tiposProblema": [
+          "porcentaje",
+          "fraccion"
+        ],
+        "reto": "Tríos de cartas: hacer 24 tarjetas con fracciones, decimales y porcentajes, y jugar a juntar los tríos que valen lo mismo."
+      },
+      {
+        "semana": 34,
+        "trimestre": 3,
+        "tipo": "recordar",
+        "tema": "Áreas, unidades de superficie, porcentajes y cálculo mental",
+        "titulo": "Semana de recordar: áreas y porcentajes",
+        "saberes": [
+          "matematicas.geometria.perimetros-areas",
+          "matematicas.fracciones.porcentajes",
+          "matematicas.operaciones.calculo-mental"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "medida",
+          "porcentaje",
+          "fraccion"
+        ],
+        "recupera": [
+          11,
+          18,
+          30,
+          31,
+          32,
+          33
+        ],
+        "rapidez": true,
+        "reto": "Mitades y cuartos a toda vela: con tarjetas de números, decir de cabeza el 50 %, el 25 % o el 10 % en dos minutos, en equipo."
+      },
+      {
+        "semana": 35,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Proporcionalidad directa: tablas de doble, triple y mitad",
+        "titulo": "Recetas que crecen",
+        "saberes": [
+          "matematicas.fracciones.proporcionalidad",
+          "matematicas.fracciones.utilidad"
+        ],
+        "criterios": [
+          "matematicas.c3.3.1",
+          "matematicas.c3.3.2"
+        ],
+        "tiposProblema": [
+          "proporcionalidad"
+        ],
+        "reto": "La receta para más gente: pasar una receta de 4 personas a 2, a 8 y a 6, y descubrir por qué no vale sumar lo mismo a todo."
+      },
+      {
+        "semana": 36,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Introducción al número negativo: temperaturas y sótanos; comparar y ordenar",
+        "titulo": "Bajo cero",
+        "saberes": [
+          "matematicas.numeros.negativos",
+          "matematicas.numeros.usos-sociales"
+        ],
+        "criterios": [
+          "matematicas.c3.5.1",
+          "matematicas.c3.7.1"
+        ],
+        "tiposProblema": [
+          "comparar"
+        ],
+        "reto": "El ascensor de papel: una tira vertical del −5 al 5 y un dado; subir y bajar plantas y decir quién está más abajo."
+      },
+      {
+        "semana": 37,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Puntos en los ejes con coordenadas; puntos cardinales; rectas paralelas y perpendiculares",
+        "titulo": "El plano de casa",
+        "saberes": [
+          "matematicas.geometria.localizacion",
+          "matematicas.geometria.posiciones-rectas"
+        ],
+        "criterios": [
+          "matematicas.c3.5.1",
+          "matematicas.c3.6.2"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "El tesoro del plano: dibujar el plano de una habitación en papel cuadriculado, poner ejes y esconder un tesoro que se encuentra con coordenadas."
+      },
+      {
+        "semana": 38,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "La probabilidad como medida: de 0 (imposible) a 1 (seguro); sucesos y espacio muestral",
+        "titulo": "De imposible a seguro",
+        "saberes": [
+          "matematicas.probabilidad.concepto",
+          "matematicas.probabilidad.suceso",
+          "matematicas.probabilidad.espacio-muestral"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.6.3"
+        ],
+        "tiposProblema": [
+          "probabilidad"
+        ],
+        "reto": "La bolsa de los calcetines: con calcetines de dos colores, decir qué es más probable, sacar 20 veces y comparar con lo que se esperaba."
+      },
+      {
+        "semana": 39,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Leer e interpretar gráficos de sectores y de líneas; hacer una encuesta",
+        "titulo": "Gráficos que cuentan historias",
+        "saberes": [
+          "matematicas.datos.representaciones",
+          "matematicas.datos.interpretacion",
+          "matematicas.datos.encuestas"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.6.1"
+        ],
+        "tiposProblema": [
+          "fraccion",
+          "comparar"
+        ],
+        "reto": "El día en un círculo: repartir las 24 horas de un día en un círculo de papel y contar qué historia cuenta."
+      },
+      {
+        "semana": 40,
+        "trimestre": 3,
+        "tipo": "recordar",
+        "tema": "Todo el curso: operaciones, fracciones, decimales, porcentajes, medida y probabilidad",
+        "titulo": "Semana de recordar: todo el curso",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.fracciones.fraccion",
+          "matematicas.medida.unidades",
+          "matematicas.fracciones.perseverancia"
+        ],
+        "criterios": [
+          "matematicas.c3.1.4",
+          "matematicas.c3.8.4"
+        ],
+        "tiposProblema": [
+          "fraccion",
+          "porcentaje",
+          "medida",
+          "proporcionalidad"
+        ],
+        "recupera": [
+          14,
+          20,
+          24,
+          30,
+          33,
+          35,
+          36,
+          38
+        ],
+        "reto": "El juego de vuestro año: hacer un tablero de 20 casillas en el que cada casilla sea una pregunta inventada con lo que más ha gustado del curso."
+      },
+      {
+        "semana": 41,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Estrategias ganadoras en juegos sin azar",
+        "titulo": "Juegos para pensar",
+        "saberes": [
+          "matematicas.computacional.juegos-estrategia",
+          "matematicas.probabilidad.emociones"
+        ],
+        "criterios": [
+          "matematicas.c3.4.4",
+          "matematicas.c3.6.4"
+        ],
+        "tiposProblema": [
+          "abierta"
+        ],
+        "reto": "La carrera al 21: por turnos se suma 1, 2 o 3 y gana quien dice 21; buscar los números que conviene pisar y explicar por qué."
+      }
+    ],
+    "6": [
+      {
+        "semana": 1,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Números hasta mil millones: leer, escribir, comparar y redondear",
+        "titulo": "¡Un millón de granos!",
+        "saberes": [
+          "matematicas.numeros.millar",
+          "matematicas.numeros.usos-sociales",
+          "matematicas.operaciones.calculo-mental"
+        ],
+        "criterios": [
+          "matematicas.c3.5.1",
+          "matematicas.c3.3.2"
+        ],
+        "tiposProblema": [
+          "particion",
+          "comparar"
+        ],
+        "reto": "Un millón de granos: contar los granos de arroz de una cucharita y calcular cuántas cucharitas harían falta para llegar a un millón."
+      },
+      {
+        "semana": 2,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Orden de las operaciones con paréntesis; propiedades para calcular mejor",
+        "titulo": "El orden sí importa",
+        "saberes": [
+          "matematicas.operaciones.igualdad",
+          "matematicas.operaciones.propiedades"
+        ],
+        "criterios": [
+          "matematicas.c3.5.3",
+          "matematicas.c3.2.4"
+        ],
+        "tiposProblema": [
+          "combinar"
+        ],
+        "reto": "Cuatro cuatros: con cuatro cuatros y las operaciones, escribir expresiones que den 0, 1, 2, 3… y ver hasta dónde se llega."
+      },
+      {
+        "semana": 3,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Dividir entre dos cifras con decimales en el cociente",
+        "titulo": "Cuando la división no acaba",
+        "saberes": [
+          "matematicas.operaciones.producto-cociente",
+          "matematicas.fracciones.decimales"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.1.3"
+        ],
+        "tiposProblema": [
+          "particion",
+          "dinero"
+        ],
+        "reto": "La cuenta entre todos: repartir gastos inventados de un viaje entre 12, 15 o 25 personas y decidir en qué decimal conviene parar."
+      },
+      {
+        "semana": 4,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Cuadrados, cubos y potencias de 10",
+        "titulo": "Ceros que vuelan",
+        "saberes": [
+          "matematicas.operaciones.potencias",
+          "matematicas.numeros.usos-sociales"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.2.3"
+        ],
+        "tiposProblema": [
+          "suma-repetida"
+        ],
+        "reto": "Doblar un papel: ¿cuántas capas hay después de 1, 2, 3… dobleces? Hacer la tabla y descubrir cómo crece."
+      },
+      {
+        "semana": 5,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Criterios de divisibilidad, múltiplos y divisores comunes, descomponer en primos",
+        "titulo": "Trenes que coinciden",
+        "saberes": [
+          "matematicas.numeros.multiplos-divisores",
+          "matematicas.numeros.cooperativo"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.1.4"
+        ],
+        "tiposProblema": [
+          "suma-repetida",
+          "particion"
+        ],
+        "reto": "Bolsas iguales: con 24 legumbres y 36 pinzas, hacer el mayor número de bolsas iguales sin que sobre nada."
+      },
+      {
+        "semana": 6,
+        "trimestre": 1,
+        "tipo": "recordar",
+        "tema": "Millones, orden de las operaciones, división, potencias y divisibilidad",
+        "titulo": "Semana de recordar: números y operaciones",
+        "saberes": [
+          "matematicas.numeros.millar",
+          "matematicas.operaciones.producto-cociente",
+          "matematicas.operaciones.potencias"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "particion",
+          "combinar"
+        ],
+        "recupera": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reto": "La máquina misteriosa: una persona piensa una regla, como «el cuadrado más 1», la otra le da números y descubre la regla."
+      },
+      {
+        "semana": 7,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Números negativos: comparar y ordenar en la recta; temperaturas, plantas y años antes de nuestra era",
+        "titulo": "A los dos lados del cero",
+        "saberes": [
+          "matematicas.numeros.negativos",
+          "matematicas.numeros.usos-sociales"
+        ],
+        "criterios": [
+          "matematicas.c3.5.1",
+          "matematicas.c3.7.1"
+        ],
+        "tiposProblema": [
+          "comparar"
+        ],
+        "reto": "La línea del tiempo de la familia: el 0 es hoy; colocar a un lado lo que ya ha pasado y al otro lo que vendrá, y calcular distancias."
+      },
+      {
+        "semana": 8,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Coordenadas en los cuatro cuadrantes; rectas y figuras en los ejes",
+        "titulo": "Cuatro zonas en el plano",
+        "saberes": [
+          "matematicas.geometria.localizacion",
+          "matematicas.numeros.negativos",
+          "matematicas.geometria.posiciones-rectas"
+        ],
+        "criterios": [
+          "matematicas.c3.5.1",
+          "matematicas.c3.6.2"
+        ],
+        "tiposProblema": [
+          "comparar"
+        ],
+        "reto": "El dibujo por teléfono: una persona dicta coordenadas de los cuatro cuadrantes, sin enseñar el papel, y la otra dibuja la figura."
+      },
+      {
+        "semana": 9,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Fracciones equivalentes para comparar y ordenar: buscar un denominador común",
+        "titulo": "Poner trozos del mismo tamaño",
+        "saberes": [
+          "matematicas.fracciones.equivalentes",
+          "matematicas.fracciones.comparar"
+        ],
+        "criterios": [
+          "matematicas.c3.2.2",
+          "matematicas.c3.5.2"
+        ],
+        "tiposProblema": [
+          "fraccion",
+          "comparar"
+        ],
+        "reto": "¿Cuál es mayor?: cada persona saca dos cartas, forma una fracción y se comparan con tiras de papel o con un denominador común."
+      },
+      {
+        "semana": 10,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Sumar y restar dos fracciones con distinto denominador",
+        "titulo": "Sumar trozos distintos",
+        "saberes": [
+          "matematicas.fracciones.suma-resta-fracciones",
+          "matematicas.fracciones.equivalentes"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.1.3"
+        ],
+        "tiposProblema": [
+          "fraccion"
+        ],
+        "reto": "Vasos y jarras: juntar 1/2 y 1/3 de vaso de agua, adivinar cuánto sale y comprobarlo con un vaso marcado en sextos."
+      },
+      {
+        "semana": 11,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Trucos con decimales y fracciones: × 0,5, × 0,25, × 0,1 y × 1,5",
+        "titulo": "Cálculo rápido en equipo",
+        "saberes": [
+          "matematicas.operaciones.calculo-mental",
+          "matematicas.fracciones.fraccion"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "fraccion"
+        ],
+        "rapidez": true,
+        "reto": "Mitades disfrazadas: con cartas, decir en dos minutos el resultado de multiplicar por 0,5, 0,25 o 1,5; en equipo."
+      },
+      {
+        "semana": 12,
+        "trimestre": 1,
+        "tipo": "recordar",
+        "tema": "Números negativos, coordenadas, comparar y sumar fracciones, cálculo mental",
+        "titulo": "Semana de recordar: fracciones y negativos",
+        "saberes": [
+          "matematicas.numeros.negativos",
+          "matematicas.fracciones.suma-resta-fracciones",
+          "matematicas.fracciones.comparar"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.8.1"
+        ],
+        "tiposProblema": [
+          "comparar",
+          "fraccion"
+        ],
+        "recupera": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "reto": "La cuerda del −2 al 2: colgar enteros, fracciones y decimales, y defender por qué cada uno va en su sitio."
+      },
+      {
+        "semana": 13,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Multiplicar decimales entre sí: por qué el resultado puede ser más pequeño",
+        "titulo": "Multiplicar por menos de uno",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.fracciones.perseverancia"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.2.2"
+        ],
+        "tiposProblema": [
+          "medida",
+          "dinero"
+        ],
+        "reto": "El cuadrado de cien: en una cuadrícula de 10 × 10 que vale 1, colorear un rectángulo de 0,6 por 0,4 y contar."
+      },
+      {
+        "semana": 14,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Dividir con decimales: cuántos vasos de 0,25 litros salen de 1,5 litros",
+        "titulo": "¿Cuántas veces cabe?",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.fracciones.por-10-100-1000",
+          "matematicas.operaciones.producto-cociente"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.1.3"
+        ],
+        "tiposProblema": [
+          "particion",
+          "medida"
+        ],
+        "reto": "Botellas y vasos: adivinar cuántos vasos de 0,2 litros llena una botella de 1,5 litros, comprobarlo con agua y escribir la división."
+      },
+      {
+        "semana": 15,
+        "trimestre": 1,
+        "tipo": "tema",
+        "tema": "Estimar, redondear y revisar si un resultado con decimales es razonable",
+        "titulo": "¿Tiene sentido?",
+        "saberes": [
+          "matematicas.fracciones.redondeo",
+          "matematicas.operaciones.calculo-mental"
+        ],
+        "criterios": [
+          "matematicas.c3.1.3",
+          "matematicas.c3.3.4"
+        ],
+        "tiposProblema": [
+          "dinero",
+          "medida"
+        ],
+        "reto": "Detectives de comas: la persona adulta escribe cuatro cuentas con la coma perdida y se coloca a ojo, sin volver a hacer la cuenta."
+      },
+      {
+        "semana": 16,
+        "trimestre": 2,
+        "tipo": "recordar",
+        "tema": "Fracciones, decimales y negativos con juegos de casa",
+        "titulo": "Semana de recordar: juegos en familia",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.fracciones.comparar",
+          "matematicas.numeros.negativos"
+        ],
+        "criterios": [
+          "matematicas.c3.4.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "combinar",
+          "comparar",
+          "fraccion"
+        ],
+        "recupera": [
+          2,
+          5,
+          7,
+          9,
+          13,
+          15
+        ],
+        "reto": "Juegos de mesa de casa con un cambio: hay casillas que quitan y los puntos pueden bajar de cero."
+      },
+      {
+        "semana": 17,
+        "trimestre": 2,
+        "tipo": "recordar",
+        "tema": "Cálculo mental, potencias y decimales con cartas",
+        "titulo": "Semana de recordar: cartas y dados",
+        "saberes": [
+          "matematicas.operaciones.calculo-mental",
+          "matematicas.operaciones.potencias",
+          "matematicas.fracciones.decimales"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "suma-repetida",
+          "comparar",
+          "fraccion"
+        ],
+        "recupera": [
+          4,
+          11,
+          14
+        ],
+        "rapidez": true,
+        "reto": "Cartas rápidas: cada carta se convierte en su cuadrado, su mitad o su décima parte, con calma y en equipo."
+      },
+      {
+        "semana": 18,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Calcular porcentajes de una cantidad de varias maneras",
+        "titulo": "El tanto por ciento de todo",
+        "saberes": [
+          "matematicas.fracciones.porcentajes",
+          "matematicas.fracciones.decimales"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.2.4"
+        ],
+        "tiposProblema": [
+          "porcentaje"
+        ],
+        "reto": "Porcentajes por piezas: calcular el 35 % o el 15 % de una cantidad juntando trozos de 10 %, 5 % y 25 % en una tira de papel."
+      },
+      {
+        "semana": 19,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Descuentos y aumentos: el precio final en un paso o en dos",
+        "titulo": "Rebajas y subidas",
+        "saberes": [
+          "matematicas.fracciones.porcentajes",
+          "matematicas.fracciones.utilidad"
+        ],
+        "criterios": [
+          "matematicas.c3.3.1",
+          "matematicas.c3.1.3"
+        ],
+        "tiposProblema": [
+          "porcentaje",
+          "dinero"
+        ],
+        "reto": "La tienda de las rebajas: poner precio y descuento a objetos de casa y averiguar cuál es la mejor oferta. ¿Qué pasa si sube un 10 % y después baja un 10 %?"
+      },
+      {
+        "semana": 20,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Proporcionalidad directa: pasar por la unidad y tablas de proporciones",
+        "titulo": "De uno en uno",
+        "saberes": [
+          "matematicas.fracciones.proporcionalidad",
+          "matematicas.operaciones.producto-cociente"
+        ],
+        "criterios": [
+          "matematicas.c3.3.2",
+          "matematicas.c3.3.3"
+        ],
+        "tiposProblema": [
+          "proporcionalidad"
+        ],
+        "reto": "La mezcla perfecta: mezclar zumo y agua en la misma proporción para un vaso, para tres y para una jarra, y comprobar que saben igual."
+      },
+      {
+        "semana": 21,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Escalas, planos y figuras semejantes",
+        "titulo": "El mundo en pequeño",
+        "saberes": [
+          "matematicas.geometria.semejanza",
+          "matematicas.fracciones.proporcionalidad",
+          "matematicas.geometria.localizacion"
+        ],
+        "criterios": [
+          "matematicas.c3.3.1",
+          "matematicas.c3.3.2"
+        ],
+        "tiposProblema": [
+          "proporcionalidad",
+          "medida"
+        ],
+        "reto": "La habitación a escala: medir una habitación y dibujarla de modo que 1 cm sea medio metro, con sus muebles recortados."
+      },
+      {
+        "semana": 22,
+        "trimestre": 2,
+        "tipo": "recordar",
+        "tema": "Multiplicar y dividir decimales, estimar, porcentajes, proporciones y escalas",
+        "titulo": "Semana de recordar: decimales, porcentajes y proporciones",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.fracciones.porcentajes",
+          "matematicas.fracciones.proporcionalidad"
+        ],
+        "criterios": [
+          "matematicas.c3.1.4",
+          "matematicas.c3.8.1"
+        ],
+        "tiposProblema": [
+          "porcentaje",
+          "proporcionalidad",
+          "dinero"
+        ],
+        "recupera": [
+          13,
+          14,
+          15,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reto": "La fiesta para 20: con un folleto, preparar la compra de una fiesta, con cantidades en proporción y un descuento del 10 %."
+      },
+      {
+        "semana": 23,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Áreas de polígonos: descomponer en rectángulos y triángulos; cóncavos y convexos",
+        "titulo": "Figuras partidas",
+        "saberes": [
+          "matematicas.geometria.perimetros-areas",
+          "matematicas.geometria.poligonos",
+          "matematicas.geometria.concavidad"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.2.2"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "La casa de papel cuadriculado: dibujar una figura con entrantes, partirla de dos maneras distintas y ver si sale la misma área."
+      },
+      {
+        "semana": 24,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Longitud de la circunferencia y número π",
+        "titulo": "El número que hay en todos los círculos",
+        "saberes": [
+          "matematicas.geometria.pi",
+          "matematicas.geometria.circunferencia"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.2.3"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "Rodar y medir: rodear con una cuerda tapas, platos y vasos, dividir entre su diámetro y descubrir qué sale siempre."
+      },
+      {
+        "semana": 25,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Área del círculo",
+        "titulo": "Un círculo que se vuelve rectángulo",
+        "saberes": [
+          "matematicas.geometria.pi",
+          "matematicas.geometria.perimetros-areas"
+        ],
+        "criterios": [
+          "matematicas.c3.2.2",
+          "matematicas.c3.5.1"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "Cortar un círculo en 16 porciones, colocarlas una arriba y otra abajo y descubrir que casi forman un rectángulo."
+      },
+      {
+        "semana": 26,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Prismas, pirámides y poliedros regulares: caras, vértices, aristas y desarrollos",
+        "titulo": "Cajas desplegadas",
+        "saberes": [
+          "matematicas.geometria.prismas-piramides",
+          "matematicas.geometria.poliedros"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.6.2"
+        ],
+        "tiposProblema": [
+          "combinar"
+        ],
+        "reto": "Abrir una caja: desmontar un envase de cartón, dibujar su desarrollo y comprobar si vuelve a cerrar."
+      },
+      {
+        "semana": 27,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Volumen y capacidad: cm³, dm³ y litro",
+        "titulo": "¿Cuánto cabe?",
+        "saberes": [
+          "matematicas.medida.unidades",
+          "matematicas.medida.magnitudes"
+        ],
+        "criterios": [
+          "matematicas.c3.3.1",
+          "matematicas.c3.5.2"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "El litro con forma de cubo: construir con cartón un cubo de 10 cm de lado y comprobar, llenándolo de arroz, que cabe un litro."
+      },
+      {
+        "semana": 28,
+        "trimestre": 2,
+        "tipo": "tema",
+        "tema": "Los ángulos de un triángulo suman 180°; ángulos de otros polígonos",
+        "titulo": "Las tres esquinas",
+        "saberes": [
+          "matematicas.geometria.angulos",
+          "matematicas.geometria.vertices-lados"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.6.4"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "Tres esquinas en línea: recortar un triángulo cualquiera, romper sus tres esquinas y juntarlas. ¿Pasa con todos?"
+      },
+      {
+        "semana": 29,
+        "trimestre": 3,
+        "tipo": "recordar",
+        "tema": "Áreas, círculos, cuerpos, volumen y ángulos",
+        "titulo": "Semana de recordar: figuras y espacio",
+        "saberes": [
+          "matematicas.geometria.perimetros-areas",
+          "matematicas.geometria.pi",
+          "matematicas.medida.unidades"
+        ],
+        "criterios": [
+          "matematicas.c3.1.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "recupera": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "reto": "La caja de los retos: cada persona elige un objeto de casa y prepara una pregunta sobre su perímetro, su área o lo que cabe dentro."
+      },
+      {
+        "semana": 30,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Media, mediana, moda y rango: cuál elegir en cada caso",
+        "titulo": "¿Qué número lo cuenta mejor?",
+        "saberes": [
+          "matematicas.datos.medidas-centrales",
+          "matematicas.datos.rango"
+        ],
+        "criterios": [
+          "matematicas.c3.3.3",
+          "matematicas.c3.6.3"
+        ],
+        "tiposProblema": [
+          "particion",
+          "comparar"
+        ],
+        "reto": "El dato raro: escribir cinco edades parecidas, de la familia o inventadas, calcular media y mediana, y ver qué cambia cuando llega un bebé o la bisabuela."
+      },
+      {
+        "semana": 31,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Población y muestra: qué se puede decir de todo a partir de una parte",
+        "titulo": "Preguntar a unos pocos",
+        "saberes": [
+          "matematicas.datos.poblacion-muestra",
+          "matematicas.datos.respeto"
+        ],
+        "criterios": [
+          "matematicas.c3.3.4",
+          "matematicas.c3.6.4"
+        ],
+        "tiposProblema": [
+          "proporcionalidad",
+          "porcentaje"
+        ],
+        "reto": "La muestra de legumbres: mezclar dos clases en una bolsa, sacar cucharadas y estimar, sin vaciarla, qué parte hay de cada una."
+      },
+      {
+        "semana": 32,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Datos que se miden: agruparlos en intervalos y dibujar un histograma",
+        "titulo": "Datos por tramos",
+        "saberes": [
+          "matematicas.datos.histogramas",
+          "matematicas.datos.frecuencias",
+          "matematicas.datos.representaciones"
+        ],
+        "criterios": [
+          "matematicas.c3.5.2",
+          "matematicas.c3.3.2"
+        ],
+        "tiposProblema": [
+          "comparar"
+        ],
+        "reto": "Quince palmos de recorrido: lanzar un tapón 20 veces, medir hasta dónde llega y agrupar las distancias en tramos de 20 cm."
+      },
+      {
+        "semana": 33,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Regla de Laplace: casos favorables entre casos posibles",
+        "titulo": "Los que valen entre todos los que hay",
+        "saberes": [
+          "matematicas.probabilidad.laplace",
+          "matematicas.probabilidad.concepto",
+          "matematicas.probabilidad.espacio-muestral"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.5.3"
+        ],
+        "tiposProblema": [
+          "probabilidad"
+        ],
+        "reto": "La bolsa a vuestra medida: preparar una bolsa en la que la probabilidad de sacar un botón rojo sea 1/2, 1/3 o 3/4."
+      },
+      {
+        "semana": 34,
+        "trimestre": 3,
+        "tipo": "recordar",
+        "tema": "Media y mediana, muestras, histogramas, probabilidad y cálculo mental",
+        "titulo": "Semana de recordar: datos y azar",
+        "saberes": [
+          "matematicas.datos.medidas-centrales",
+          "matematicas.probabilidad.laplace",
+          "matematicas.operaciones.calculo-mental"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "probabilidad",
+          "particion",
+          "porcentaje"
+        ],
+        "recupera": [
+          11,
+          18,
+          30,
+          31,
+          32,
+          33
+        ],
+        "rapidez": true,
+        "reto": "Porcentajes al vuelo: con tarjetas, decir de cabeza el 10 %, el 20 %, el 25 % o el 50 % en dos minutos, en equipo."
+      },
+      {
+        "semana": 35,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Experimentos con dos pasos: tablas y diagramas de árbol",
+        "titulo": "Dos a la vez",
+        "saberes": [
+          "matematicas.probabilidad.contingencia",
+          "matematicas.probabilidad.espacio-muestral"
+        ],
+        "criterios": [
+          "matematicas.c3.5.1",
+          "matematicas.c3.5.2"
+        ],
+        "tiposProblema": [
+          "diagrama-arbol",
+          "probabilidad"
+        ],
+        "reto": "La tabla de los dos dados: hacer la tabla de las 36 sumas y elegir, mirando la tabla, qué suma saldrá más veces; después, tirar y ver."
+      },
+      {
+        "semana": 36,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Lo que se espera y lo que sale: la probabilidad y la frecuencia",
+        "titulo": "Muchas, muchas tiradas",
+        "saberes": [
+          "matematicas.probabilidad.laplace-estimacion",
+          "matematicas.probabilidad.estimacion",
+          "matematicas.probabilidad.aleatorio"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.3.4"
+        ],
+        "tiposProblema": [
+          "probabilidad"
+        ],
+        "reto": "Cien monedas al aire: tirar 10 monedas 10 veces, apuntar las caras y ver cómo el total se acerca a la mitad."
+      },
+      {
+        "semana": 37,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Igualdades con un dato desconocido: una letra en lugar del número",
+        "titulo": "El número que falta",
+        "saberes": [
+          "matematicas.computacional.igualdades",
+          "matematicas.operaciones.igualdad"
+        ],
+        "criterios": [
+          "matematicas.c3.5.3",
+          "matematicas.c3.1.2"
+        ],
+        "tiposProblema": [
+          "abierta",
+          "combinar"
+        ],
+        "reto": "La balanza de los sobres: esconder el mismo número de legumbres en cada sobre, equilibrarlo con legumbres sueltas y descubrir cuántas hay dentro."
+      },
+      {
+        "semana": 38,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Patrones que crecen: de la tabla a la regla, y la hoja de cálculo hecha en papel",
+        "titulo": "¿Y la figura número cien?",
+        "saberes": [
+          "matematicas.computacional.secuencias-numericas",
+          "matematicas.computacional.hojas-calculo"
+        ],
+        "criterios": [
+          "matematicas.c3.2.3",
+          "matematicas.c3.4.1"
+        ],
+        "tiposProblema": [
+          "suma-repetida"
+        ],
+        "reto": "Escaleras de palillos: construir una fila de cuadrados pegados con palillos, hacer la tabla y encontrar la regla para 100 cuadrados."
+      },
+      {
+        "semana": 39,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Problemas de varios pasos: buscar datos, hacer un plan y explicar el resultado",
+        "titulo": "Problemas con plan",
+        "saberes": [
+          "matematicas.fracciones.perseverancia",
+          "matematicas.operaciones.producto-cociente",
+          "matematicas.fracciones.decimales"
+        ],
+        "criterios": [
+          "matematicas.c3.1.1",
+          "matematicas.c3.1.4"
+        ],
+        "tiposProblema": [
+          "combinar",
+          "proporcionalidad",
+          "dinero"
+        ],
+        "reto": "¿Cuánta agua gasta una ducha?: decidir qué datos hacen falta, medir con un cubo y un reloj, y calcular el gasto de una semana."
+      },
+      {
+        "semana": 40,
+        "trimestre": 3,
+        "tipo": "recordar",
+        "tema": "Toda la Primaria: números, fracciones, porcentajes, medida, figuras y azar",
+        "titulo": "Semana de recordar: toda la Primaria",
+        "saberes": [
+          "matematicas.fracciones.fraccion",
+          "matematicas.fracciones.porcentajes",
+          "matematicas.medida.unidades",
+          "matematicas.operaciones.frustracion"
+        ],
+        "criterios": [
+          "matematicas.c3.1.4",
+          "matematicas.c3.8.4"
+        ],
+        "tiposProblema": [
+          "fraccion",
+          "porcentaje",
+          "medida",
+          "probabilidad"
+        ],
+        "recupera": [
+          3,
+          10,
+          19,
+          20,
+          24,
+          27,
+          33,
+          37
+        ],
+        "reto": "El museo de las mates: elegir cinco cosas aprendidas desde 1.º, preparar un objeto para cada una y hacer una visita guiada en casa."
+      },
+      {
+        "semana": 41,
+        "trimestre": 3,
+        "tipo": "tema",
+        "tema": "Estrategias ganadoras en juegos sin azar",
+        "titulo": "Juegos para pensar",
+        "saberes": [
+          "matematicas.computacional.juegos-estrategia",
+          "matematicas.probabilidad.emociones"
+        ],
+        "criterios": [
+          "matematicas.c3.4.4",
+          "matematicas.c3.6.4"
+        ],
+        "tiposProblema": [
+          "abierta"
+        ],
+        "reto": "Los dos montones: hay dos montones de palillos y se quitan los que se quiera de uno solo; gana quien coge el último. Descubrir la estrategia y explicarla."
+      }
+    ]
+  },
+  "verano": {
+    "5": [
+      {
+        "id": "verano-01",
+        "tema": "Trucos para multiplicar de cabeza al aire libre",
+        "titulo": "Cálculo al sol",
+        "saberes": [
+          "matematicas.operaciones.calculo-mental",
+          "matematicas.operaciones.propiedades"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "suma-repetida"
+        ],
+        "rapidez": true,
+        "reto": "Cartas rápidas con los trucos del curso: por 5, por 11 y por 25, en equipo."
+      },
+      {
+        "id": "verano-02",
+        "tema": "Secuencias de números: descubrir la regla y seguirla",
+        "titulo": "La regla escondida",
+        "saberes": [
+          "matematicas.computacional.secuencias-numericas",
+          "matematicas.computacional.cooperativo"
+        ],
+        "criterios": [
+          "matematicas.c3.2.3",
+          "matematicas.c3.6.4"
+        ],
+        "tiposProblema": [
+          "suma-repetida"
+        ],
+        "reto": "Una persona escribe los cuatro primeros números de una secuencia y la otra descubre la regla y dice el siguiente."
+      },
+      {
+        "id": "verano-03",
+        "tema": "Fracciones equivalentes y suma de fracciones con el mismo denominador",
+        "titulo": "Fracciones que se beben",
+        "saberes": [
+          "matematicas.fracciones.equivalentes",
+          "matematicas.fracciones.suma-resta-fracciones"
+        ],
+        "criterios": [
+          "matematicas.c3.5.1",
+          "matematicas.c3.3.2"
+        ],
+        "tiposProblema": [
+          "fraccion"
+        ],
+        "reto": "Zumos por cuartos: preparar una bebida midiendo en cuartos de vaso y descubrir cuándo se completa un vaso entero."
+      },
+      {
+        "id": "verano-04",
+        "tema": "Giros, traslaciones y simetrías en suelos y paredes",
+        "titulo": "Cenefas de azulejos",
+        "saberes": [
+          "matematicas.geometria.transformaciones",
+          "matematicas.geometria.usos"
+        ],
+        "criterios": [
+          "matematicas.c3.7.2",
+          "matematicas.c3.2.3"
+        ],
+        "tiposProblema": [
+          "abierta"
+        ],
+        "reto": "Buscar una cenefa en la calle o en casa, copiar la pieza que se repite y diseñar una propia girándola y moviéndola."
+      },
+      {
+        "id": "verano-05",
+        "tema": "Mapas, puntos cardinales y distancias",
+        "titulo": "El mapa del paseo",
+        "saberes": [
+          "matematicas.geometria.localizacion",
+          "matematicas.medida.unidades"
+        ],
+        "criterios": [
+          "matematicas.c3.5.1",
+          "matematicas.c3.6.2"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "Dibujar de memoria el mapa de un paseo conocido, poner el norte y dar las indicaciones a quien no lo conoce."
+      },
+      {
+        "id": "verano-06",
+        "tema": "Poliedros: caras, vértices y aristas",
+        "titulo": "Cuerpos con palillos",
+        "saberes": [
+          "matematicas.geometria.poliedros",
+          "matematicas.geometria.vertices-lados"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.5.1"
+        ],
+        "tiposProblema": [
+          "combinar"
+        ],
+        "reto": "Construir un cubo y una pirámide con palillos y plastilina, contar caras, vértices y aristas, y buscar qué relación hay."
+      },
+      {
+        "id": "verano-07",
+        "tema": "Precio por kilo: multiplicar y dividir con decimales",
+        "titulo": "El mercado de agosto",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.fracciones.proporcionalidad"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.7.1"
+        ],
+        "tiposProblema": [
+          "dinero",
+          "proporcionalidad"
+        ],
+        "reto": "La parada de fruta: poner precio por kilo a frutas de casa, pesarlas o estimar su peso y calcular cuánto se paga."
+      },
+      {
+        "id": "verano-08",
+        "tema": "Media, mediana y un gráfico de temperaturas",
+        "titulo": "El calor en números",
+        "saberes": [
+          "matematicas.datos.medidas-centrales",
+          "matematicas.datos.interpretacion"
+        ],
+        "criterios": [
+          "matematicas.c3.3.2",
+          "matematicas.c3.6.3"
+        ],
+        "tiposProblema": [
+          "particion",
+          "comparar"
+        ],
+        "reto": "Apuntar la temperatura máxima de cinco días, dibujar el gráfico de líneas y calcular la media."
+      },
+      {
+        "id": "verano-09",
+        "tema": "Algoritmos con repeticiones, como en la programación por bloques",
+        "titulo": "Bloques de papel",
+        "saberes": [
+          "matematicas.computacional.algoritmos",
+          "matematicas.computacional.hojas-calculo"
+        ],
+        "criterios": [
+          "matematicas.c3.4.1",
+          "matematicas.c3.4.3"
+        ],
+        "tiposProblema": [
+          "abierta"
+        ],
+        "reto": "Hacer bloques de papel (avanza, gira, repite) y montar un programa para que otra persona camine formando un cuadrado."
+      },
+      {
+        "id": "verano-10",
+        "tema": "Estimar probabilidades experimentando con un dado",
+        "titulo": "Sesenta tiradas",
+        "saberes": [
+          "matematicas.probabilidad.estimacion",
+          "matematicas.probabilidad.aleatorio",
+          "matematicas.probabilidad.suceso"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.3.4"
+        ],
+        "tiposProblema": [
+          "probabilidad"
+        ],
+        "reto": "Predecir cuántas veces saldrá el 6 en 60 tiradas, tirar entre todas las personas y comparar."
+      }
+    ],
+    "6": [
+      {
+        "id": "verano-01",
+        "tema": "Fracciones, decimales y porcentajes de cabeza",
+        "titulo": "Cálculo de verano",
+        "saberes": [
+          "matematicas.operaciones.calculo-mental",
+          "matematicas.fracciones.porcentajes"
+        ],
+        "criterios": [
+          "matematicas.c3.2.4",
+          "matematicas.c3.8.2"
+        ],
+        "tiposProblema": [
+          "porcentaje",
+          "fraccion"
+        ],
+        "rapidez": true,
+        "reto": "Cartas rápidas: decir la mitad, el 10 % o el 25 % de lo que sale, en equipo."
+      },
+      {
+        "id": "verano-02",
+        "tema": "Algoritmos para cifrar y descifrar mensajes",
+        "titulo": "Mensajes secretos",
+        "saberes": [
+          "matematicas.computacional.algoritmos",
+          "matematicas.computacional.historia"
+        ],
+        "criterios": [
+          "matematicas.c3.4.1",
+          "matematicas.c3.4.2"
+        ],
+        "tiposProblema": [
+          "abierta"
+        ],
+        "reto": "La rueda de César: dos círculos de papel con el abecedario para escribir mensajes que solo se leen con la clave."
+      },
+      {
+        "id": "verano-03",
+        "tema": "Sumar y restar fracciones con distinto denominador",
+        "titulo": "La jarra de los sextos",
+        "saberes": [
+          "matematicas.fracciones.suma-resta-fracciones",
+          "matematicas.fracciones.equivalentes"
+        ],
+        "criterios": [
+          "matematicas.c3.1.2",
+          "matematicas.c3.5.1"
+        ],
+        "tiposProblema": [
+          "fraccion"
+        ],
+        "reto": "Con una jarra marcada en sextos, preparar una limonada juntando medios y tercios, y decir cuánto falta para llenarla."
+      },
+      {
+        "id": "verano-04",
+        "tema": "Semejanza: medir algo muy alto con su sombra",
+        "titulo": "Sombras que miden",
+        "saberes": [
+          "matematicas.geometria.semejanza",
+          "matematicas.fracciones.proporcionalidad"
+        ],
+        "criterios": [
+          "matematicas.c3.3.1",
+          "matematicas.c3.3.4"
+        ],
+        "tiposProblema": [
+          "proporcionalidad",
+          "medida"
+        ],
+        "reto": "Medir la sombra de un palo y la de un árbol a la misma hora y calcular la altura del árbol, en compañía de una persona adulta."
+      },
+      {
+        "id": "verano-05",
+        "tema": "Escalas, distancias y tiempos de un viaje",
+        "titulo": "El viaje en el mapa",
+        "saberes": [
+          "matematicas.fracciones.proporcionalidad",
+          "matematicas.geometria.localizacion",
+          "matematicas.medida.unidades"
+        ],
+        "criterios": [
+          "matematicas.c3.3.2",
+          "matematicas.c3.6.2"
+        ],
+        "tiposProblema": [
+          "proporcionalidad",
+          "tiempo"
+        ],
+        "reto": "Elegir un viaje en un mapa con escala, medirlo con una cuerda y calcular los kilómetros y lo que se tardaría."
+      },
+      {
+        "id": "verano-06",
+        "tema": "Desarrollos y volumen: con el mismo papel, distinta capacidad",
+        "titulo": "La caja que más guarda",
+        "saberes": [
+          "matematicas.geometria.prismas-piramides",
+          "matematicas.medida.unidades"
+        ],
+        "criterios": [
+          "matematicas.c3.2.1",
+          "matematicas.c3.2.2"
+        ],
+        "tiposProblema": [
+          "medida"
+        ],
+        "reto": "Con folios iguales, recortar un cuadrado en cada esquina, doblar y hacer cajas; ¿en cuál caben más legumbres?"
+      },
+      {
+        "id": "verano-07",
+        "tema": "Presupuesto con decimales y porcentajes",
+        "titulo": "Un día fuera",
+        "saberes": [
+          "matematicas.fracciones.decimales",
+          "matematicas.fracciones.porcentajes"
+        ],
+        "criterios": [
+          "matematicas.c3.1.4",
+          "matematicas.c3.1.3"
+        ],
+        "tiposProblema": [
+          "dinero",
+          "porcentaje"
+        ],
+        "reto": "Planear un día fuera con 60 €: transporte, comida y entradas, con un descuento del 20 % y algo guardado para imprevistos."
+      },
+      {
+        "id": "verano-08",
+        "tema": "Circunferencias, polígonos regulares y simetrías",
+        "titulo": "Flores con compás",
+        "saberes": [
+          "matematicas.geometria.circunferencia",
+          "matematicas.geometria.transformaciones",
+          "matematicas.geometria.usos"
+        ],
+        "criterios": [
+          "matematicas.c3.7.2",
+          "matematicas.c3.5.1"
+        ],
+        "tiposProblema": [
+          "abierta"
+        ],
+        "reto": "Con un compás o con un lápiz y una cuerda, dibujar la flor de seis pétalos y descubrir el hexágono que esconde."
+      },
+      {
+        "id": "verano-09",
+        "tema": "Encuestas, muestras y gráficos de sectores",
+        "titulo": "La encuesta del verano",
+        "saberes": [
+          "matematicas.datos.encuestas",
+          "matematicas.datos.poblacion-muestra",
+          "matematicas.datos.representaciones"
+        ],
+        "criterios": [
+          "matematicas.c3.3.2",
+          "matematicas.c3.6.3"
+        ],
+        "tiposProblema": [
+          "porcentaje",
+          "fraccion"
+        ],
+        "reto": "Preguntar a 10 personas por su helado preferido, dibujar los sectores y pensar si vale para todo el barrio."
+      },
+      {
+        "id": "verano-10",
+        "tema": "Inventar un juego con reglas, azar y estrategia",
+        "titulo": "Vuestro propio juego",
+        "saberes": [
+          "matematicas.computacional.juegos-estrategia",
+          "matematicas.probabilidad.concepto",
+          "matematicas.computacional.cooperativo"
+        ],
+        "criterios": [
+          "matematicas.c3.4.4",
+          "matematicas.c3.6.4"
+        ],
+        "tiposProblema": [
+          "probabilidad",
+          "abierta"
+        ],
+        "reto": "Inventar un juego de tablero, jugarlo, ver si es justo para todas las personas y cambiar una regla para mejorarlo."
+      }
+    ]
+  }
+}

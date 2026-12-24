@@ -450,6 +450,97 @@ const sobreJson = (f) => (txt) => {
   return JSON.stringify(j);
 };
 
+describe('regla 11: 3.er ciclo', () => {
+  const MAPA_3 = JSON.parse(readFileSync(join(RAIZ, 'contenido/ciclo-3/matematicas/mapa-semanas.json'), 'utf8'));
+  const real = (curso) => JSON.parse(readFileSync(join(RAIZ, `contenido/ciclo-3/matematicas/${curso}/semana-01.json`), 'utf8'));
+  const IDIOMAS = ['es', 'va', 'en', 'fr', 'ar'];
+
+  /** Monta un contenido con la semilla modelo de 5.º o de 6.º. */
+  function validar3(cambiar, { curso = 5 } = {}) {
+    const raiz = mkdtempSync(join(tmpdir(), 'germina-'));
+    temporales.push(raiz);
+    for (const dir of ['config', 'src/assets/pictos', 'contenido/comun']) cpSync(join(RAIZ, dir), join(raiz, dir), { recursive: true });
+    for (const f of ['mapa-semanas.json', 'objetivos.json']) {
+      cpSync(join(RAIZ, 'contenido/ciclo-3/matematicas', f), join(raiz, 'contenido/ciclo-3/matematicas', f));
+    }
+    const s = real(curso);
+    cambiar(s);
+    conHuellas(s);
+    const dir = join(raiz, `contenido/ciclo-3/matematicas/${curso}`);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, 'semana-01.json'), JSON.stringify(s));
+    return validarContenido({ raiz });
+  }
+  const error3 = (r, parte) => {
+    const e = r.errores.find((x) => `${x.campo} ${x.motivo}`.includes(parte));
+    expect(e, `ningún error contiene «${parte}»: ${JSON.stringify(r.errores, null, 1)}`).toBeDefined();
+    return e;
+  };
+  const operacion = (op, resultado, curso) =>
+    validar3((s) => Object.assign(s.preguntas[0].respuesta, { operacion: op, resultado }), { curso });
+  const enTodos = (texto, curso) =>
+    validar3((s) => { for (const i of IDIOMAS) s.reto.masDificil[i] += ` ${texto}`; }, { curso });
+
+  it.each([5, 6])('la semilla modelo de %i.º pasa y coincide con el mapa', (curso) => {
+    expect(validar3(() => {}, { curso }).errores).toEqual([]);
+    expect(real(curso).titulo.es).toBe(MAPA_3.cursos[curso][0].titulo);
+  });
+
+  it('reto de menos de 10 minutos', () => {
+    error3(validar3((s) => (s.reto.minutos = 8)), 'de 10 a 15');
+  });
+
+  it('decimales, fracciones, porcentajes y potencias en la operación, con resultado entero o en texto', () => {
+    for (const [op, resultado] of [['1,25 + 1,5', '2,75'], ['3/8 + 2/8', '5/8'], ['25 % × 80', 20], ['3/4 × 24', 18], ['5² + 1', 26]]) {
+      expect(operacion(op, resultado, 5).errores, op).toEqual([]);
+    }
+    expect(operacion('1/2 + 1/3', '5/6', 6).errores).toEqual([]);
+    error3(operacion('1,25 + 1,5', '2,8', 5), 'preguntas[0].respuesta');
+  });
+
+  it('en 5.º, hasta el millón; en 6.º, hasta mil millones', () => {
+    error3(operacion('1000001 - 1', 1000000, 5), 'llegan hasta el 1000000');
+    expect(operacion('1000001 - 1', 1000000, 6).errores).toEqual([]);
+    error3(operacion('1000000001 - 1', 1000000000, 6), 'llegan hasta el 1000000000');
+  });
+
+  it('denominadores, porcentajes, exponentes y decimales de cada curso', () => {
+    error3(enTodos('{{3/16}}', 5), 'denominador 16');
+    expect(enTodos('{{3/16}}', 6).errores).toEqual([]);
+    error3(enTodos('{{12 %}}', 5), 'el 12 %');
+    expect(enTodos('{{12 %}}', 6).errores).toEqual([]);
+    error3(enTodos('{{2⁴ = 16}}', 5), 'elevado a 4');
+    expect(enTodos('{{2⁴ = 16}}', 6).errores).toEqual([]);
+    error3(enTodos('{{0,1234}}', 6), 'tres decimales');
+  });
+
+  it('fracciones, porcentajes, negativos y potencias van siempre dentro de «{{…}}», en cualquier idioma', () => {
+    for (const mal of ['1/2', '½', '25 %', '−3', '5²', '45 000', '2.5']) {
+      const r = validar3((s) => (s.reto.masFacil.fr += ` ${mal}`));
+      expect(unErrorFuera(r), mal).toBe('reto.masFacil.fr');
+    }
+    expect(enTodos('{{1/2}} {{25 %}} {{−3}} {{5²}} 45\u00a0000 2,5', 5).errores).toEqual([]);
+  });
+
+  it('pregunta, pista y paso que se puedan leer en voz alta', () => {
+    const largo = (n) => Array(n).fill('pan').join(' ');
+    error3(validar3((s) => (s.preguntas[0].texto.es = largo(46))), '45 como mucho');
+    error3(validar3((s) => (s.preguntas[0].pista.es = largo(36))), '35 como mucho');
+    error3(validar3((s) => (s.reto.pasos[0].texto.es = largo(56))), '55 como mucho');
+  });
+
+  it('los otros ciclos siguen con enteros', () => {
+    const s = structuredClone(EJEMPLO);
+    s.preguntas[0].respuesta.operacion = '1,5 + 1';
+    s.preguntas[0].respuesta.resultado = '2,5';
+    expect(validar(conHuellas(s)).errores.length).toBeGreaterThan(0);
+  });
+
+  function unErrorFuera(r) {
+    return r.errores.find((e) => e.motivo.includes('fuera de «{{…}}»'))?.campo;
+  }
+});
+
 describe('contenido/comun/textos-interfaz.json', () => {
   const archivo = 'contenido/comun/textos-interfaz.json';
 
@@ -526,9 +617,9 @@ describe('contenido/comun/glosario.json', () => {
 describe('contenido/comun/como-ayudar.json', () => {
   const archivo = 'contenido/comun/como-ayudar.json';
 
-  it('entre 5 y 8 ideas', () => {
+  it('entre 5 y 9 ideas', () => {
     comunError(validarComun(archivo, sobreJson((j) => (j.ideas = j.ideas.slice(0, 4)))), archivo, 'al menos 5');
-    comunError(validarComun(archivo, sobreJson((j) => (j.ideas = [...j.ideas, ...j.ideas]))), archivo, 'como mucho 8');
+    comunError(validarComun(archivo, sobreJson((j) => (j.ideas = [...j.ideas, ...j.ideas]))), archivo, 'como mucho 9');
   });
 
   it('una idea con obligación', () => {
@@ -592,8 +683,8 @@ describe('pictogramas', () => {
   const ruta = (n) => `src/assets/pictos/${n}.svg`;
   const esquema = JSON.parse(readFileSync(join(RAIZ, 'config/esquemas/semilla.schema.json'), 'utf8'));
 
-  it('los 56 de la lista del esquema existen y están bien hechos', () => {
-    expect(esquema.$defs.pictograma.enum).toHaveLength(56);
+  it('los 61 de la lista del esquema existen y están bien hechos', () => {
+    expect(esquema.$defs.pictograma.enum).toHaveLength(61);
     expect(validarContenido().errores.filter((e) => e.archivo.startsWith('src/assets/pictos'))).toEqual([]);
   });
 

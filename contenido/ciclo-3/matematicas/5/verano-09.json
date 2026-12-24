@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.v09",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "verano": 9,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Bloques de papel",
+    "va": "Blocs de paper",
+    "en": "Paper blocks",
+    "fr": "Des blocs en papier",
+    "ar": "كتل من ورق"
+  },
+  "objetivo": {
+    "es": "En verano, con unos bloques de papel se pueden montar programas para que una persona camine un cuadrado: ordenar instrucciones, repetirlas y arreglar lo que falle.",
+    "va": "A l'estiu, amb uns blocs de paper es poden muntar programes perquè una persona camine un quadrat: ordenar instruccions, repetir-les i arreglar el que falle.",
+    "en": "In summer, with a few paper blocks you can build programs that make a person walk a square: putting instructions in order, repeating them and fixing what goes wrong.",
+    "fr": "En été, avec quelques blocs de papier, on peut construire des programmes pour faire marcher quelqu'un en carré : ordonner les instructions, les répéter et réparer ce qui cloche.",
+    "ar": "في الصيف، يمكن ببضع كتل ورقية تركيب برامج تجعل شخصًا يمشي على شكل مربّع: ترتيب التعليمات وتكرارها وإصلاح ما يتعطّل."
+  },
+  "comoAyudar": {
+    "es": "Haced de robot y seguid las instrucciones al pie de la letra. Si algo sale raro, preguntad «¿qué bloque cambiarías?».",
+    "va": "Feu de robot i seguiu les instruccions al peu de la lletra. Si alguna cosa ix estranya, pregunteu «quin bloc canviaries?».",
+    "en": "Play the robot and follow the instructions exactly. If something odd happens, ask “Which block would you change?”.",
+    "fr": "Jouez le robot et suivez les instructions à la lettre. Si le résultat est bizarre, demandez « quel bloc changerais-tu ? ».",
+    "ar": "تقمّصوا دور الروبوت ونفّذوا التعليمات حرفيًا. وإذا حدث شيء غريب، اسألوا: «أي كتلة ستغيّرون؟»."
+  },
+  "saberes": [
+    "matematicas.computacional.algoritmos",
+    "matematicas.computacional.hojas-calculo"
+  ],
+  "criterios": [
+    "matematicas.c3.4.1",
+    "matematicas.c3.4.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El programa del cuadrado",
+      "va": "El programa del quadrat",
+      "en": "The square program",
+      "fr": "Le programme du carré",
+      "ar": "برنامج المربّع"
+    },
+    "material": [
+      {
+        "es": "12 papelitos",
+        "va": "12 paperets",
+        "en": "12 small pieces of paper",
+        "fr": "12 petits papiers",
+        "ar": "12 ورقة صغيرة"
+      },
+      {
+        "es": "Lápiz y papel",
+        "va": "Llapis i paper",
+        "en": "A pencil and paper",
+        "fr": "Un crayon et du papier",
+        "ar": "قلم رصاص وورقة"
+      },
+      {
+        "es": "Un trozo de suelo despejado",
+        "va": "Un tros de sòl sense obstacles",
+        "en": "A clear patch of floor",
+        "fr": "Un espace dégagé au sol",
+        "ar": "مساحة خالية على الأرض"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tarjetas",
+        "texto": {
+          "es": "Escribid bloques en los papelitos: «avanza 3 pasos», «gira a la derecha un cuarto de vuelta», «repite 4 veces» y «fin».",
+          "va": "Escriviu blocs en els paperets: «avança 3 passos», «gira a la dreta un quart de volta», «repetix 4 vegades» i «fi».",
+          "en": "Write blocks on the pieces of paper: “walk 3 steps”, “turn right a quarter turn”, “repeat 4 times” and “end”.",
+          "fr": "Écrivez des blocs sur les petits papiers : « avance de 3 pas », « tourne à droite d'un quart de tour », « répète 4 fois » et « fin ».",
+          "ar": "اكتبوا الكتل على الأوراق الصغيرة: «تقدّم 3 خطوات»، «انعطف يمينًا ربع دورة»، «كرّر 4 مرات»، و«نهاية»."
+        }
+      },
+      {
+        "pictograma": "huellas",
+        "texto": {
+          "es": "Poned en fila los bloques para que alguien camine un cuadrado. Antes de probarlo, predecid dónde acabará. Luego seguidlo al pie de la letra.",
+          "va": "Poseu en fila els blocs perquè algú camine un quadrat. Abans de provar-ho, predigueu on acabarà. Després seguiu-lo al peu de la lletra.",
+          "en": "Line up the blocks so that someone walks a square. Before trying it, predict where they will end up. Then follow it exactly.",
+          "fr": "Alignez les blocs pour que quelqu'un marche en carré. Avant d'essayer, prévoyez l'arrivée. Puis suivez-les à la lettre.",
+          "ar": "رتّبوا الكتل في صف ليمشي شخص على شكل مربّع. وقبل التجربة، توقّعوا أين سينتهي. ثم نفّذوها حرفيًا."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced una tabla: si cada lado es de 2, 3, 5 o 10 pasos, ¿cuántos pasos se dan en todo el cuadrado? Buscad la regla.",
+          "va": "Feu una taula: si cada costat és de 2, 3, 5 o 10 passos, quants passos es fan en tot el quadrat? Busqueu la regla.",
+          "en": "Make a table: if each side is 2, 3, 5 or 10 steps, how many steps are there around the whole square? Find the rule.",
+          "fr": "Faites un tableau : si chaque côté fait 2, 3, 5 ou 10 pas, combien de pas en tout pour le carré ? Trouvez la règle.",
+          "ar": "اعملوا جدولًا: إذا كان كل ضلع 2 أو 3 أو 5 أو 10 خطوات، فكم خطوة في المربّع كله؟ ابحثوا عن القاعدة."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Ahora cambiad un solo bloque para que salga otra figura. ¿Qué habéis cambiado y por qué?",
+          "va": "Ara canvieu un sol bloc perquè isca una altra figura. Què heu canviat i per què?",
+          "en": "Now change a single block to get another shape. What did you change and why?",
+          "fr": "Changez maintenant un seul bloc pour obtenir une autre figure. Qu'avez-vous changé et pourquoi ?",
+          "ar": "غيّروا الآن كتلة واحدة فقط للحصول على شكل آخر. ماذا غيّرتم ولماذا؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Quitad «repite» y colocad uno detrás de otro todos los avances y giros del cuadrado.",
+      "va": "Lleveu «repetix» i col·loqueu un darrere de l'altre tots els avanços i girs del quadrat.",
+      "en": "Leave out “repeat” and lay out all the walks and turns of the square one after another.",
+      "fr": "Enlevez « répète » et alignez l'un après l'autre tous les déplacements et virages du carré.",
+      "ar": "احذفوا «كرّر» وضعوا كل خطوات التقدّم والانعطاف في المربّع واحدة تلو الأخرى."
+    },
+    "masDificil": {
+      "es": "Haced un programa para un rectángulo de 5 pasos por 2 usando «repite 2 veces».",
+      "va": "Feu un programa per a un rectangle de 5 passos per 2 usant «repetix 2 vegades».",
+      "en": "Make a program for a rectangle 5 steps by 2 using “repeat 2 times”.",
+      "fr": "Faites un programme pour un rectangle de 5 pas sur 2 en utilisant « répète 2 fois ».",
+      "ar": "اكتبوا برنامجًا لمستطيل طوله 5 خطوات وعرضه خطوتان باستعمال «كرّر مرتين»."
+    },
+    "paraQueSirve": {
+      "es": "Programar es explicar algo tan claro que no se pueda entender de otra manera. Los bloques de repetir ahorran trabajo y dejan ver lo que se repite.",
+      "va": "Programar és explicar una cosa tan clara que no es puga entendre d'una altra manera. Els blocs de repetir estalvien faena i deixen veure el que es repetix.",
+      "en": "Coding means explaining something so clearly that it cannot be understood any other way. Repeat blocks save work and show what happens again and again.",
+      "fr": "Programmer, c'est expliquer si clairement qu'on ne peut pas comprendre autre chose. Les blocs « répète » épargnent du travail et montrent ce qui revient.",
+      "ar": "البرمجة هي شرح الشيء بوضوح لا يحتمل فهمًا آخر. وكتل التكرار توفّر الجهد وتُظهر ما يتكرّر."
+    },
+    "aviso": {
+      "es": "Apartad las cosas del suelo antes de caminar.",
+      "va": "Aparteu les coses del sòl abans de caminar.",
+      "en": "Clear things off the floor before walking.",
+      "fr": "Dégagez le sol avant de marcher.",
+      "ar": "أزيلوا الأشياء عن الأرض قبل المشي."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Un programa dice: «repite 4 veces: avanza 6 pasos y gira». ¿Cuántos pasos se dan en total?",
+        "va": "Un programa diu: «repetix 4 vegades: avança 6 passos i gira». Quants passos es fan en total?",
+        "en": "A program says: “repeat 4 times: walk 6 steps and turn”. How many steps are taken altogether?",
+        "fr": "Un programme dit : « répète 4 fois : avance de 6 pas et tourne ». Combien de pas fait-on en tout ?",
+        "ar": "يقول برنامج: «كرّر 4 مرات: تقدّم 6 خطوات ثم انعطف». كم خطوة في المجموع؟"
+      },
+      "pista": {
+        "es": "Los giros no suman pasos. ¿Cuántas veces se avanza?",
+        "va": "Els girs no sumen passos. Quantes vegades s'avança?",
+        "en": "Turns add no steps. How many times do you walk forward?",
+        "fr": "Les virages n'ajoutent pas de pas. Combien de fois avance-t-on ?",
+        "ar": "الانعطاف لا يضيف خطوات. كم مرة نتقدّم؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 × 6",
+        "resultado": 24,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Se dan 24 pasos.",
+          "va": "Es fan 24 passos.",
+          "en": "24 steps are taken.",
+          "fr": "On fait 24 pas.",
+          "ar": "نمشي 24 خطوة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un programa de repetir y pregunta cuántos pasos da.",
+        "va": "Inventa tu un programa de repetir i pregunta quants passos fa.",
+        "en": "Make up a program with “repeat” and ask how many steps it takes.",
+        "fr": "Invente un programme avec « répète » et demande combien de pas il fait faire.",
+        "ar": "لنخترع برنامجًا فيه تكرار ونسأل كم خطوة فيه."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Un programa dice: «repite 3 veces: avanza 4 pasos y gira a la derecha un tercio de vuelta». ¿Qué figura dibuja?",
+        "va": "Un programa diu: «repetix 3 vegades: avança 4 passos i gira a la dreta un terç de volta». Quina figura dibuixa?",
+        "en": "A program says: “repeat 3 times: walk 4 steps and turn right a third of a turn”. What shape does it draw?",
+        "fr": "Un programme dit : « répète 3 fois : avance de 4 pas et tourne à droite d'un tiers de tour ». Quelle figure dessine-t-il ?",
+        "ar": "يقول برنامج: «كرّر 3 مرات: تقدّم 4 خطوات ثم انعطف يمينًا ثلث دورة». أي شكل يرسم؟"
+      },
+      "pista": {
+        "es": "Cuenta cuántos lados camina y cómo de largo es cada uno.",
+        "va": "Compta quants costats camina i com de llarg és cada un.",
+        "en": "Count how many sides are walked and how long each one is.",
+        "fr": "Compte combien de côtés sont parcourus et la longueur de chacun.",
+        "ar": "لنعدّ الأضلاع التي نمشيها وطول كل منها."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Un triángulo con los tres lados de 4 pasos.",
+          "va": "Un triangle amb els tres costats de 4 passos.",
+          "en": "A triangle with all three sides 4 steps long.",
+          "fr": "Un triangle dont les trois côtés font 4 pas.",
+          "ar": "مثلث أضلاعه الثلاثة طول كل منها 4 خطوات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un programa que dibuje una figura de seis lados.",
+        "va": "Inventa tu un programa que dibuixe una figura de sis costats.",
+        "en": "Make up a program that draws a six-sided shape.",
+        "fr": "Invente un programme qui dessine une figure à six côtés.",
+        "ar": "لنخترع برنامجًا يرسم شكلًا بستة أضلاع."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Un programa dice: «repite 5 veces: da 2 palmadas y 3 saltos». ¿Cuántos movimientos se hacen?",
+        "va": "Un programa diu: «repetix 5 vegades: pica 2 palmades i fes 3 bots». Quants moviments es fan?",
+        "en": "A program says: “repeat 5 times: clap 2 times and jump 3 times”. How many moves are made?",
+        "fr": "Un programme dit : « répète 5 fois : tape 2 fois dans tes mains et saute 3 fois ». Combien de mouvements fait-on ?",
+        "ar": "يقول برنامج: «كرّر 5 مرات: صفّق مرتين واقفز 3 مرات». كم حركة نؤدّي؟"
+      },
+      "pista": {
+        "es": "¿Cuántos movimientos hay en una sola vuelta del programa?",
+        "va": "Quants moviments hi ha en una sola volta del programa?",
+        "en": "How many moves are there in just one round of the program?",
+        "fr": "Combien de mouvements y a-t-il dans un seul tour du programme ?",
+        "ar": "كم حركة في دورة واحدة من البرنامج؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 × (2 + 3)",
+        "resultado": 25,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Se hacen 25 movimientos.",
+          "va": "Es fan 25 moviments.",
+          "en": "25 moves are made.",
+          "fr": "On fait 25 mouvements.",
+          "ar": "نؤدّي 25 حركة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un baile corto con «repite» y contad los movimientos.",
+        "va": "Inventa tu un ball curt amb «repetix» i compteu els moviments.",
+        "en": "Make up a short dance with “repeat” and count the moves.",
+        "fr": "Invente une petite danse avec « répète » et comptez les mouvements.",
+        "ar": "لنبتكر رقصة قصيرة فيها «كرّر» ونعدّ الحركات."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 3,
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Para recordar: un robot avanza 6 pasos y luego repite 4 veces «avanza 5 pasos». ¿Cuántos pasos da en total?",
+        "va": "Per a recordar: un robot avança 6 passos i després repetix 4 vegades «avança 5 passos». Quants passos fa en total?",
+        "en": "Let's remember: a robot walks 6 steps and then repeats “walk 5 steps” 4 times. How many steps does it take altogether?",
+        "fr": "Pour se souvenir : un robot avance de 6 pas, puis répète 4 fois « avance de 5 pas ». Combien de pas fait-il en tout ?",
+        "ar": "لنتذكّر: يتقدّم روبوت 6 خطوات ثم يكرّر 4 مرات «تقدّم 5 خطوات». كم خطوة يمشي في المجموع؟"
+      },
+      "pista": {
+        "es": "¿Qué parte se repite y cuál se hace una sola vez?",
+        "va": "Quina part es repetix i quina es fa una sola vegada?",
+        "en": "Which part is repeated and which is done only once?",
+        "fr": "Quelle partie se répète et laquelle n'est faite qu'une fois ?",
+        "ar": "أي جزء يتكرّر وأي جزء يُنفَّذ مرة واحدة فقط؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 + 4 × 5",
+        "resultado": 26,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Da 26 pasos: {{6 + 4 × 5 = 26}}.",
+          "va": "Fa 26 passos: {{6 + 4 × 5 = 26}}.",
+          "en": "It takes 26 steps: {{6 + 4 × 5 = 26}}.",
+          "fr": "Il fait 26 pas : {{6 + 4 × 5 = 26}}.",
+          "ar": "يمشي 26 خطوة: {{6 + 4 × 5 = 26}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una parte que se repita y otra que no.",
+        "va": "Inventa'n tu una amb una part que es repetisca i una altra que no.",
+        "en": "Make one up with one part that repeats and one that doesn't.",
+        "fr": "Invente une question avec une partie qui se répète et une autre qui ne se répète pas.",
+        "ar": "لنخترع مسألة فيها جزء يتكرّر وآخر لا يتكرّر."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Para qué sirve el bloque «repite»? ¿Hay algún camino en el que no ayude? Explícamelo con un ejemplo de cada.",
+        "va": "Per a què servix el bloc «repetix»? Hi ha algun camí en què no ajude? Explica-m'ho amb un exemple de cada.",
+        "en": "What is the “repeat” block for? Is there a route where it would not help? Explain it to me with one example of each.",
+        "fr": "À quoi sert le bloc « répète » ? Y a-t-il un chemin où il n'aide pas ? Explique-le-moi avec un exemple de chaque.",
+        "ar": "ما فائدة كتلة «كرّر»؟ وهل هناك طريق لا تساعد فيه؟ اشرحوا لي بمثال لكل حالة."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Qué camino de casa tiene un trozo que se repite?».",
+        "va": "Si no sap per on començar: «Quin camí de casa té un tros que es repetix?».",
+        "en": "If they don't know where to start: “Which route at home has a stretch that repeats?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Quel trajet chez nous a un morceau qui se répète ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «أي طريق في البيت فيه جزء يتكرّر؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si dice que ahorra escribir cuando algo vuelve igual, y que no ayuda si cada paso es distinto. Podéis preguntar: «¿Cómo lo acortarías?».",
+          "va": "Val si diu que estalvia escriure quan una cosa torna igual, i que no ajuda si cada pas és diferent. Podeu preguntar: «Com l'escurçaries?».",
+          "en": "It works if they say it saves writing when something comes back the same, and does not help if every step is different. You can ask: “How would you shorten it?”.",
+          "fr": "L'idée y est si votre enfant dit qu'il évite d'écrire ce qui revient à l'identique, mais n'aide pas si chaque pas diffère. Demandez : « Comment le raccourcir ? ».",
+          "ar": "يكفي أن يقال إنها توفّر الكتابة حين يعود الشيء نفسه، ولا تساعد إذا اختلفت كل خطوة. ويمكنكم أن تسألوا: «كيف يمكن اختصاره؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "e23d255fe0c6"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "e23d255fe0c6"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "e23d255fe0c6"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "e23d255fe0c6"
+      }
+    }
+  }
+}

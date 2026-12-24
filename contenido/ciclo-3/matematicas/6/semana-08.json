@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s08",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 8,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Cuatro zonas en el plano",
+    "va": "Quatre zones en el pla",
+    "en": "Four zones on the grid",
+    "fr": "Quatre zones dans le plan",
+    "ar": "أربع مناطق في المستوى"
+  },
+  "objetivo": {
+    "es": "Esta semana sitúan puntos con dos números, también negativos, en las cuatro zonas que forman dos ejes, y miran qué rectas y figuras aparecen.",
+    "va": "Aquesta setmana situen punts amb dos nombres, també negatius, en les quatre zones que formen dos eixos (ejes), i miren quines rectes i figures apareixen.",
+    "en": "This week they locate points with two numbers, negative ones too, in the four zones made by two axes (ejes), and see which lines and shapes appear.",
+    "fr": "Cette semaine, on place des points avec deux nombres, parfois négatifs, dans les quatre zones formées par deux axes (ejes), et on observe les droites et les figures qui apparaissent.",
+    "ar": "هذا الأسبوع يحدّدون مواقع النقاط بعددين، قد يكونان سالبين، في المناطق الأربع التي يشكّلها محوران (ejes)، ويلاحظون المستقيمات والأشكال التي تظهر."
+  },
+  "comoAyudar": {
+    "es": "Si un punto cae en otro sitio, preguntad «¿qué número dice a los lados y cuál arriba o abajo?» en lugar de señalarlo vosotros.",
+    "va": "Si un punt cau en un altre lloc, pregunteu «quin nombre diu als costats i quin amunt o avall?» en compte d'assenyalar-lo vosaltres.",
+    "en": "If a point lands in the wrong place, ask “Which number says sideways and which says up or down?” instead of pointing to it yourselves.",
+    "fr": "Si un point tombe ailleurs, demandez « quel nombre dit gauche ou droite et lequel dit haut ou bas ? » au lieu de le montrer vous-mêmes.",
+    "ar": "إذا وقعت نقطة في مكان آخر، اسألوا: «أي العددين للجانبين وأيهما للأعلى والأسفل؟» بدل أن تشيروا إليه أنتم."
+  },
+  "saberes": [
+    "matematicas.geometria.localizacion",
+    "matematicas.numeros.negativos",
+    "matematicas.geometria.posiciones-rectas"
+  ],
+  "criterios": [
+    "matematicas.c3.5.1",
+    "matematicas.c3.6.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El dibujo por teléfono",
+      "va": "El dibuix per telèfon",
+      "en": "Drawing by phone",
+      "fr": "Le dessin au téléphone",
+      "ar": "الرسم عبر الهاتف"
+    },
+    "material": [
+      {
+        "es": "Dos hojas de papel cuadriculado",
+        "va": "Dos fulls de paper quadriculat",
+        "en": "Two sheets of squared paper",
+        "fr": "Deux feuilles de papier quadrillé",
+        "ar": "ورقتا مربّعات"
+      },
+      {
+        "es": "Lápices y una regla",
+        "va": "Llapis i un regle",
+        "en": "Pencils and a ruler",
+        "fr": "Des crayons et une règle",
+        "ar": "أقلام رصاص ومسطرة"
+      },
+      {
+        "es": "Un libro que sirva de pantalla",
+        "va": "Un llibre que servisca de pantalla",
+        "en": "A book to use as a screen",
+        "fr": "Un livre pour faire écran",
+        "ar": "كتاب يُستعمل حاجزًا"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "ejes",
+        "texto": {
+          "es": "Cada persona dibuja dos ejes que se cruzan en el centro de la hoja, numerados desde {{−5}} hasta 5. Poned el libro en medio.",
+          "va": "Cada persona dibuixa dos eixos que es creuen en el centre del full, numerats des de {{−5}} fins a 5. Poseu el llibre al mig.",
+          "en": "Each person draws two axes crossing in the middle of the sheet, numbered from {{−5}} to 5. Stand the book between you.",
+          "fr": "Chaque personne trace deux axes qui se croisent au centre de la feuille, gradués de {{−5}} à 5. Placez le livre entre vous.",
+          "ar": "يرسم كل شخص محورين يتقاطعان في وسط الورقة، مرقّمين من {{−5}} إلى 5. ضعوا الكتاب بينكم."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Quien dicta dibuja en secreto una figura sencilla con esquinas en varias zonas y apunta las coordenadas en orden.",
+          "va": "Qui dicta dibuixa en secret una figura senzilla amb cantons en diverses zones i apunta les coordenades (coordenadas) en orde.",
+          "en": "The caller secretly draws a simple shape with corners in different zones and notes the coordinates (coordenadas) in order.",
+          "fr": "La personne qui dicte dessine en secret une figure simple avec des sommets dans plusieurs zones et note les coordonnées (coordenadas) dans l'ordre.",
+          "ar": "يرسم المُملي سرًّا شكلًا بسيطًا رؤوسه في عدة مناطق، ويكتب الإحداثيات (coordenadas) بالترتيب."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Dictad punto a punto. En {{(−3, 2)}}, el primer número es a los lados y el segundo, arriba o abajo. La otra persona marca y une.",
+          "va": "Dicteu punt a punt. En {{(−3, 2)}}, el primer nombre és als costats i el segon, amunt o avall. L'altra persona marca i unix.",
+          "en": "Call out one point at a time. In {{(−3, 2)}}, the first number is sideways and the second up or down. The other person marks and joins.",
+          "fr": "Dictez point par point. Dans {{(−3, 2)}}, le premier nombre indique le côté et le second le haut ou le bas. L'autre marque et relie.",
+          "ar": "أملوا النقاط واحدة واحدة. في {{(−3, 2)}} العدد الأول للجانبين والثاني للأعلى أو الأسفل. يعلّم الشخص الآخر النقاط ويصل بينها."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Comparad los dos dibujos. Si un punto no coincide, buscad juntos si ha cambiado un signo o el orden. Después, cambiad de papel.",
+          "va": "Compareu els dos dibuixos. Si un punt no coincidix, busqueu junts si ha canviat un signe o l'orde. Després, canvieu de paper.",
+          "en": "Compare the two drawings. If a point doesn't match, check together whether a sign or the order changed. Then swap roles.",
+          "fr": "Comparez les deux dessins. Si un point ne correspond pas, cherchez ensemble si c'est un signe ou l'ordre qui a changé. Puis échangez les rôles.",
+          "ar": "قارنوا الرسمين. إذا لم تتطابق نقطة، ابحثوا معًا هل تغيّرت إشارة أم تغيّر الترتيب. ثم تبادلوا الأدوار."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Dibujad figuras de tres puntos.",
+      "va": "Dibuixeu figures de tres punts.",
+      "en": "Draw three-point shapes.",
+      "fr": "Dessinez des figures à trois points.",
+      "ar": "ارسموا أشكالًا من ثلاث نقاط."
+    },
+    "masDificil": {
+      "es": "Dictad un rectángulo con los lados sobre las líneas del papel. ¿Qué número se repite en los dos extremos de cada lado? ¿Qué lados son paralelos y cuáles perpendiculares?",
+      "va": "Dicteu un rectangle amb els costats sobre les línies del paper. Quin nombre es repetix en els dos extrems de cada costat? Quins costats són paral·lels (paralelos) i quins perpendiculars (perpendiculares)?",
+      "en": "Call out a rectangle with its sides along the lines of the paper. Which number repeats at both ends of each side? Which sides are parallel (paralelos) and which perpendicular (perpendiculares)?",
+      "fr": "Dictez un rectangle dont les côtés suivent les lignes du papier. Quel nombre se répète aux deux bouts de chaque côté ? Quels côtés sont parallèles (paralelos) et lesquels perpendiculaires (perpendiculares) ?",
+      "ar": "أملوا مستطيلًا أضلاعه على خطوط الورقة. أي عدد يتكرّر في طرفي كل ضلع؟ أي الأضلاع متوازية (paralelos) وأيها متعامدة (perpendiculares)؟"
+    },
+    "paraQueSirve": {
+      "es": "Con dos números se señala cualquier punto, como en los mapas o en una pantalla. Dictar sin enseñar obliga a ser preciso con el orden y los signos.",
+      "va": "Amb dos nombres s'assenyala qualsevol punt, com en els mapes o en una pantalla. Dictar sense ensenyar obliga a ser precís amb l'orde i els signes.",
+      "en": "Two numbers can pinpoint any spot, as on a map or a screen. Calling them out unseen means being precise about order and signs.",
+      "fr": "Deux nombres suffisent à désigner un point, comme sur une carte ou un écran. Dicter sans montrer oblige à être précis sur l'ordre et les signes.",
+      "ar": "بعددين نحدّد أي نقطة، كما في الخرائط أو على الشاشة. والإملاء دون إظهار الرسم يقتضي الدقة في الترتيب والإشارات."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "En unos ejes, los puntos {{(−4, 1)}} y {{(3, 1)}} están a la misma altura. ¿Cuántos cuadritos hay de uno a otro?",
+        "va": "En uns eixos, els punts {{(−4, 1)}} i {{(3, 1)}} estan a la mateixa altura. Quants quadrets hi ha d'un a l'altre?",
+        "en": "On a pair of axes, the points {{(−4, 1)}} and {{(3, 1)}} are at the same height. How many squares apart are they?",
+        "fr": "Sur des axes, les points {{(−4, 1)}} et {{(3, 1)}} sont à la même hauteur. Combien de carreaux les séparent ?",
+        "ar": "على المحورين، النقطتان {{(−4, 1)}} و{{(3, 1)}} على الارتفاع نفسه. كم مربّعًا بينهما؟"
+      },
+      "pista": {
+        "es": "Cuenta los saltos desde el primer punto hasta el eje vertical, y luego desde el eje hasta el segundo.",
+        "va": "Compta els bots des del primer punt fins a l'eix vertical, i després des de l'eix fins al segon.",
+        "en": "Count the jumps from the first point to the vertical axis, and then from the axis to the second.",
+        "fr": "Compte les sauts du premier point à l'axe vertical, puis de l'axe au second.",
+        "ar": "لنعدّ القفزات من النقطة الأولى إلى المحور الرأسي، ثم من المحور إلى الثانية."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 + 3",
+        "resultado": 7,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 7 cuadritos.",
+          "va": "Hi ha 7 quadrets.",
+          "en": "They are 7 squares apart.",
+          "fr": "Il y a 7 carreaux.",
+          "ar": "بينهما 7 مربّعات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú dos puntos a la misma altura, uno a cada lado del eje.",
+        "va": "Inventa dos punts a la mateixa altura, un a cada costat de l'eix.",
+        "en": "Make up two points at the same height, one on each side of the axis.",
+        "fr": "Invente deux points à la même hauteur, un de chaque côté de l'axe.",
+        "ar": "لنخترع نقطتين على الارتفاع نفسه، كل واحدة في جهة من المحور."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Una recta pasa por los puntos {{(2, 5)}} y {{(2, −3)}}. ¿Es paralela o perpendicular al eje horizontal? ¿Cuántos cuadritos separan los dos puntos?",
+        "va": "Una recta passa pels punts {{(2, 5)}} i {{(2, −3)}}. És paral·lela o perpendicular a l'eix horitzontal? Quants quadrets separen els dos punts?",
+        "en": "A straight line goes through the points {{(2, 5)}} and {{(2, −3)}}. Is it parallel or perpendicular to the horizontal axis? How many squares apart are the two points?",
+        "fr": "Une droite passe par les points {{(2, 5)}} et {{(2, −3)}}. Est-elle parallèle ou perpendiculaire à l'axe horizontal ? Combien de carreaux séparent les deux points ?",
+        "ar": "يمرّ مستقيم بالنقطتين {{(2, 5)}} و{{(2, −3)}}. هل هو موازٍ للمحور الأفقي أم عمودي عليه؟ وكم مربّعًا يفصل بين النقطتين؟"
+      },
+      "pista": {
+        "es": "Marca los dos puntos y únelos. El segundo número dice la altura: uno está por encima del eje y el otro, por debajo.",
+        "va": "Marca els dos punts i unix-los. El segon nombre diu l'altura: un està per damunt de l'eix i l'altre, per davall.",
+        "en": "Mark both points and join them. The second number gives the height: one is above the axis and the other below.",
+        "fr": "Marque les deux points et relie-les. Le second nombre donne la hauteur : l'un est au-dessus de l'axe, l'autre en dessous.",
+        "ar": "لنحدّد النقطتين ونصل بينهما. العدد الثاني يدل على الارتفاع: إحداهما فوق المحور والأخرى تحته."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 + 3",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Es perpendicular, y los separan 8 cuadritos.",
+          "va": "És perpendicular, i els separen 8 quadrets.",
+          "en": "It is perpendicular, and they are 8 squares apart.",
+          "fr": "Elle est perpendiculaire, et 8 carreaux les séparent.",
+          "ar": "هو عمودي عليه، ويفصل بين النقطتين 8 مربّعات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú dos puntos que formen una recta paralela a un eje y pregunta la distancia entre ellos.",
+        "va": "Inventa dos punts que formen una recta paral·lela a un eix i pregunta la distància entre ells.",
+        "en": "Make up two points on a line parallel to one of the axes and ask how far apart they are.",
+        "fr": "Invente deux points sur une droite parallèle à un axe et demande la distance qui les sépare.",
+        "ar": "لنخترع نقطتين على مستقيم موازٍ لأحد المحورين ونسأل عن المسافة بينهما."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "En un plano, la fuente está en {{(−6, 0)}} y el quiosco en {{(−1, 0)}}. Antes de contar, di cuál está más cerca del cruce de los ejes. ¿Por cuántos cuadritos?",
+        "va": "En un plànol, la font està en {{(−6, 0)}} i el quiosc en {{(−1, 0)}}. Abans de comptar, digues quin està més prop de l'encreuament dels eixos. Per quants quadrets?",
+        "en": "On a map, the fountain is at {{(−6, 0)}} and the kiosk at {{(−1, 0)}}. Before counting, say which is nearer to where the axes cross. By how many squares?",
+        "fr": "Sur un plan, la fontaine est en {{(−6, 0)}} et le kiosque en {{(−1, 0)}}. Avant de compter, dis lequel est le plus près du croisement des axes. De combien de carreaux ?",
+        "ar": "في مخطط، النافورة عند {{(−6, 0)}} والكشك عند {{(−1, 0)}}. قبل العدّ، لنقُل أيهما أقرب إلى تقاطع المحورين. وبكم مربّعًا؟"
+      },
+      "pista": {
+        "es": "Cuenta cuántos saltos hay desde cada uno hasta el {{(0, 0)}}.",
+        "va": "Compta quants bots hi ha des de cada un fins al {{(0, 0)}}.",
+        "en": "Count the jumps from each one to {{(0, 0)}}.",
+        "fr": "Compte les sauts de chacun jusqu'à {{(0, 0)}}.",
+        "ar": "لنعدّ القفزات من كل منهما إلى {{(0, 0)}}."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 - 1",
+        "resultado": 5,
+        "unidad": "unidades",
+        "texto": {
+          "es": "El quiosco, por 5 cuadritos.",
+          "va": "El quiosc, per 5 quadrets.",
+          "en": "The kiosk, by 5 squares.",
+          "fr": "Le kiosque, de 5 carreaux.",
+          "ar": "الكشك، بـ 5 مربّعات."
+        }
+      },
+      "inventala": {
+        "es": "Dibuja tú un plano de tu barrio inventado y pregunta qué está más cerca del centro.",
+        "va": "Dibuixa un plànol d'un barri inventat i pregunta què està més prop del centre.",
+        "en": "Draw a map of a made-up neighbourhood and ask what is nearest the centre.",
+        "fr": "Dessine le plan d'un quartier imaginaire et demande ce qui est le plus près du centre.",
+        "ar": "لنرسم مخططًا لحيّ خيالي ونسأل أي الأماكن أقرب إلى المركز."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 5,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar los múltiplos: un faro parpadea cada 9 segundos y otro cada 6. Acaban de parpadear juntos. ¿Dentro de cuántos segundos volverán a hacerlo?",
+        "va": "Per a recordar els múltiples (múltiplos): un far parpelleja cada 9 segons i un altre cada 6. Acaben de parpellejar junts. D'ací a quants segons ho tornaran a fer?",
+        "en": "Let's remember multiples (múltiplos): one lighthouse flashes every 9 seconds and another every 6. They have just flashed together. In how many seconds will they do it again?",
+        "fr": "Pour se souvenir des multiples (múltiplos) : un phare clignote toutes les 9 secondes et un autre toutes les 6. Ils viennent de clignoter ensemble. Dans combien de secondes recommenceront-ils ?",
+        "ar": "لنتذكّر المضاعفات (múltiplos): تومض منارة كل 9 ثوانٍ وأخرى كل 6. ومضتا للتوّ معًا. بعد كم ثانية تومضان معًا من جديد؟"
+      },
+      "pista": {
+        "es": "Di los múltiplos de 9 y busca el primero que esté también en los de 6.",
+        "va": "Digues els múltiples de 9 i busca el primer que estiga també en els de 6.",
+        "en": "Say the multiples of 9 and find the first that is also a multiple of 6.",
+        "fr": "Énonce les multiples de 9 et cherche le premier qui est aussi un multiple de 6.",
+        "ar": "لنذكر مضاعفات 9 ونبحث عن أولها الذي هو أيضًا من مضاعفات 6."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "9 × 2",
+        "resultado": 18,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Dentro de 18 segundos.",
+          "va": "D'ací a 18 segons.",
+          "en": "In 18 seconds.",
+          "fr": "Dans 18 secondes.",
+          "ar": "بعد 18 ثانية."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos luces y otros dos números.",
+        "va": "Inventa'n tu una amb dos llums i dos nombres diferents.",
+        "en": "Make one up with two lights and two other numbers.",
+        "fr": "Invente une question avec deux lumières et deux autres nombres.",
+        "ar": "لنخترع مسألة عن ضوءين بعددين آخرين."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué {{(2, 3)}} y {{(3, 2)}} no son el mismo punto? Explícamelo.",
+        "va": "Per què {{(2, 3)}} i {{(3, 2)}} no són el mateix punt? Explica-m'ho.",
+        "en": "Why aren't {{(2, 3)}} and {{(3, 2)}} the same point? Explain it to me.",
+        "fr": "Pourquoi {{(2, 3)}} et {{(3, 2)}} ne sont-ils pas le même point ? Explique-le-moi.",
+        "ar": "لماذا {{(2, 3)}} و{{(3, 2)}} ليستا النقطة نفسها؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si no arranca, marcad los dos puntos y seguid el camino a cada uno con el dedo.",
+        "va": "Si no arranca, marqueu els dos punts i seguiu el camí a cada un amb el dit.",
+        "en": "If they are stuck, mark both points and trace the way to each with a finger.",
+        "fr": "En cas de blocage, marquez les deux points et suivez du doigt le chemin vers chacun.",
+        "ar": "إذا تعثّروا، حدّدوا النقطتين وتتبّعوا الطريق إلى كل منهما بالإصبع."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que el primer número dice cuánto a los lados y el segundo cuánto arriba. Podéis preguntar: «¿Hay algún punto en el que cambiarlos dé igual?».",
+          "va": "Val si conta que el primer nombre diu quant als costats i el segon quant amunt. Podeu preguntar: «Hi ha algun punt en què canviar-los siga igual?».",
+          "en": "It works if they say the first number tells how far sideways and the second how far up. You can ask: “Is there a point where swapping them makes no difference?”.",
+          "fr": "L'idée y est si votre enfant dit que le premier nombre indique le côté et le second la hauteur. Vous pouvez demander : « Y a-t-il un point où les échanger ne change rien ? ».",
+          "ar": "يكفي أن يقال إن العدد الأول يدل على الحركة إلى الجانبين والثاني إلى الأعلى. ويمكنكم أن تسألوا: «هل توجد نقطة لا يغيّر فيها تبديلهما شيئًا؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "2637cdc53094"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "2637cdc53094"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "2637cdc53094"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "2637cdc53094"
+      }
+    }
+  }
+}

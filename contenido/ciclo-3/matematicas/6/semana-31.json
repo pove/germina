@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s31",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 31,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Preguntar a unos pocos",
+    "va": "Preguntar a uns quants",
+    "en": "Asking just a few",
+    "fr": "Interroger quelques personnes",
+    "ar": "سؤال عدد قليل"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren qué se puede saber de todo un grupo mirando solo una parte, y cuándo esa parte puede engañar.",
+    "va": "Aquesta setmana descobrixen què es pot saber de tot un grup mirant només una part, i quan eixa part pot enganyar.",
+    "en": "This week they find out what you can learn about a whole group by looking at just part of it, and when that part can mislead.",
+    "fr": "Cette semaine, on découvre ce qu'on peut savoir de tout un groupe en n'en regardant qu'une partie, et quand cette partie peut tromper.",
+    "ar": "هذا الأسبوع يكتشفون ما يمكن معرفته عن مجموعة كاملة بالنظر إلى جزء منها فقط، ومتى قد يكون هذا الجزء مضلِّلًا."
+  },
+  "comoAyudar": {
+    "es": "Cuando oigáis en las noticias «la mayoría de la gente…», preguntadle «¿a quién crees que han preguntado?». Con eso basta para pensar juntos.",
+    "va": "Quan sentiu en les notícies «la majoria de la gent…», pregunteu-li «a qui creus que han preguntat?». Amb això n'hi ha prou per a pensar junts.",
+    "en": "When you hear “most people…” on the news, ask them “Who do you think they asked?”. That is enough to start thinking together.",
+    "fr": "Quand vous entendez « la plupart des gens… » aux informations, demandez « à qui a-t-on posé la question, à ton avis ? ». Cela suffit pour réfléchir ensemble.",
+    "ar": "حين تسمعون في الأخبار «معظم الناس…»، اسألوهم: «من تظنّون أنهم سُئلوا؟». هذا يكفي لتفكّروا معًا."
+  },
+  "saberes": [
+    "matematicas.datos.poblacion-muestra",
+    "matematicas.datos.respeto"
+  ],
+  "criterios": [
+    "matematicas.c3.3.4",
+    "matematicas.c3.6.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La muestra de legumbres",
+      "va": "La mostra de llegums",
+      "en": "The pulse sample",
+      "fr": "L'échantillon de légumes secs",
+      "ar": "عيّنة البقوليات"
+    },
+    "material": [
+      {
+        "es": "Garbanzos y alubias, o dos legumbres de tamaño parecido",
+        "va": "Cigrons i fesols, o dos llegums de mida pareguda",
+        "en": "Chickpeas and beans, or two pulses of a similar size",
+        "fr": "Des pois chiches et des haricots, ou deux légumes secs de taille proche",
+        "ar": "حمص وفاصولياء، أو نوعان من البقوليات متقاربا الحجم"
+      },
+      {
+        "es": "Una bolsa que no deje ver dentro",
+        "va": "Una bossa que no deixe veure dins",
+        "en": "A bag you can't see into",
+        "fr": "Un sac opaque",
+        "ar": "كيس لا يُرى ما بداخله"
+      },
+      {
+        "es": "Una cuchara grande",
+        "va": "Una cullera gran",
+        "en": "A large spoon",
+        "fr": "Une grande cuillère",
+        "ar": "ملعقة كبيرة"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "bolsa",
+        "texto": {
+          "es": "Una persona mete en la bolsa 100 legumbres sin que las demás miren, contándolas de 10 en 10: unas cuantas decenas de garbanzos y el resto, alubias.",
+          "va": "Una persona fica en la bossa 100 llegums sense que les altres miren, comptant-los de 10 en 10: unes quantes desenes (decenas) de cigrons i la resta, fesols.",
+          "en": "While the others look away, one person puts 100 pulses in the bag, counting in tens (decenas): a few tens of chickpeas and the rest beans.",
+          "fr": "Pendant que les autres ne regardent pas, une personne met 100 légumes secs dans le sac en comptant par dizaines (decenas) : quelques dizaines de pois chiches et le reste de haricots.",
+          "ar": "بينما لا ينظر الآخرون، يضع أحدكم في الكيس 100 حبة بقوليات، عادًّا إياها عشرةً عشرةً (decenas): بضع عشرات من الحمص والباقي فاصولياء."
+        }
+      },
+      {
+        "pictograma": "legumbres",
+        "texto": {
+          "es": "Agitad y sacad una cucharada sin mirar. Contad cuántos garbanzos hay y cuántas legumbres en total, y devolvedlo todo. Hacedlo cinco veces y sumad.",
+          "va": "Agiteu i traieu una cullerada sense mirar. Compteu quants cigrons hi ha i quants llegums en total, i torneu-ho tot. Feu-ho cinc vegades i sumeu.",
+          "en": "Shake and take out a spoonful without looking. Count the chickpeas and the total number of pulses, then put them all back. Do it five times and add up.",
+          "fr": "Secouez et prenez une cuillerée sans regarder. Comptez les pois chiches et le nombre total de légumes secs, puis remettez tout. Faites-le cinq fois et additionnez.",
+          "ar": "رجّوا الكيس وخذوا ملعقة دون نظر. عدّوا حبات الحمص وعدد الحبات كلها، ثم أعيدوها جميعًا. كرّروا ذلك خمس مرات واجمعوا."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Con vuestras cinco cucharadas, decid cuántos garbanzos de cada 100 creéis que hay. Después vaciad la bolsa y contadlos.",
+          "va": "Amb les vostres cinc cullerades, digueu quants cigrons de cada 100 creieu que hi ha. Després buideu la bossa i compteu-los.",
+          "en": "Using your five spoonfuls, say how many chickpeas in every 100 you think there are. Then empty the bag and count them.",
+          "fr": "Avec vos cinq cuillerées, dites combien de pois chiches sur 100 il y a, à votre avis. Puis videz le sac et comptez-les.",
+          "ar": "اعتمادًا على ملاعقكم الخمس، قولوا كم حبة حمص من كل 100 تظنّون أنها موجودة. ثم أفرغوا الكيس وعدّوها."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Qué cucharada engañaba más? ¿Qué pasaría si no agitarais la bolsa y sacarais siempre de arriba?",
+          "va": "Quina cullerada enganyava més? Què passaria si no agitàreu la bossa i traguéreu sempre de dalt?",
+          "en": "Which spoonful misled you most? What would happen if you didn't shake the bag and always took from the top?",
+          "fr": "Quelle cuillerée trompait le plus ? Que se passerait-il si vous ne secouiez pas le sac et preniez toujours sur le dessus ?",
+          "ar": "أي ملعقة كانت أكثر تضليلًا؟ ماذا يحدث لو لم ترجّوا الكيس وأخذتم دائمًا من الأعلى؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad 20 legumbres en la bolsa y sacad puñados pequeños.",
+      "va": "Useu 20 llegums en la bossa i traieu punyats menuts.",
+      "en": "Use 20 pulses in the bag and take small handfuls.",
+      "fr": "Mettez 20 légumes secs dans le sac et prenez de petites poignées.",
+      "ar": "ضعوا 20 حبة في الكيس واسحبوا حفنات صغيرة."
+    },
+    "masDificil": {
+      "es": "Comparad la estimación hecha con una sola cucharada y con diez. ¿Cuál se acerca más al número de verdad?",
+      "va": "Compareu l'estimació feta amb una sola cullerada i amb deu. Quina s'acosta més al nombre de veritat?",
+      "en": "Compare the estimate from just one spoonful with the one from ten. Which is closer to the real number?",
+      "fr": "Comparez l'estimation faite avec une seule cuillerée et avec dix. Laquelle est la plus proche du vrai nombre ?",
+      "ar": "قارنوا التقدير من ملعقة واحدة بالتقدير من عشر ملاعق. أيهما أقرب إلى العدد الحقيقي؟"
+    },
+    "paraQueSirve": {
+      "es": "Así funcionan muchas encuestas: se mira una parte bien mezclada para hacerse una idea del total, sabiendo que no sale exacta.",
+      "va": "Així funcionen moltes enquestes (encuestas): es mira una part ben mesclada per a fer-se una idea del total, sabent que no ix exacta.",
+      "en": "That is how many surveys (encuestas) work: you look at a well-mixed part to get an idea of the whole, knowing it won't be exact.",
+      "fr": "C'est ainsi que marchent beaucoup d'enquêtes (encuestas) : on regarde une partie bien mélangée pour se faire une idée du tout, sans que ce soit exact.",
+      "ar": "هكذا تعمل استطلاعات (encuestas) كثيرة: ننظر إلى جزء مخلوط جيدًا لنكوّن فكرة عن الكل، مع العلم أنها ليست دقيقة."
+    },
+    "aviso": {
+      "es": "Las legumbres son pequeñas: cuidado si hay niños o niñas menores en casa.",
+      "va": "Els llegums són menuts: compte si hi ha xiquets o xiquetes més menuts a casa.",
+      "en": "Pulses are small: take care if there are younger children at home.",
+      "fr": "Les légumes secs sont petits : attention s'il y a de jeunes enfants à la maison.",
+      "ar": "حبات البقوليات صغيرة: انتبهوا إذا كان في البيت أطفال صغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "En una cucharada bien mezclada salen 6 garbanzos y 14 alubias. En la bolsa hay 200 legumbres. ¿Cuántos garbanzos calculas que habrá?",
+        "va": "En una cullerada ben mesclada ixen 6 cigrons i 14 fesols. En la bossa hi ha 200 llegums. Quants cigrons calcules que hi haurà?",
+        "en": "A well-mixed spoonful has 6 chickpeas and 14 beans. There are 200 pulses in the bag. How many chickpeas would you expect there to be?",
+        "fr": "Une cuillerée bien mélangée contient 6 pois chiches et 14 haricots. Le sac contient 200 légumes secs. Combien de pois chiches estimes-tu qu'il y a ?",
+        "ar": "في ملعقة مخلوطة جيدًا 6 حبات حمص و14 حبة فاصولياء. في الكيس 200 حبة. كم حبة حمص تقدّرون أنها فيه؟"
+      },
+      "pista": {
+        "es": "¿Cuántas legumbres hay en la cucharada? Mira cuántas cucharadas así caben en 200.",
+        "va": "Quants llegums hi ha en la cullerada? Mira quantes cullerades així caben en 200.",
+        "en": "How many pulses are in the spoonful? See how many spoonfuls like that make 200.",
+        "fr": "Combien de légumes secs y a-t-il dans la cuillerée ? Regarde combien de cuillerées comme celle-là font 200.",
+        "ar": "كم حبة في الملعقة؟ لننظر كم ملعقة مثلها تساوي 200."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 × (200 : 20)",
+        "resultado": 60,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unos 60 garbanzos, aunque puede que no salga justo.",
+          "va": "Uns 60 cigrons, encara que pot ser que no isca just.",
+          "en": "About 60 chickpeas, though it may not be exact.",
+          "fr": "Environ 60 pois chiches, même si le compte peut ne pas être exact.",
+          "ar": "نحو 60 حبة حمص، وإن كان العدد قد لا يكون دقيقًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otra cucharada y otra cantidad en la bolsa.",
+        "va": "Inventa'n tu una amb una altra cullerada i una altra quantitat en la bossa.",
+        "en": "Make one up with a different spoonful and a different number in the bag.",
+        "fr": "Invente une question avec une autre cuillerée et un autre nombre dans le sac.",
+        "ar": "لنخترع مسألة بملعقة أخرى وعدد آخر في الكيس."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "En una biblioteca preguntan a 50 personas y 30 prefieren los cómics. ¿Qué tanto por ciento es?",
+        "va": "En una biblioteca pregunten a 50 persones i 30 preferixen els còmics. Quin tant per cent és?",
+        "en": "At a library they ask 50 people and 30 prefer comics. What percentage is that?",
+        "fr": "Dans une bibliothèque, on interroge 50 personnes et 30 préfèrent les bandes dessinées. Quel pourcentage cela fait-il ?",
+        "ar": "في مكتبة سُئل 50 شخصًا ففضّل 30 منهم القصص المصوّرة. ما النسبة المئوية؟"
+      },
+      "pista": {
+        "es": "Si hubiera el doble de personas, 100, y siguiera igual, ¿cuántas preferirían cómics?",
+        "va": "Si hi haguera el doble de persones, 100, i continuara igual, quantes preferirien còmics?",
+        "en": "If there were twice as many people, 100, and nothing changed, how many would prefer comics?",
+        "fr": "S'il y avait deux fois plus de personnes, soit 100, dans la même proportion, combien préféreraient les bandes dessinées ?",
+        "ar": "لو كان العدد ضعفه، أي 100، وبقيت الحال نفسها، فكم شخصًا يفضّل القصص المصوّرة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "30 : 50 × 100",
+        "resultado": 60,
+        "unidad": "por-ciento",
+        "texto": {
+          "es": "El {{60 %}}: 60 de cada 100.",
+          "va": "El {{60 %}}: 60 de cada 100.",
+          "en": "{{60 %}}: 60 out of every 100.",
+          "fr": "{{60 %}} : 60 sur 100.",
+          "ar": "{{60 %}}: أي 60 من كل 100."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una encuesta con 20 personas y di el tanto por ciento.",
+        "va": "Inventa tu una enquesta amb 20 persones i digues el tant per cent.",
+        "en": "Make up a survey with 20 people and give the percentage.",
+        "fr": "Invente une enquête auprès de 20 personnes et donne le pourcentage.",
+        "ar": "لنخترع استطلاعًا لـ20 شخصًا ونذكر النسبة المئوية."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "En una muestra bien elegida de un barrio, el {{25 %}} va en bici. Si en el barrio viven 2400 personas, ¿cuántas calculas que van en bici?",
+        "va": "En una mostra (muestra) ben triada d'un barri, el {{25 %}} va amb bici. Si al barri viuen 2400 persones, quantes calcules que van amb bici?",
+        "en": "In a well-chosen sample (muestra) from a neighbourhood, {{25 %}} cycle. If 2400 people live there, how many would you expect to cycle?",
+        "fr": "Dans un échantillon (muestra) bien choisi d'un quartier, {{25 %}} des personnes vont à vélo. Si 2400 personnes y vivent, combien vont à vélo, à ton avis ?",
+        "ar": "في عيّنة (muestra) مختارة جيدًا من حيّ، يتنقّل {{25 %}} بالدراجة. إذا كان في الحي 2400 شخص، فكم تقدّرون عدد من يتنقّلون بالدراجة؟"
+      },
+      "pista": {
+        "es": "El {{25 %}} es una parte muy conocida. ¿Qué fracción es? Calcúlala sobre 2400.",
+        "va": "El {{25 %}} és una part molt coneguda. Quina fracció és? Calcula-la sobre 2400.",
+        "en": "{{25 %}} is a very familiar share. What fraction is it? Work it out for 2400.",
+        "fr": "{{25 %}} est une part bien connue. Quelle fraction est-ce ? Calcule-la sur 2400.",
+        "ar": "{{25 %}} نسبة مألوفة جدًا. أي كسر هي؟ لنحسبه من 2400."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "25 % × 2400",
+        "resultado": 600,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unas 600 personas.",
+          "va": "Unes 600 persones.",
+          "en": "About 600 people.",
+          "fr": "Environ 600 personnes.",
+          "ar": "نحو 600 شخص."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una sobre tu barrio con una muestra inventada.",
+        "va": "Inventa'n tu una sobre el teu barri amb una mostra inventada.",
+        "en": "Make one up about your neighbourhood with a made-up sample.",
+        "fr": "Invente une question sur ton quartier avec un échantillon inventé.",
+        "ar": "لنخترع مسألة عن حيّنا بعيّنة متخيّلة."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 9,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Nora y Hugo tienen dos bocadillos iguales. Nora se ha comido {{2/3}} del suyo y Hugo, {{3/4}}. ¿Quién ha comido más y qué parte de bocadillo más?",
+        "va": "Nora i Hugo tenen dos entrepans iguals. Nora s'ha menjat {{2/3}} del seu i Hugo, {{3/4}}. Qui n'ha menjat més i quina part d'entrepà més?",
+        "en": "Nora and Hugo have two identical sandwiches. Nora has eaten {{2/3}} of hers and Hugo {{3/4}} of his. Who has eaten more, and by what fraction of a sandwich?",
+        "fr": "Nora et Hugo ont deux sandwichs identiques. Nora a mangé {{2/3}} du sien et Hugo {{3/4}}. Qui a mangé le plus, et de quelle fraction de sandwich ?",
+        "ar": "مع نورا وهوغو شطيرتان متماثلتان. أكلت نورا {{2/3}} من شطيرتها، وأكل هوغو {{3/4}}. من أكل أكثر، وبأي جزء من الشطيرة؟"
+      },
+      "pista": {
+        "es": "Busca un número de trozos que valga para tercios y para cuartos a la vez.",
+        "va": "Busca un nombre de trossos que valga per a terços i per a quarts alhora.",
+        "en": "Find a number of pieces that works for both thirds and quarters.",
+        "fr": "Cherche un nombre de morceaux qui convienne à la fois aux tiers et aux quarts.",
+        "ar": "لنبحث عن عدد من القطع يصلح للأثلاث والأرباع معًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/4 - 2/3",
+        "resultado": "1/12",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hugo: {{3/4 > 2/3}}. Ha comido {{1/12}} de bocadillo más.",
+          "va": "Hugo: {{3/4 > 2/3}}. Ha menjat {{1/12}} d'entrepà més.",
+          "en": "Hugo: {{3/4 > 2/3}}. He ate {{1/12}} of a sandwich more.",
+          "fr": "Hugo : {{3/4 > 2/3}}. Il a mangé {{1/12}} de sandwich de plus.",
+          "ar": "هوغو: {{3/4 > 2/3}}. أكل {{1/12}} من الشطيرة أكثر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos fracciones de distinto denominador.",
+        "va": "Inventa'n tu una amb dues fraccions de distint denominador.",
+        "en": "Make one up with two fractions that have different denominators.",
+        "fr": "Invente une question avec deux fractions de dénominateurs différents.",
+        "ar": "لنخترع مسألة بكسرين مقاماهما مختلفان."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Quieren saber el deporte favorito de un pueblo y preguntan solo a la salida de un partido de baloncesto. ¿Es buena idea? ¿A quién preguntarías tú?",
+        "va": "Volen saber l'esport favorit d'un poble i pregunten només a l'eixida d'un partit de bàsquet. És bona idea? A qui preguntaries tu?",
+        "en": "They want to know a town's favourite sport and only ask people leaving a basketball match. Is that a good idea? Who would you ask?",
+        "fr": "On veut connaître le sport préféré d'un village et on n'interroge qu'à la sortie d'un match de basket. Est-ce une bonne idée ? Qui interrogerais-tu ?",
+        "ar": "يريدون معرفة الرياضة المفضّلة في بلدة، فيسألون الخارجين من مباراة كرة سلة فقط. هل هذه فكرة جيدة؟ من كنتم ستسألون؟"
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, preguntad qué creéis que contestaría la gente que está en esa puerta.",
+        "va": "Si no sap per on començar, pregunteu què creieu que contestaria la gent que està en eixa porta.",
+        "en": "If they don't know where to start, ask what you think the people at that door would answer.",
+        "fr": "Si votre enfant ne sait pas par où commencer, demandez ce que répondraient, à votre avis, les gens à cette sortie.",
+        "ar": "إذا صعُبت البداية، اسألوا: ماذا تظنّون أن يجيب الناس عند ذلك الباب؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si explica que allí casi todo el mundo disfruta del baloncesto y propone preguntar a gente variada. Podéis seguir: «¿cómo preguntarías para que nadie se sienta juzgado?».",
+          "va": "Val si explica que allí quasi tot el món gaudix del bàsquet i proposa preguntar a gent variada. Podeu continuar: «com preguntaries perquè ningú se senta jutjat?».",
+          "en": "It works if they explain that almost everyone there enjoys basketball and suggest asking a variety of people. You can carry on: “How would you ask so that nobody feels judged?”.",
+          "fr": "L'idée y est si votre enfant explique que presque tout le monde là-bas aime le basket et propose d'interroger des personnes variées. Vous pouvez continuer : « comment poser la question pour que personne ne se sente jugé ? ».",
+          "ar": "يكفي أن يُشرح أن معظم الناس هناك يحبّون كرة السلة، وأن يُقترح سؤال أشخاص متنوّعين. ويمكنكم المتابعة: «كيف تسألون حتى لا يشعر أحد بأنه محلّ حكم؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "cfd8c577cf24"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "cfd8c577cf24"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "cfd8c577cf24"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "cfd8c577cf24"
+      }
+    }
+  }
+}

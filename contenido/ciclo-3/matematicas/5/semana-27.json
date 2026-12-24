@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s27",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 27,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Ángulos que se miden",
+    "va": "Angles que es mesuren",
+    "en": "Angles you can measure",
+    "fr": "Des angles qui se mesurent",
+    "ar": "زوايا تُقاس"
+  },
+  "objetivo": {
+    "es": "Esta semana miden ángulos en grados, distinguen agudos, rectos y obtusos, y nombran triángulos por sus lados y sus ángulos.",
+    "va": "Aquesta setmana mesuren angles (ángulos) en graus (grados), distingixen aguts, rectes i obtusos, i anomenen triangles pels costats i pels angles.",
+    "en": "This week they measure angles (ángulo) in degrees (grado), tell acute, right and obtuse angles apart, and name triangles by their sides and their angles.",
+    "fr": "Cette semaine, on mesure des angles (ángulo) en degrés (grado), on distingue les angles aigus, droits et obtus, et on nomme les triangles d'après leurs côtés et leurs angles.",
+    "ar": "هذا الأسبوع يقيسون الزوايا (ángulo) بالدرجات (grado)، ويميّزون الحادّة والقائمة والمنفرجة، ويسمّون المثلثات بحسب أضلاعها وزواياها."
+  },
+  "comoAyudar": {
+    "es": "Ante cualquier esquina, preguntad «¿más o menos que una esquina de folio?, ¿cómo lo sabes?» antes de poner nada encima.",
+    "va": "Davant de qualsevol cantó, pregunteu «més o menys que el cantó d'un foli?, com ho saps?» abans de posar res damunt.",
+    "en": "At any corner, ask “More or less than the corner of a sheet of paper? How do you know?” before putting anything on top of it.",
+    "fr": "Devant n'importe quel coin, demandez « plus ou moins qu'un coin de feuille ? Comment le sais-tu ? » avant de rien poser dessus.",
+    "ar": "أمام أي ركن، اسألوا: «أكبر من زاوية الورقة أم أصغر؟ كيف عرفتم؟» قبل أن تضعوا شيئًا عليه."
+  },
+  "saberes": [
+    "matematicas.geometria.angulos",
+    "matematicas.medida.instrumentos"
+  ],
+  "criterios": [
+    "matematicas.c3.5.1",
+    "matematicas.c3.6.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El medidor de papel",
+      "va": "El mesurador de paper",
+      "en": "The paper angle measurer",
+      "fr": "La jauge en papier",
+      "ar": "مقياس الزوايا الورقي"
+    },
+    "material": [
+      {
+        "es": "Tres papeles usados",
+        "va": "Tres papers usats",
+        "en": "Three pieces of scrap paper",
+        "fr": "Trois feuilles de brouillon",
+        "ar": "ثلاث أوراق مستعملة"
+      },
+      {
+        "es": "Papel y lápiz para apuntar",
+        "va": "Paper i llapis per a apuntar",
+        "en": "Paper and a pencil for notes",
+        "fr": "Du papier et un crayon pour écrire",
+        "ar": "ورقة وقلم رصاص للكتابة"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "papel",
+        "texto": {
+          "es": "Doblad un papel por la mitad. Doblad otra vez, haciendo que el borde del primer pliegue caiga justo sobre sí mismo. La esquina que sale mide 90°: un ángulo recto.",
+          "va": "Doblegueu un paper per la meitat. Doblegueu-lo una altra vegada, fent que la vora del primer plec caiga just damunt d'ella mateixa. El cantó que ix fa 90°: un angle recte.",
+          "en": "Fold a sheet of paper in half. Fold it again, making the edge of the first fold lie exactly on itself. The corner you get is 90°: a right angle.",
+          "fr": "Pliez une feuille en deux. Pliez-la encore en rabattant le bord du premier pli exactement sur lui-même. Le coin obtenu mesure 90° : c'est un angle droit.",
+          "ar": "اطووا ورقة من منتصفها. ثم اطووها مرة أخرى بحيث تنطبق حافة الطية الأولى على نفسها تمامًا. الركن الناتج قياسه 90 درجة: زاوية قائمة."
+        }
+      },
+      {
+        "pictograma": "angulo",
+        "texto": {
+          "es": "Haced otro igual y doblad su esquina por la mitad: 45°. Con el tercero, haced lo mismo y doblad la esquina de 45° una vez más. ¿Cuántos grados salen?",
+          "va": "Feu-ne un altre igual i doblegueu el seu cantó per la meitat: 45°. Amb el tercer, feu el mateix i doblegueu el cantó de 45° una vegada més. Quants graus ixen?",
+          "en": "Make another one and fold its corner in half: 45°. With the third one, do the same and then fold the 45° corner once more. How many degrees do you get?",
+          "fr": "Faites-en un autre et pliez son coin en deux : 45°. Avec le troisième, faites de même puis pliez encore une fois le coin de 45°. Combien de degrés obtenez-vous ?",
+          "ar": "اصنعوا واحدًا مثله واطووا ركنه من منتصفه: 45 درجة. وبالثالث، افعلوا الشيء نفسه ثم اطووا ركن 45 درجة مرة أخرى. كم درجة تنتج؟"
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Buscad en casa ángulos agudos, rectos y obtusos. Antes de acercar los medidores, decid de qué tipo es cada uno. Apuntad dos de cada clase.",
+          "va": "Busqueu a casa angles aguts, rectes i obtusos. Abans d'acostar els mesuradors, digueu de quin tipus és cada un. Apunteu-ne dos de cada classe.",
+          "en": "Look around the house for acute, right and obtuse angles. Before using your measurers, say which kind each one is. Write down two of each.",
+          "fr": "Cherchez chez vous des angles aigus, droits et obtus. Avant d'approcher vos jauges, dites de quel type est chacun. Notez-en deux de chaque sorte.",
+          "ar": "ابحثوا في البيت عن زوايا حادّة وقائمة ومنفرجة. قبل استعمال المقاييس، قولوا ما نوع كل زاوية. سجّلوا اثنتين من كل نوع."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Cuál ha costado más encontrar? Si juntáis el medidor de 90° y el de 45°, ¿qué ángulo se forma y de qué tipo es?",
+          "va": "Quin ha costat més trobar? Si ajunteu el mesurador de 90° i el de 45°, quin angle es forma i de quin tipus és?",
+          "en": "Which was hardest to find? If you put the 90° and 45° measurers side by side, what angle do they make, and what kind is it?",
+          "fr": "Lequel a été le plus difficile à trouver ? En mettant côte à côte les jauges de 90° et de 45°, quel angle obtient-on, et de quel type ?",
+          "ar": "أي الأنواع كان العثور عليه أصعب؟ إذا ضممتم مقياس 90 درجة إلى مقياس 45 درجة، فما الزاوية الناتجة وما نوعها؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad solo el medidor de 90° y clasificad cada esquina: menor, igual o mayor.",
+      "va": "Useu només el mesurador de 90° i classifiqueu cada cantó: menor, igual o major.",
+      "en": "Use only the 90° measurer and sort each corner: smaller, equal or bigger.",
+      "fr": "Utilisez seulement la jauge de 90° et classez chaque coin : plus petit, égal ou plus grand.",
+      "ar": "استعملوا مقياس 90 درجة فقط، وصنّفوا كل ركن: أصغر أو مساوٍ أو أكبر."
+    },
+    "masDificil": {
+      "es": "Juntando vuestros tres medidores, ¿qué ángulos distintos podéis formar? Dibujad cada uno y escribid cuánto mide.",
+      "va": "Ajuntant els tres mesuradors, quins angles diferents podeu formar? Dibuixeu cada un i escriviu quant fa.",
+      "en": "By putting your three measurers together, which different angles can you make? Draw each one and write its size.",
+      "fr": "En assemblant vos trois jauges, quels angles différents pouvez-vous former ? Dessinez chacun et écrivez sa mesure.",
+      "ar": "بضمّ مقاييسكم الثلاثة، ما الزوايا المختلفة التي يمكنكم تكوينها؟ ارسموا كل واحدة واكتبوا قياسها."
+    },
+    "paraQueSirve": {
+      "es": "Fabricar el medidor doblando enseña que un grado es una parte de un giro, y que un ángulo no depende de lo largos que sean sus lados.",
+      "va": "Fabricar el mesurador doblegant ensenya que un grau és una part d'un gir, i que un angle no depén de com de llargs siguen els costats.",
+      "en": "Making the measurer by folding shows that a degree is part of a turn, and that an angle does not depend on how long its sides are.",
+      "fr": "Fabriquer la jauge en pliant montre qu'un degré est une partie d'un tour, et qu'un angle ne dépend pas de la longueur de ses côtés.",
+      "ar": "صنع المقياس بالطيّ يبيّن أن الدرجة جزء من دورة، وأن الزاوية لا تتعلق بطول ضلعيها."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Doblas la esquina recta de un papel, de 90°, en tres partes iguales. ¿Cuántos grados mide cada parte?",
+        "va": "Doblegues el cantó recte d'un paper, de 90°, en tres parts iguals. Quants graus fa cada part?",
+        "en": "You fold the right-angled corner of a sheet of paper, 90°, into three equal parts. How many degrees is each part?",
+        "fr": "Tu plies le coin droit d'une feuille, de 90°, en trois parts égales. Combien de degrés mesure chaque part ?",
+        "ar": "نطوي ركن ورقة قائم الزاوية، قياسه 90 درجة، إلى ثلاثة أجزاء متساوية. كم درجة قياس كل جزء؟"
+      },
+      "pista": {
+        "es": "Los tres trozos juntos vuelven a formar el ángulo recto.",
+        "va": "Els tres trossos junts tornen a formar l'angle recte (ángulo recto).",
+        "en": "The three pieces together make the right angle (ángulo recto) again.",
+        "fr": "Les trois morceaux ensemble reforment l'angle droit (ángulo recto).",
+        "ar": "الأجزاء الثلاثة معًا تكوّن الزاوية القائمة (ángulo recto) من جديد."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "90 : 3",
+        "resultado": 30,
+        "unidad": "grados",
+        "texto": {
+          "es": "Cada parte mide 30°.",
+          "va": "Cada part fa 30°.",
+          "en": "Each part is 30°.",
+          "fr": "Chaque part mesure 30°.",
+          "ar": "قياس كل جزء 30 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una repartiendo un ángulo en partes iguales.",
+        "va": "Inventa'n tu una repartint un angle en parts iguals.",
+        "en": "Make one up about splitting an angle into equal parts.",
+        "fr": "Invente une question où l'on partage un angle en parts égales.",
+        "ar": "لنخترع مسألة نقسّم فيها زاوية إلى أجزاء متساوية."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una puerta está abierta 35°. La abres 70° más. ¿Cuántos grados está abierta ahora? ¿Es un ángulo agudo, recto u obtuso?",
+        "va": "Una porta està oberta 35°. L'obris 70° més. Quants graus està oberta ara? És un angle agut, recte o obtús?",
+        "en": "A door is open 35°. You open it 70° more. How many degrees is it open now? Is that an acute, right or obtuse angle?",
+        "fr": "Une porte est ouverte de 35°. Tu l'ouvres encore de 70°. De combien de degrés est-elle ouverte ? Est-ce un angle aigu, droit ou obtus ?",
+        "ar": "باب مفتوح بزاوية 35 درجة. نفتحه 70 درجة أخرى. بكم درجة هو مفتوح الآن؟ وهل الزاوية حادّة أم قائمة أم منفرجة؟"
+      },
+      "pista": {
+        "es": "Junta los dos giros y compara el resultado con 90°.",
+        "va": "Ajunta els dos girs i compara el resultat amb 90°.",
+        "en": "Put the two turns together and compare the result with 90°.",
+        "fr": "Réunis les deux rotations et compare le résultat avec 90°.",
+        "ar": "لنجمع الدورانين ونقارن الناتج بـ 90 درجة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "35 + 70",
+        "resultado": 105,
+        "unidad": "grados",
+        "texto": {
+          "es": "Está abierta 105°: es un ángulo obtuso.",
+          "va": "Està oberta 105°: és un angle obtús.",
+          "en": "It is open 105°: an obtuse angle.",
+          "fr": "Elle est ouverte de 105° : c'est un angle obtus.",
+          "ar": "هو مفتوح بزاوية 105 درجات: زاوية منفرجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo que gire: una tapa, un libro, un abanico.",
+        "va": "Inventa'n tu una amb alguna cosa que gire: una tapa, un llibre, un ventall.",
+        "en": "Make one up about something that opens or turns: a lid, a book, a fan.",
+        "fr": "Invente une question avec un objet qui tourne : un couvercle, un livre, un éventail.",
+        "ar": "لنخترع مسألة عن شيء يدور: غطاء أو كتاب أو مروحة يدوية."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un triángulo tiene un ángulo recto y los dos lados que lo forman miden 6 cm cada uno. ¿Cómo lo llamarías por sus lados y por sus ángulos?",
+        "va": "Un triangle té un angle recte i els dos costats que el formen fan 6 cm cada un. Com l'anomenaries pels costats i pels angles?",
+        "en": "A triangle has a right angle, and the two sides that form it are 6 cm each. What would you call it by its sides and by its angles?",
+        "fr": "Un triangle a un angle droit et les deux côtés qui le forment mesurent 6 cm chacun. Comment l'appellerais-tu d'après ses côtés et d'après ses angles ?",
+        "ar": "مثلث فيه زاوية قائمة، وطول كل من الضلعين المكوّنين لها 6 سم. ماذا نسمّيه بحسب أضلاعه وبحسب زواياه؟"
+      },
+      "pista": {
+        "es": "Dibújalo. ¿Cuántos lados iguales tiene? ¿El tercero mide lo mismo que los otros?",
+        "va": "Dibuixa'l. Quants costats iguals té? El tercer fa el mateix que els altres?",
+        "en": "Draw it. How many equal sides does it have? Is the third one the same length as the others?",
+        "fr": "Dessine-le. Combien de côtés égaux a-t-il ? Le troisième mesure-t-il comme les autres ?",
+        "ar": "لنرسمه. كم ضلعًا متساويًا فيه؟ وهل طول الثالث مثل الآخرين؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Por sus lados es isósceles (dos iguales) y por sus ángulos, rectángulo (uno recto). Si duda, medid el tercer lado en el dibujo: sale más largo.",
+          "va": "Pels costats és isòsceles (dos d'iguals) i pels angles, rectangle (un de recte). Si dubta, mesureu el tercer costat en el dibuix: ix més llarg.",
+          "en": "By its sides it is isosceles (two equal) and by its angles it is right-angled (one right angle). If they are unsure, measure the third side on the drawing: it comes out longer.",
+          "fr": "D'après ses côtés, il est isocèle (deux égaux) et d'après ses angles, rectangle (un angle droit). En cas de doute, mesurez le troisième côté sur le dessin : il est plus long.",
+          "ar": "بحسب أضلاعه هو متساوي الساقين (ضلعان متساويان)، وبحسب زواياه قائم الزاوية (فيه زاوية قائمة). وإذا شكّوا، فقيسوا الضلع الثالث في الرسم: سيكون أطول."
+        }
+      },
+      "inventala": {
+        "es": "Dibuja tú un triángulo y pide a otra persona que le ponga sus dos nombres.",
+        "va": "Dibuixa tu un triangle i demana a una altra persona que li pose els dos noms.",
+        "en": "Draw a triangle yourself and ask someone else to give it both names.",
+        "fr": "Dessine un triangle et demande à quelqu'un de lui donner ses deux noms.",
+        "ar": "لنرسم مثلثًا ونطلب من شخص آخر أن يعطيه اسميه."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 14,
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Para recordar: coloreas {{2/3}} de una tira. Después partes cada tercio en 4 trozos iguales. ¿Cuántos trozos quedan coloreados?",
+        "va": "Per a recordar: pintes {{2/3}} d'una tira. Després partixes cada terç en 4 trossos iguals. Quants trossos queden pintats?",
+        "en": "Let's remember: you colour {{2/3}} of a paper strip. Then you cut each third into 4 equal pieces. How many pieces are coloured?",
+        "fr": "Pour se souvenir : tu colories {{2/3}} d'une bande. Puis tu partages chaque tiers en 4 morceaux égaux. Combien de morceaux sont coloriés ?",
+        "ar": "لنتذكّر: نلوّن {{2/3}} من شريط. ثم نقسم كل ثلث إلى 4 قطع متساوية. كم قطعة ملوّنة؟"
+      },
+      "pista": {
+        "es": "Dibuja la tira. ¿Cuántos trozos pequeños caben en un tercio?",
+        "va": "Dibuixa la tira. Quants trossos menuts caben en un terç?",
+        "en": "Draw the strip. How many small pieces fit into one third?",
+        "fr": "Dessine la bande. Combien de petits morceaux dans un tiers ?",
+        "ar": "لنرسم الشريط. كم قطعة صغيرة في الثلث الواحد؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2 × 4",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Quedan 8 trozos coloreados de 12: {{2/3 = 8/12}}.",
+          "va": "Queden 8 trossos pintats de 12: {{2/3 = 8/12}}.",
+          "en": "8 of the 12 pieces are coloured: {{2/3 = 8/12}}.",
+          "fr": "8 morceaux sur 12 sont coloriés : {{2/3 = 8/12}}.",
+          "ar": "الملوَّن 8 قطع من 12: {{2/3 = 8/12}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú otra pareja de fracciones que sean el mismo trozo.",
+        "va": "Inventa'n tu una altra parella de fraccions que siguen el mateix tros.",
+        "en": "Make up another pair of fractions that are the same amount.",
+        "fr": "Invente une autre paire de fractions qui représentent le même morceau.",
+        "ar": "لنخترع زوجًا آخر من الكسور يدلّ على الجزء نفسه."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Un ángulo de 30° tiene los lados muy largos y otro de 60° los tiene muy cortos. ¿Cuál es el ángulo mayor? Convénceme.",
+        "va": "Un angle de 30° té els costats molt llargs i un altre de 60° els té molt curts. Quin és l'angle major? Convenç-me.",
+        "en": "A 30° angle has very long sides and a 60° angle has very short ones. Which angle is bigger? Convince me.",
+        "fr": "Un angle de 30° a des côtés très longs et un angle de 60° des côtés très courts. Quel est le plus grand angle ? Convaincs-moi.",
+        "ar": "زاوية قياسها 30 درجة ضلعاها طويلان جدًا، وأخرى قياسها 60 درجة ضلعاها قصيران جدًا. أي الزاويتين أكبر؟ أقنعوني."
+      },
+      "pista": {
+        "es": "Abrid unas tijeras un poco. ¿Cambiaría la abertura si las hojas fueran más largas?",
+        "va": "Obriu un poc unes tisores. Canviaria l'obertura si les fulles foren més llargues?",
+        "en": "Open a pair of scissors a little. Would the opening change if the blades were longer?",
+        "fr": "Ouvrez un peu des ciseaux. L'ouverture changerait-elle avec des lames plus longues ?",
+        "ar": "افتحوا مقصًا قليلًا. هل تتغيّر الفتحة لو كانت شفرتاه أطول؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "La idea es que el ángulo mide la abertura, no el largo de los lados: el de 60° es mayor. Podéis seguir con: «¿Cómo lo comprobarías con tu medidor?».",
+          "va": "La idea és que l'angle mesura l'obertura, no la llargària dels costats: el de 60° és major. Podeu continuar amb: «Com ho comprovaries amb el teu mesurador?».",
+          "en": "The idea is that an angle measures the opening, not the length of the sides: the 60° one is bigger. You can carry on with: “How would you check with your measurer?”.",
+          "fr": "L'idée : l'angle mesure l'ouverture, pas la longueur des côtés : celui de 60° est le plus grand. Vous pouvez continuer avec : « Comment le vérifierais-tu avec ta jauge ? ».",
+          "ar": "الفكرة أن الزاوية تقيس مقدار الانفراج لا طول الضلعين: زاوية 60 درجة أكبر. ويمكنكم المتابعة بسؤال: «كيف نتحقق من ذلك بالمقياس؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "22549b8c8e9e"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "22549b8c8e9e"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "22549b8c8e9e"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "22549b8c8e9e"
+      }
+    }
+  }
+}

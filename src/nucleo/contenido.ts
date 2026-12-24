@@ -20,7 +20,7 @@ export interface Reto {
 }
 
 export type Respuesta =
-  | { tipo: 'calculo'; operacion: string; resultado: number; unidad?: string; texto: Texto }
+  | { tipo: 'calculo'; operacion: string; resultado: number | string; unidad?: string; texto: Texto }
   | { tipo: 'abierta'; orientacion: Texto };
 
 export interface Pregunta {

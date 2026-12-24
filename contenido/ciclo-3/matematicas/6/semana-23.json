@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s23",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 23,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Figuras partidas",
+    "va": "Figures partides",
+    "en": "Shapes cut into pieces",
+    "fr": "Des figures découpées",
+    "ar": "أشكال مقسّمة"
+  },
+  "objetivo": {
+    "es": "Esta semana calculan el área de figuras con entrantes y salientes partiéndolas en rectángulos y triángulos, y distinguen las cóncavas de las convexas.",
+    "va": "Aquesta setmana calculen l'àrea (área) de figures amb entrants i ixents partint-les en rectangles i triangles, i distingixen les còncaves (cóncavas) de les convexes (convexas).",
+    "en": "This week they find the area (área) of shapes with parts that go in and out by cutting them into rectangles and triangles, and tell concave (cóncavo) from convex (convexo) shapes.",
+    "fr": "Cette semaine, on calcule l'aire (área) de figures à creux et à pointes en les découpant en rectangles et en triangles, et on distingue les figures concaves (cóncavo) des convexes (convexo).",
+    "ar": "هذا الأسبوع يحسبون مساحة (área) أشكال فيها تجاويف وبروزات بتقسيمها إلى مستطيلات ومثلثات، ويميّزون المقعّرة (cóncavo) من المحدّبة (convexo)."
+  },
+  "comoAyudar": {
+    "es": "Si no sabe por dónde empezar, preguntad «¿qué figura conocida ves ahí dentro?» y dejad que trace los cortes por su cuenta.",
+    "va": "Si no sap per on començar, pregunteu «quina figura coneguda veus ahí dins?» i deixeu que trace els talls pel seu compte.",
+    "en": "If they don't know where to start, ask “What familiar shape can you see in there?” and let them draw the cuts on their own.",
+    "fr": "Si votre enfant ne sait pas par où commencer, demandez « quelle figure connue vois-tu là-dedans ? » et laissez-le tracer les découpages.",
+    "ar": "إذا لم يعرفوا من أين يبدؤون، اسألوا: «ما الشكل المعروف الذي ترونه في الداخل؟» ودعوهم يرسمون خطوط التقسيم بأنفسهم."
+  },
+  "saberes": [
+    "matematicas.geometria.perimetros-areas",
+    "matematicas.geometria.poligonos",
+    "matematicas.geometria.concavidad"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.2.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La casa de papel cuadriculado",
+      "va": "La casa de paper quadriculat",
+      "en": "The squared-paper house",
+      "fr": "La maison sur papier quadrillé",
+      "ar": "البيت على ورق المربعات"
+    },
+    "material": [
+      {
+        "es": "Papel cuadriculado",
+        "va": "Paper quadriculat",
+        "en": "Squared paper",
+        "fr": "Du papier quadrillé",
+        "ar": "ورق مربعات"
+      },
+      {
+        "es": "Un lápiz y dos colores",
+        "va": "Un llapis i dos colors",
+        "en": "A pencil and two colours",
+        "fr": "Un crayon et deux couleurs",
+        "ar": "قلم رصاص ولونان"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "casa",
+        "texto": {
+          "es": "Cada persona dibuja la planta de una casa siguiendo las líneas de los cuadros, con algún entrante. Que no pase de 10 cuadros de ancho ni de alto.",
+          "va": "Cada persona dibuixa la planta d'una casa seguint les línies dels quadres, amb algun entrant. Que no passe de 10 quadres d'ample ni d'alt.",
+          "en": "Each person draws the floor plan of a house along the grid lines, with at least one notch. Keep it within 10 squares wide and 10 high.",
+          "fr": "Chaque personne dessine le plan d'une maison en suivant les lignes du quadrillage, avec au moins un creux. Pas plus de 10 carreaux de large ni de haut.",
+          "ar": "يرسم كل شخص مخطط بيت على خطوط المربعات، فيه تجويف واحد على الأقل، ولا يزيد عرضه ولا ارتفاعه على 10 مربعات."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Intercambiad los dibujos. Antes de contar, cada persona estima cuántos cuadros ocupa la casa que ha recibido.",
+          "va": "Intercanvieu els dibuixos. Abans de comptar, cada persona estima quants quadres ocupa la casa que ha rebut.",
+          "en": "Swap drawings. Before counting, each person estimates how many squares the house they received covers.",
+          "fr": "Échangez vos dessins. Avant de compter, chaque personne estime combien de carreaux occupe la maison qu'elle a reçue.",
+          "ar": "تبادلوا الرسوم. قبل العدّ، يقدّر كل شخص كم مربعًا يشغل البيت الذي وصله."
+        }
+      },
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Partid la casa en rectángulos con un color y calculad el área. Después, partidla de otra manera con el otro color. ¿Sale lo mismo?",
+          "va": "Partiu la casa en rectangles amb un color i calculeu l'àrea. Després, partiu-la d'una altra manera amb l'altre color. Ix el mateix?",
+          "en": "Cut the house into rectangles with one colour and work out the area. Then cut it a different way with the other colour. Do you get the same?",
+          "fr": "Découpez la maison en rectangles avec une couleur et calculez l'aire. Puis découpez-la autrement avec l'autre couleur. Trouvez-vous pareil ?",
+          "ar": "قسّموا البيت إلى مستطيلات بلون واحسبوا المساحة. ثم قسّموه بطريقة أخرى باللون الثاني. هل الناتج نفسه؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Qué cortes han sido más cómodos? Si unís con un trazo recto dos puntos de dentro de la casa y el trazo se sale, la figura es cóncava. Buscadlo en la vuestra.",
+          "va": "Quins talls han sigut més còmodes? Si uniu amb un traç recte dos punts de dins de la casa i el traç se n'ix, la figura és còncava. Busqueu-ho en la vostra.",
+          "en": "Which cuts were easiest? If you join two points inside the house with a straight line and the line goes outside, the shape is concave. Find that on yours.",
+          "fr": "Quels découpages ont été les plus pratiques ? Si un segment qui relie deux points de la maison en sort, la figure est concave. Cherchez-en un sur la vôtre.",
+          "ar": "أي تقسيم كان أسهل؟ إذا وصلتم بخط مستقيم بين نقطتين داخل البيت فخرج الخط منه، فالشكل مقعّر. ابحثوا عن ذلك في رسمكم."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Dibujad una casa en forma de L y contad también los cuadros uno a uno para comparar.",
+      "va": "Dibuixeu una casa en forma de L i compteu també els quadres un a un per a comparar.",
+      "en": "Draw an L-shaped house and also count the squares one by one to compare.",
+      "fr": "Dessinez une maison en forme de L et comptez aussi les carreaux un par un pour comparer.",
+      "ar": "ارسموا بيتًا على شكل حرف L وعدّوا المربعات أيضًا واحدًا واحدًا للمقارنة."
+    },
+    "masDificil": {
+      "es": "Añadid un tejado en forma de triángulo. ¿Qué parte es del rectángulo que lo rodea? Calculad el área de toda la casa.",
+      "va": "Afegiu una teulada en forma de triangle. Quina part és del rectangle que l'envolta? Calculeu l'àrea de tota la casa.",
+      "en": "Add a triangle-shaped roof. What part is it of the rectangle around it? Work out the area of the whole house.",
+      "fr": "Ajoutez un toit en forme de triangle. Quelle part du rectangle qui l'entoure représente-t-il ? Calculez l'aire de toute la maison.",
+      "ar": "أضيفوا سقفًا على شكل مثلث. ما الجزء الذي يشغله من المستطيل المحيط به؟ احسبوا مساحة البيت كله."
+    },
+    "paraQueSirve": {
+      "es": "Partir una figura difícil en otras conocidas es la forma de medir una habitación, un jardín o una pared que no son rectángulos.",
+      "va": "Partir una figura difícil en altres conegudes és la manera de mesurar una habitació, un jardí o una paret que no són rectangles.",
+      "en": "Cutting a tricky shape into familiar ones is how you measure a room, a garden or a wall that isn't a rectangle.",
+      "fr": "Découper une figure compliquée en figures connues, c'est la façon de mesurer une pièce, un jardin ou un mur qui ne sont pas rectangulaires.",
+      "ar": "تقسيم شكل صعب إلى أشكال معروفة هو طريقة قياس غرفة أو حديقة أو جدار ليست مستطيلة."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una habitación con forma de L se parte en un rectángulo de 5 m por 3 m y un cuadrado de 2 m de lado. ¿Cuántos metros cuadrados tiene?",
+        "va": "Una habitació en forma de L es partix en un rectangle de 5 m per 3 m i un quadrat de 2 m de costat. Quants metres quadrats té?",
+        "en": "An L-shaped room splits into a 5 m by 3 m rectangle and a square with 2 m sides. How many square metres is it?",
+        "fr": "Une pièce en forme de L se découpe en un rectangle de 5 m sur 3 m et un carré de 2 m de côté. Combien de mètres carrés mesure-t-elle ?",
+        "ar": "غرفة على شكل L تنقسم إلى مستطيل 5 م في 3 م ومربع طول ضلعه 2 م. كم مترًا مربعًا مساحتها؟"
+      },
+      "pista": {
+        "es": "Calcula cada trozo por separado y piensa qué haces después con los dos.",
+        "va": "Calcula cada tros per separat i pensa què fas després amb els dos.",
+        "en": "Work out each piece separately, then think what to do with the two.",
+        "fr": "Calcule chaque morceau séparément, puis réfléchis à ce que tu fais des deux.",
+        "ar": "لنحسب كل جزء على حدة، ثم نفكّر ماذا نفعل بالناتجين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 × 3 + 2 × 2",
+        "resultado": 19,
+        "unidad": "m2",
+        "texto": {
+          "es": "Tiene 19 m².",
+          "va": "Té 19 m².",
+          "en": "It is 19 m².",
+          "fr": "Elle mesure 19 m².",
+          "ar": "مساحتها 19 م²."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una habitación o un patio partido en dos rectángulos.",
+        "va": "Inventa'n tu una amb una habitació o un pati partit en dos rectangles.",
+        "en": "Make one up with a room or a yard split into two rectangles.",
+        "fr": "Invente une question avec une pièce ou une cour découpée en deux rectangles.",
+        "ar": "لنخترع مسألة عن غرفة أو ساحة مقسّمة إلى مستطيلين."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "De un cartón rectangular de 10 cm por 6 cm recortas en una esquina un cuadrado de 3 cm de lado. ¿Qué área queda? La figura, ¿es cóncava o convexa?",
+        "va": "D'un cartó rectangular de 10 cm per 6 cm retalles en un cantó un quadrat de 3 cm de costat. Quina àrea queda? La figura, és còncava o convexa?",
+        "en": "From a 10 cm by 6 cm card you cut a square with 3 cm sides out of one corner. What area is left? Is the shape concave or convex?",
+        "fr": "Dans un carton de 10 cm sur 6 cm, tu découpes à un coin un carré de 3 cm de côté. Quelle aire reste-t-il ? La figure est-elle concave ou convexe ?",
+        "ar": "من قطعة كرتون مستطيلة 10 سم في 6 سم نقصّ من أحد أركانها مربعًا طول ضلعه 3 سم. ما المساحة الباقية؟ وهل الشكل مقعّر أم محدّب؟"
+      },
+      "pista": {
+        "es": "Dibújalo. Calcula el rectángulo entero y piensa en lo que se ha ido. Después, busca un entrante.",
+        "va": "Dibuixa'l. Calcula el rectangle sencer i pensa en el que se n'ha anat. Després, busca un entrant.",
+        "en": "Draw it. Work out the whole rectangle and think about what has gone. Then look for a notch.",
+        "fr": "Dessine-le. Calcule le rectangle entier et pense à ce qui est parti. Puis cherche un creux.",
+        "ar": "لنرسمه. نحسب المستطيل كله ونفكّر فيما ذهب منه. ثم نبحث عن تجويف."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 × 6 - 3 × 3",
+        "resultado": 51,
+        "unidad": "cm2",
+        "texto": {
+          "es": "Quedan 51 cm², y la figura es cóncava.",
+          "va": "Queden 51 cm², i la figura és còncava.",
+          "en": "51 cm² are left, and the shape is concave.",
+          "fr": "Il reste 51 cm², et la figure est concave.",
+          "ar": "تبقى 51 سم²، والشكل مقعّر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una recortando un trozo de una figura grande.",
+        "va": "Inventa'n tu una retallant un tros d'una figura gran.",
+        "en": "Make one up about cutting a piece out of a bigger shape.",
+        "fr": "Invente une question où l'on découpe un morceau dans une grande figure.",
+        "ar": "لنخترع مسألة نقصّ فيها جزءًا من شكل كبير."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "La fachada de una caseta es un cuadrado de 4 m de lado y, encima, un tejado triangular de 4 m de base y 2 m de altura. ¿Qué área tiene la fachada?",
+        "va": "La façana d'una caseta és un quadrat de 4 m de costat i, damunt, una teulada triangular de 4 m de base i 2 m d'altura. Quina àrea té la façana?",
+        "en": "The front of a shed is a square with 4 m sides and, on top, a triangular roof with a 4 m base and 2 m height. What is the area of the front?",
+        "fr": "La façade d'une cabane est un carré de 4 m de côté surmonté d'un toit triangulaire de 4 m de base et 2 m de hauteur. Quelle est l'aire de la façade ?",
+        "ar": "واجهة كوخ مربع طول ضلعه 4 م، وفوقه سقف مثلث قاعدته 4 م وارتفاعه 2 م. ما مساحة الواجهة؟"
+      },
+      "pista": {
+        "es": "Dibuja un rectángulo que encierre justo el tejado. ¿Qué parte de él ocupa el triángulo?",
+        "va": "Dibuixa un rectangle que tanque just la teulada. Quina part d'ell ocupa el triangle?",
+        "en": "Draw a rectangle that just fits around the roof. What part of it does the triangle cover?",
+        "fr": "Dessine un rectangle qui entoure juste le toit. Quelle part de ce rectangle le triangle occupe-t-il ?",
+        "ar": "لنرسم مستطيلًا يحيط بالسقف تمامًا. ما الجزء الذي يشغله المثلث منه؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 × 4 + 4 × 2 : 2",
+        "resultado": 20,
+        "unidad": "m2",
+        "texto": {
+          "es": "La fachada tiene 20 m².",
+          "va": "La façana té 20 m².",
+          "en": "The front is 20 m².",
+          "fr": "La façade mesure 20 m².",
+          "ar": "مساحة الواجهة 20 م²."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una figura hecha de un rectángulo y un triángulo.",
+        "va": "Inventa'n tu una amb una figura feta d'un rectangle i un triangle.",
+        "en": "Make one up with a shape made of a rectangle and a triangle.",
+        "fr": "Invente une question avec une figure faite d'un rectangle et d'un triangle.",
+        "ar": "لنخترع مسألة عن شكل مكوّن من مستطيل ومثلث."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 19,
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Para recordar: un abono de autobús cuesta 50 € y sube un {{6 %}}. ¿Cuánto cuesta después de la subida?",
+        "va": "Per a recordar: un abonament d'autobús costa 50 € i puja un {{6 %}}. Quant costa després de la pujada?",
+        "en": "Let's remember: a bus pass costs 50 € and goes up by {{6 %}}. How much does it cost after the rise?",
+        "fr": "Pour se souvenir : un abonnement de bus coûte 50 € et augmente de {{6 %}}. Combien coûte-t-il après la hausse ?",
+        "ar": "لنتذكّر: ثمن اشتراك الحافلة 50 €، ثم زاد بنسبة {{6 %}}. كم ثمنه بعد الزيادة؟"
+      },
+      "pista": {
+        "es": "Calcula primero el {{1 %}} de 50 €. ¿Te lo quitan o te lo suman?",
+        "va": "Calcula primer l'{{1 %}} de 50 €. T'ho lleven o t'ho sumen?",
+        "en": "First work out {{1 %}} of 50 €. Is it taken off or added on?",
+        "fr": "Calcule d'abord {{1 %}} de 50 €. Est-ce qu'on l'enlève ou qu'on l'ajoute ?",
+        "ar": "لنحسب أولًا {{1 %}} من 50 €. هل يُطرح أم يُضاف؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "50 + 6 % × 50",
+        "resultado": 53,
+        "unidad": "euros",
+        "texto": {
+          "es": "Cuesta 53 €.",
+          "va": "Costa 53 €.",
+          "en": "It costs 53 €.",
+          "fr": "Il coûte 53 €.",
+          "ar": "ثمنه 53 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un precio que suba un poco.",
+        "va": "Inventa'n tu una amb un preu que puge un poc.",
+        "en": "Make one up with a price that goes up a little.",
+        "fr": "Invente une question avec un prix qui augmente un peu.",
+        "ar": "لنخترع مسألة عن سعر يزيد قليلًا."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "A un rectángulo le recortas un cuadradito de una esquina. El área disminuye. ¿Y el perímetro? Convénceme con un dibujo.",
+        "va": "A un rectangle li retalles un quadradet d'un cantó. L'àrea disminuïx. I el perímetre? Convenç-me amb un dibuix.",
+        "en": "You cut a small square out of one corner of a rectangle. The area gets smaller. What about the perimeter? Convince me with a drawing.",
+        "fr": "Tu découpes un petit carré à un coin d'un rectangle. L'aire diminue. Et le périmètre ? Convaincs-moi avec un dessin.",
+        "ar": "نقصّ مربعًا صغيرًا من ركن مستطيل، فتنقص المساحة. وماذا عن المحيط؟ أقنعوني برسم."
+      },
+      "pista": {
+        "es": "Dibujadlo en cuadrícula y recorred el borde contando lados de cuadro, antes y después del corte.",
+        "va": "Dibuixeu-ho en quadrícula i recorreu la vora comptant costats de quadre, abans i després del tall.",
+        "en": "Draw it on squared paper and go round the edge counting square sides, before and after the cut.",
+        "fr": "Dessinez-le sur un quadrillage et suivez le bord en comptant les côtés de carreaux, avant et après.",
+        "ar": "ارسموه على ورق المربعات وتتبّعوا الحافة بعدّ أضلاع المربعات، قبل القص وبعده."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "El perímetro se queda igual: los dos lados nuevos miden lo mismo que los dos que han desaparecido. Podéis seguir con: «¿Y si recortas del centro de un lado?».",
+          "va": "El perímetre es queda igual: els dos costats nous fan el mateix que els dos que han desaparegut. Podeu continuar amb: «I si retalles del centre d'un costat?».",
+          "en": "The perimeter stays the same: the two new sides are as long as the two that disappeared. You can carry on with: “What if you cut from the middle of a side?”.",
+          "fr": "Le périmètre ne change pas : les deux nouveaux côtés mesurent autant que les deux qui ont disparu. Vous pouvez continuer avec : « Et si tu découpes au milieu d'un côté ? ».",
+          "ar": "المحيط يبقى كما هو: الضلعان الجديدان طولهما مثل طول الضلعين اللذين اختفيا. ويمكنكم المتابعة بسؤال: «وماذا لو قصصنا من وسط أحد الأضلاع؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "2129ae23e664"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "2129ae23e664"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "2129ae23e664"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "2129ae23e664"
+      }
+    }
+  }
+}
