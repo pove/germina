@@ -255,38 +255,38 @@
       "recupera": 7,
       "tipoProblema": "medida",
       "texto": {
-        "es": "Para recordar: a las 7 de la mañana había {{−3}} °C y a mediodía, 8 °C. ¿Cuántos grados ha subido la temperatura?",
-        "va": "Per a recordar: a les 7 del matí hi havia {{−3}} °C i al migdia, 8 °C. Quants graus ha pujat la temperatura?",
-        "en": "Let's remember: at 7 in the morning it was {{−3}} °C and at midday 8 °C. By how many degrees has the temperature risen?",
-        "fr": "Pour se souvenir : à 7 heures du matin, il faisait {{−3}} °C et à midi 8 °C. De combien de degrés la température a-t-elle monté ?",
-        "ar": "لنتذكّر: في السابعة صباحًا كانت الحرارة {{−3}} °C وعند الظهر 8 °C. كم درجة ارتفعت؟"
+        "es": "Para recordar: en una cueva, una espeleóloga está a {{−14}} metros y sube hasta una repisa a {{−6}} metros. ¿Cuántos metros ha subido?",
+        "va": "Per a recordar: en una cova, una espeleòloga està a {{−14}} metres i puja fins a un replà a {{−6}} metres. Quants metres ha pujat?",
+        "en": "Let's remember: in a cave, a caver is at {{−14}} metres and climbs to a ledge at {{−6}} metres. How many metres has she climbed?",
+        "fr": "Pour se souvenir : dans une grotte, une spéléologue est à {{−14}} mètres et monte jusqu'à un rebord à {{−6}} mètres. De combien de mètres est-elle montée ?",
+        "ar": "لنتذكّر: في كهف، توجد مستكشفة عند {{−14}} مترًا وتصعد إلى حافة صخرية عند {{−6}} أمتار. كم مترًا صعدت؟"
       },
       "pista": {
-        "es": "Dibuja una recta vertical como un termómetro. Cuenta hasta el cero y después hasta el ocho.",
-        "va": "Dibuixa una recta vertical com un termòmetre. Compta fins al zero i després fins al huit.",
-        "en": "Draw an upright number line like a thermometer. Count up to zero and then up to eight.",
-        "fr": "Dessine une droite verticale comme un thermomètre. Compte jusqu'à zéro, puis jusqu'à huit.",
-        "ar": "لنرسم خطًا رأسيًا مثل ميزان الحرارة. نعدّ حتى الصفر ثم حتى الثمانية."
+        "es": "Dibuja una recta vertical con el 0 arriba. ¿Llega a pasar por el 0?",
+        "va": "Dibuixa una recta vertical amb el 0 dalt. Arriba a passar pel 0?",
+        "en": "Draw a vertical number line with 0 at the top. Does she get as far as 0?",
+        "fr": "Dessine une droite verticale avec le 0 en haut. Passe-t-elle par le 0 ?",
+        "ar": "لنرسم خط أعداد رأسيًّا والصفر في أعلاه. هل تصل إلى الصفر؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "3 + 8",
-        "resultado": 11,
-        "unidad": "grados",
+        "operacion": "14 - 6",
+        "resultado": 8,
+        "unidad": "m",
         "texto": {
-          "es": "Ha subido 11 grados.",
-          "va": "Ha pujat 11 graus.",
-          "en": "It has risen 11 degrees.",
-          "fr": "Elle a monté de 11 degrés.",
-          "ar": "ارتفعت 11 درجة."
+          "es": "Ha subido 8 metros.",
+          "va": "Ha pujat 8 metres.",
+          "en": "She has climbed 8 metres.",
+          "fr": "Elle est montée de 8 mètres.",
+          "ar": "صعدت 8 أمتار."
         }
       },
       "inventala": {
-        "es": "Inventa tú una con dos temperaturas, una bajo cero y otra sobre cero.",
-        "va": "Inventa'n tu una amb dos temperatures, una sota zero i una altra sobre zero.",
-        "en": "Make one up with two temperatures, one below zero and one above.",
-        "fr": "Invente une question avec deux températures, une au-dessous de zéro et une au-dessus.",
-        "ar": "لنخترع مسألة بدرجتي حرارة، إحداهما تحت الصفر والأخرى فوقه."
+        "es": "Inventa tú una con dos alturas, las dos bajo cero.",
+        "va": "Inventa'n tu una amb dos altures, les dos sota zero.",
+        "en": "Make one up with two heights, both below zero.",
+        "fr": "Invente une question avec deux hauteurs, toutes les deux en dessous de zéro.",
+        "ar": "لنخترع مسألة عن ارتفاعين كلاهما تحت الصفر."
       }
     },
     {
@@ -326,19 +326,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "9b8b1a56a908"
+        "huella": "f8e91009e28d"
       },
       "en": {
         "estado": "automatica",
-        "huella": "9b8b1a56a908"
+        "huella": "f8e91009e28d"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "9b8b1a56a908"
+        "huella": "f8e91009e28d"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "9b8b1a56a908"
+        "huella": "f8e91009e28d"
       }
     }
   }

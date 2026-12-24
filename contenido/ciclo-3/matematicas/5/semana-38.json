@@ -250,30 +250,30 @@
       "recupera": 33,
       "tipoProblema": "porcentaje",
       "texto": {
-        "es": "Para recordar: Aitana ya ha leído {{3/4}} de un cómic. ¿Qué porcentaje del cómic ha leído?",
-        "va": "Per a recordar: Aitana ja ha llegit {{3/4}} d'un còmic. Quin percentatge (porcentaje) del còmic ha llegit?",
-        "en": "Let's remember: Aitana has read {{3/4}} of a comic. What percentage (porcentaje) of it has she read?",
-        "fr": "Pour se souvenir : Aitana a lu les {{3/4}} d'une bande dessinée. Quel pourcentage (porcentaje) a-t-elle lu ?",
-        "ar": "لنتذكّر: قرأت أيتانا {{3/4}} من قصة مصوّرة. ما النسبة المئوية (porcentaje) التي قرأتها؟"
+        "es": "Para recordar: Kofi ya ha montado {{3/5}} de un puzle. ¿Qué porcentaje del puzle ha montado?",
+        "va": "Per a recordar: Kofi ja ha muntat {{3/5}} d'un puzle. Quin percentatge (porcentaje) del puzle ha muntat?",
+        "en": "Let's remember: Kofi has put together {{3/5}} of a jigsaw. What percentage (porcentaje) of it is done?",
+        "fr": "Pour se souvenir : Kofi a assemblé les {{3/5}} d'un puzzle. Quel pourcentage (porcentaje) du puzzle est assemblé ?",
+        "ar": "لنتذكّر: ركّب كوفي {{3/5}} من أحجية الصور. ما النسبة المئوية (porcentaje) التي ركّبها؟"
       },
       "pista": {
-        "es": "Imagina el cómic partido en cuatro trozos iguales. ¿Qué porcentaje es uno de ellos?",
-        "va": "Imagina el còmic partit en quatre trossos iguals. Quin percentatge és un d'ells?",
-        "en": "Picture the comic split into four equal parts. What percentage is one of them?",
-        "fr": "Imagine la bande dessinée partagée en quatre parts égales. Quel pourcentage représente une part ?",
-        "ar": "لنتخيّل القصة مقسومة إلى أربعة أجزاء متساوية. ما النسبة المئوية لجزء واحد منها؟"
+        "es": "Imagina el puzle partido en cinco trozos iguales. ¿Qué porcentaje es uno de ellos?",
+        "va": "Imagina el puzle partit en cinc trossos iguals. Quin percentatge és un d'ells?",
+        "en": "Imagine the jigsaw split into five equal parts. What percentage is one of them?",
+        "fr": "Imagine le puzzle partagé en cinq parts égales. Quel pourcentage représente l'une d'elles ?",
+        "ar": "لنتخيّل الأحجية مقسّمة إلى خمسة أجزاء متساوية. ما النسبة المئوية لجزء واحد منها؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "3/4 × 100",
-        "resultado": 75,
+        "operacion": "3/5 × 100",
+        "resultado": 60,
         "unidad": "por-ciento",
         "texto": {
-          "es": "Ha leído el {{75 %}}.",
-          "va": "Ha llegit el {{75 %}}.",
-          "en": "She has read {{75 %}}.",
-          "fr": "Elle a lu {{75 %}}.",
-          "ar": "قرأت {{75 %}}."
+          "es": "Ha montado el {{60 %}}.",
+          "va": "N'ha muntat el {{60 %}}.",
+          "en": "{{60 %}} of it is done.",
+          "fr": "Kofi en a assemblé {{60 %}}.",
+          "ar": "ركّب {{60 %}} منها."
         }
       },
       "inventala": {
@@ -321,19 +321,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "54ee1c3e15a3"
+        "huella": "c33206ab0085"
       },
       "en": {
         "estado": "automatica",
-        "huella": "54ee1c3e15a3"
+        "huella": "c33206ab0085"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "54ee1c3e15a3"
+        "huella": "c33206ab0085"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "54ee1c3e15a3"
+        "huella": "c33206ab0085"
       }
     }
   }

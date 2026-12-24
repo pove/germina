@@ -256,30 +256,30 @@
       "recupera": 9,
       "tipoProblema": "particion",
       "texto": {
-        "es": "Para recordar: Marta quiere guardar 51 canicas en bolsas de 3, sin que sobre ninguna. Sin dividir, di si puede. ¿Cuántas bolsas serán?",
-        "va": "Per a recordar: Marta vol guardar 51 boletes en bosses de 3, sense que en sobre cap. Sense dividir, digues si pot. Quantes bosses seran?",
-        "en": "Let's remember: Marta wants to put 51 marbles into bags of 3 with none left over. Without dividing, say whether it can be done. How many bags will there be?",
-        "fr": "Pour se souvenir : Marta veut ranger 51 billes en sachets de 3, sans qu'il en reste. Sans diviser, dis si c'est possible. Combien de sachets y aura-t-il ?",
-        "ar": "لنتذكّر: تريد مارتا وضع 51 كرة زجاجية في أكياس، 3 في كل كيس، دون أن يبقى شيء. دون قسمة، هل يمكن ذلك؟ وكم كيسًا سيكون؟"
+        "es": "Para recordar: se quieren hacer equipos de 3 con 84 personas, sin que sobre nadie. Sin dividir, di si se puede. ¿Cuántos equipos serán?",
+        "va": "Per a recordar: es volen fer equips de 3 amb 84 persones, sense que en sobre cap. Sense dividir, digues si es pot. Quants equips seran?",
+        "en": "Let's remember: 84 people want to form teams of 3, with nobody left over. Without dividing, say whether it is possible. How many teams will there be?",
+        "fr": "Pour se souvenir : on veut former des équipes de 3 avec 84 personnes, sans que personne ne reste. Sans diviser, dis si c'est possible. Combien d'équipes y aura-t-il ?",
+        "ar": "لنتذكّر: نريد تكوين فرق من 3 أشخاص من بين 84 شخصًا دون أن يبقى أحد. دون قسمة، هل يمكن ذلك؟ وكم فريقًا سيكون؟"
       },
       "pista": {
-        "es": "Suma las cifras de 51 y mira si ese número está en la tabla del 3.",
-        "va": "Suma les xifres de 51 i mira si eixe nombre està en la taula del 3.",
-        "en": "Add the digits of 51 and see whether that number is in the 3 times table.",
-        "fr": "Additionne les chiffres de 51 et regarde si ce nombre est dans la table de 3.",
-        "ar": "لنجمع رقمي العدد 51 ونرى هل الناتج في جدول ضرب 3."
+        "es": "Suma las cifras de 84 y mira si ese número está en la tabla del 3.",
+        "va": "Suma les xifres de 84 i mira si eixe nombre està en la taula del 3.",
+        "en": "Add the digits of 84 and see whether that number is in the 3 times table.",
+        "fr": "Additionne les chiffres de 84 et regarde si ce nombre est dans la table de 3.",
+        "ar": "لنجمع رقمي 84 ونرَ هل العدد الناتج في جدول 3."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "51 : 3",
-        "resultado": 17,
+        "operacion": "84 : 3",
+        "resultado": 28,
         "unidad": "unidades",
         "texto": {
-          "es": "Sí que puede, porque {{5 + 1 = 6}} está en la tabla del 3: serán 17 bolsas.",
-          "va": "Sí que pot, perquè {{5 + 1 = 6}} està en la taula del 3: seran 17 bosses.",
-          "en": "Yes, because {{5 + 1 = 6}} is in the 3 times table: there will be 17 bags.",
-          "fr": "Oui, car {{5 + 1 = 6}} est dans la table de 3 : il y aura 17 sachets.",
-          "ar": "نعم، لأن {{5 + 1 = 6}} في جدول ضرب 3: سيكون هناك 17 كيسًا."
+          "es": "Sí que se puede, porque {{8 + 4 = 12}} está en la tabla del 3: serán 28 equipos.",
+          "va": "Sí que es pot, perquè {{8 + 4 = 12}} està en la taula del 3: seran 28 equips.",
+          "en": "Yes, because {{8 + 4 = 12}} is in the 3 times table: there will be 28 teams.",
+          "fr": "Oui, car {{8 + 4 = 12}} est dans la table de 3 : il y aura 28 équipes.",
+          "ar": "نعم يمكن، لأن {{8 + 4 = 12}} في جدول 3: سيكون هناك 28 فريقًا."
         }
       },
       "inventala": {
@@ -327,19 +327,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "8b9502c26232"
+        "huella": "830eb5c255c1"
       },
       "en": {
         "estado": "automatica",
-        "huella": "8b9502c26232"
+        "huella": "830eb5c255c1"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "8b9502c26232"
+        "huella": "830eb5c255c1"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "8b9502c26232"
+        "huella": "830eb5c255c1"
       }
     }
   }

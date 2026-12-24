@@ -252,30 +252,30 @@
       "recupera": 7,
       "tipoProblema": "escala-ascendente",
       "texto": {
-        "es": "Para recordar: en un pueblo de montaña había {{−3}} grados al amanecer y 8 grados a mediodía. ¿Cuántos grados ha subido la temperatura?",
-        "va": "Per a recordar: en un poble de muntanya hi havia {{−3}} graus a l'alba i 8 graus al migdia. Quants graus ha pujat la temperatura?",
-        "en": "Let's remember: in a mountain village it was {{−3}} degrees at dawn and 8 degrees at midday. By how many degrees did the temperature rise?",
-        "fr": "Pour se souvenir : dans un village de montagne, il faisait {{−3}} degrés à l'aube et 8 degrés à midi. De combien de degrés la température est-elle montée ?",
-        "ar": "لنتذكّر: في قرية جبلية كانت الحرارة {{−3}} درجات عند الفجر و8 درجات عند الظهر. بكم درجة ارتفعت الحرارة؟"
+        "es": "Para recordar: en el lanzamiento de un cohete, el 0 es el despegue. El reloj marcaba {{−6}} minutos y ahora marca 5. ¿Cuántos minutos han pasado?",
+        "va": "Per a recordar: en el llançament d'un coet, el 0 és l'enlairament. El rellotge marcava {{−6}} minuts i ara marca 5. Quants minuts han passat?",
+        "en": "Let's remember: in a rocket launch, 0 is lift-off. The clock showed {{−6}} minutes and now it shows 5. How many minutes have gone by?",
+        "fr": "Pour se souvenir : au lancement d'une fusée, le 0 est le décollage. L'horloge affichait {{−6}} minutes et elle affiche maintenant 5. Combien de minutes se sont écoulées ?",
+        "ar": "لنتذكّر: عند إطلاق صاروخ، الصفر هو لحظة الإقلاع. كانت الساعة تشير إلى {{−6}} دقائق وتشير الآن إلى 5. كم دقيقة مرّت؟"
       },
       "pista": {
-        "es": "Dibuja una recta y cuenta en dos saltos: primero hasta el 0 y después hasta el 8.",
-        "va": "Dibuixa una recta i compta en dos salts: primer fins al 0 i després fins al 8.",
-        "en": "Draw a number line and count in two jumps: first up to 0 and then up to 8.",
-        "fr": "Trace une droite et compte en deux sauts : d'abord jusqu'à 0, puis jusqu'à 8.",
-        "ar": "لنرسم خط أعداد ونعدّ بقفزتين: أولًا حتى 0 ثم حتى 8."
+        "es": "Dibuja una recta y cuenta en dos saltos: primero hasta el 0 y después hasta el 5.",
+        "va": "Dibuixa una recta i compta en dos salts: primer fins al 0 i després fins al 5.",
+        "en": "Draw a number line and count in two jumps: first to 0 and then to 5.",
+        "fr": "Dessine une droite et compte en deux sauts : d'abord jusqu'à 0, puis jusqu'à 5.",
+        "ar": "لنرسم خط أعداد ونعدّ بقفزتين: أولًا إلى 0 ثم إلى 5."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "3 + 8",
+        "operacion": "6 + 5",
         "resultado": 11,
-        "unidad": "grados",
+        "unidad": "min",
         "texto": {
-          "es": "Ha subido 11 grados.",
-          "va": "Ha pujat 11 graus.",
-          "en": "It rose by 11 degrees.",
-          "fr": "Elle est montée de 11 degrés.",
-          "ar": "ارتفعت 11 درجة."
+          "es": "Han pasado 11 minutos.",
+          "va": "Han passat 11 minuts.",
+          "en": "11 minutes have gone by.",
+          "fr": "11 minutes se sont écoulées.",
+          "ar": "مرّت 11 دقيقة."
         }
       },
       "inventala": {
@@ -323,19 +323,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "f2300a79cea0"
+        "huella": "a613871941f6"
       },
       "en": {
         "estado": "automatica",
-        "huella": "f2300a79cea0"
+        "huella": "a613871941f6"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "f2300a79cea0"
+        "huella": "a613871941f6"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "f2300a79cea0"
+        "huella": "a613871941f6"
       }
     }
   }

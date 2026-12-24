@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.v02",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "verano": 2,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Mensajes secretos",
+    "va": "Missatges secrets",
+    "en": "Secret messages",
+    "fr": "Messages secrets",
+    "ar": "رسائل سرّية"
+  },
+  "objetivo": {
+    "es": "En verano, escribir mensajes secretos con una rueda de letras muestra qué es un algoritmo: pasos claros que sirven para cifrar y, al revés, para descifrar.",
+    "va": "A l'estiu, escriure missatges secrets amb una roda de lletres mostra què és un algorisme (algoritmo): passos clars que servixen per a xifrar i, al revés, per a desxifrar.",
+    "en": "In summer, writing secret messages with a letter wheel shows what an algorithm (algoritmo) is: clear steps that work to encode and, in reverse, to decode.",
+    "fr": "En été, écrire des messages secrets avec une roue de lettres montre ce qu'est un algorithme (algoritmo) : des étapes claires pour coder et, à l'envers, pour décoder.",
+    "ar": "في الصيف، تُظهر كتابة رسائل سرّية بعجلة حروف ما هي الخوارزمية (algoritmo): خطوات واضحة للتشفير، ولفكّ الشفرة بعكسها."
+  },
+  "comoAyudar": {
+    "es": "Intentad leer un mensaje sin saber la clave y preguntad «¿qué pasos has seguido?». No hace falta que conozcáis el truco.",
+    "va": "Intenteu llegir un missatge sense saber la clau i pregunteu «quins passos has seguit?». No cal que conegueu el truc.",
+    "en": "Try reading a message without knowing the key and ask “Which steps did you follow?”. You don't need to know the trick.",
+    "fr": "Essayez de lire un message sans connaître la clé et demandez « quelles étapes as-tu suivies ? ». Inutile de connaître le truc.",
+    "ar": "حاولوا قراءة رسالة دون معرفة المفتاح، واسألوا: «ما الخطوات التي اتبعتموها؟». لا يلزم أن تعرفوا الحيلة."
+  },
+  "saberes": [
+    "matematicas.computacional.algoritmos",
+    "matematicas.computacional.historia"
+  ],
+  "criterios": [
+    "matematicas.c3.4.1",
+    "matematicas.c3.4.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La rueda de César",
+      "va": "La roda de Cèsar",
+      "en": "Caesar's wheel",
+      "fr": "La roue de César",
+      "ar": "عجلة قيصر"
+    },
+    "material": [
+      {
+        "es": "Cartón fino o papel grueso",
+        "va": "Cartó fi o paper gros",
+        "en": "Thin card or thick paper",
+        "fr": "Du carton fin ou du papier épais",
+        "ar": "ورق مقوّى رقيق أو ورق سميك"
+      },
+      {
+        "es": "Un plato y un vaso para dibujar dos círculos",
+        "va": "Un plat i un got per a dibuixar dos cercles",
+        "en": "A plate and a glass to draw two circles round",
+        "fr": "Une assiette et un verre pour tracer deux cercles",
+        "ar": "صحن وكأس لرسم دائرتين"
+      },
+      {
+        "es": "Tijeras",
+        "va": "Tisores",
+        "en": "Scissors",
+        "fr": "Des ciseaux",
+        "ar": "مقص"
+      },
+      {
+        "es": "Lápiz y un palillo o una chincheta",
+        "va": "Llapis i un escuradents o una xinxeta",
+        "en": "A pencil and a toothpick or a drawing pin",
+        "fr": "Un crayon et un cure-dent ou une punaise",
+        "ar": "قلم رصاص وعود أسنان أو دبوس"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tijeras",
+        "texto": {
+          "es": "Recortad un círculo grande y otro más pequeño. Alrededor de cada uno, y en el mismo sentido, escribid las 26 letras de la A a la Z, sin la ñ: 13 en cada mitad. Unidlos por el centro.",
+          "va": "Retalleu un cercle gran i un altre de més xicotet. Al voltant de cada un, i en el mateix sentit, escriviu les 26 lletres de la A a la Z, sense la ç ni la ñ: 13 en cada meitat. Uniu-los pel centre.",
+          "en": "Cut out a large circle and a smaller one. Round each one, going the same way, write the 26 letters from A to Z: 13 on each half. Fix them together through the centre.",
+          "fr": "Découpez un grand cercle et un plus petit. Autour de chacun, dans le même sens, écrivez les 26 lettres de A à Z, sans accents : 13 sur chaque moitié. Fixez-les par le centre.",
+          "ar": "قصّوا دائرة كبيرة وأخرى أصغر. اكتبوا حول كل منهما، وفي الاتجاه نفسه، الحروف اللاتينية الـ26 من A إلى Z، لأنها تُكتب منفصلة: 13 حرفًا في كل نصف. وثبّتوهما من المركز."
+        }
+      },
+      {
+        "pictograma": "formas",
+        "texto": {
+          "es": "Elegid una clave secreta, por ejemplo 3: girad la rueda pequeña hasta que bajo la A de fuera quede la D. Cada letra cambia por la que tiene debajo.",
+          "va": "Trieu una clau secreta, per exemple 3: gireu la roda xicoteta fins que davall de la A de fora quede la D. Cada lletra es canvia per la que té davall.",
+          "en": "Choose a secret key, for example 3: turn the small wheel until D sits under the outer A. Each letter is swapped for the one below it.",
+          "fr": "Choisissez une clé secrète, par exemple 3 : tournez la petite roue pour placer le D sous le A extérieur. Chaque lettre est remplacée par celle du dessous.",
+          "ar": "اختاروا مفتاحًا سرّيًا، مثل 3: أديروا العجلة الصغيرة حتى يصير الحرف D تحت الحرف A من العجلة الخارجية. ويُستبدل بكل حرف الحرف الذي تحته."
+        }
+      },
+      {
+        "pictograma": "sobre",
+        "texto": {
+          "es": "Cada persona cifra un mensaje corto y se lo da a otra. Con la clave, se lee haciendo el camino al revés.",
+          "va": "Cada persona xifra un missatge curt i li'l dona a una altra. Amb la clau, es llig fent el camí al revés.",
+          "en": "Each person encodes a short message and gives it to someone else. With the key, it is read by going the other way.",
+          "fr": "Chaque personne code un message court et le donne à une autre. Avec la clé, on le lit en faisant le chemin inverse.",
+          "ar": "يشفّر كل شخص رسالة قصيرة بالحروف اللاتينية، مثل MARHABA («مرحبا»)، ويعطيها لآخر. وبالمفتاح تُقرأ باتباع الطريق العكسي."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Ahora sin decir la clave: ¿cuántas probaríais como mucho antes de leerlo? Predecidlo y buscad una pista en las palabras cortas.",
+          "va": "Ara sense dir la clau: quantes en provaríeu com a màxim abans de llegir-lo? Predigueu-ho i busqueu una pista en les paraules curtes.",
+          "en": "Now don't tell the key: how many would you try at most before you could read it? Predict, then look for a clue in the short words.",
+          "fr": "Maintenant sans donner la clé : combien en essaierez-vous au maximum avant de lire ? Prévoyez, puis cherchez un indice dans les mots courts.",
+          "ar": "والآن دون ذكر المفتاح: كم مفتاحًا ستجرّبون على الأكثر قبل القراءة؟ توقّعوا، وابحثوا عن دليل في الكلمات القصيرة."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad siempre la clave 1: cada letra pasa a ser la siguiente.",
+      "va": "Feu servir sempre la clau 1: cada lletra passa a ser la següent.",
+      "en": "Always use key 1: each letter becomes the next one.",
+      "fr": "Utilisez toujours la clé 1 : chaque lettre devient la suivante.",
+      "ar": "استعملوا دائمًا المفتاح 1: يصير كل حرف هو الحرف التالي."
+    },
+    "masDificil": {
+      "es": "Usad dos claves que se alternen: la primera letra con 3, la segunda con 5, la tercera con 3…",
+      "va": "Feu servir dos claus que s'alternen: la primera lletra amb 3, la segona amb 5, la tercera amb 3…",
+      "en": "Use two keys in turn: the first letter with 3, the second with 5, the third with 3…",
+      "fr": "Utilisez deux clés en alternance : la première lettre avec 3, la deuxième avec 5, la troisième avec 3…",
+      "ar": "استعملوا مفتاحين بالتناوب: الحرف الأول بالمفتاح 3، والثاني بـ5، والثالث بـ3…"
+    },
+    "paraQueSirve": {
+      "es": "Se cuenta que Julio César ya cambiaba así las letras. Hoy los mensajes del móvil también se cifran, con métodos mucho más difíciles de romper.",
+      "va": "Es conta que Juli Cèsar ja canviava així les lletres. Hui els missatges del mòbil també es xifren, amb mètodes molt més difícils de trencar.",
+      "en": "It is said that Julius Caesar already swapped letters like this. Today phone messages are encoded too, with methods that are far harder to break.",
+      "fr": "On raconte que Jules César changeait déjà les lettres ainsi. Aujourd'hui, les messages des téléphones sont aussi codés, par des méthodes bien plus difficiles à casser.",
+      "ar": "يُروى أن يوليوس قيصر كان يبدّل الحروف هكذا. ورسائل الهاتف اليوم مشفّرة أيضًا، بطرق أصعب بكثير على الكسر."
+    },
+    "aviso": {
+      "es": "Las tijeras y la chincheta, con cuidado.",
+      "va": "Les tisores i la xinxeta, amb compte.",
+      "en": "Take care with the scissors and the pin.",
+      "fr": "Attention avec les ciseaux et la punaise.",
+      "ar": "انتبهوا عند استعمال المقص والدبوس."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Con la clave 1, cada letra se cambia por la siguiente. ¿Qué palabra esconde DBTB?",
+        "va": "Amb la clau 1, cada lletra es canvia per la següent. Quina paraula amaga DBTB?",
+        "en": "With key 1, each letter is swapped for the next one. Which word is hidden in IPNF?",
+        "fr": "Avec la clé 1, chaque lettre est remplacée par la suivante. Quel mot se cache derrière NFS ?",
+        "ar": "بالمفتاح 1 يُستبدل بكل حرف لاتيني الحرف الذي يليه. ما الكلمة العربية المخبّأة في TBMBN؟"
+      },
+      "pista": {
+        "es": "Para descifrar, ve una letra hacia atrás desde cada una.",
+        "va": "Per a desxifrar, ves una lletra cap arrere des de cada una.",
+        "en": "To decode, go one letter back from each one.",
+        "fr": "Pour décoder, recule d'une lettre à partir de chacune.",
+        "ar": "لفكّ الشفرة، ارجعوا من كل حرف حرفًا واحدًا إلى الوراء."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "La palabra es CASA.",
+          "va": "La paraula és CASA.",
+          "en": "The word is HOME.",
+          "fr": "Le mot est MER.",
+          "ar": "الكلمة هي SALAM، أي «سلام»."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una palabra cifrada con la clave 2 para que la descifren.",
+        "va": "Inventa tu una paraula xifrada amb la clau 2 perquè la desxifren.",
+        "en": "Make up a word in code with key 2 for someone to decode.",
+        "fr": "Code un mot avec la clé 2 pour que quelqu'un le décode.",
+        "ar": "لنشفّر كلمة بالمفتاح 2 ليفكّها شخص آخر."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "escala-ascendente",
+      "texto": {
+        "es": "Una rueda tiene 26 letras. Cifras avanzando 3. Si sigues girando en el mismo sentido, ¿cuántas letras más avanzas para volver a la original?",
+        "va": "Una roda té 26 lletres. Xifres avançant-ne 3. Si continues girant en el mateix sentit, quantes lletres més avances per a tornar a l'original?",
+        "en": "A wheel has 26 letters. You encode by moving 3 forward. Going on the same way, how many more letters take you back to the original?",
+        "fr": "Une roue a 26 lettres. Tu codes en avançant de 3. En continuant dans le même sens, de combien de lettres avances-tu encore pour retrouver l'originale ?",
+        "ar": "في عجلة 26 حرفًا لاتينيًا. نشفّر بالتقدّم 3 حروف. إذا واصلنا في الاتجاه نفسه، فكم حرفًا نتقدّم لنعود إلى الحرف الأصلي؟"
+      },
+      "pista": {
+        "es": "Una vuelta entera te deja donde empezaste.",
+        "va": "Una volta sencera et deixa on havies començat.",
+        "en": "One full turn leaves you where you started.",
+        "fr": "Un tour complet te ramène au départ.",
+        "ar": "الدورة الكاملة تعيدنا إلى حيث بدأنا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "26 - 3",
+        "resultado": 23,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Avanzas 23 letras más.",
+          "va": "Avances 23 lletres més.",
+          "en": "You move 23 more letters.",
+          "fr": "Tu avances encore de 23 lettres.",
+          "ar": "نتقدّم 23 حرفًا آخر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otra clave y la misma rueda.",
+        "va": "Inventa'n tu una amb una altra clau i la mateixa roda.",
+        "en": "Make one up with another key and the same wheel.",
+        "fr": "Invente une question avec une autre clé et la même roue.",
+        "ar": "لنخترع مسألة بمفتاح آخر والعجلة نفسها."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "tiempo",
+      "texto": {
+        "es": "Tu mensaje tiene 36 letras y tardas unos 5 segundos en cifrar cada una. ¿Cuántos minutos necesitas?",
+        "va": "El teu missatge té 36 lletres i tardes uns 5 segons a xifrar cada una. Quants minuts necessites?",
+        "en": "Your message has 36 letters and it takes about 5 seconds to encode each one. How many minutes do you need?",
+        "fr": "Ton message a 36 lettres et il te faut environ 5 secondes pour coder chacune. Combien de minutes te faut-il ?",
+        "ar": "في رسالتكم 36 حرفًا، ويستغرق تشفير كل حرف نحو 5 ثوانٍ. كم دقيقة تحتاجون؟"
+      },
+      "pista": {
+        "es": "Calcula los segundos y piensa cuántos grupos de 60 hay.",
+        "va": "Calcula els segons i pensa quants grups de 60 hi ha.",
+        "en": "Work out the seconds and think how many groups of 60 there are.",
+        "fr": "Calcule les secondes et cherche combien il y a de groupes de 60.",
+        "ar": "لنحسب الثواني ونفكّر كم مجموعة من 60 فيها."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "36 × 5 : 60",
+        "resultado": 3,
+        "unidad": "min",
+        "texto": {
+          "es": "Unos 3 minutos.",
+          "va": "Uns 3 minuts.",
+          "en": "About 3 minutes.",
+          "fr": "Environ 3 minutes.",
+          "ar": "نحو 3 دقائق."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un mensaje más largo: estima antes cuánto tardarás.",
+        "va": "Inventa'n tu una amb un missatge més llarg: estima abans quant tardaràs.",
+        "en": "Make one up with a longer message: estimate first how long it will take.",
+        "fr": "Invente une question avec un message plus long : estime d'abord le temps.",
+        "ar": "لنخترع مسألة برسالة أطول: نقدّر الوقت أولًا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 19,
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Para recordar: unas sandalias de 30 € tienen un descuento del {{20 %}}. ¿Cuánto pagas?",
+        "va": "Per a recordar: unes sandàlies de 30 € tenen un descompte del {{20 %}}. Quant pagues?",
+        "en": "Let's remember: sandals costing 30 € have a {{20 %}} discount. How much do you pay?",
+        "fr": "Pour se souvenir : des sandales à 30 € ont une réduction de {{20 %}}. Combien paies-tu ?",
+        "ar": "لنتذكّر: على صندل ثمنه 30 € تخفيض قدره {{20 %}}. كم تدفعون؟"
+      },
+      "pista": {
+        "es": "Calcula primero el {{10 %}} de 30 €.",
+        "va": "Calcula primer el {{10 %}} de 30 €.",
+        "en": "First work out {{10 %}} of 30 €.",
+        "fr": "Calcule d'abord {{10 %}} de 30 €.",
+        "ar": "لنحسب أولًا {{10 %}} من 30 €."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "30 - 20 % × 30",
+        "resultado": 24,
+        "unidad": "euros",
+        "texto": {
+          "es": "Pagas 24 €.",
+          "va": "Pagues 24 €.",
+          "en": "You pay 24 €.",
+          "fr": "Tu paies 24 €.",
+          "ar": "تدفعون 24 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una rebaja del {{30 %}}.",
+        "va": "Inventa'n tu una amb una rebaixa del {{30 %}}.",
+        "en": "Make one up with a {{30 %}} sale.",
+        "fr": "Invente une question avec une réduction de {{30 %}}.",
+        "ar": "لنخترع مسألة بتخفيض قدره {{30 %}}."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien encuentra tu mensaje cifrado y no sabe la clave. ¿Podría leerlo? ¿Cómo lo harías más difícil? Explícamelo.",
+        "va": "Algú troba el teu missatge xifrat i no sap la clau. El podria llegir? Com ho faries més difícil? Explica-m'ho.",
+        "en": "Someone finds your coded message and does not know the key. Could they read it? How would you make it harder? Explain it to me.",
+        "fr": "Quelqu'un trouve ton message codé sans connaître la clé. Pourrait-il le lire ? Comment rendre cela plus difficile ? Explique-le-moi.",
+        "ar": "يجد شخص رسالتكم المشفّرة ولا يعرف المفتاح. هل يمكنه قراءتها؟ وكيف تجعلون ذلك أصعب؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Cuántas claves distintas tiene tu rueda?».",
+        "va": "Si no sap per on començar: «Quantes claus diferents té la teua roda?».",
+        "en": "If they don't know where to start: “How many different keys does your wheel have?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Combien de clés différentes ta roue a-t-elle ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «كم مفتاحًا مختلفًا في عجلتكم؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que hay pocas claves y se pueden probar todas. Cualquier idea para complicarlo sirve: preguntad «¿y quien lo recibe cómo lo leería?».",
+          "va": "Val si veu que hi ha poques claus i es poden provar totes. Qualsevol idea per a complicar-ho val: pregunteu «i qui el rep, com el llegiria?».",
+          "en": "It works if they see there are few keys and all of them can be tried. Any idea to make it harder is welcome: ask “And how would the receiver read it?”.",
+          "fr": "L'idée y est si votre enfant voit qu'il y a peu de clés et qu'on peut toutes les essayer. Demandez : « Et la personne qui le reçoit, comment le lirait-elle ? ».",
+          "ar": "يكفي أن يُلاحَظ أن المفاتيح قليلة ويمكن تجربتها كلها. وأي فكرة لتصعيب الأمر مقبولة: اسألوا: «وكيف سيقرؤها من يستلمها؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "2e4e3aea9e84"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "2e4e3aea9e84"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "2e4e3aea9e84"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "2e4e3aea9e84"
+      }
+    }
+  }
+}

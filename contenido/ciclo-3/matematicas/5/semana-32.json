@@ -255,30 +255,30 @@
       "recupera": 15,
       "tipoProblema": "fraccion",
       "texto": {
-        "es": "En una bolsa hay 32 canicas y {{3/8}} son verdes. ¿Cuántas canicas verdes hay?",
-        "va": "En una bossa hi ha 32 bales i {{3/8}} són verdes. Quantes bales verdes hi ha?",
-        "en": "A bag has 32 marbles and {{3/8}} of them are green. How many green marbles are there?",
-        "fr": "Un sac contient 32 billes dont {{3/8}} sont vertes. Combien y a-t-il de billes vertes ?",
-        "ar": "في كيس 32 كرة زجاجية، و{{3/8}} منها خضراء. كم كرة خضراء فيه؟"
+        "es": "Unas vacaciones duran 35 días y ya han pasado {{4/7}}. ¿Cuántos días han pasado?",
+        "va": "Unes vacacions duren 35 dies i ja n'han passat {{4/7}}. Quants dies han passat?",
+        "en": "A holiday lasts 35 days and {{4/7}} of it has gone by. How many days have gone by?",
+        "fr": "Des vacances durent 35 jours et {{4/7}} sont déjà passés. Combien de jours sont passés ?",
+        "ar": "مدة عطلة 35 يومًا، وقد مضى {{4/7}} منها. كم يومًا مضى؟"
       },
       "pista": {
-        "es": "Reparte las 32 en 8 montones iguales. ¿Cuántos montones son verdes?",
-        "va": "Repartix les 32 en 8 munts iguals. Quants munts són verds?",
-        "en": "Share the 32 into 8 equal piles. How many piles are green?",
-        "fr": "Partage les 32 en 8 tas égaux. Combien de tas sont verts ?",
-        "ar": "لنوزّع الـ32 على 8 أكوام متساوية. كم كومة خضراء؟"
+        "es": "Reparte los 35 días en 7 grupos iguales. ¿Cuántos grupos han pasado ya?",
+        "va": "Repartix els 35 dies en 7 grups iguals. Quants grups han passat ja?",
+        "en": "Share the 35 days into 7 equal groups. How many groups have already gone by?",
+        "fr": "Répartis les 35 jours en 7 groupes égaux. Combien de groupes sont déjà passés ?",
+        "ar": "لنوزّع 35 يومًا على 7 مجموعات متساوية. كم مجموعة مضت؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "32 : 8 × 3",
-        "resultado": 12,
+        "operacion": "35 : 7 × 4",
+        "resultado": 20,
         "unidad": "unidades",
         "texto": {
-          "es": "Hay 12 canicas verdes.",
-          "va": "Hi ha 12 bales verdes.",
-          "en": "There are 12 green marbles.",
-          "fr": "Il y a 12 billes vertes.",
-          "ar": "فيه 12 كرة خضراء."
+          "es": "Han pasado 20 días.",
+          "va": "Han passat 20 dies.",
+          "en": "20 days have gone by.",
+          "fr": "20 jours sont passés.",
+          "ar": "مضى 20 يومًا."
         }
       },
       "inventala": {
@@ -326,19 +326,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "7791d629a2b2"
+        "huella": "51edc5b76d57"
       },
       "en": {
         "estado": "automatica",
-        "huella": "7791d629a2b2"
+        "huella": "51edc5b76d57"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "7791d629a2b2"
+        "huella": "51edc5b76d57"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "7791d629a2b2"
+        "huella": "51edc5b76d57"
       }
     }
   }

@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.v01",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "verano": 1,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Cálculo de verano",
+    "va": "Càlcul d'estiu",
+    "en": "Summer maths",
+    "fr": "Calcul d'été",
+    "ar": "حساب الصيف"
+  },
+  "objetivo": {
+    "es": "En verano, calcular de cabeza la mitad, el {{10 %}} o el {{25 %}} de una cantidad con unas cartas mantiene a mano lo aprendido en Primaria.",
+    "va": "A l'estiu, calcular de cap la meitat (mitad), el {{10 %}} o el {{25 %}} d'una quantitat amb unes cartes manté a mà el que s'ha aprés en Primària.",
+    "en": "In summer, working out half (mitad), {{10 %}} or {{25 %}} of an amount in your head with a few cards keeps what they learnt at primary school close at hand.",
+    "fr": "En été, calculer de tête la moitié (mitad), {{10 %}} ou {{25 %}} d'une quantité avec quelques cartes garde à portée de main ce qu'on a appris à l'école primaire.",
+    "ar": "في الصيف، يُبقي الحساب الذهني للنصف (mitad) أو {{10 %}} أو {{25 %}} من كمية، باستعمال بضع أوراق، ما تعلّموه في المرحلة الابتدائية حاضرًا."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿de dónde has salido para llegar ahí?». Cada persona puede tener su atajo: comparadlos sin decidir cuál es mejor.",
+    "va": "Pregunteu «d'on has partit per a arribar ací?». Cada persona pot tindre la seua drecera: compareu-les sense decidir quina és millor.",
+    "en": "Ask “Where did you start from to get there?”. Everyone may have their own shortcut: compare them without deciding which is best.",
+    "fr": "Demandez « quel a été ton point de départ ? ». Chaque personne peut avoir son raccourci : comparez-les sans désigner le meilleur.",
+    "ar": "اسألوا: «من أين بدأتم للوصول إلى هذا؟». قد يكون لكل شخص طريقه المختصر: قارنوا بينها دون تحديد الأفضل."
+  },
+  "saberes": [
+    "matematicas.operaciones.calculo-mental",
+    "matematicas.fracciones.porcentajes"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Mitades y cuartos al vuelo",
+      "va": "Meitats i quarts al vol",
+      "en": "Quick halves and quarters",
+      "fr": "Moitiés et quarts à la volée",
+      "ar": "أنصاف وأرباع بسرعة"
+    },
+    "material": [
+      {
+        "es": "Cartas del 1 al 10 (de una baraja o hechas en papel)",
+        "va": "Cartes de l'1 al 10 (d'una baralla o fetes en paper)",
+        "en": "Cards from 1 to 10 (from a pack or made of paper)",
+        "fr": "Des cartes de 1 à 10 (d'un jeu ou faites en papier)",
+        "ar": "أوراق من 1 إلى 10 (من ورق اللعب أو مصنوعة من الورق)"
+      },
+      {
+        "es": "Tres papelitos",
+        "va": "Tres paperets",
+        "en": "Three small pieces of paper",
+        "fr": "Trois petits papiers",
+        "ar": "ثلاث أوراق صغيرة"
+      },
+      {
+        "es": "El cronómetro de Germina",
+        "va": "El cronòmetre de Germina",
+        "en": "The Germina timer",
+        "fr": "Le chronomètre de Germina",
+        "ar": "مؤقّت Germina"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "tarjetas",
+        "texto": {
+          "es": "Escribid en los papelitos «la mitad», «el {{10 %}}» y «el {{25 %}}». Cada carta se multiplica por 40: un 7 son 280.",
+          "va": "Escriviu en els paperets «la meitat», «el {{10 %}}» i «el {{25 %}}». Cada carta es multiplica per 40: un 7 són 280.",
+          "en": "Write “half”, “{{10 %}}” and “{{25 %}}” on the pieces of paper. Multiply each card by 40: a 7 makes 280.",
+          "fr": "Écrivez « la moitié », « {{10 %}} » et « {{25 %}} » sur les petits papiers. Chaque carte est multipliée par 40 : un 7 vaut 280.",
+          "ar": "اكتبوا على الأوراق الصغيرة «النصف» و«{{10 %}}» و«{{25 %}}». واضربوا كل ورقة لعب في 40: الورقة 7 تعني 280."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Sin reloj, probad con el 280 y contad cómo lo pensáis: {{280 : 2 = 140}}, {{280 : 10 = 28}} y {{280 : 4 = 70}}.",
+          "va": "Sense cronòmetre, proveu amb el 280 i conteu com ho penseu: {{280 : 2 = 140}}, {{280 : 10 = 28}} i {{280 : 4 = 70}}.",
+          "en": "Without the timer, try with 280 and say how you think it through: {{280 : 2 = 140}}, {{280 : 10 = 28}} and {{280 : 4 = 70}}.",
+          "fr": "Sans chronomètre, essayez avec 280 et racontez votre raisonnement : {{280 : 2 = 140}}, {{280 : 10 = 28}} et {{280 : 4 = 70}}.",
+          "ar": "بلا مؤقّت، جرّبوا مع 280 واشرحوا طريقة تفكيركم: {{280 : 2 = 140}} و{{280 : 10 = 28}} و{{280 : 4 = 70}}."
+        }
+      },
+      {
+        "pictograma": "cronometro",
+        "texto": {
+          "es": "Calculad cuántos aciertos haréis en 2 minutos. Con el cronómetro en marcha, sacad una carta y un papelito: responde el equipo.",
+          "va": "Penseu quants encerts fareu en 2 minuts. Amb el cronòmetre en marxa, traieu una carta i un paperet: respon l'equip.",
+          "en": "Estimate how many you will get right in 2 minutes. With the timer running, draw a card and a piece of paper: the team answers.",
+          "fr": "Estimez combien de bonnes réponses vous aurez en 2 minutes. Le chronomètre lancé, tirez une carte et un papier : l'équipe répond.",
+          "ar": "قدّروا كم إجابة صحيحة ستحقّقون في دقيقتين. بعد تشغيل المؤقّت، اسحبوا ورقة لعب وورقة صغيرة: ويجيب الفريق."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Comparad con lo que calculasteis que haríais. ¿Qué porcentaje os ha salido más rápido? ¿Cómo sacaríais el {{5 %}} a partir del {{10 %}}?",
+          "va": "Compareu-ho amb el que pensàveu que faríeu. Quin càlcul vos ha eixit més ràpid? Com trauríeu el {{5 %}} a partir del {{10 %}}?",
+          "en": "Compare with your estimate. Which calculation came fastest? How would you get {{5 %}} from {{10 %}}?",
+          "fr": "Comparez avec votre estimation. Quel calcul est venu le plus vite ? Comment trouver {{5 %}} à partir de {{10 %}} ?",
+          "ar": "قارنوا بتقديركم. أي حساب كان الأسرع؟ وكيف نجد {{5 %}} انطلاقًا من {{10 %}}؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad solo con «la mitad» y «el {{10 %}}».",
+      "va": "Jugueu només amb «la meitat» i «el {{10 %}}».",
+      "en": "Play with “half” and “{{10 %}}” only.",
+      "fr": "Jouez seulement avec « la moitié » et « {{10 %}} ».",
+      "ar": "العبوا بورقتي «النصف» و«{{10 %}}» فقط."
+    },
+    "masDificil": {
+      "es": "Añadid «el {{75 %}}» y «el {{15 %}}», y explicad de qué otros salen.",
+      "va": "Afegiu «el {{75 %}}» i «el {{15 %}}», i expliqueu de quins altres ixen.",
+      "en": "Add “{{75 %}}” and “{{15 %}}”, and explain which others you build them from.",
+      "fr": "Ajoutez « {{75 %}} » et « {{15 %}} », et expliquez à partir de quels autres on les obtient.",
+      "ar": "أضيفوا «{{75 %}}» و«{{15 %}}»، واشرحوا من أي نسب أخرى نحصل عليهما."
+    },
+    "paraQueSirve": {
+      "es": "Rebajas, noticias y recetas hablan en porcentajes y fracciones. Tener unos pocos atajos deja ver enseguida si una cantidad tiene sentido.",
+      "va": "Rebaixes, notícies i receptes parlen en percentatges i fraccions. Tindre unes quantes dreceres deixa vore de seguida si una quantitat té sentit.",
+      "en": "Sales, news and recipes speak in percentages and fractions. Having a few shortcuts shows at once whether an amount makes sense.",
+      "fr": "Soldes, informations et recettes parlent en pourcentages et en fractions. Quelques raccourcis permettent de voir aussitôt si une quantité a du sens.",
+      "ar": "التخفيضات والأخبار ووصفات الطبخ تستعمل النسب المئوية والكسور. وبعض الطرق المختصرة تكشف بسرعة هل الكمية معقولة."
+    },
+    "aviso": {
+      "es": "Jugad a la sombra y con agua cerca.",
+      "va": "Jugueu a l'ombra i amb aigua a prop.",
+      "en": "Play in the shade and with water nearby.",
+      "fr": "Jouez à l'ombre et avec de l'eau à portée de main.",
+      "ar": "العبوا في الظل ومعكم ماء قريب."
+    },
+    "rapidez": {
+      "segundos": 120
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "En una biblioteca de playa hay 80 libros y el {{25 %}} son cómics. ¿Cuántos cómics hay?",
+        "va": "En una biblioteca de platja hi ha 80 llibres i el {{25 %}} són còmics. Quants còmics hi ha?",
+        "en": "A beach library has 80 books and {{25 %}} of them are comics. How many comics are there?",
+        "fr": "Une bibliothèque de plage compte 80 livres, dont {{25 %}} de bandes dessinées. Combien y a-t-il de bandes dessinées ?",
+        "ar": "في مكتبة على الشاطئ 80 كتابًا، و{{25 %}} منها قصص مصوّرة. كم قصة مصوّرة فيها؟"
+      },
+      "pista": {
+        "es": "El {{25 %}} es la mitad de la mitad.",
+        "va": "El {{25 %}} és la meitat de la meitat.",
+        "en": "{{25 %}} is half of a half.",
+        "fr": "{{25 %}}, c'est la moitié de la moitié.",
+        "ar": "{{25 %}} هي نصف النصف."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "25 % × 80",
+        "resultado": 20,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 20 cómics.",
+          "va": "Hi ha 20 còmics.",
+          "en": "There are 20 comics.",
+          "fr": "Il y a 20 bandes dessinées.",
+          "ar": "فيها 20 قصة مصوّرة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con el {{25 %}} de algo que se pueda contar en casa.",
+        "va": "Inventa'n tu una amb el {{25 %}} d'alguna cosa que es puga comptar a casa.",
+        "en": "Make one up with {{25 %}} of something you can count at home.",
+        "fr": "Invente une question avec {{25 %}} de quelque chose qu'on peut compter à la maison.",
+        "ar": "لنخترع مسألة عن {{25 %}} من شيء يمكن عدّه في البيت."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Una película de verano dura 120 minutos y habéis visto {{3/4}}. ¿Cuántos minutos habéis visto?",
+        "va": "Una pel·lícula d'estiu dura 120 minuts i n'heu vist {{3/4}}. Quants minuts heu vist?",
+        "en": "A summer film lasts 120 minutes and you have watched {{3/4}} of it. How many minutes have you watched?",
+        "fr": "Un film d'été dure 120 minutes et vous en avez vu {{3/4}}. Combien de minutes avez-vous vues ?",
+        "ar": "مدة فيلم صيفي 120 دقيقة، وشاهدتم {{3/4}} منه. كم دقيقة شاهدتم؟"
+      },
+      "pista": {
+        "es": "Busca primero cuánto es {{1/4}}.",
+        "va": "Busca primer quant és {{1/4}}.",
+        "en": "First find what {{1/4}} is.",
+        "fr": "Cherche d'abord combien fait {{1/4}}.",
+        "ar": "لنجد أولًا كم يساوي {{1/4}}."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/4 × 120",
+        "resultado": 90,
+        "unidad": "min",
+        "texto": {
+          "es": "Habéis visto 90 minutos.",
+          "va": "Heu vist 90 minuts.",
+          "en": "You have watched 90 minutes.",
+          "fr": "Vous en avez vu 90 minutes.",
+          "ar": "شاهدتم 90 دقيقة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con {{2/3}} de la duración de algo.",
+        "va": "Inventa'n tu una amb {{2/3}} de la duració d'alguna cosa.",
+        "en": "Make one up with {{2/3}} of how long something lasts.",
+        "fr": "Invente une question avec {{2/3}} de la durée de quelque chose.",
+        "ar": "لنخترع مسألة عن {{2/3}} من مدة شيء ما."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Un cine al aire libre tiene 240 sillas y está ocupado el {{75 %}}. Antes de calcular, ¿son más o menos de 200? ¿Cuántas son?",
+        "va": "Un cinema a l'aire lliure té 240 cadires i està ocupat el {{75 %}}. Abans de calcular, són més o menys de 200? Quantes són?",
+        "en": "An open-air cinema has 240 chairs and {{75 %}} are taken. Before calculating, is that more or less than 200? How many is it?",
+        "fr": "Un cinéma en plein air a 240 chaises, occupées à {{75 %}}. Avant de calculer, est-ce plus ou moins que 200 ? Combien sont occupées ?",
+        "ar": "في سينما في الهواء الطلق 240 كرسيًا، و{{75 %}} منها مشغولة. قبل الحساب: هل هي أكثر من 200 أم أقل؟ وكم هي؟"
+      },
+      "pista": {
+        "es": "El {{75 %}} son tres veces el {{25 %}}.",
+        "va": "El {{75 %}} són tres vegades el {{25 %}}.",
+        "en": "{{75 %}} is three times {{25 %}}.",
+        "fr": "{{75 %}}, c'est trois fois {{25 %}}.",
+        "ar": "{{75 %}} هي ثلاثة أمثال {{25 %}}."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "75 % × 240",
+        "resultado": 180,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Menos de 200: son 180 sillas.",
+          "va": "Menys de 200: són 180 cadires.",
+          "en": "Less than 200: it is 180 chairs.",
+          "fr": "Moins de 200 : il y a 180 chaises occupées.",
+          "ar": "أقل من 200: إنها 180 كرسيًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un recinto que esté casi lleno.",
+        "va": "Inventa'n tu una amb un recinte que estiga quasi ple.",
+        "en": "Make one up with a venue that is nearly full.",
+        "fr": "Invente une question avec une salle presque pleine.",
+        "ar": "لنخترع مسألة عن مكان يكاد يمتلئ."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 4,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar: un vídeo lo ven 2 personas la primera hora y, cada hora, el doble que la anterior. ¿Cuántas lo ven la séptima hora?",
+        "va": "Per a recordar: un vídeo el veuen 2 persones la primera hora i, cada hora, el doble que l'anterior. Quantes el veuen la sèptima hora?",
+        "en": "Let's remember: 2 people watch a video in the first hour and, each hour, twice as many as the hour before. How many watch it in the seventh hour?",
+        "fr": "Pour se souvenir : une vidéo est vue par 2 personnes la première heure et, chaque heure, par deux fois plus que l'heure d'avant. Combien la voient la septième heure ?",
+        "ar": "لنتذكّر: يشاهد مقطع فيديو شخصان في الساعة الأولى، وفي كل ساعة ضعف عدد الساعة السابقة. كم شخصًا يشاهده في الساعة السابعة؟"
+      },
+      "pista": {
+        "es": "Ve doblando hora a hora. ¿Cuántas veces aparece el 2 multiplicando?",
+        "va": "Ves doblant hora a hora. Quantes vegades apareix el 2 multiplicant?",
+        "en": "Keep doubling hour by hour. How many times does 2 appear in the multiplication?",
+        "fr": "Double heure par heure. Combien de fois le 2 apparaît-il dans la multiplication ?",
+        "ar": "لنضاعف ساعة بعد ساعة. كم مرة يظهر العدد 2 في الضرب؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2⁷",
+        "resultado": 128,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Lo ven 128 personas: {{2⁷ = 128}}.",
+          "va": "El veuen 128 persones: {{2⁷ = 128}}.",
+          "en": "128 people watch it: {{2⁷ = 128}}.",
+          "fr": "128 personnes la voient : {{2⁷ = 128}}.",
+          "ar": "يشاهده 128 شخصًا: {{2⁷ = 128}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que algo se triplique cada vez.",
+        "va": "Inventa'n tu una en què alguna cosa es triplique cada vegada.",
+        "en": "Make one up where something triples each time.",
+        "fr": "Invente une question où quelque chose triple à chaque fois.",
+        "ar": "لنخترع مسألة يتضاعف فيها شيء ثلاث مرات كل مرة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué para sacar el {{25 %}} basta con dividir entre 4, pero para sacar el {{20 %}} no se divide entre 20? Convénceme con un dibujo.",
+        "va": "Per què per a traure el {{25 %}} n'hi ha prou amb dividir entre 4, però per a traure el {{20 %}} no es dividix entre 20? Convenç-me amb un dibuix.",
+        "en": "Why is dividing by 4 enough to find {{25 %}}, but you don't divide by 20 to find {{20 %}}? Convince me with a drawing.",
+        "fr": "Pourquoi suffit-il de diviser par 4 pour trouver {{25 %}}, alors qu'on ne divise pas par 20 pour trouver {{20 %}} ? Convaincs-moi avec un dessin.",
+        "ar": "لماذا تكفي القسمة على 4 لإيجاد {{25 %}}، بينما لا نقسم على 20 لإيجاد {{20 %}}؟ أقنعوني برسم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Cuántos trozos del {{20 %}} caben en el total?».",
+        "va": "Si no sap per on començar: «Quants trossos del {{20 %}} caben en el total?».",
+        "en": "If they don't know where to start: “How many pieces of {{20 %}} fit into the whole?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Combien de parts de {{20 %}} tiennent dans le tout ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «كم قطعة من {{20 %}} تتسع في الكل؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que el 25 cabe 4 veces en 100 y el 20, 5 veces. Podéis preguntar: «¿Y entre cuánto dividirías para el {{50 %}}?».",
+          "va": "Val si veu que el 25 cap 4 vegades en 100 i el 20, 5 vegades. Podeu preguntar: «I entre quant dividiries per al {{50 %}}?».",
+          "en": "It works if they see that 25 fits into 100 four times and 20 five times. You can ask: “And what would you divide by for {{50 %}}?”.",
+          "fr": "L'idée y est si votre enfant voit que 25 tient 4 fois dans 100 et 20, 5 fois. Vous pouvez demander : « Et pour {{50 %}}, par combien diviser ? ».",
+          "ar": "يكفي أن يُلاحَظ أن 25 يدخل 4 مرات في 100، و20 يدخل 5 مرات. ويمكنكم أن تسألوا: «وعلى كم نقسم لإيجاد {{50 %}}؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "97a67b57d50a"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "97a67b57d50a"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "97a67b57d50a"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "97a67b57d50a"
+      }
+    }
+  }
+}

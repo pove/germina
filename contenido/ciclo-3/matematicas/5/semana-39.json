@@ -246,38 +246,38 @@
       "recupera": 18,
       "tipoProblema": "fraccion",
       "texto": {
-        "es": "Para recordar: de una pizza cortada en 8 partes iguales, Hugo come {{3/8}} y Leila, {{2/8}}. ¿Qué fracción queda?",
-        "va": "Per a recordar: d'una pizza tallada en 8 parts iguals, Hugo menja {{3/8}} i Leila, {{2/8}}. Quina fracció queda?",
-        "en": "Let's remember: a pizza is cut into 8 equal parts. Hugo eats {{3/8}} and Leila eats {{2/8}}. What fraction (fracción) is left?",
-        "fr": "Pour se souvenir : une pizza est coupée en 8 parts égales. Hugo en mange {{3/8}} et Leila {{2/8}}. Quelle fraction (fracción) reste-t-il ?",
-        "ar": "لنتذكّر: بيتزا مقطّعة إلى 8 أجزاء متساوية. أكل هوغو {{3/8}} وأكلت ليلى {{2/8}}. ما الكسر (fracción) الباقي؟"
+        "es": "Para recordar: un bote de pintura está lleno hasta {{11/12}}. Gastas {{4/12}} de bote en una valla. ¿Qué fracción del bote queda?",
+        "va": "Per a recordar: un pot de pintura està ple fins a {{11/12}}. Gastes {{4/12}} de pot en una tanca. Quina fracció del pot queda?",
+        "en": "Let's remember: a tin of paint is {{11/12}} full. You use {{4/12}} of a tin on a fence. What fraction (fracción) of the tin is left?",
+        "fr": "Pour se souvenir : un pot de peinture est rempli aux {{11/12}}. Tu en utilises {{4/12}} pour une clôture. Quelle fraction (fracción) du pot reste-t-il ?",
+        "ar": "لنتذكّر: علبة طلاء ممتلئة إلى {{11/12}}. تستعملون {{4/12}} من العلبة لطلاء سياج. ما الكسر (fracción) الباقي من العلبة؟"
       },
       "pista": {
-        "es": "Dibuja la pizza y colorea lo que se han comido. ¿Cuántos trozos ves sin colorear?",
-        "va": "Dibuixa la pizza i acolorix el que s'han menjat. Quants trossos veus sense acolorir?",
-        "en": "Draw the pizza and colour what they have eaten. How many pieces are left uncoloured?",
-        "fr": "Dessine la pizza et colorie ce qui a été mangé. Combien de parts restent sans couleur ?",
-        "ar": "لنرسم البيتزا ونلوّن ما أُكل. كم قطعة بقيت دون تلوين؟"
+        "es": "Dibuja el bote con 12 rayas iguales. ¿Hasta qué raya llegaba? ¿Cuántas baja?",
+        "va": "Dibuixa el pot amb 12 ratlles iguals. Fins a quina ratlla arribava? Quantes en baixa?",
+        "en": "Draw the tin with 12 equally spaced marks. Which mark did the paint reach? How many does it go down?",
+        "fr": "Dessine le pot avec 12 traits réguliers. Jusqu'à quel trait allait la peinture ? De combien descend-elle ?",
+        "ar": "لنرسم العلبة وعليها 12 علامة متساوية. إلى أي علامة كان الطلاء يصل؟ وكم علامة ينزل؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "8/8 - 3/8 - 2/8",
-        "resultado": "3/8",
+        "operacion": "11/12 - 4/12",
+        "resultado": "7/12",
         "unidad": "unidades",
         "texto": {
-          "es": "Quedan {{3/8}} de la pizza.",
-          "va": "Queden {{3/8}} de la pizza.",
-          "en": "{{3/8}} of the pizza is left.",
-          "fr": "Il reste {{3/8}} de la pizza.",
-          "ar": "يبقى {{3/8}} من البيتزا."
+          "es": "Quedan {{7/12}} del bote.",
+          "va": "Queden {{7/12}} del pot.",
+          "en": "{{7/12}} of the tin is left.",
+          "fr": "Il reste {{7/12}} du pot.",
+          "ar": "يبقى {{7/12}} من العلبة."
         }
       },
       "inventala": {
-        "es": "Inventa tú una con una tarta cortada en otras partes iguales.",
-        "va": "Inventa'n tu una amb un pastís tallat en altres parts iguals.",
-        "en": "Make one up with a cake cut into a different number of equal parts.",
-        "fr": "Invente une question avec un gâteau coupé en un autre nombre de parts égales.",
-        "ar": "لنخترع مسألة بكعكة مقطّعة إلى عدد آخر من الأجزاء المتساوية."
+        "es": "Inventa tú una con otra cosa que se vaya gastando.",
+        "va": "Inventa'n tu una amb una altra cosa que es vaja gastant.",
+        "en": "Make one up with something else that gets used up.",
+        "fr": "Invente une question avec autre chose qui s'use peu à peu.",
+        "ar": "لنخترع مسألة عن شيء آخر يُستهلك شيئًا فشيئًا."
       }
     },
     {
@@ -317,19 +317,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "2237927c259f"
+        "huella": "f8f0eb7e7b25"
       },
       "en": {
         "estado": "automatica",
-        "huella": "2237927c259f"
+        "huella": "f8f0eb7e7b25"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "2237927c259f"
+        "huella": "f8f0eb7e7b25"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "2237927c259f"
+        "huella": "f8f0eb7e7b25"
       }
     }
   }

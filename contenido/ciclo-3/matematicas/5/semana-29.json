@@ -159,38 +159,38 @@
       "rol": "tema",
       "tipoProblema": "dinero",
       "texto": {
-        "es": "Para la merienda, Aitana compra 6 yogures a 0,35 € cada uno. Antes de calcular, di si pasará de 2 €. ¿Cuánto cuestan?",
-        "va": "Per a berenar, Aitana compra 6 iogurts a 0,35 € cada un. Abans de calcular, digues si passarà de 2 €. Quant costen?",
-        "en": "For a snack, Aitana buys 6 yoghurts at 0,35 € each. Before working it out, say whether it will be more than 2 €. How much do they cost?",
-        "fr": "Pour le goûter, Aitana achète 6 yaourts à 0,35 € pièce. Avant de calculer, dis si cela dépassera 2 €. Combien coûtent-ils ?",
-        "ar": "من أجل العصرونية تشتري أيتانا 6 علب لبن، ثمن الواحدة 0,35 €. قبل الحساب، قولوا هل سيتجاوز الثمن 2 €. كم ثمنها؟"
+        "es": "Para la merienda, Aitana compra 4 zumos a 1,15 € cada uno. Antes de calcular, di si pasará de 5 €. ¿Cuánto cuestan?",
+        "va": "Per a berenar, Aitana compra 4 sucs a 1,15 € cada un. Abans de calcular, digues si passarà de 5 €. Quant costen?",
+        "en": "For the afternoon snack, Aitana buys 4 juices at 1,15 € each. Before calculating, say whether it will be more than 5 €. How much do they cost?",
+        "fr": "Pour le goûter, Aitana achète 4 jus à 1,15 € pièce. Avant de calculer, dis si cela dépassera 5 €. Combien coûtent-ils ?",
+        "ar": "من أجل العصرونية تشتري أيتانا 4 علب عصير، ثمن الواحدة 1,15 €. قبل الحساب، قولوا هل سيتجاوز الثمن 5 €. كم ثمنها؟"
       },
       "pista": {
-        "es": "Piensa en 6 veces 35 céntimos: primero 6 veces 30 y luego 6 veces 5.",
-        "va": "Pensa en 6 vegades 35 cèntims: primer 6 vegades 30 i després 6 vegades 5.",
-        "en": "Think of 6 times 35 cents: first 6 times 30 and then 6 times 5.",
-        "fr": "Pense à 6 fois 35 centimes : d'abord 6 fois 30, puis 6 fois 5.",
-        "ar": "لنفكّر في 6 مرات 35 سنتًا: أولًا 6 مرات 30 ثم 6 مرات 5."
+        "es": "Piensa en 4 veces 1 euro y luego en 4 veces 15 céntimos.",
+        "va": "Pensa en 4 vegades 1 euro i després en 4 vegades 15 cèntims.",
+        "en": "Think of 4 times 1 euro and then 4 times 15 cents.",
+        "fr": "Pense à 4 fois 1 euro, puis à 4 fois 15 centimes.",
+        "ar": "لنفكّر في 4 مرات 1 يورو، ثم في 4 مرات 15 سنتًا."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "6 × 0,35",
-        "resultado": "2,1",
+        "operacion": "4 × 1,15",
+        "resultado": "4,6",
         "unidad": "euros",
         "texto": {
-          "es": "Cuestan 2,10 €: pasa un poco de 2 €.",
-          "va": "Costen 2,10 €: passa un poc de 2 €.",
-          "en": "They cost 2,10 €: a little more than 2 €.",
-          "fr": "Ils coûtent 2,10 € : un peu plus de 2 €.",
-          "ar": "ثمنها 2,10 €: أكثر من 2 € بقليل."
+          "es": "Cuestan 4,60 €: no pasa de 5 €.",
+          "va": "Costen 4,60 €: no passa de 5 €.",
+          "en": "They cost 4,60 €: less than 5 €.",
+          "fr": "Ils coûtent 4,60 € : cela ne dépasse pas 5 €.",
+          "ar": "ثمنها 4,60 €: لا يتجاوز 5 €."
         }
       },
       "inventala": {
-        "es": "Inventa tú una con algo que cueste menos de 1 € y se compre varias veces.",
-        "va": "Inventa'n tu una amb alguna cosa que coste menys d'1 € i es compre unes quantes vegades.",
-        "en": "Make one up with something that costs less than 1 € and is bought several times.",
-        "fr": "Invente une question avec un article qui coûte moins de 1 € et qu'on achète plusieurs fois.",
-        "ar": "لنخترع مسألة عن شيء ثمنه أقل من 1 € ونشتري منه عدة قطع."
+        "es": "Inventa tú una con algo que cueste menos de 2 € y se compre varias veces.",
+        "va": "Inventa'n tu una amb alguna cosa que coste menys de 2 € i es compre diverses vegades.",
+        "en": "Make one up with something that costs less than 2 € and is bought several times.",
+        "fr": "Invente une question avec quelque chose qui coûte moins de 2 € et qu'on achète plusieurs fois.",
+        "ar": "لنخترع مسألة عن شيء ثمنه أقل من 2 € نشتريه عدة مرات."
       }
     },
     {
@@ -198,38 +198,38 @@
       "rol": "tema",
       "tipoProblema": "medida",
       "texto": {
-        "es": "En una jarra hay 1,5 litros de agua. Llenas 4 vasos de 200 mililitros. ¿Cuántos mililitros quedan en la jarra?",
-        "va": "En una gerra hi ha 1,5 litres d'aigua. Omplis 4 gots de 200 mil·lilitres. Quants mil·lilitres queden en la gerra?",
-        "en": "A jug holds 1,5 litres of water. You fill 4 glasses of 200 millilitres. How many millilitres are left in the jug?",
-        "fr": "Une carafe contient 1,5 litre d'eau. Tu remplis 4 verres de 200 millilitres. Combien de millilitres reste-t-il dans la carafe ?",
-        "ar": "في إبريق 1,5 لتر من الماء. نملأ 4 كؤوس سعة كل منها 200 مليلتر. كم مليلترًا يبقى في الإبريق؟"
+        "es": "Un paquete trae 2,5 kg de harina. Preparas 3 masas con 400 gramos de harina cada una. ¿Cuántos gramos quedan en el paquete?",
+        "va": "Un paquet porta 2,5 kg de farina. Prepares 3 masses amb 400 grams de farina cada una. Quants grams queden en el paquet?",
+        "en": "A packet holds 2,5 kg of flour. You make 3 lots of dough with 400 grams of flour each. How many grams are left in the packet?",
+        "fr": "Un paquet contient 2,5 kg de farine. Tu prépares 3 pâtes avec 400 grammes de farine chacune. Combien de grammes reste-t-il dans le paquet ?",
+        "ar": "في كيس 2,5 kg من الدقيق. تحضّرون 3 عجائن في كل منها 400 غرام من الدقيق. كم غرامًا يبقى في الكيس؟"
       },
       "pista": {
-        "es": "Pasa primero los litros a mililitros. ¿Cuántos mililitros tiene 1 litro?",
-        "va": "Passa primer els litres a mil·lilitres. Quants mil·lilitres té 1 litre?",
-        "en": "First change the litres into millilitres. How many millilitres are in 1 litre?",
-        "fr": "Convertis d'abord les litres en millilitres. Combien de millilitres y a-t-il dans 1 litre ?",
-        "ar": "لنحوّل اللترات إلى مليلترات أولًا. كم مليلترًا في اللتر الواحد؟"
+        "es": "Pasa primero los kilos a gramos. ¿Cuántos gramos tiene 1 kilo?",
+        "va": "Passa primer els quilos a grams. Quants grams té 1 quilo?",
+        "en": "First turn the kilos into grams. How many grams are there in 1 kilo?",
+        "fr": "Transforme d'abord les kilos en grammes. Combien de grammes y a-t-il dans 1 kilo ?",
+        "ar": "لنحوّل الكيلوغرامات إلى غرامات أولًا. كم غرامًا في الكيلوغرام الواحد؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "1500 - 4 × 200",
-        "resultado": 700,
-        "unidad": "ml",
+        "operacion": "2,5 × 1000 - 3 × 400",
+        "resultado": 1300,
+        "unidad": "g",
         "texto": {
-          "es": "Quedan 700 mililitros.",
-          "va": "Queden 700 mil·lilitres.",
-          "en": "There are 700 millilitres left.",
-          "fr": "Il reste 700 millilitres.",
-          "ar": "يبقى 700 مليلتر."
+          "es": "Quedan 1300 gramos.",
+          "va": "Queden 1300 grams.",
+          "en": "There are 1300 grams left.",
+          "fr": "Il reste 1300 grammes.",
+          "ar": "يبقى 1300 غرام."
         }
       },
       "inventala": {
-        "es": "Inventa tú una con una botella de casa y los vasos que se llenan con ella.",
-        "va": "Inventa'n tu una amb una botella de casa i els gots que s'omplin amb ella.",
-        "en": "Make one up with a bottle from home and the glasses you can fill from it.",
-        "fr": "Invente une question avec une bouteille de la maison et les verres qu'elle remplit.",
-        "ar": "لنخترع مسألة عن قنينة من البيت والكؤوس التي تملؤها."
+        "es": "Inventa tú una con un paquete de la cocina y lo que se gasta de él.",
+        "va": "Inventa'n tu una amb un paquet de la cuina i el que se'n gasta.",
+        "en": "Make one up with a packet from the kitchen and how much of it is used.",
+        "fr": "Invente une question avec un paquet de la cuisine et ce qu'on en utilise.",
+        "ar": "لنخترع مسألة عن كيس من المطبخ وما نستهلكه منه."
       }
     },
     {
@@ -316,27 +316,27 @@
       "rol": "explicamelo",
       "tipoProblema": "abierta",
       "texto": {
-        "es": "Alguien dice: «{{2,5 × 10}} es 2,50, porque al multiplicar por 10 se añade un cero». ¿Qué le dirías?",
-        "va": "Algú diu: «{{2,5 × 10}} és 2,50, perquè en multiplicar per 10 s'afig un zero». Què li diries?",
-        "en": "Someone says: “{{2,5 × 10}} is 2,50, because multiplying by 10 adds a zero”. What would you tell them?",
-        "fr": "Quelqu'un dit : « {{2,5 × 10}} font 2,50, car pour multiplier par 10 on ajoute un zéro ». Que lui répondrais-tu ?",
-        "ar": "يقول أحدهم: «{{2,5 × 10}} يساوي 2,50، لأن الضرب في 10 يضيف صفرًا». ماذا تقولون له؟"
+        "es": "Alguien dice que 1,5 horas son 1 hora y 50 minutos. ¿Qué le dirías? Convéncele con un reloj o con un dibujo.",
+        "va": "Algú diu que 1,5 hores són 1 hora i 50 minuts. Què li diries? Fes-li-ho vore amb un rellotge o amb un dibuix.",
+        "en": "Someone says that 1,5 hours is 1 hour and 50 minutes. What would you tell them? Convince them with a clock or a drawing.",
+        "fr": "Quelqu'un dit que 1,5 heure, c'est 1 heure et 50 minutes. Que lui répondrais-tu ? Convaincs cette personne avec une horloge ou un dessin.",
+        "ar": "يقول أحدهم إن 1,5 ساعة هي ساعة و50 دقيقة. ماذا تقولون له؟ أقنعوه بساعة أو برسم."
       },
       "pista": {
-        "es": "Si no sabe por dónde empezar, proponed pensar en dinero: ¿cuánto son 10 veces 2,50 €?",
-        "va": "Si no sap per on començar, proposeu pensar en monedes i bitllets: quant són 10 vegades 2,50 €?",
-        "en": "If they don't know where to start, suggest thinking about money: how much is 10 times 2,50 €?",
-        "fr": "Si votre enfant ne sait pas par où commencer, proposez de penser à la monnaie : combien font 10 fois 2,50 € ?",
-        "ar": "إذا صعُبت البداية، اقترحوا التفكير بالنقود: كم يساوي 10 مرات 2,50 €؟"
+        "es": "Si no sabe por dónde empezar, preguntad qué parte de una hora es 0,5.",
+        "va": "Si no sap per on començar, pregunteu quina part d'una hora és 0,5.",
+        "en": "If they don't know where to start, ask what part of an hour 0,5 is.",
+        "fr": "Si votre enfant ne sait pas par où commencer, demandez quelle partie d'une heure représente 0,5.",
+        "ar": "إذا صعُبت البداية، اسألوا: أي جزء من الساعة هو 0,5؟"
       },
       "respuesta": {
         "tipo": "abierta",
         "orientacion": {
-          "es": "Vale si explica que 2,50 es lo mismo que 2,5, y que 10 veces 2,5 es mucho más: {{2,5 × 10 = 25}}. Cada cifra pasa a valer 10 veces más.",
-          "va": "Val si explica que 2,50 és el mateix que 2,5, i que 10 vegades 2,5 és molt més: {{2,5 × 10 = 25}}. Cada xifra (cifra) passa a valdre 10 vegades més.",
-          "en": "It works if they explain that 2,50 is the same as 2,5, and that 10 times 2,5 is much more: {{2,5 × 10 = 25}}. Each digit (cifra) becomes worth 10 times as much.",
-          "fr": "L'idée y est si votre enfant explique que 2,50 est égal à 2,5, et que 10 fois 2,5 donne bien plus : {{2,5 × 10 = 25}}. Chaque chiffre (cifra) vaut 10 fois plus.",
-          "ar": "يكفي أن يُشرح أن 2,50 هو نفسه 2,5، وأن 10 مرات 2,5 أكبر بكثير: {{2,5 × 10 = 25}}. كل رقم (cifra) تصير قيمته 10 أمثال."
+          "es": "Vale si explica que 0,5 es media hora y que una hora tiene 60 minutos, no 100: 1,5 horas son 1 hora y 30 minutos. Podéis seguir con: «¿Y 1,25 horas?».",
+          "va": "Val si explica que 0,5 és mitja hora i que una hora té 60 minuts, no 100: 1,5 hores són 1 hora i 30 minuts. Podeu continuar amb: «I 1,25 hores?».",
+          "en": "It works if they explain that 0,5 is half an hour and that an hour has 60 minutes, not 100: 1,5 hours is 1 hour and 30 minutes. You can carry on with: “And 1,25 hours?”.",
+          "fr": "L'idée y est si votre enfant explique que 0,5, c'est une demi-heure et qu'une heure a 60 minutes, pas 100 : 1,5 heure, c'est 1 heure et 30 minutes. Vous pouvez continuer avec : « Et 1,25 heure ? ».",
+          "ar": "يكفي أن يُشرح أن 0,5 هي نصف ساعة، وأن في الساعة 60 دقيقة لا 100: فـ1,5 ساعة هي ساعة و30 دقيقة. ويمكنكم المتابعة بسؤال: «وماذا عن 1,25 ساعة؟»."
         }
       }
     }
@@ -348,19 +348,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "c8b597f72fa6"
+        "huella": "c2b07d6efa5a"
       },
       "en": {
         "estado": "automatica",
-        "huella": "c8b597f72fa6"
+        "huella": "c2b07d6efa5a"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "c8b597f72fa6"
+        "huella": "c2b07d6efa5a"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "c8b597f72fa6"
+        "huella": "c2b07d6efa5a"
       }
     }
   }

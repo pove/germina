@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.v05",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "verano": 5,
+  "tipo": "verano",
+  "titulo": {
+    "es": "El viaje en el mapa",
+    "va": "El viatge en el mapa",
+    "en": "The journey on the map",
+    "fr": "Le voyage sur la carte",
+    "ar": "الرحلة على الخريطة"
+  },
+  "objetivo": {
+    "es": "En verano, se puede viajar sobre un mapa: medir un recorrido, usar la escala para saber los kilómetros y calcular cuánto se tardaría.",
+    "va": "A l'estiu, es pot viatjar sobre un mapa: mesurar un recorregut, usar l'escala (escala) per a saber els quilòmetres i calcular quant es tardaria.",
+    "en": "In summer, you can travel across a map: measure a route, use the scale (escala) to find the kilometres and work out how long it would take.",
+    "fr": "En été, on peut voyager sur une carte : mesurer un parcours, utiliser l'échelle (escala) pour trouver les kilomètres et calculer le temps qu'il faudrait.",
+    "ar": "في الصيف، يمكن السفر على الخريطة: قياس مسار، واستعمال مقياس الرسم (escala) لمعرفة الكيلومترات، وحساب الوقت اللازم."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿a ojo, cuántas horas crees que serían?» antes de medir. Al final, que compare y explique la diferencia.",
+    "va": "Pregunteu «a ull, quantes hores creus que serien?» abans de mesurar. Al final, que compare i explique la diferència.",
+    "en": "Ask “Just by looking, how many hours do you think it would take?” before measuring. At the end, have them compare and explain the difference.",
+    "fr": "Demandez « à vue d'œil, combien d'heures ça ferait ? » avant de mesurer. À la fin, que votre enfant compare et explique l'écart.",
+    "ar": "اسألوا قبل القياس: «بالنظر فقط، كم ساعة تظنّون أنه يستغرق؟». وفي النهاية دعوهم يقارنون ويشرحون الفرق."
+  },
+  "saberes": [
+    "matematicas.fracciones.proporcionalidad",
+    "matematicas.geometria.localizacion",
+    "matematicas.medida.unidades"
+  ],
+  "criterios": [
+    "matematicas.c3.3.2",
+    "matematicas.c3.6.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Un viaje sin moverse",
+      "va": "Un viatge sense moure's",
+      "en": "A journey without moving",
+      "fr": "Un voyage sans bouger",
+      "ar": "رحلة دون أن نتحرّك"
+    },
+    "material": [
+      {
+        "es": "Un mapa con escala (de papel, de un libro o de un folleto; o uno inventado)",
+        "va": "Un mapa amb escala (de paper, d'un llibre o d'un fullet; o un d'inventat)",
+        "en": "A map with a scale (on paper, in a book or a leaflet; or a made-up one)",
+        "fr": "Une carte avec une échelle (en papier, dans un livre ou un dépliant ; ou inventée)",
+        "ar": "خريطة ذات مقياس رسم (ورقية أو من كتاب أو منشور، أو خريطة متخيَّلة)"
+      },
+      {
+        "es": "Un cordón o un hilo",
+        "va": "Un cordó o un fil",
+        "en": "A piece of string",
+        "fr": "Un bout de ficelle",
+        "ar": "خيط"
+      },
+      {
+        "es": "Una regla",
+        "va": "Un regle",
+        "en": "A ruler",
+        "fr": "Une règle",
+        "ar": "مسطرة"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "mapa",
+        "texto": {
+          "es": "Elegid un viaje imaginario entre dos puntos del mapa y buscad la escala. Cada persona dice cuántos kilómetros calcula a ojo.",
+          "va": "Trieu un viatge imaginari entre dos punts del mapa i busqueu l'escala. Cada persona diu quants quilòmetres calcula a ull.",
+          "en": "Choose an imaginary journey between two points on the map and find the scale. Each person guesses the distance in kilometres.",
+          "fr": "Choisissez un voyage imaginaire entre deux points de la carte et repérez l'échelle. Chaque personne estime la distance à vue d'œil.",
+          "ar": "اختاروا رحلة متخيَّلة بين نقطتين على الخريطة، وابحثوا عن مقياس الرسم. يقدّر كل شخص المسافة بالكيلومترات بالنظر."
+        }
+      },
+      {
+        "pictograma": "cuerda",
+        "texto": {
+          "es": "Seguid el camino con el cordón, curvas incluidas. Estiradlo sobre la regla y apuntad cuántos centímetros mide.",
+          "va": "Seguiu el camí amb el cordó, amb les corbes. Estireu-lo sobre el regle i apunteu quants centímetres mesura.",
+          "en": "Follow the route with the string, bends and all. Stretch it along the ruler and write down how many centimetres it is.",
+          "fr": "Suivez le chemin avec la ficelle, virages compris. Tendez-la sur la règle et notez combien de centimètres elle mesure.",
+          "ar": "تتبّعوا الطريق بالخيط مع منعطفاته. ثم مدّوه على المسطرة ودوّنوا طوله بالسنتيمترات."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced una tabla: 1 cm, 2 cm, 5 cm y 10 cm del mapa, cuántos kilómetros son. Con ella, hallad los del viaje.",
+          "va": "Feu una taula: 1 cm, 2 cm, 5 cm i 10 cm del mapa, quants quilòmetres són. Amb ella, trobeu els del viatge.",
+          "en": "Make a table: how many kilometres 1 cm, 2 cm, 5 cm and 10 cm on the map stand for. Use it to find the length of the journey.",
+          "fr": "Faites un tableau : combien de kilomètres représentent 1 cm, 2 cm, 5 cm et 10 cm. Servez-vous-en pour trouver la longueur du voyage.",
+          "ar": "اعملوا جدولًا: كم كيلومترًا يمثّل 1 cm و2 cm و5 cm و10 cm على الخريطة. واستعينوا به لإيجاد طول الرحلة."
+        }
+      },
+      {
+        "pictograma": "reloj",
+        "texto": {
+          "es": "Imaginad que vais a 80 km cada hora. ¿Cuánto tardaríais, más o menos? Decidid a qué hora saldríais y a qué hora llegaríais.",
+          "va": "Imagineu que aneu a 80 km cada hora. Quant tardaríeu, més o menys? Decidiu a quina hora eixiríeu i a quina arribaríeu.",
+          "en": "Imagine you travel at 80 km every hour. Roughly how long would it take? Decide when you would leave and when you would arrive.",
+          "fr": "Imaginez que vous faites 80 km par heure. Combien de temps, à peu près ? Choisissez l'heure du départ et trouvez l'heure d'arrivée.",
+          "ar": "تخيّلوا أنكم تقطعون 80 km في كل ساعة. كم تستغرق الرحلة تقريبًا؟ حدّدوا ساعة الانطلاق وساعة الوصول."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad un camino casi recto y una escala inventada fácil: 1 cm son 10 km.",
+      "va": "Feu servir un camí quasi recte i una escala inventada fàcil: 1 cm són 10 km.",
+      "en": "Use an almost straight route and an easy made-up scale: 1 cm stands for 10 km.",
+      "fr": "Prenez un chemin presque droit et une échelle inventée simple : 1 cm pour 10 km.",
+      "ar": "استعملوا طريقًا شبه مستقيم ومقياسًا متخيَّلًا سهلًا: 1 cm يمثّل 10 km."
+    },
+    "masDificil": {
+      "es": "Añadid una parada de 20 minutos cada dos horas y comparad con ir en bici a 15 km cada hora.",
+      "va": "Afegiu una parada de 20 minuts cada dos hores i compareu-ho amb anar amb bici a 15 km cada hora.",
+      "en": "Add a 20-minute stop every two hours and compare with cycling at 15 km every hour.",
+      "fr": "Ajoutez une pause de 20 minutes toutes les deux heures et comparez avec un trajet à vélo à 15 km par heure.",
+      "ar": "أضيفوا توقّفًا مدته 20 دقيقة كل ساعتين، وقارنوا بالسفر بالدراجة بسرعة 15 km في الساعة."
+    },
+    "paraQueSirve": {
+      "es": "Las escalas permiten leer mapas y planos. Con ellas y una velocidad se puede prever cuánto dura un trayecto y a qué hora salir.",
+      "va": "Les escales permeten llegir mapes i plànols. Amb elles i una velocitat es pot preveure quant dura un trajecte i a quina hora eixir.",
+      "en": "Scales let you read maps and plans. With a scale and a speed you can predict how long a journey takes and when to set off.",
+      "fr": "Les échelles permettent de lire cartes et plans. Avec une échelle et une vitesse, on prévoit la durée d'un trajet et l'heure du départ.",
+      "ar": "يتيح مقياس الرسم قراءة الخرائط والمخططات. وبه وبمعرفة السرعة يمكن توقّع مدة الرحلة وساعة الانطلاق."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "En un mapa, 1 cm son 20 km. El camino entre dos pueblos mide 7,5 cm. ¿Cuántos kilómetros son?",
+        "va": "En un mapa, 1 cm són 20 km. El camí entre dos pobles mesura 7,5 cm. Quants quilòmetres són?",
+        "en": "On a map, 1 cm stands for 20 km. The route between two villages measures 7,5 cm. How many kilometres is it?",
+        "fr": "Sur une carte, 1 cm représente 20 km. Le chemin entre deux villages mesure 7,5 cm. Combien de kilomètres cela fait-il ?",
+        "ar": "على خريطة، 1 cm يمثّل 20 km. طول الطريق بين قريتين 7,5 cm. كم كيلومترًا هو؟"
+      },
+      "pista": {
+        "es": "Calcula primero los 7 cm enteros y después el medio centímetro.",
+        "va": "Calcula primer els 7 cm sencers i després el mig centímetre.",
+        "en": "Work out the 7 whole centimetres first and then the half centimetre.",
+        "fr": "Calcule d'abord les 7 cm entiers, puis le demi-centimètre.",
+        "ar": "لنحسب السنتيمترات السبعة أولًا ثم نصف السنتيمتر."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "7,5 × 20",
+        "resultado": 150,
+        "unidad": "km",
+        "texto": {
+          "es": "Son 150 km.",
+          "va": "Són 150 km.",
+          "en": "It is 150 km.",
+          "fr": "Cela fait 150 km.",
+          "ar": "المسافة 150 km."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otra escala y otra medida.",
+        "va": "Inventa'n tu una amb una altra escala i una altra mesura.",
+        "en": "Make one up with another scale and another measurement.",
+        "fr": "Invente une question avec une autre échelle et une autre mesure.",
+        "ar": "لنخترع مسألة بمقياس آخر وقياس آخر."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "tiempo",
+      "texto": {
+        "es": "Un autobús recorre 80 km cada hora. ¿Cuánto tarda en hacer 200 km sin parar?",
+        "va": "Un autobús recorre 80 km cada hora. Quant tarda a fer 200 km sense parar?",
+        "en": "A coach covers 80 km every hour. How long does it take to do 200 km without stopping?",
+        "fr": "Un car parcourt 80 km par heure. Combien de temps met-il pour faire 200 km sans s'arrêter ?",
+        "ar": "تقطع حافلة 80 km في كل ساعة. كم تستغرق لقطع 200 km دون توقّف؟"
+      },
+      "pista": {
+        "es": "¿Cuántos kilómetros hace en 2 horas? ¿Y en media hora más?",
+        "va": "Quants quilòmetres fa en 2 hores? I en mitja hora més?",
+        "en": "How many kilometres does it cover in 2 hours? And in another half hour?",
+        "fr": "Combien de kilomètres fait-il en 2 heures ? Et en une demi-heure de plus ?",
+        "ar": "كم كيلومترًا تقطع في ساعتين؟ وكم في نصف ساعة إضافية؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "200 : 80 × 60",
+        "resultado": 150,
+        "unidad": "min",
+        "texto": {
+          "es": "Tarda 2 horas y media.",
+          "va": "Tarda 2 hores i mitja.",
+          "en": "It takes 2 and a half hours.",
+          "fr": "Il met 2 heures et demie.",
+          "ar": "تستغرق ساعتين ونصفًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un tren que vaya más deprisa.",
+        "va": "Inventa'n tu una amb un tren que vaja més de pressa.",
+        "en": "Make one up with a faster train.",
+        "fr": "Invente une question avec un train plus rapide.",
+        "ar": "لنخترع مسألة بقطار أسرع."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "tiempo",
+      "texto": {
+        "es": "Un tren sale a las 9:50 y el viaje dura 135 minutos. ¿A qué hora llega?",
+        "va": "Un tren ix a les 9:50 i el viatge dura 135 minuts. A quina hora arriba?",
+        "en": "A train leaves at 9:50 and the journey lasts 135 minutes. What time does it arrive?",
+        "fr": "Un train part à 9:50 et le voyage dure 135 minutes. À quelle heure arrive-t-il ?",
+        "ar": "ينطلق قطار الساعة 9:50 وتدوم الرحلة 135 دقيقة. متى يصل؟"
+      },
+      "pista": {
+        "es": "Pasa los 135 minutos a horas y minutos. Avanza primero hasta las 10:00.",
+        "va": "Passa els 135 minuts a hores i minuts. Avança primer fins a les 10:00.",
+        "en": "Turn the 135 minutes into hours and minutes. First move forward to 10:00.",
+        "fr": "Transforme les 135 minutes en heures et minutes. Avance d'abord jusqu'à 10:00.",
+        "ar": "لنحوّل 135 دقيقة إلى ساعات ودقائق. ولنتقدّم أولًا إلى 10:00."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "9 × 60 + 50 + 135",
+        "resultado": 725,
+        "unidad": "min",
+        "texto": {
+          "es": "Llega a las 12:05.",
+          "va": "Arriba a les 12:05.",
+          "en": "It arrives at 12:05.",
+          "fr": "Il arrive à 12:05.",
+          "ar": "يصل الساعة 12:05."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que sepas la hora de llegada y busques la de salida.",
+        "va": "Inventa'n tu una en què sàpies l'hora d'arribada i busques la d'eixida.",
+        "en": "Make one up where you know the arrival time and look for the departure time.",
+        "fr": "Invente une question où tu connais l'heure d'arrivée et cherches celle du départ.",
+        "ar": "لنخترع مسألة نعرف فيها ساعة الوصول ونبحث عن ساعة الانطلاق."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 7,
+      "tipoProblema": "escala-ascendente",
+      "texto": {
+        "es": "Para recordar: un tren pasa por un túnel bajo el mar, a {{−40}} metros, y después llega a un pueblo a 120 metros de altitud. ¿Cuántos metros ha subido?",
+        "va": "Per a recordar: un tren passa per un túnel davall de la mar, a {{−40}} metres, i després arriba a un poble a 120 metres d'altitud. Quants metres ha pujat?",
+        "en": "Let's remember: a train goes through a tunnel under the sea, at {{−40}} metres, and then reaches a village 120 metres above sea level. How many metres has it climbed?",
+        "fr": "Pour se souvenir : un train passe dans un tunnel sous la mer, à {{−40}} mètres, puis arrive à un village à 120 mètres d'altitude. De combien de mètres est-il monté ?",
+        "ar": "لنتذكّر: يمرّ قطار في نفق تحت البحر عند {{−40}} مترًا، ثم يصل إلى قرية على ارتفاع 120 مترًا. كم مترًا صعد؟"
+      },
+      "pista": {
+        "es": "Dibuja una recta vertical. El 0 es el nivel del mar: cuenta primero hasta ahí.",
+        "va": "Dibuixa una recta vertical. El 0 és el nivell de la mar: compta primer fins ací.",
+        "en": "Draw a vertical number line. 0 is sea level: count up to there first.",
+        "fr": "Trace une droite verticale. Le 0 est le niveau de la mer : compte d'abord jusque-là.",
+        "ar": "لنرسم خط أعداد رأسيًا. الصفر هو مستوى البحر: لنعدّ أولًا حتى هناك."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "40 + 120",
+        "resultado": 160,
+        "unidad": "m",
+        "texto": {
+          "es": "Ha subido 160 metros.",
+          "va": "Ha pujat 160 metres.",
+          "en": "It has climbed 160 metres.",
+          "fr": "Il est monté de 160 mètres.",
+          "ar": "صعد 160 مترًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un sitio bajo el nivel del mar y otro por encima.",
+        "va": "Inventa'n tu una amb un lloc davall del nivell de la mar i un altre per damunt.",
+        "en": "Make one up with one place below sea level and another above it.",
+        "fr": "Invente une question avec un endroit sous le niveau de la mer et un autre au-dessus.",
+        "ar": "لنخترع مسألة عن مكان تحت مستوى البحر وآخر فوقه."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Con la regla, de un pueblo a otro salen menos centímetros que con el cordón. ¿Por qué? ¿Cuál usarías para un viaje por carretera? Explícamelo.",
+        "va": "Amb el regle, d'un poble a un altre ixen menys centímetres que amb el cordó. Per què? Quin faries servir per a un viatge per carretera? Explica-m'ho.",
+        "en": "With the ruler there are fewer centimetres from one village to another than with the string. Why? Which would you use for a road trip? Explain it to me.",
+        "fr": "Avec la règle, on trouve moins de centimètres d'un village à l'autre qu'avec la ficelle. Pourquoi ? Que prendrais-tu pour un voyage par la route ? Explique-le-moi.",
+        "ar": "بالمسطرة تكون السنتيمترات بين قريتين أقل منها بالخيط. لماذا؟ وأيهما تستعملون لرحلة بالطريق؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «Pon el dedo en la carretera. ¿Va recta?».",
+        "va": "Si no sap per on començar: «Posa el dit en la carretera. Va recta?».",
+        "en": "If they don't know where to start: “Put your finger on the road. Does it go straight?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Mets le doigt sur la route. Va-t-elle tout droit ? ».",
+        "ar": "إذا صعُبت البداية، قولوا: «ضعوا الإصبع على الطريق. هل هو مستقيم؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si distingue la línea recta del camino con curvas. Podéis preguntar: «¿Cuándo serviría la línea recta?».",
+          "va": "Val si distingix la línia recta del camí amb corbes. Podeu preguntar: «Quan serviria la línia recta?».",
+          "en": "It works if they tell the straight line apart from the winding road. You can ask: “When would the straight line be useful?”.",
+          "fr": "L'idée y est si votre enfant distingue la ligne droite de la route sinueuse. Vous pouvez demander : « Quand la ligne droite serait-elle utile ? ».",
+          "ar": "يكفي التمييز بين الخط المستقيم والطريق المتعرّج. ويمكنكم أن تسألوا: «متى يفيدنا الخط المستقيم؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "5e5320c13f22"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "5e5320c13f22"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "5e5320c13f22"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "5e5320c13f22"
+      }
+    }
+  }
+}

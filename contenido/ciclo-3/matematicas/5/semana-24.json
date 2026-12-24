@@ -248,30 +248,30 @@
       "recupera": 8,
       "tipoProblema": "suma-repetida",
       "texto": {
-        "es": "Para recordar: en un parque, una fuente lanza un chorro cada 4 minutos y otra, cada 6. Acaban de hacerlo a la vez. ¿Dentro de cuántos minutos volverán a coincidir?",
-        "va": "Per a recordar: en un parc, una font llança un doll cada 4 minuts i una altra, cada 6. Acaben de fer-ho a la vegada. D'ací a quants minuts tornaran a coincidir?",
-        "en": "Let's remember: in a park, one fountain shoots up a jet every 4 minutes and another every 6. They have just done it together. In how many minutes will they next do it together?",
-        "fr": "Pour se souvenir : dans un parc, une fontaine lance un jet toutes les 4 minutes et une autre toutes les 6. Elles viennent de le faire ensemble. Dans combien de minutes recommenceront-elles ensemble ?",
-        "ar": "لنتذكّر: في حديقة، تطلق نافورة الماء كل 4 دقائق وأخرى كل 6 دقائق. وقد انطلقتا الآن معًا. بعد كم دقيقة تنطلقان معًا من جديد؟"
+        "es": "Para recordar: Omar va a la biblioteca cada 6 días y Lía, cada 10. Hoy se han encontrado allí. ¿Dentro de cuántos días volverán a coincidir?",
+        "va": "Per a recordar: Omar va a la biblioteca cada 6 dies i Lía, cada 10. Hui s'hi han trobat. D'ací a quants dies tornaran a coincidir?",
+        "en": "Let's remember: Omar goes to the library every 6 days and Lía every 10. Today they met there. In how many days will they coincide again?",
+        "fr": "Pour se souvenir : Omar va à la bibliothèque tous les 6 jours et Lía tous les 10 jours. Aujourd'hui, ils s'y sont croisés. Dans combien de jours s'y retrouveront-ils ?",
+        "ar": "لنتذكّر: يذهب عمر إلى المكتبة كل 6 أيام وليا كل 10 أيام. وقد التقيا هناك اليوم. بعد كم يومًا يلتقيان من جديد؟"
       },
       "pista": {
-        "es": "Escribe los minutos en los que se pone en marcha cada fuente y busca el primero que se repite.",
-        "va": "Escriu els minuts en què es posa en marxa cada font i busca el primer que es repetix.",
-        "en": "Write down the minutes when each fountain goes off and look for the first one they share.",
-        "fr": "Écris les minutes où chaque fontaine se met en marche et cherche la première qui se répète.",
-        "ar": "لنكتب الدقائق التي تنطلق فيها كل نافورة ونبحث عن أول دقيقة مشتركة."
+        "es": "Escribe los días en que va cada persona, contando desde hoy, y busca el primero que se repite.",
+        "va": "Escriu els dies que va cada persona, comptant des de hui, i busca el primer que es repetix.",
+        "en": "Write down the days each person goes, counting from today, and look for the first one that appears twice.",
+        "fr": "Écris les jours où chaque personne y va, en comptant à partir d'aujourd'hui, et cherche le premier en commun.",
+        "ar": "لنكتب الأيام التي يذهب فيها كل منهما بدءًا من اليوم، ونبحث عن أول يوم يتكرّر."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "6 × 2",
-        "resultado": 12,
-        "unidad": "min",
+        "operacion": "10 × 3",
+        "resultado": 30,
+        "unidad": "unidades",
         "texto": {
-          "es": "Dentro de 12 minutos: es el primer múltiplo que comparten 4 y 6.",
-          "va": "D'ací a 12 minuts: és el primer múltiple que compartixen 4 i 6.",
-          "en": "In 12 minutes: it is the first multiple that 4 and 6 share.",
-          "fr": "Dans 12 minutes : c'est le premier multiple commun à 4 et à 6.",
-          "ar": "بعد 12 دقيقة: إنه أول مضاعف مشترك للعددين 4 و6."
+          "es": "Dentro de 30 días: es el primer múltiplo que comparten 6 y 10.",
+          "va": "D'ací a 30 dies: és el primer múltiple que compartixen 6 i 10.",
+          "en": "In 30 days: it is the first multiple that 6 and 10 share.",
+          "fr": "Dans 30 jours : c'est le premier multiple commun à 6 et 10.",
+          "ar": "بعد 30 يومًا: إنه أول مضاعف مشترك بين 6 و10."
         }
       },
       "inventala": {
@@ -319,19 +319,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "654a55599d42"
+        "huella": "886e85aaef51"
       },
       "en": {
         "estado": "automatica",
-        "huella": "654a55599d42"
+        "huella": "886e85aaef51"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "654a55599d42"
+        "huella": "886e85aaef51"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "654a55599d42"
+        "huella": "886e85aaef51"
       }
     }
   }

@@ -305,27 +305,27 @@
       "rol": "explicamelo",
       "tipoProblema": "abierta",
       "texto": {
-        "es": "¿Por qué multiplicar un número por 0,5 da lo mismo que hacer su mitad? Convénceme con un dibujo o un ejemplo.",
-        "va": "Per què multiplicar un nombre per 0,5 dona el mateix que fer-ne la meitat? Convenç-me amb un dibuix o un exemple.",
-        "en": "Why does multiplying a number by 0,5 give the same as halving it? Convince me with a drawing or an example.",
-        "fr": "Pourquoi multiplier un nombre par 0,5 revient-il à en prendre la moitié ? Convaincs-moi avec un dessin ou un exemple.",
-        "ar": "لماذا يعطي ضرب عدد في 0,5 الناتج نفسه لأخذ نصفه؟ أقنعوني برسم أو بمثال."
+        "es": "¿El cuadrado de una carta es siempre mayor que su doble? Convénceme probando con varias cartas, también con las más pequeñas.",
+        "va": "El quadrat d'una carta és sempre major que el seu doble? Convenç-me amb diverses cartes, també amb les més xicotetes.",
+        "en": "Is the square of a card always greater than its double? Convince me by trying several cards, including the smallest ones.",
+        "fr": "Le carré d'une carte est-il toujours plus grand que son double ? Convaincs-moi avec plusieurs cartes, y compris les plus petites.",
+        "ar": "هل مربّع عدد الورقة أكبر دائمًا من ضعفه؟ أقنعوني بتجربة عدة أوراق، ومنها أصغرها."
       },
       "pista": {
-        "es": "Si no sabe cómo empezar, preguntad de qué otra manera se puede escribir 0,5.",
-        "va": "Si no sap com començar, pregunteu de quina altra manera es pot escriure 0,5.",
-        "en": "If they don't know how to start, ask what other way there is of writing 0,5.",
-        "fr": "Si votre enfant ne sait pas comment commencer, demandez comment on peut écrire 0,5 autrement.",
-        "ar": "إذا صعُبت البداية، اسألوا: بأي طريقة أخرى يمكن كتابة 0,5؟"
+        "es": "Si no sabe cómo empezar, proponed una tabla: la carta, su doble y su cuadrado.",
+        "va": "Si no sap com començar, proposeu una taula: la carta, el seu doble i el seu quadrat.",
+        "en": "If they don't know how to start, suggest a table: the card, its double and its square.",
+        "fr": "Si votre enfant ne sait pas comment commencer, proposez un tableau : la carte, son double et son carré.",
+        "ar": "إذا صعُبت البداية، اقترحوا جدولًا: الورقة وضعفها ومربّعها."
       },
       "respuesta": {
         "tipo": "abierta",
         "orientacion": {
-          "es": "Vale si une 0,5 con «la mitad» o con {{1/2}}, con palabras o con un dibujo. Podéis preguntar: «¿Y por 0,1?».",
-          "va": "Val si unix 0,5 amb «la meitat» o amb {{1/2}}, amb paraules o amb un dibuix. Podeu preguntar: «I per 0,1?».",
-          "en": "It works if they link 0,5 with “half” or with {{1/2}}, in words or with a drawing. You can ask: “And multiplying by 0,1?”.",
-          "fr": "L'idée y est si votre enfant relie 0,5 à « la moitié » ou à {{1/2}}, avec des mots ou un dessin. Vous pouvez demander : « Et par 0,1 ? ».",
-          "ar": "يكفي أن يُربط 0,5 بـ«النصف» أو بالكسر {{1/2}}، بالكلام أو بالرسم. ويمكنكم أن تسألوا: «وماذا عن الضرب في 0,1؟»."
+          "es": "Vale si ve que no siempre: con el 1 gana el doble, con el 2 empatan, {{2² = 2 × 2}}, y desde el 3 gana el cuadrado. Podéis preguntar: «¿Por qué cambia ahí?».",
+          "va": "Val si veu que no sempre: amb l'1 guanya el doble, amb el 2 empaten, {{2² = 2 × 2}}, i des del 3 guanya el quadrat. Podeu preguntar: «Per què canvia ací?».",
+          "en": "It works if they see that it is not: with 1 the double wins, with 2 they tie, {{2² = 2 × 2}}, and from 3 on the square wins. You can ask: “Why does it change there?”.",
+          "fr": "L'idée y est si votre enfant voit que non : avec 1, le double gagne ; avec 2, il y a égalité, {{2² = 2 × 2}} ; à partir de 3, le carré gagne. Demandez : « Pourquoi cela change-t-il là ? ».",
+          "ar": "يكفي أن يُلاحَظ أن ذلك ليس دائمًا: مع 1 يفوز الضعف، ومع 2 يتعادلان، {{2² = 2 × 2}}، ومن 3 فصاعدًا يفوز المربّع. ويمكنكم أن تسألوا: «لماذا يتغيّر الأمر هنا؟»."
         }
       }
     }
@@ -337,19 +337,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "286d5a182660"
+        "huella": "9ab9bdea9231"
       },
       "en": {
         "estado": "automatica",
-        "huella": "286d5a182660"
+        "huella": "9ab9bdea9231"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "286d5a182660"
+        "huella": "9ab9bdea9231"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "286d5a182660"
+        "huella": "9ab9bdea9231"
       }
     }
   }

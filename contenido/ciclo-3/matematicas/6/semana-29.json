@@ -145,38 +145,38 @@
       "rol": "tema",
       "tipoProblema": "medida",
       "texto": {
-        "es": "Una terraza tiene forma de L: un rectángulo de 4 m por 3 m y, pegado a él, un cuadrado de 2 m de lado. ¿Qué área tiene en total?",
-        "va": "Una terrassa té forma de L: un rectangle de 4 m per 3 m i, apegat a ell, un quadrat de 2 m de costat. Quina àrea (área) té en total?",
-        "en": "A terrace is L-shaped: a rectangle 4 m by 3 m and, joined to it, a square with 2 m sides. What is its total area (área)?",
-        "fr": "Une terrasse est en forme de L : un rectangle de 4 m sur 3 m et, collé à lui, un carré de 2 m de côté. Quelle est son aire (área) totale ?",
-        "ar": "شرفة على شكل حرف L: مستطيل أبعاده 4 m و3 m، ويلتصق به مربّع طول ضلعه 2 m. ما مساحتها (área) الكلية؟"
+        "es": "Una pared mide 6 m de largo y 3 m de alto, y tiene una ventana de 2 m por 1 m. ¿Qué área queda para pintar?",
+        "va": "Una paret fa 6 m de llarg i 3 m d'alt, i té una finestra de 2 m per 1 m. Quina àrea (área) queda per a pintar?",
+        "en": "A wall is 6 m long and 3 m high, and it has a window of 2 m by 1 m. What area (área) is left to paint?",
+        "fr": "Un mur mesure 6 m de long et 3 m de haut, avec une fenêtre de 2 m sur 1 m. Quelle aire (área) reste-t-il à peindre ?",
+        "ar": "جدار طوله 6 m وارتفاعه 3 m، وفيه نافذة أبعادها 2 m و1 m. ما المساحة (área) الباقية للطلاء؟"
       },
       "pista": {
-        "es": "Dibuja la L y pártela en dos figuras que conozcas. Calcula cada una por separado.",
-        "va": "Dibuixa la L i partix-la en dos figures que conegues. Calcula cada una per separat.",
-        "en": "Draw the L and split it into two shapes you know. Work out each one separately.",
-        "fr": "Dessine le L et découpe-le en deux figures que tu connais. Calcule chacune séparément.",
-        "ar": "لنرسم الشكل ونقسمه إلى شكلين نعرفهما، ثم نحسب كلًّا منهما على حدة."
+        "es": "Dibuja la pared con su ventana. Calcula cada rectángulo por separado.",
+        "va": "Dibuixa la paret amb la finestra. Calcula cada rectangle per separat.",
+        "en": "Draw the wall with its window. Work out each rectangle separately.",
+        "fr": "Dessine le mur avec sa fenêtre. Calcule chaque rectangle séparément.",
+        "ar": "لنرسم الجدار ونافذته. ولنحسب كل مستطيل على حدة."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "4 × 3 + 2 × 2",
+        "operacion": "6 × 3 - 2 × 1",
         "resultado": 16,
         "unidad": "m2",
         "texto": {
-          "es": "Tiene 16 m²: 12 del rectángulo y 4 del cuadrado.",
-          "va": "Té 16 m²: 12 del rectangle i 4 del quadrat.",
-          "en": "It is 16 m²: 12 from the rectangle and 4 from the square.",
-          "fr": "Elle mesure 16 m² : 12 pour le rectangle et 4 pour le carré.",
-          "ar": "مساحتها 16 m²: 12 للمستطيل و4 للمربّع."
+          "es": "Quedan 16 m²: 18 de la pared menos 2 de la ventana.",
+          "va": "Queden 16 m²: 18 de la paret menys 2 de la finestra.",
+          "en": "16 m² are left: 18 for the wall minus 2 for the window.",
+          "fr": "Il reste 16 m² : 18 pour le mur moins 2 pour la fenêtre.",
+          "ar": "تبقى 16 m²: 18 للجدار ناقص 2 للنافذة."
         }
       },
       "inventala": {
-        "es": "Inventa tú una con una habitación de forma rara que se pueda partir en rectángulos.",
-        "va": "Inventa'n tu una amb una habitació de forma rara que es puga partir en rectangles.",
-        "en": "Make one up with an oddly shaped room that can be split into rectangles.",
-        "fr": "Invente une question avec une pièce de forme bizarre qu'on peut découper en rectangles.",
-        "ar": "لنخترع مسألة عن غرفة شكلها غريب يمكن تقسيمها إلى مستطيلات."
+        "es": "Inventa tú una con una pared de casa y su puerta.",
+        "va": "Inventa'n tu una amb una paret de casa i la seua porta.",
+        "en": "Make one up with a wall at home and its door.",
+        "fr": "Invente une question avec un mur de la maison et sa porte.",
+        "ar": "لنخترع مسألة عن جدار في البيت وبابه."
       }
     },
     {
@@ -334,19 +334,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "83d9d34f68bf"
+        "huella": "844351183825"
       },
       "en": {
         "estado": "automatica",
-        "huella": "83d9d34f68bf"
+        "huella": "844351183825"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "83d9d34f68bf"
+        "huella": "844351183825"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "83d9d34f68bf"
+        "huella": "844351183825"
       }
     }
   }

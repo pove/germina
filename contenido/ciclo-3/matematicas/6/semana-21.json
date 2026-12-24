@@ -270,38 +270,38 @@
       "recupera": 8,
       "tipoProblema": "comparar",
       "texto": {
-        "es": "Para recordar las coordenadas: dos puntos están a la misma altura. Uno tiene x igual a {{−3}} y el otro, x igual a 4. ¿Cuántas unidades los separan?",
-        "va": "Per a recordar les coordenades: dos punts estan a la mateixa altura. Un té x igual a {{−3}} i l'altre, x igual a 4. Quantes unitats els separen?",
-        "en": "Let's remember coordinates (coordenadas): two points are at the same height. One has x equal to {{−3}} and the other, x equal to 4. How many units apart are they?",
-        "fr": "Pour se souvenir des coordonnées (coordenadas) : deux points sont à la même hauteur. L'un a x égal à {{−3}} et l'autre, x égal à 4. Combien d'unités les séparent ?",
-        "ar": "لنتذكّر الإحداثيات (coordenadas): نقطتان على الارتفاع نفسه. قيمة x في الأولى {{−3}} وفي الثانية 4. كم وحدة تفصل بينهما؟"
+        "es": "Para recordar las coordenadas: un barco está en el punto {{(−2, 5)}} y baja 8 cuadritos en vertical. ¿En qué punto queda?",
+        "va": "Per a recordar les coordenades: un vaixell està en el punt {{(−2, 5)}} i baixa 8 quadrets en vertical. En quin punt queda?",
+        "en": "Let's remember coordinates (coordenadas): a ship is at the point {{(−2, 5)}} and moves 8 squares straight down. Which point does it end up at?",
+        "fr": "Pour se souvenir des coordonnées (coordenadas) : un bateau est au point {{(−2, 5)}} et descend de 8 carreaux à la verticale. À quel point arrive-t-il ?",
+        "ar": "لنتذكّر الإحداثيات (coordenadas): سفينة في النقطة {{(−2, 5)}} تنزل 8 مربّعات عموديًّا. في أي نقطة تصبح؟"
       },
       "pista": {
-        "es": "Dibuja el eje y cuenta: primero hasta el 0 y después hasta el 4.",
-        "va": "Dibuixa l'eix i compta: primer fins al 0 i després fins al 4.",
-        "en": "Draw the axis and count: first to 0, then on to 4.",
-        "fr": "Dessine l'axe et compte : d'abord jusqu'à 0, puis jusqu'à 4.",
-        "ar": "لنرسم المحور ونعدّ: أولًا حتى 0 ثم حتى 4."
+        "es": "Dibuja los ejes. Al bajar, ¿cuál de los dos números cambia? Cuenta primero hasta el eje.",
+        "va": "Dibuixa els eixos. En baixar, quin dels dos nombres canvia? Compta primer fins a l'eix.",
+        "en": "Draw the axes. When it moves down, which of the two numbers changes? Count to the axis first.",
+        "fr": "Dessine les axes. En descendant, lequel des deux nombres change ? Compte d'abord jusqu'à l'axe.",
+        "ar": "لنرسم المحورين. عند النزول، أي العددين يتغيّر؟ لنعدّ أولًا حتى المحور."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "3 + 4",
-        "resultado": 7,
+        "operacion": "5 - 8",
+        "resultado": -3,
         "unidad": "unidades",
         "texto": {
-          "es": "Los separan 7 unidades.",
-          "va": "Els separen 7 unitats.",
-          "en": "They are 7 units apart.",
-          "fr": "Ils sont à 7 unités l'un de l'autre.",
-          "ar": "تفصل بينهما 7 وحدات."
+          "es": "Queda en {{(−2, −3)}}.",
+          "va": "Queda en {{(−2, −3)}}.",
+          "en": "It ends up at {{(−2, −3)}}.",
+          "fr": "Il arrive en {{(−2, −3)}}.",
+          "ar": "تصبح في {{(−2, −3)}}."
         }
       },
       "inventala": {
-        "es": "Inventa tú una con dos puntos a distinto lado del eje vertical.",
-        "va": "Inventa'n tu una amb dos punts a costats diferents de l'eix vertical.",
-        "en": "Make one up with two points on different sides of the vertical axis.",
-        "fr": "Invente une question avec deux points de part et d'autre de l'axe vertical.",
-        "ar": "لنخترع مسألة عن نقطتين على جانبين مختلفين من المحور الرأسي."
+        "es": "Inventa tú una con un barco que cruce uno de los ejes.",
+        "va": "Inventa'n tu una amb un vaixell que creue un dels eixos.",
+        "en": "Make one up with a ship that crosses one of the axes.",
+        "fr": "Invente une question avec un bateau qui traverse un des axes.",
+        "ar": "لنخترع مسألة عن سفينة تعبر أحد المحورين."
       }
     },
     {
@@ -341,19 +341,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "8415b5def4f9"
+        "huella": "e9edbfc121c0"
       },
       "en": {
         "estado": "automatica",
-        "huella": "8415b5def4f9"
+        "huella": "e9edbfc121c0"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "8415b5def4f9"
+        "huella": "e9edbfc121c0"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "8415b5def4f9"
+        "huella": "e9edbfc121c0"
       }
     }
   }

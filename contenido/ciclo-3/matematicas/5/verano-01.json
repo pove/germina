@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.v01",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "verano": 1,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Cálculo al sol",
+    "va": "Càlcul al sol",
+    "en": "Maths in the sunshine",
+    "fr": "Calcul au soleil",
+    "ar": "حساب تحت الشمس"
+  },
+  "objetivo": {
+    "es": "En verano, los trucos para multiplicar de cabeza se mantienen frescos jugando: por 5, por 11 y por 25, en equipo, explicando por qué funciona cada uno.",
+    "va": "A l'estiu, els trucs per a multiplicar de cap es mantenen frescos jugant: per 5, per 11 i per 25, en equip, explicant per què funciona cada un.",
+    "en": "In summer, mental multiplication tricks stay fresh through play: times 5, times 11 and times 25, as a team, explaining why each one works.",
+    "fr": "En été, les astuces pour multiplier de tête restent fraîches en jouant : fois 5, fois 11 et fois 25, en équipe, en expliquant pourquoi chacune marche.",
+    "ar": "في الصيف، تبقى حيل الضرب الذهني حاضرة باللعب: الضرب في 5 وفي 11 وفي 25، ضمن فريق، مع شرح سبب نجاح كل حيلة."
+  },
+  "comoAyudar": {
+    "es": "Si una cuenta se atasca, preguntad «¿cuál es la parte fácil?». Dejad que explique su camino, aunque sea distinto del vuestro.",
+    "va": "Si un compte s'encalla, pregunteu «quina és la part fàcil?». Deixeu que explique el seu camí, encara que siga diferent del vostre.",
+    "en": "If a calculation gets stuck, ask “What is the easy part?”. Let them explain their way, even if it is different from yours.",
+    "fr": "Si un calcul bloque, demandez « quelle est la partie facile ? ». Laissez votre enfant expliquer son chemin, même s'il est différent du vôtre.",
+    "ar": "إذا تعثّر الحساب، اسألوا: «ما الجزء السهل فيه؟». ودعوهم يشرحون طريقتهم حتى لو كانت مختلفة عن طريقتكم."
+  },
+  "saberes": [
+    "matematicas.operaciones.calculo-mental",
+    "matematicas.operaciones.propiedades"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Tres trucos a la sombra",
+      "va": "Tres trucs a l'ombra",
+      "en": "Three tricks in the shade",
+      "fr": "Trois astuces à l'ombre",
+      "ar": "ثلاث حيل في الظل"
+    },
+    "material": [
+      {
+        "es": "Cartas del 1 al 10 (de una baraja o hechas en papel)",
+        "va": "Cartes de l'1 al 10 (d'una baralla o fetes en paper)",
+        "en": "Cards from 1 to 10 (from a pack or made of paper)",
+        "fr": "Des cartes de 1 à 10 (d'un jeu ou faites en papier)",
+        "ar": "أوراق من 1 إلى 10 (من ورق اللعب أو مصنوعة من الورق)"
+      },
+      {
+        "es": "Tres papelitos",
+        "va": "Tres paperets",
+        "en": "Three small pieces of paper",
+        "fr": "Trois petits papiers",
+        "ar": "ثلاث أوراق صغيرة"
+      },
+      {
+        "es": "El cronómetro de Germina",
+        "va": "El cronòmetre de Germina",
+        "en": "The Germina timer",
+        "fr": "Le chronomètre de Germina",
+        "ar": "مؤقّت Germina"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "tarjetas",
+        "texto": {
+          "es": "Escribid en los papelitos «por 5», «por 11» y «por 25». Dejad las cartas en un montón, boca abajo: el 10 vale como 0.",
+          "va": "Escriviu en els paperets «per 5», «per 11» i «per 25». Deixeu les cartes en un munt, cap per avall: el 10 val com a 0.",
+          "en": "Write “times 5”, “times 11” and “times 25” on the pieces of paper. Leave the cards in a pile, face down: the 10 counts as 0.",
+          "fr": "Écrivez « fois 5 », « fois 11 » et « fois 25 » sur les petits papiers. Posez les cartes en pile, face cachée : le 10 vaut 0.",
+          "ar": "اكتبوا على الأوراق الصغيرة «في 5» و«في 11» و«في 25». ضعوا أوراق اللعب في كومة مقلوبة: الورقة 10 تساوي 0."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Sin reloj, probad cada truco con el 24 y contad por qué sale: {{24 × 5 = 120}}, {{24 × 11 = 264}} y {{24 × 25 = 600}}.",
+          "va": "Sense cronòmetre, proveu cada truc amb el 24 i conteu per què ix: {{24 × 5 = 120}}, {{24 × 11 = 264}} i {{24 × 25 = 600}}.",
+          "en": "Without the timer, try each trick with 24 and say why it works: {{24 × 5 = 120}}, {{24 × 11 = 264}} and {{24 × 25 = 600}}.",
+          "fr": "Sans chronomètre, essayez chaque astuce avec 24 et dites pourquoi ça marche : {{24 × 5 = 120}}, {{24 × 11 = 264}} et {{24 × 25 = 600}}.",
+          "ar": "بلا مؤقّت، جرّبوا كل حيلة مع العدد 24 واشرحوا سبب نجاحها: {{24 × 5 = 120}} و{{24 × 11 = 264}} و{{24 × 25 = 600}}."
+        }
+      },
+      {
+        "pictograma": "cronometro",
+        "texto": {
+          "es": "Predecid cuántas cuentas sacaréis en 2 minutos. Con el cronómetro en marcha, dos cartas forman un número, un papelito dice el truco y el equipo lo calcula.",
+          "va": "Penseu quants comptes traureu en 2 minuts. Amb el cronòmetre en marxa, dos cartes formen un nombre, un paperet diu el truc i l'equip el calcula.",
+          "en": "Predict how many you will work out in 2 minutes. With the timer running, two cards make a number, a piece of paper gives the trick and the team works it out.",
+          "fr": "Devinez combien de calculs vous ferez en 2 minutes. Le chronomètre lancé, deux cartes forment un nombre, un papier donne l'astuce et l'équipe calcule.",
+          "ar": "توقّعوا كم عملية ستحسبون في دقيقتين. بعد تشغيل المؤقّت، تكوّن ورقتان عددًا، وتحدّد ورقة صغيرة الحيلة، ويحسب الفريق."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Comprobad en el papel las cuentas que os hayan dejado dudas. ¿Quedó cerca vuestra predicción? ¿Qué truco os sale más rápido?",
+          "va": "Comproveu en el paper els comptes que us hagen deixat dubtes. Ha quedat prop la vostra previsió? Quin truc vos ix més ràpid?",
+          "en": "Check on paper any calculation you are not sure about. Was your prediction close? Which trick comes to you fastest?",
+          "fr": "Vérifiez sur le papier les calculs qui vous laissent un doute. Votre prévision était-elle proche ? Quelle astuce vient le plus vite ?",
+          "ar": "تحقّقوا على الورق من العمليات التي تشكّون فيها. هل كان توقّعكم قريبًا؟ وما الحيلة الأسرع عندكم؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad solo con «por 5» y una carta. Después, dos cartas, pensando «por 10 y la mitad».",
+      "va": "Jugueu només amb «per 5» i una carta. Després, dos cartes, pensant «per 10 i la meitat».",
+      "en": "Play with “times 5” only and one card. Then use two cards, thinking “times 10 and then half”.",
+      "fr": "Jouez seulement avec « fois 5 » et une carte. Puis deux cartes, en pensant « fois 10, puis la moitié ».",
+      "ar": "العبوا بحيلة «في 5» فقط مع ورقة واحدة. ثم بورقتين، بالتفكير هكذا: «في 10 ثم النصف»."
+    },
+    "masDificil": {
+      "es": "Sacad tres cartas y formad un número de tres cifras. Antes de calcular, decid entre qué dos millares caerá el resultado.",
+      "va": "Traieu tres cartes i formeu un nombre de tres xifres. Abans de calcular, digueu entre quins dos milers caurà el resultat.",
+      "en": "Draw three cards and make a three-digit number. Before working it out, say between which two thousands the answer will fall.",
+      "fr": "Tirez trois cartes et formez un nombre à trois chiffres. Avant de calculer, dites entre quels deux milliers tombera le résultat.",
+      "ar": "اسحبوا ثلاث أوراق وكوّنوا عددًا من ثلاثة أرقام. قبل الحساب، قولوا بين أي ألفين سيقع الناتج."
+    },
+    "paraQueSirve": {
+      "es": "Cada truco parte un número en trozos cómodos o usa el 10 y el 100. Con esa idea se calcula sin papel en una tienda, cocinando o jugando.",
+      "va": "Cada truc partix un nombre en trossos còmodes o usa el 10 i el 100. Amb eixa idea es calcula sense paper en una botiga, cuinant o jugant.",
+      "en": "Each trick splits a number into handy pieces or uses 10 and 100. With that idea you can calculate without paper in a shop, while cooking or when playing.",
+      "fr": "Chaque astuce découpe un nombre en morceaux commodes ou utilise 10 et 100. Avec cette idée, on calcule sans papier dans un magasin, en cuisine ou en jouant.",
+      "ar": "كل حيلة تقسّم العدد إلى أجزاء مريحة أو تستعمل 10 و100. وبهذه الفكرة نحسب دون ورقة في المتجر أو أثناء الطبخ أو اللعب."
+    },
+    "aviso": {
+      "es": "Jugad a la sombra y con agua cerca.",
+      "va": "Jugueu a l'ombra i amb aigua a prop.",
+      "en": "Play in the shade and with water nearby.",
+      "fr": "Jouez à l'ombre et avec de l'eau à portée de main.",
+      "ar": "العبوا في الظل ومعكم ماء قريب."
+    },
+    "rapidez": {
+      "segundos": 120
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para un concierto al aire libre se colocan 11 filas de 24 sillas. ¿Cuántas sillas son?",
+        "va": "Per a un concert a l'aire lliure es col·loquen 11 files de 24 cadires. Quantes cadires són?",
+        "en": "For an open-air concert, 11 rows of 24 chairs are set out. How many chairs is that?",
+        "fr": "Pour un concert en plein air, on installe 11 rangées de 24 chaises. Combien de chaises cela fait-il ?",
+        "ar": "من أجل حفل في الهواء الطلق، وُضع 11 صفًا في كل منها 24 كرسيًا. كم كرسيًا هناك؟"
+      },
+      "pista": {
+        "es": "11 filas son 10 filas y una fila más.",
+        "va": "11 files són 10 files i una fila més.",
+        "en": "11 rows are 10 rows and one more row.",
+        "fr": "11 rangées, c'est 10 rangées et encore une.",
+        "ar": "11 صفًا هي 10 صفوف وصف آخر."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "24 × 11",
+        "resultado": 264,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son 264 sillas.",
+          "va": "Són 264 cadires.",
+          "en": "There are 264 chairs.",
+          "fr": "Cela fait 264 chaises.",
+          "ar": "هناك 264 كرسيًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con 11 grupos de algo que veas en la calle o en casa.",
+        "va": "Inventa'n tu una amb 11 grups d'alguna cosa que veges al carrer o a casa.",
+        "en": "Make one up with 11 groups of something you see in the street or at home.",
+        "fr": "Invente une question avec 11 groupes de quelque chose que tu vois dans la rue ou chez toi.",
+        "ar": "لنخترع مسألة عن 11 مجموعة من شيء نراه في الشارع أو في البيت."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Una tienda recibe 16 cajas con 25 gafas de sol en cada una. ¿Cuántas gafas son?",
+        "va": "Una botiga rep 16 caixes amb 25 ulleres de sol en cada una. Quantes ulleres són?",
+        "en": "A shop receives 16 boxes with 25 pairs of sunglasses in each. How many pairs is that?",
+        "fr": "Un magasin reçoit 16 cartons de 25 paires de lunettes de soleil. Combien de paires cela fait-il ?",
+        "ar": "يستلم متجر 16 صندوقًا في كل منها 25 نظارة شمسية. كم نظارة هناك؟"
+      },
+      "pista": {
+        "es": "¿Cuántas gafas hay en 4 cajas? ¿Y cuántos grupos de 4 cajas tienes?",
+        "va": "Quantes ulleres hi ha en 4 caixes? I quants grups de 4 caixes tens?",
+        "en": "How many pairs are there in 4 boxes? And how many groups of 4 boxes do you have?",
+        "fr": "Combien de paires y a-t-il dans 4 cartons ? Et combien de groupes de 4 cartons as-tu ?",
+        "ar": "كم نظارة في 4 صناديق؟ وكم مجموعة من 4 صناديق لدينا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "16 × 25",
+        "resultado": 400,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son 400 gafas.",
+          "va": "Són 400 ulleres.",
+          "en": "There are 400 pairs.",
+          "fr": "Cela fait 400 paires.",
+          "ar": "هناك 400 نظارة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con grupos de 25 en la que el resultado pase de 500.",
+        "va": "Inventa'n tu una amb grups de 25 en què el resultat passe de 500.",
+        "en": "Make one up with groups of 25 where the answer is more than 500.",
+        "fr": "Invente une question avec des groupes de 25 dont le résultat dépasse 500.",
+        "ar": "لنخترع مسألة بمجموعات من 25 يزيد ناتجها على 500."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Irene juega 5 rondas y en cada una da 48 toques seguidos al balón. ¿Cuántos toques da en total?",
+        "va": "Irene juga 5 rondes i en cada una fa 48 tocs seguits al baló. Quants tocs fa en total?",
+        "en": "Irene plays 5 rounds and in each one does 48 keepy-uppies in a row. How many does she do altogether?",
+        "fr": "Irene joue 5 manches et, à chacune, elle fait 48 jongles d'affilée avec le ballon. Combien de jongles fait-elle en tout ?",
+        "ar": "تلعب إيريني 5 جولات، وفي كل جولة تنطّط الكرة 48 مرة متتالية. كم مرة تنطّطها في المجموع؟"
+      },
+      "pista": {
+        "es": "Por 5 es la mitad de por 10.",
+        "va": "Per 5 és la meitat de per 10.",
+        "en": "Times 5 is half of times 10.",
+        "fr": "Fois 5, c'est la moitié de fois 10.",
+        "ar": "الضرب في 5 هو نصف الضرب في 10."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "48 × 5",
+        "resultado": 240,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Da 240 toques.",
+          "va": "Fa 240 tocs.",
+          "en": "She does 240 keepy-uppies.",
+          "fr": "Elle fait 240 jongles.",
+          "ar": "تنطّطها 240 مرة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con 5 rondas de un juego que te guste.",
+        "va": "Inventa'n tu una amb 5 rondes d'un joc que t'agrade.",
+        "en": "Make one up with 5 rounds of a game you like.",
+        "fr": "Invente une question avec 5 manches d'un jeu que tu aimes.",
+        "ar": "لنخترع مسألة عن 5 جولات من لعبة نحبّها."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 20,
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Para recordar: en una ruta en bici haces 2,5 km hasta una fuente y después 1,75 km hasta un mirador. ¿Cuántos kilómetros son?",
+        "va": "Per a recordar: en una ruta amb bici fas 2,5 km fins a una font i després 1,75 km fins a un mirador. Quants quilòmetres són?",
+        "en": "Let's remember: on a bike ride you go 2,5 km to a fountain and then 1,75 km to a viewpoint. How many kilometres is that?",
+        "fr": "Pour se souvenir : à vélo, tu fais 2,5 km jusqu'à une fontaine, puis 1,75 km jusqu'à un point de vue. Combien de kilomètres cela fait-il ?",
+        "ar": "لنتذكّر: في جولة بالدراجة، تقطعون 2,5 km حتى نافورة، ثم 1,75 km حتى مطلّ. كم كيلومترًا المجموع؟"
+      },
+      "pista": {
+        "es": "Pon la coma debajo de la coma. 2,5 es lo mismo que 2,50.",
+        "va": "Posa la coma davall de la coma. 2,5 és el mateix que 2,50.",
+        "en": "Line up the decimal commas, one under the other. 2,5 is the same as 2,50.",
+        "fr": "Mets la virgule sous la virgule. 2,5, c'est la même chose que 2,50.",
+        "ar": "لنضع الفاصلة تحت الفاصلة. 2,5 هو نفسه 2,50."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2,5 + 1,75",
+        "resultado": "4,25",
+        "unidad": "km",
+        "texto": {
+          "es": "Son 4,25 km.",
+          "va": "Són 4,25 km.",
+          "en": "It is 4,25 km.",
+          "fr": "Cela fait 4,25 km.",
+          "ar": "المجموع 4,25 km."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos tramos de un camino que conozcas.",
+        "va": "Inventa'n tu una amb dos trams d'un camí que conegues.",
+        "en": "Make one up with two stretches of a route you know.",
+        "fr": "Invente une question avec deux parties d'un chemin que tu connais.",
+        "ar": "لنخترع مسألة عن مرحلتين من طريق نعرفه."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Para multiplicar por 25, hay quien multiplica por 100 y reparte entre 4. ¿Por qué funciona? Convénceme con un ejemplo y un dibujo.",
+        "va": "Per a multiplicar per 25, hi ha qui multiplica per 100 i repartix entre 4. Per què funciona? Convenç-me amb un exemple i un dibuix.",
+        "en": "To multiply by 25, some people multiply by 100 and share by 4. Why does it work? Convince me with an example and a drawing.",
+        "fr": "Pour multiplier par 25, certaines personnes multiplient par 100 puis partagent en 4. Pourquoi ça marche ? Convaincs-moi avec un exemple et un dessin.",
+        "ar": "للضرب في 25، يضرب بعض الناس في 100 ثم يقسمون على 4. لماذا ينجح ذلك؟ أقنعوني بمثال ورسم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Cuántas veces cabe 25 en 100?».",
+        "va": "Si no sap per on començar: «Quantes vegades cap 25 en 100?».",
+        "en": "If they don't know where to start: “How many times does 25 fit into 100?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Combien de fois 25 tient-il dans 100 ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «كم مرة يدخل 25 في 100؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale cualquier explicación que muestre que 100 son cuatro veces 25. Podéis seguir con: «¿Y para multiplicar por 50?».",
+          "va": "Val qualsevol explicació que mostre que 100 són quatre vegades 25. Podeu continuar amb: «I per a multiplicar per 50?».",
+          "en": "Any explanation that shows that 100 is four times 25 works. You can carry on with: “And to multiply by 50?”.",
+          "fr": "Toute explication montrant que 100, c'est quatre fois 25, convient. Vous pouvez continuer avec : « Et pour multiplier par 50 ? ».",
+          "ar": "يكفي أي شرح يبيّن أن 100 أربعة أمثال 25. ويمكنكم المتابعة بسؤال: «وماذا عن الضرب في 50؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "7ba4b28202af"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "7ba4b28202af"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "7ba4b28202af"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "7ba4b28202af"
+      }
+    }
+  }
+}

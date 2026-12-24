@@ -266,30 +266,30 @@
       "recupera": 15,
       "tipoProblema": "fraccion",
       "texto": {
-        "es": "Para recordar la fracción de una cantidad: de 30 pinzas, {{2/5}} son azules. ¿Cuántas pinzas azules hay?",
-        "va": "Per a recordar la fracció d'una quantitat: de 30 pinces, {{2/5}} són blaves. Quantes pinces blaves hi ha?",
-        "en": "Let's remember a fraction of an amount: out of 30 pegs, {{2/5}} are blue. How many blue pegs are there?",
-        "fr": "Pour se souvenir de la fraction d'une quantité : sur 30 pinces à linge, {{2/5}} sont bleues. Combien y a-t-il de pinces bleues ?",
-        "ar": "لنتذكّر كسر الكمية: من بين 30 ملقطًا، {{2/5}} منها زرقاء. كم ملقطًا أزرق هناك؟"
+        "es": "Para recordar la fracción de una cantidad: un autobús pequeño tiene 24 asientos y {{5/6}} están ocupados. ¿Cuántos asientos ocupados hay?",
+        "va": "Per a recordar la fracció d'una quantitat: un autobús xicotet té 24 seients i {{5/6}} estan ocupats. Quants seients ocupats hi ha?",
+        "en": "Let's remember a fraction of an amount: a small bus has 24 seats and {{5/6}} are taken. How many seats are taken?",
+        "fr": "Pour se souvenir de la fraction d'une quantité : un petit bus a 24 places, dont {{5/6}} sont occupées. Combien de places sont occupées ?",
+        "ar": "لنتذكّر كسر الكمية: في حافلة صغيرة 24 مقعدًا، و{{5/6}} منها مشغولة. كم مقعدًا مشغولًا هناك؟"
       },
       "pista": {
-        "es": "Haz 5 montones iguales. ¿Cuántas pinzas hay en cada uno? ¿Cuántos montones son azules?",
-        "va": "Fes 5 munts iguals. Quantes pinces hi ha en cada un? Quants munts són blaus?",
-        "en": "Make 5 equal piles. How many pegs are in each? How many piles are blue?",
-        "fr": "Fais 5 tas égaux. Combien de pinces dans chacun ? Combien de tas sont bleus ?",
-        "ar": "لنصنع 5 أكوام متساوية. كم ملقطًا في كل كومة؟ وكم كومة زرقاء؟"
+        "es": "Haz 6 grupos iguales de asientos. ¿Cuántos hay en cada uno? ¿Cuántos grupos están ocupados?",
+        "va": "Fes 6 grups iguals de seients. Quants n'hi ha en cada un? Quants grups estan ocupats?",
+        "en": "Make 6 equal groups of seats. How many are in each? How many groups are taken?",
+        "fr": "Fais 6 groupes égaux de places. Combien y en a-t-il dans chacun ? Combien de groupes sont occupés ?",
+        "ar": "لنصنع 6 مجموعات متساوية من المقاعد. كم مقعدًا في كل مجموعة؟ وكم مجموعة مشغولة؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "30 : 5 × 2",
-        "resultado": 12,
+        "operacion": "24 : 6 × 5",
+        "resultado": 20,
         "unidad": "unidades",
         "texto": {
-          "es": "Hay 12 pinzas azules.",
-          "va": "Hi ha 12 pinces blaves.",
-          "en": "There are 12 blue pegs.",
-          "fr": "Il y a 12 pinces bleues.",
-          "ar": "هناك 12 ملقطًا أزرق."
+          "es": "Hay 20 asientos ocupados.",
+          "va": "Hi ha 20 seients ocupats.",
+          "en": "20 seats are taken.",
+          "fr": "20 places sont occupées.",
+          "ar": "هناك 20 مقعدًا مشغولًا."
         }
       },
       "inventala": {
@@ -337,19 +337,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "d3960b06972d"
+        "huella": "5b66422dcd36"
       },
       "en": {
         "estado": "automatica",
-        "huella": "d3960b06972d"
+        "huella": "5b66422dcd36"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "d3960b06972d"
+        "huella": "5b66422dcd36"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "d3960b06972d"
+        "huella": "5b66422dcd36"
       }
     }
   }

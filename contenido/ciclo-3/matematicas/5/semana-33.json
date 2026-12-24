@@ -256,30 +256,30 @@
       "recupera": 7,
       "tipoProblema": "particion",
       "texto": {
-        "es": "A una excursión van 30 personas, sin contar a quienes conducen. En cada coche caben 4 de ellas. ¿Cuántos coches hacen falta?",
-        "va": "A una excursió van 30 persones, sense comptar qui conduïx. En cada cotxe en caben 4. Quants cotxes fan falta?",
-        "en": "30 people are going on a trip, not counting the drivers. Each car takes 4 of them. How many cars are needed?",
-        "fr": "30 personnes partent en excursion, sans compter celles qui conduisent. Chaque voiture en transporte 4. Combien de voitures faut-il ?",
-        "ar": "يذهب 30 شخصًا في رحلة، دون احتساب السائقين. تتّسع كل سيارة لـ4 منهم. كم سيارة تلزم؟"
+        "es": "Para una merienda hacen falta 45 panecillos y se venden en bolsas de 8. ¿Cuántas bolsas compras?",
+        "va": "Per a un berenar fan falta 45 panets i es venen en bosses de 8. Quantes bosses compres?",
+        "en": "A picnic needs 45 bread rolls and they are sold in bags of 8. How many bags do you buy?",
+        "fr": "Pour un goûter, on veut 45 petits pains, vendus en sachets de 8. Combien de sachets achètes-tu ?",
+        "ar": "نحتاج لوجبة خفيفة إلى 45 رغيفًا صغيرًا تُباع في أكياس من 8. كم كيسًا نشتري؟"
       },
       "pista": {
-        "es": "Después de llenar los coches, mira si queda alguien sin sitio.",
-        "va": "Després d'omplir els cotxes, mira si queda algú sense lloc.",
-        "en": "After filling the cars, check whether anyone is left without a seat.",
-        "fr": "Après avoir rempli les voitures, regarde s'il reste quelqu'un sans place.",
-        "ar": "بعد ملء السيارات، لننظر هل بقي أحد بلا مقعد."
+        "es": "Después de llenar bolsas de 8, mira si falta algún panecillo.",
+        "va": "Després d'omplir bosses de 8, mira si falta algun panet.",
+        "en": "Once you have counted full bags of 8, see whether any rolls are still missing.",
+        "fr": "Après avoir compté des sachets de 8, regarde s'il manque encore des petits pains.",
+        "ar": "بعد حساب أكياس من 8، لننظر هل ينقصنا رغيف ما."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "(30 - 2) : 4 + 1",
-        "resultado": 8,
+        "operacion": "(45 - 5) : 8 + 1",
+        "resultado": 6,
         "unidad": "unidades",
         "texto": {
-          "es": "8 coches: con 7 quedarían 2 personas sin sitio.",
-          "va": "8 cotxes: amb 7 quedarien 2 persones sense lloc.",
-          "en": "8 cars: with 7, 2 people would be left without a seat.",
-          "fr": "8 voitures : avec 7, 2 personnes resteraient sans place.",
-          "ar": "8 سيارات: فمع 7 يبقى شخصان بلا مقعد."
+          "es": "6 bolsas: con 5 solo habría 40 panecillos.",
+          "va": "6 bosses: amb 5 només n'hi hauria 40 panets.",
+          "en": "6 bags: with 5 there would only be 40 rolls.",
+          "fr": "6 sachets : avec 5, il n'y aurait que 40 petits pains.",
+          "ar": "6 أكياس: فـ5 أكياس فيها 40 رغيفًا فقط."
         }
       },
       "inventala": {
@@ -327,19 +327,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "31738b3aa1d1"
+        "huella": "1a1837042a6c"
       },
       "en": {
         "estado": "automatica",
-        "huella": "31738b3aa1d1"
+        "huella": "1a1837042a6c"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "31738b3aa1d1"
+        "huella": "1a1837042a6c"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "31738b3aa1d1"
+        "huella": "1a1837042a6c"
       }
     }
   }

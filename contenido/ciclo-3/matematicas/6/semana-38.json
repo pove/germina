@@ -245,38 +245,38 @@
       "recupera": 27,
       "tipoProblema": "medida",
       "texto": {
-        "es": "Para recordar: una caja mide 5 cm de largo, 4 cm de ancho y 3 cm de alto. ¿Cuántos cubos de 1 cm caben dentro?",
-        "va": "Per a recordar: una caixa fa 5 cm de llarg, 4 cm d'ample i 3 cm d'alt. Quants cubs d'1 cm caben dins?",
-        "en": "Let's remember: a box is 5 cm long, 4 cm wide and 3 cm high. How many 1 cm cubes fit inside?",
-        "fr": "Pour se souvenir : une boîte mesure 5 cm de long, 4 cm de large et 3 cm de haut. Combien de cubes de 1 cm y tiennent ?",
-        "ar": "لنتذكّر: علبة طولها 5 سم وعرضها 4 سم وارتفاعها 3 سم. كم مكعبًا ضلعه 1 سم يتسع داخلها؟"
+        "es": "Para recordar: la zona de carga de una furgoneta mide 3 m de largo, 2 m de ancho y 1,5 m de alto. ¿Cuántos metros cúbicos caben?",
+        "va": "Per a recordar: la zona de càrrega d'una furgoneta fa 3 m de llarg, 2 m d'ample i 1,5 m d'alt. Quants metres cúbics hi caben?",
+        "en": "Let's remember: the back of a van is 3 m long, 2 m wide and 1,5 m high inside. How many cubic metres does it hold?",
+        "fr": "Pour se souvenir : l'espace de chargement d'une camionnette mesure 3 m de long, 2 m de large et 1,5 m de haut. Combien de mètres cubes contient-il ?",
+        "ar": "لنتذكّر: مساحة التحميل في شاحنة صغيرة طولها 3 م وعرضها 2 م وارتفاعها 1,5 م. كم مترًا مكعّبًا تتسع؟"
       },
       "pista": {
-        "es": "Piensa en una capa del fondo. ¿Cuántas capas iguales entran?",
-        "va": "Pensa en una capa del fons. Quantes capes iguals hi entren?",
-        "en": "Picture one layer at the bottom. How many equal layers go in?",
-        "fr": "Imagine une couche au fond. Combien de couches pareilles peut-on empiler ?",
-        "ar": "لنتخيّل طبقة في القاع. كم طبقة مماثلة تتسع؟"
+        "es": "Piensa en una capa de 1 m de alto. ¿Qué parte de otra capa queda encima?",
+        "va": "Pensa en una capa d'1 m d'alt. Quina part d'una altra capa queda damunt?",
+        "en": "Think of a layer 1 m high. How much of another layer fits on top?",
+        "fr": "Pense à une couche de 1 m de haut. Quelle partie d'une autre couche reste-t-il au-dessus ?",
+        "ar": "لنفكّر في طبقة ارتفاعها 1 م. أي جزء من طبقة أخرى يبقى فوقها؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "5 × 4 × 3",
-        "resultado": 60,
-        "unidad": "unidades",
+        "operacion": "3 × 2 × 1,5",
+        "resultado": 9,
+        "unidad": "m3",
         "texto": {
-          "es": "Caben 60 cubos: su volumen es de 60 cm³.",
-          "va": "Caben 60 cubs: el seu volum és de 60 cm³.",
-          "en": "60 cubes fit: its volume is 60 cm³.",
-          "fr": "Il y tient 60 cubes : son volume est de 60 cm³.",
-          "ar": "يتسع لها 60 مكعبًا: حجمها 60 سم³."
+          "es": "Caben 9 m³.",
+          "va": "Hi caben 9 m³.",
+          "en": "It holds 9 m³.",
+          "fr": "Il contient 9 m³.",
+          "ar": "تتسع لـ9 م³."
         }
       },
       "inventala": {
-        "es": "Mide una caja de casa y pregunta cuántos cubos de 1 cm caben.",
-        "va": "Mesura una caixa de casa i pregunta quants cubs d'1 cm caben.",
-        "en": "Measure a box at home and ask how many 1 cm cubes fit.",
-        "fr": "Mesure une boîte de la maison et demande combien de cubes de 1 cm y tiennent.",
-        "ar": "لنقِس علبة في البيت ونسأل كم مكعبًا ضلعه 1 سم يتسع فيها."
+        "es": "Inventa tú una con un armario: estima primero sus medidas.",
+        "va": "Inventa'n tu una amb un armari: estima primer les mesures.",
+        "en": "Make one up with a wardrobe: estimate its measurements first.",
+        "fr": "Invente une question avec une armoire : estime d'abord ses dimensions.",
+        "ar": "لنخترع مسألة عن خزانة: نقدّر أبعادها أولًا."
       }
     },
     {
@@ -316,19 +316,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "a620e3462c83"
+        "huella": "24e8aa6e219b"
       },
       "en": {
         "estado": "automatica",
-        "huella": "a620e3462c83"
+        "huella": "24e8aa6e219b"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "a620e3462c83"
+        "huella": "24e8aa6e219b"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "a620e3462c83"
+        "huella": "24e8aa6e219b"
       }
     }
   }

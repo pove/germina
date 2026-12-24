@@ -250,30 +250,30 @@
       "recupera": 19,
       "tipoProblema": "porcentaje",
       "texto": {
-        "es": "Para recordar: una mochila cuesta 40 € y tiene un {{15 %}} de descuento. ¿Cuánto cuesta ahora?",
-        "va": "Per a recordar: una motxilla costa 40 € i té un {{15 %}} de descompte (descuento). Quant costa ara?",
-        "en": "Let's remember: a backpack costs 40 € and has a {{15 %}} discount (descuento). How much does it cost now?",
-        "fr": "Pour se souvenir : un sac à dos coûte 40 € et il y a {{15 %}} de réduction (descuento). Combien coûte-t-il maintenant ?",
-        "ar": "لنتذكّر: حقيبة ظهر ثمنها 40 € وعليها تخفيض (descuento) قدره {{15 %}}. كم ثمنها الآن؟"
+        "es": "Para recordar: una tienda de campaña cuesta 120 € y tiene un {{30 %}} de descuento. ¿Cuánto cuesta ahora?",
+        "va": "Per a recordar: una tenda de campanya costa 120 € i té un {{30 %}} de descompte (descuento). Quant costa ara?",
+        "en": "Let's remember: a tent costs 120 € and has a {{30 %}} discount (descuento). How much does it cost now?",
+        "fr": "Pour se souvenir : une tente coûte 120 € et il y a {{30 %}} de réduction (descuento). Combien coûte-t-elle maintenant ?",
+        "ar": "لنتذكّر: خيمة ثمنها 120 € وعليها تخفيض (descuento) قدره {{30 %}}. كم ثمنها الآن؟"
       },
       "pista": {
-        "es": "Calcula primero el {{10 %}} y la mitad de ese trozo. ¿Qué haces después con el precio?",
-        "va": "Calcula primer el {{10 %}} i la meitat d'eixe tros. Què fas després amb el preu?",
-        "en": "First work out {{10 %}} and half of that. What do you then do with the price?",
-        "fr": "Calcule d'abord {{10 %}} puis la moitié de cette part. Que fais-tu ensuite avec le prix ?",
-        "ar": "لنحسب أولًا {{10 %}} ثم نصف ذلك. ماذا نفعل بعدها بالثمن؟"
+        "es": "Calcula primero el {{10 %}}. ¿Cuántas veces lo necesitas? ¿Qué haces después con el precio?",
+        "va": "Calcula primer el {{10 %}}. Quantes vegades el necessites? Què fas després amb el preu?",
+        "en": "Work out {{10 %}} first. How many times do you need it? What do you do with the price next?",
+        "fr": "Calcule d'abord {{10 %}}. Combien de fois en as-tu besoin ? Que fais-tu ensuite avec le prix ?",
+        "ar": "لنحسب أولًا {{10 %}}. كم مرة نحتاجها؟ وماذا نفعل بعد ذلك بالثمن؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "40 - 15 % × 40",
-        "resultado": 34,
+        "operacion": "120 - 30 % × 120",
+        "resultado": 84,
         "unidad": "euros",
         "texto": {
-          "es": "Cuesta 34 €.",
-          "va": "Costa 34 €.",
-          "en": "It costs 34 €.",
-          "fr": "Il coûte 34 €.",
-          "ar": "ثمنها 34 €."
+          "es": "Cuesta 84 €.",
+          "va": "Costa 84 €.",
+          "en": "It costs 84 €.",
+          "fr": "Elle coûte 84 €.",
+          "ar": "ثمنها 84 €."
         }
       },
       "inventala": {
@@ -321,19 +321,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "1f1f6b869cf5"
+        "huella": "094296f136ea"
       },
       "en": {
         "estado": "automatica",
-        "huella": "1f1f6b869cf5"
+        "huella": "094296f136ea"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "1f1f6b869cf5"
+        "huella": "094296f136ea"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "1f1f6b869cf5"
+        "huella": "094296f136ea"
       }
     }
   }

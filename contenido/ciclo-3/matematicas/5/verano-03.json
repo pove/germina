@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.v03",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "verano": 3,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Fracciones que se beben",
+    "va": "Fraccions que es beuen",
+    "en": "Fractions you can drink",
+    "fr": "Des fractions à boire",
+    "ar": "كسور تُشرَب"
+  },
+  "objetivo": {
+    "es": "En verano, preparar bebidas midiendo en cuartos de vaso ayuda a tener a mano las fracciones: juntar trozos iguales y ver que {{2/4}} es lo mismo que {{1/2}}.",
+    "va": "A l'estiu, preparar begudes mesurant en quarts (cuartos) de got ajuda a tindre a mà les fraccions (fracciones): ajuntar trossos iguals i veure que {{2/4}} és el mateix que {{1/2}}.",
+    "en": "In summer, making drinks by measuring in quarters (cuartos) of a glass keeps fractions (fracciones) fresh: putting equal parts together and seeing that {{2/4}} is the same as {{1/2}}.",
+    "fr": "En été, préparer des boissons en mesurant en quarts (cuartos) de verre aide à garder les fractions (fracciones) en tête : réunir des parts égales et voir que {{2/4}}, c'est pareil que {{1/2}}.",
+    "ar": "في الصيف، يساعد تحضير المشروبات بالقياس بأرباع (cuartos) الكأس على تذكّر الكسور (fracciones): جمع الأجزاء المتساوية، وملاحظة أن {{2/4}} هو نفسه {{1/2}}."
+  },
+  "comoAyudar": {
+    "es": "Antes de echar el líquido, preguntad «¿hasta dónde crees que llegará?». Luego dejad que lo compruebe y explique lo que ha visto.",
+    "va": "Abans de tirar el líquid, pregunteu «fins on creus que arribarà?». Després deixeu que ho comprove i explique el que ha vist.",
+    "en": "Before pouring, ask “How far up do you think it will reach?”. Then let them check it and explain what they saw.",
+    "fr": "Avant de verser, demandez « jusqu'où penses-tu que ça arrivera ? ». Laissez ensuite votre enfant vérifier et expliquer ce qu'il ou elle a vu.",
+    "ar": "قبل سكب السائل، اسألوا: «إلى أين سيصل في رأيكم؟». ثم دعوهم يتحقّقون ويشرحون ما رأوه."
+  },
+  "saberes": [
+    "matematicas.fracciones.equivalentes",
+    "matematicas.fracciones.suma-resta-fracciones"
+  ],
+  "criterios": [
+    "matematicas.c3.5.1",
+    "matematicas.c3.3.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La bebida de los cuartos",
+      "va": "La beguda dels quarts",
+      "en": "The quarters drink",
+      "fr": "La boisson des quarts",
+      "ar": "مشروب الأرباع"
+    },
+    "material": [
+      {
+        "es": "Un vaso de paredes rectas y transparente",
+        "va": "Un got de parets rectes i transparent",
+        "en": "A clear glass with straight sides",
+        "fr": "Un verre transparent aux bords droits",
+        "ar": "كأس شفافة ذات جوانب مستقيمة"
+      },
+      {
+        "es": "Una regla, cinta adhesiva y un rotulador",
+        "va": "Un regle, cinta adhesiva i un retolador",
+        "en": "A ruler, sticky tape and a marker pen",
+        "fr": "Une règle, du ruban adhésif et un feutre",
+        "ar": "مسطرة وشريط لاصق وقلم تلوين"
+      },
+      {
+        "es": "Agua y un poco de zumo (o agua con color)",
+        "va": "Aigua i un poc de suc (o aigua amb color)",
+        "en": "Water and a little juice (or coloured water)",
+        "fr": "De l'eau et un peu de jus (ou de l'eau colorée)",
+        "ar": "ماء وقليل من العصير (أو ماء ملوّن)"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "regla",
+        "texto": {
+          "es": "Pegad una tira de cinta por fuera del vaso, de abajo arriba. Medid la altura hasta donde queréis llenarlo y marcad cuatro partes iguales.",
+          "va": "Apegueu una tira de cinta per fora del got, de baix a dalt. Mesureu l'altura fins on voleu omplir-lo i marqueu quatre parts iguals.",
+          "en": "Stick a strip of tape up the outside of the glass. Measure the height you want to fill to and mark four equal parts.",
+          "fr": "Collez une bande de ruban à l'extérieur du verre, de bas en haut. Mesurez la hauteur à remplir et marquez quatre parts égales.",
+          "ar": "ألصقوا شريطًا على الكأس من الخارج، من الأسفل إلى الأعلى. قيسوا الارتفاع الذي تريدون ملأه وقسّموه إلى أربعة أجزاء متساوية."
+        }
+      },
+      {
+        "pictograma": "vaso",
+        "texto": {
+          "es": "Echad {{1/4}} de zumo. Antes de añadir {{2/4}} de agua, señalad con el dedo hasta dónde llegará. Echadla y decid qué fracción está llena.",
+          "va": "Tireu {{1/4}} de suc. Abans d'afegir {{2/4}} d'aigua, assenyaleu amb el dit fins on arribarà. Tireu-la i digueu quina fracció està plena.",
+          "en": "Pour in {{1/4}} of juice. Before adding {{2/4}} of water, point to where it will reach. Pour it and say what fraction is full.",
+          "fr": "Versez {{1/4}} de jus. Avant d'ajouter {{2/4}} d'eau, montrez du doigt jusqu'où cela arrivera. Versez et dites quelle fraction est remplie.",
+          "ar": "اسكبوا {{1/4}} من العصير. قبل إضافة {{2/4}} من الماء، أشيروا بالإصبع إلى المكان الذي سيصل إليه. اسكبوه وقولوا أي كسر من الكأس امتلأ."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Dibujad el vaso dos veces: uno partido en 4 y otro en 2. Coloread {{2/4}} y {{1/2}}. ¿Qué veis?",
+          "va": "Dibuixeu el got dos vegades: un partit en 4 i un altre en 2. Pinteu {{2/4}} i {{1/2}}. Què veieu?",
+          "en": "Draw the glass twice: one split into 4 and one into 2. Colour in {{2/4}} and {{1/2}}. What do you see?",
+          "fr": "Dessinez le verre deux fois : l'un partagé en 4, l'autre en 2. Coloriez {{2/4}} et {{1/2}}. Que voyez-vous ?",
+          "ar": "ارسموا الكأس مرتين: واحدة مقسّمة إلى 4 والأخرى إلى 2. لوّنوا {{2/4}} و{{1/2}}. ماذا تلاحظون؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Cada persona inventa su mezcla en cuartos para que el vaso quede justo lleno, y la escribe como una suma de fracciones.",
+          "va": "Cada persona inventa la seua mescla en quarts perquè el got quede just ple, i l'escriu com una suma de fraccions.",
+          "en": "Each person invents their own mix in quarters that fills the glass exactly, and writes it as an addition of fractions.",
+          "fr": "Chaque personne invente son mélange en quarts pour remplir le verre tout juste, et l'écrit comme une addition de fractions.",
+          "ar": "يبتكر كل شخص خليطه بالأرباع بحيث تمتلئ الكأس تمامًا، ويكتبه في صورة جمع كسور."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad solo agua y llenad el vaso de cuarto en cuarto, diciendo cada vez cuánto lleva.",
+      "va": "Feu servir només aigua i ompliu el got de quart en quart, dient cada vegada quant en porta.",
+      "en": "Use only water and fill the glass one quarter at a time, saying how much is in it each time.",
+      "fr": "N'utilisez que de l'eau et remplissez le verre quart par quart, en disant à chaque fois combien il y en a.",
+      "ar": "استعملوا الماء فقط واملؤوا الكأس ربعًا بعد ربع، وقولوا في كل مرة كم فيها."
+    },
+    "masDificil": {
+      "es": "Partid cada cuarto por la mitad. ¿Cuántos octavos son {{1/4}}? ¿Y {{3/4}}?",
+      "va": "Partiu cada quart per la meitat. Quants huitens són {{1/4}}? I {{3/4}}?",
+      "en": "Cut each quarter in half. How many eighths make {{1/4}}? And {{3/4}}?",
+      "fr": "Partagez chaque quart en deux. Combien de huitièmes font {{1/4}} ? Et {{3/4}} ?",
+      "ar": "قسّموا كل ربع إلى نصفين. كم ثُمنًا في {{1/4}}؟ وكم في {{3/4}}؟"
+    },
+    "paraQueSirve": {
+      "es": "Ver el líquido subir ayuda a entender que las fracciones son cantidades: se juntan cuando los trozos son iguales y un mismo trozo puede tener dos nombres.",
+      "va": "Vore pujar el líquid ajuda a entendre que les fraccions són quantitats: s'ajunten quan els trossos són iguals i un mateix tros pot tindre dos noms.",
+      "en": "Watching the liquid rise helps to see that fractions are amounts: they add up when the parts are equal, and the same part can have two names.",
+      "fr": "Voir le liquide monter aide à comprendre que les fractions sont des quantités : on les réunit quand les parts sont égales, et une même part peut avoir deux noms.",
+      "ar": "رؤية السائل وهو يرتفع تساعد على فهم أن الكسور كميات: نجمعها حين تكون الأجزاء متساوية، وقد يكون للجزء نفسه اسمان."
+    },
+    "aviso": {
+      "es": "Trabajad en la cocina con una persona adulta y cuidado con el vaso de cristal.",
+      "va": "Treballeu en la cuina amb una persona adulta i compte amb el got de vidre.",
+      "en": "Work in the kitchen with an adult and take care with the glass.",
+      "fr": "Travaillez à la cuisine avec une personne adulte et attention au verre.",
+      "ar": "اعملوا في المطبخ مع شخص بالغ، وانتبهوا للكأس الزجاجية."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En un vaso hay {{3/8}} de limón exprimido con azúcar. Añades {{4/8}} de agua. ¿Qué fracción del vaso está llena?",
+        "va": "En un got hi ha {{3/8}} de llima esprémuda amb sucre. Afigs {{4/8}} d'aigua. Quina fracció del got està plena?",
+        "en": "A glass has {{3/8}} of squeezed lemon with sugar. You add {{4/8}} of water. What fraction of the glass is full?",
+        "fr": "Un verre contient {{3/8}} de citron pressé avec du sucre. Tu ajoutes {{4/8}} d'eau. Quelle fraction du verre est remplie ?",
+        "ar": "في كأس {{3/8}} من عصير الليمون بالسكر. تضيفون {{4/8}} من الماء. أي كسر من الكأس امتلأ؟"
+      },
+      "pista": {
+        "es": "Los trozos son del mismo tamaño: cuenta cuántos octavos hay en total.",
+        "va": "Els trossos són de la mateixa grandària: compta quants huitens hi ha en total.",
+        "en": "The parts are the same size: count how many eighths there are altogether.",
+        "fr": "Les parts ont la même taille : compte combien il y a de huitièmes en tout.",
+        "ar": "الأجزاء متساوية: لنعدّ كم ثُمنًا في المجموع."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/8 + 4/8",
+        "resultado": "7/8",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Están llenos {{7/8}} del vaso.",
+          "va": "Estan plens {{7/8}} del got.",
+          "en": "{{7/8}} of the glass is full.",
+          "fr": "{{7/8}} du verre sont remplis.",
+          "ar": "امتلأ {{7/8}} من الكأس."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una mezcla en octavos con tres ingredientes que llene el vaso.",
+        "va": "Inventa tu una mescla en huitens amb tres ingredients que òmpliga el got.",
+        "en": "Make up a mix in eighths with three ingredients that fills the glass.",
+        "fr": "Invente un mélange en huitièmes avec trois ingrédients qui remplit le verre.",
+        "ar": "لنخترع خليطًا بالأثمان من ثلاثة مكوّنات يملأ الكأس."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Un vaso tiene 8 rayas iguales, de abajo arriba. ¿Hasta qué raya lo llenas para tener {{3/4}} de vaso?",
+        "va": "Un got té 8 ratlles iguals, de baix a dalt. Fins a quina ratlla l'ompls per a tindre {{3/4}} de got?",
+        "en": "A glass has 8 equally spaced marks from bottom to top. Which mark do you fill it to for {{3/4}} of a glass?",
+        "fr": "Un verre a 8 traits régulièrement espacés, de bas en haut. Jusqu'à quel trait le remplis-tu pour avoir {{3/4}} de verre ?",
+        "ar": "على كأس 8 علامات متساوية التباعد من الأسفل إلى الأعلى. إلى أي علامة نملؤها لنحصل على {{3/4}} الكأس؟"
+      },
+      "pista": {
+        "es": "¿Cuántas rayas son {{1/4}} del vaso?",
+        "va": "Quantes ratlles són {{1/4}} del got?",
+        "en": "How many marks make {{1/4}} of the glass?",
+        "fr": "Combien de traits font {{1/4}} du verre ?",
+        "ar": "كم علامة تساوي {{1/4}} الكأس؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/4 × 8",
+        "resultado": 6,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hasta la sexta raya: {{3/4 = 6/8}}.",
+          "va": "Fins a la sisena ratlla: {{3/4 = 6/8}}.",
+          "en": "Up to the sixth mark: {{3/4 = 6/8}}.",
+          "fr": "Jusqu'au sixième trait : {{3/4 = 6/8}}.",
+          "ar": "إلى العلامة السادسة: {{3/4 = 6/8}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un vaso de 12 rayas y otra fracción.",
+        "va": "Inventa'n tu una amb un got de 12 ratlles i una altra fracció.",
+        "en": "Make one up with a glass with 12 marks and another fraction.",
+        "fr": "Invente une question avec un verre à 12 traits et une autre fraction.",
+        "ar": "لنخترع مسألة بكأس عليها 12 علامة وكسر آخر."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Una jarra está llena hasta {{5/8}}. Echas {{2/8}} más. ¿Qué fracción falta para llenarla del todo?",
+        "va": "Una gerra està plena fins a {{5/8}}. Hi tires {{2/8}} més. Quina fracció falta per a omplir-la del tot?",
+        "en": "A jug is {{5/8}} full. You pour in {{2/8}} more. What fraction is needed to fill it completely?",
+        "fr": "Une carafe est remplie aux {{5/8}}. Tu verses encore {{2/8}}. Quelle fraction manque-t-il pour la remplir ?",
+        "ar": "إبريق ممتلئ إلى {{5/8}}. تسكبون {{2/8}} أخرى. ما الكسر الناقص ليمتلئ تمامًا؟"
+      },
+      "pista": {
+        "es": "La jarra llena son {{8/8}}.",
+        "va": "La gerra plena són {{8/8}}.",
+        "en": "The full jug is {{8/8}}.",
+        "fr": "La carafe pleine, c'est {{8/8}}.",
+        "ar": "الإبريق الممتلئ هو {{8/8}}."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "8/8 - 5/8 - 2/8",
+        "resultado": "1/8",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Falta {{1/8}} de jarra.",
+          "va": "Falta {{1/8}} de gerra.",
+          "en": "{{1/8}} of the jug is needed.",
+          "fr": "Il manque {{1/8}} de la carafe.",
+          "ar": "ينقص {{1/8}} من الإبريق."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que se beba una parte y haga falta saber cuánto queda.",
+        "va": "Inventa'n tu una en què es bega una part i es vulga saber quant en queda.",
+        "en": "Make one up where some is drunk and you want to know how much is left.",
+        "fr": "Invente une question où l'on boit une partie et où l'on cherche ce qui reste.",
+        "ar": "لنخترع مسألة يُشرب فيها جزء ونريد معرفة ما تبقّى."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 30,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: un parterre triangular tiene 6 m de base y 3 m de altura. ¿Cuál es su área?",
+        "va": "Per a recordar: un parterre triangular té 6 m de base i 3 m d'altura. Quina és la seua àrea?",
+        "en": "Let's remember: a triangular flower bed has a base of 6 m and a height of 3 m. What is its area?",
+        "fr": "Pour se souvenir : un massif de fleurs triangulaire a une base de 6 m et une hauteur de 3 m. Quelle est son aire ?",
+        "ar": "لنتذكّر: حوض زهور مثلث الشكل قاعدته 6 m وارتفاعه 3 m. ما مساحته؟"
+      },
+      "pista": {
+        "es": "Dibuja el rectángulo de 6 m por 3 m que lo rodea. ¿Qué parte ocupa el triángulo?",
+        "va": "Dibuixa el rectangle de 6 m per 3 m que l'envolta. Quina part n'ocupa el triangle?",
+        "en": "Draw the 6 m by 3 m rectangle around it. How much of it does the triangle take up?",
+        "fr": "Dessine le rectangle de 6 m sur 3 m qui l'entoure. Quelle partie le triangle occupe-t-il ?",
+        "ar": "لنرسم المستطيل الذي يحيط به، 6 m في 3 m. أي جزء منه يشغل المثلث؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 × 3 : 2",
+        "resultado": 9,
+        "unidad": "m2",
+        "texto": {
+          "es": "Su área es de 9 m².",
+          "va": "La seua àrea és de 9 m².",
+          "en": "Its area is 9 m².",
+          "fr": "Son aire est de 9 m².",
+          "ar": "مساحته 9 m²."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un triángulo que encuentres en casa.",
+        "va": "Inventa'n tu una amb un triangle que trobes a casa.",
+        "en": "Make one up with a triangle you find at home.",
+        "fr": "Invente une question avec un triangle que tu trouves à la maison.",
+        "ar": "لنخترع مسألة عن مثلث نجده في البيت."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que {{2/4}} de un vaso es más que {{1/2}} porque sus números son mayores. ¿Qué le dirías? Convéncele con un dibujo.",
+        "va": "Algú diu que {{2/4}} d'un got és més que {{1/2}} perquè els seus nombres són majors. Què li diries? Convenç-lo o convenç-la amb un dibuix.",
+        "en": "Someone says {{2/4}} of a glass is more than {{1/2}} because its numbers are bigger. What would you tell them? Convince them with a drawing.",
+        "fr": "Quelqu'un dit que {{2/4}} d'un verre, c'est plus que {{1/2}} parce que les nombres sont plus grands. Que lui dirais-tu ? Convaincs cette personne avec un dessin.",
+        "ar": "يقول شخص إن {{2/4}} الكأس أكثر من {{1/2}} لأن أرقامه أكبر. ماذا تقولون له؟ أقنعوه برسم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «Dibuja dos vasos iguales, uno al lado del otro».",
+        "va": "Si no sap per on començar: «Dibuixa dos gots iguals, un al costat de l'altre».",
+        "en": "If they don't know where to start: “Draw two identical glasses side by side”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Dessine deux verres identiques côte à côte ».",
+        "ar": "إذا صعُبت البداية، قولوا: «لنرسم كأسين متماثلتين جنبًا إلى جنب»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si muestra que al partir en más trozos, cada trozo es más pequeño. Podéis preguntar: «¿Qué otra fracción llena lo mismo?».",
+          "va": "Val si mostra que en partir en més trossos, cada tros és més xicotet. Podeu preguntar: «Quina altra fracció ompli el mateix?».",
+          "en": "It works if they show that with more parts, each part is smaller. You can ask: “What other fraction fills the same amount?”.",
+          "fr": "L'idée y est si votre enfant montre qu'avec plus de parts, chaque part est plus petite. Vous pouvez demander : « Quelle autre fraction remplit autant ? ».",
+          "ar": "يكفي أن يُبيَّن أنه كلما زادت الأجزاء صغر كل جزء. ويمكنكم أن تسألوا: «ما الكسر الآخر الذي يملأ المقدار نفسه؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "5016c105011a"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "5016c105011a"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "5016c105011a"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "5016c105011a"
+      }
+    }
+  }
+}

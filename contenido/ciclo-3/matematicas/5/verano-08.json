@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.v08",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "verano": 8,
+  "tipo": "verano",
+  "titulo": {
+    "es": "El calor en números",
+    "va": "La calor en nombres",
+    "en": "The heat in numbers",
+    "fr": "La chaleur en chiffres",
+    "ar": "الحرّ بالأرقام"
+  },
+  "objetivo": {
+    "es": "En verano, las temperaturas de cinco días dan para dibujar un gráfico de líneas, buscar la media igualando columnas y contar qué se ve.",
+    "va": "A l'estiu, les temperatures de cinc dies donen per a dibuixar un gràfic de línies (gráfico de líneas), buscar la mitjana (media) igualant columnes i contar què es veu.",
+    "en": "In summer, five days of temperatures are enough to draw a line graph (gráfico de líneas), find the mean (media) by levelling columns and say what they show.",
+    "fr": "En été, cinq jours de températures suffisent pour tracer un graphique en courbe (gráfico de líneas), trouver la moyenne (media) en égalisant des colonnes et dire ce qu'on voit.",
+    "ar": "في الصيف، تكفي درجات حرارة خمسة أيام لرسم مخطّط خطّي (gráfico de líneas)، وإيجاد المتوسّط (media) بتسوية الأعمدة، ووصف ما نلاحظه."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿qué día te parece el más normal?» antes de calcular nada. Después dejad que compare su idea con la media.",
+    "va": "Pregunteu «quin dia et pareix el més normal?» abans de calcular res. Després deixeu que compare la seua idea amb la mitjana.",
+    "en": "Ask “Which day seems the most typical to you?” before working anything out. Then let them compare their idea with the mean.",
+    "fr": "Demandez « quel jour te paraît le plus ordinaire ? » avant tout calcul. Laissez ensuite votre enfant comparer son idée avec la moyenne.",
+    "ar": "اسألوا «أي يوم يبدو لكم الأكثر اعتيادًا؟» قبل أي حساب. ثم دعوهم يقارنون فكرتهم بالمتوسّط."
+  },
+  "saberes": [
+    "matematicas.datos.medidas-centrales",
+    "matematicas.datos.interpretacion"
+  ],
+  "criterios": [
+    "matematicas.c3.3.2",
+    "matematicas.c3.6.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Cinco días de calor",
+      "va": "Cinc dies de calor",
+      "en": "Five hot days",
+      "fr": "Cinq jours de chaleur",
+      "ar": "خمسة أيام حارّة"
+    },
+    "material": [
+      {
+        "es": "Las temperaturas máximas de cinco días (del parte del tiempo, o inventadas)",
+        "va": "Les temperatures màximes de cinc dies (de la informació del temps, o inventades)",
+        "en": "The highest temperature of five days (from the weather forecast, or made up)",
+        "fr": "Les températures maximales de cinq jours (de la météo, ou inventées)",
+        "ar": "درجات الحرارة القصوى لخمسة أيام (من نشرة الطقس أو متخيَّلة)"
+      },
+      {
+        "es": "Papel de cuadritos",
+        "va": "Paper de quadrets",
+        "en": "Squared paper",
+        "fr": "Du papier quadrillé",
+        "ar": "ورق مربّعات"
+      },
+      {
+        "es": "Lápiz y dos colores",
+        "va": "Llapis i dos colors",
+        "en": "A pencil and two colours",
+        "fr": "Un crayon et deux couleurs",
+        "ar": "قلم رصاص ولونان"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "termometro",
+        "texto": {
+          "es": "Conseguid cinco máximas y escribidlas con su día. Sin calcular, cada persona dice una temperatura que resuma los cinco días.",
+          "va": "Aconseguiu cinc màximes i escriviu-les amb el seu dia. Sense calcular, cada persona diu una temperatura que resumisca els cinc dies.",
+          "en": "Get five daily highs and write each with its day. Without calculating, each person says one temperature that sums up the five days.",
+          "fr": "Réunissez cinq maximales et notez le jour de chacune. Sans calculer, chaque personne propose une température qui résume les cinq jours.",
+          "ar": "اجمعوا خمس درجات قصوى واكتبوا يوم كل منها. ودون حساب، يقترح كل شخص درجة تلخّص الأيام الخمسة."
+        }
+      },
+      {
+        "pictograma": "ejes",
+        "texto": {
+          "es": "Dibujad dos ejes: abajo los días y a un lado los grados. Marcad un punto por día y unidlos. ¿Cuándo sube y cuándo baja?",
+          "va": "Dibuixeu dos eixos: baix els dies i a un costat els graus. Marqueu un punt per dia i uniu-los. Quan puja i quan baixa?",
+          "en": "Draw two axes: days along the bottom and degrees up the side. Mark a point for each day and join them. When does it rise and fall?",
+          "fr": "Tracez deux axes : les jours en bas et les degrés sur le côté. Marquez un point par jour et reliez-les. Quand ça monte, quand ça descend ?",
+          "ar": "ارسموا محورين: الأيام في الأسفل والدرجات على الجانب. ضعوا نقطة لكل يوم وصِلوا بينها. متى ترتفع ومتى تنخفض؟"
+        }
+      },
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Haced una columna de cuadritos por día, solo con los grados que pasan de la más baja. Pasad cuadritos de las altas a las bajas hasta igualarlas.",
+          "va": "Feu una columna de quadrets per dia, només amb els graus que passen de la més baixa. Passeu quadrets de les altes a les baixes fins a igualar-les.",
+          "en": "Make a column of squares for each day, showing only the degrees above the lowest one. Move squares from tall columns to short ones until they are level.",
+          "fr": "Faites une colonne de carreaux par jour, avec seulement les degrés au-dessus de la plus basse. Déplacez des carreaux des hautes vers les basses jusqu'à égalité.",
+          "ar": "ارسموا لكل يوم عمودًا من المربّعات بالدرجات الزائدة على أدنى قيمة فقط. انقلوا مربّعات من الأعمدة العالية إلى المنخفضة حتى تتساوى."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Sumad esa altura a la temperatura más baja: esa es la media. Si han sobrado cuadritos, la media es un poco más. ¿Se parece a vuestra idea del principio?",
+          "va": "Sumeu eixa altura a la temperatura més baixa: eixa és la mitjana. Si han sobrat quadrets, la mitjana és una mica més. S'assembla a la vostra idea del principi?",
+          "en": "Add that height to the lowest temperature: that is the mean. If some squares were left over, the mean is a little more. Is it close to your first idea?",
+          "fr": "Ajoutez cette hauteur à la température la plus basse : c'est la moyenne. S'il est resté des carreaux, la moyenne est un peu plus grande. Ressemble-t-elle à votre idée du début ?",
+          "ar": "أضيفوا هذا الارتفاع إلى أدنى درجة: هذا هو المتوسّط. وإذا بقيت مربّعات، فالمتوسّط أكبر قليلًا. هل يقترب من فكرتكم الأولى؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad tres días con temperaturas cercanas, como 30, 31 y 32.",
+      "va": "Feu servir tres dies amb temperatures pròximes, com 30, 31 i 32.",
+      "en": "Use three days with temperatures that are close together, such as 30, 31 and 32.",
+      "fr": "Prenez trois jours aux températures proches, comme 30, 31 et 32.",
+      "ar": "استعملوا ثلاثة أيام بدرجات متقاربة، مثل 30 و31 و32."
+    },
+    "masDificil": {
+      "es": "Inventad cinco temperaturas distintas cuya media sea exactamente 30. ¿Hay más de una manera?",
+      "va": "Inventeu cinc temperatures diferents amb una mitjana exactament de 30. Hi ha més d'una manera?",
+      "en": "Make up five different temperatures whose mean is exactly 30. Is there more than one way?",
+      "fr": "Inventez cinq températures différentes dont la moyenne est exactement 30. Y a-t-il plusieurs façons ?",
+      "ar": "ابتكروا خمس درجات مختلفة متوسّطها 30 تمامًا. هل هناك أكثر من طريقة؟"
+    },
+    "paraQueSirve": {
+      "es": "Las noticias hablan de medias y enseñan gráficos. Hacer uno con las manos ayuda a entender qué resume la media y qué se queda sin contar.",
+      "va": "Les notícies parlen de mitjanes i ensenyen gràfics. Fer-ne un amb les mans ajuda a entendre què resumix la mitjana i què es queda sense contar.",
+      "en": "The news talks about averages and shows graphs. Making one by hand helps to see what the mean sums up and what it leaves out.",
+      "fr": "Les informations parlent de moyennes et montrent des graphiques. En faire un à la main aide à comprendre ce que résume la moyenne et ce qu'elle laisse de côté.",
+      "ar": "تتحدّث الأخبار عن المتوسّطات وتعرض رسومًا بيانية. وصنع رسم بأيدينا يساعد على فهم ما يلخّصه المتوسّط وما يُغفله."
+    },
+    "aviso": {
+      "es": "El sol no se mira nunca. Si medís vosotros la temperatura, hacedlo a la sombra.",
+      "va": "El sol no es mira mai. Si mesureu vosaltres la temperatura, feu-ho a l'ombra.",
+      "en": "Never look at the sun. If you measure the temperature yourselves, do it in the shade.",
+      "fr": "On ne regarde jamais le soleil. Si vous mesurez la température, faites-le à l'ombre.",
+      "ar": "لا تنظروا إلى الشمس أبدًا. وإذا قستم الحرارة بأنفسكم، فليكن ذلك في الظل."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Las máximas de tres días fueron 28, 31 y 31 grados. Si las igualas, ¿cuál es la media?",
+        "va": "Les màximes de tres dies van ser 28, 31 i 31 graus. Si les iguales, quina és la mitjana?",
+        "en": "The highs on three days were 28, 31 and 31 degrees. If you level them out, what is the mean?",
+        "fr": "Les maximales de trois jours ont été de 28, 31 et 31 degrés. En les égalisant, quelle est la moyenne ?",
+        "ar": "كانت درجات الحرارة القصوى في ثلاثة أيام 28 و31 و31. إذا سوّيناها، فما المتوسّط؟"
+      },
+      "pista": {
+        "es": "Pasa grados de los días altos al bajo hasta que los tres tengan lo mismo.",
+        "va": "Passa graus dels dies alts al baix fins que els tres tinguen el mateix.",
+        "en": "Move degrees from the higher days to the lower one until all three have the same.",
+        "fr": "Fais passer des degrés des jours les plus chauds au plus frais jusqu'à égalité.",
+        "ar": "لننقل درجات من اليومين الأعلى إلى اليوم الأدنى حتى تتساوى الثلاثة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(28 + 31 + 31) : 3",
+        "resultado": 30,
+        "unidad": "grados",
+        "texto": {
+          "es": "La media es de 30 grados.",
+          "va": "La mitjana és de 30 graus.",
+          "en": "The mean is 30 degrees.",
+          "fr": "La moyenne est de 30 degrés.",
+          "ar": "المتوسّط 30 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tres temperaturas que tengan de media 25.",
+        "va": "Inventa'n tu una amb tres temperatures que tinguen de mitjana 25.",
+        "en": "Make one up with three temperatures whose mean is 25.",
+        "fr": "Invente une question avec trois températures dont la moyenne est 25.",
+        "ar": "لنخترع مسألة بثلاث درجات متوسّطها 25."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "El lunes la máxima fue de 34 grados y el jueves, de 27. ¿Cuántos grados más hizo el lunes?",
+        "va": "Dilluns la màxima va ser de 34 graus i dijous, de 27. Quants graus més va fer dilluns?",
+        "en": "On Monday the high was 34 degrees and on Thursday it was 27. How many degrees hotter was Monday?",
+        "fr": "Lundi, la maximale était de 34 degrés et jeudi, de 27. De combien de degrés faisait-il plus chaud lundi ?",
+        "ar": "كانت الحرارة القصوى يوم الإثنين 34 درجة ويوم الخميس 27. بكم درجة كان الإثنين أشدّ حرارة؟"
+      },
+      "pista": {
+        "es": "Cuenta hacia arriba desde 27: primero hasta 30.",
+        "va": "Compta cap amunt des de 27: primer fins a 30.",
+        "en": "Count up from 27: first to 30.",
+        "fr": "Compte en montant à partir de 27 : d'abord jusqu'à 30.",
+        "ar": "لنعدّ صعودًا من 27: أولًا حتى 30."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "34 - 27",
+        "resultado": 7,
+        "unidad": "grados",
+        "texto": {
+          "es": "Hizo 7 grados más.",
+          "va": "Va fer 7 graus més.",
+          "en": "It was 7 degrees hotter.",
+          "fr": "Il faisait 7 degrés de plus.",
+          "ar": "كان أشدّ حرارة بـ7 درجات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una comparando dos ciudades en un día de verano.",
+        "va": "Inventa'n tu una comparant dos ciutats en un dia d'estiu.",
+        "en": "Make one up comparing two cities on a summer day.",
+        "fr": "Invente une question qui compare deux villes un jour d'été.",
+        "ar": "لنخترع مسألة تقارن بين مدينتين في يوم صيفي."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Las máximas de cinco días fueron 29, 30, 30, 32 y 34 grados. Estima la media y después calcúlala.",
+        "va": "Les màximes de cinc dies van ser 29, 30, 30, 32 i 34 graus. Estima la mitjana i després calcula-la.",
+        "en": "The highs on five days were 29, 30, 30, 32 and 34 degrees. Estimate the mean and then work it out.",
+        "fr": "Les maximales de cinq jours ont été de 29, 30, 30, 32 et 34 degrés. Estime la moyenne, puis calcule-la.",
+        "ar": "كانت الدرجات القصوى في خمسة أيام 29 و30 و30 و32 و34. قدّروا المتوسّط ثم احسبوه."
+      },
+      "pista": {
+        "es": "Mira solo lo que pasa de 29 en cada día y repártelo entre los cinco.",
+        "va": "Mira només el que passa de 29 cada dia i repartix-ho entre els cinc.",
+        "en": "Look only at what is above 29 each day and share it among the five.",
+        "fr": "Regarde seulement ce qui dépasse 29 chaque jour et partage-le entre les cinq.",
+        "ar": "لننظر فقط إلى ما يزيد على 29 في كل يوم ونوزّعه على الأيام الخمسة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(29 + 30 + 30 + 32 + 34) : 5",
+        "resultado": 31,
+        "unidad": "grados",
+        "texto": {
+          "es": "La media es de 31 grados.",
+          "va": "La mitjana és de 31 graus.",
+          "en": "The mean is 31 degrees.",
+          "fr": "La moyenne est de 31 degrés.",
+          "ar": "المتوسّط 31 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que un día muy fresco cambie mucho la media.",
+        "va": "Inventa'n tu una en què un dia molt fresc canvie molt la mitjana.",
+        "en": "Make one up where one very cool day changes the mean a lot.",
+        "fr": "Invente une question où une journée très fraîche change beaucoup la moyenne.",
+        "ar": "لنخترع مسألة يغيّر فيها يوم بارد جدًا المتوسّط كثيرًا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 21,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para recordar: el agua de una piscina está a 24,7 grados. Redondea a la unidad: ¿a cuántos grados está, más o menos?",
+        "va": "Per a recordar: l'aigua d'una piscina està a 24,7 graus. Arrodonix a la unitat: a quants graus està, més o menys?",
+        "en": "Let's remember: the water in a pool is at 24,7 degrees. Round to the nearest whole number: roughly how warm is it?",
+        "fr": "Pour se souvenir : l'eau d'une piscine est à 24,7 degrés. Arrondis à l'unité : à combien de degrés est-elle, à peu près ?",
+        "ar": "لنتذكّر: حرارة ماء مسبح 24,7 درجة. قرّبوها إلى أقرب وحدة: كم درجة تقريبًا؟"
+      },
+      "pista": {
+        "es": "Sitúa 24,7 en una recta entre 24 y 25. ¿De cuál está más cerca?",
+        "va": "Situa 24,7 en una recta entre 24 i 25. De quin està més prop?",
+        "en": "Place 24,7 on a number line between 24 and 25. Which is it closer to?",
+        "fr": "Place 24,7 sur une droite entre 24 et 25. De quel nombre est-il le plus près ?",
+        "ar": "لنضع 24,7 على خط أعداد بين 24 و25. إلى أيهما أقرب؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Está a unos 25 grados, porque 24,7 queda más cerca de 25 que de 24.",
+          "va": "Està a uns 25 graus, perquè 24,7 queda més prop de 25 que de 24.",
+          "en": "It is about 25 degrees, because 24,7 is closer to 25 than to 24.",
+          "fr": "Elle est à environ 25 degrés, car 24,7 est plus près de 25 que de 24.",
+          "ar": "نحو 25 درجة، لأن 24,7 أقرب إلى 25 منه إلى 24."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un número con coma que al redondear baje.",
+        "va": "Inventa'n tu una amb un nombre amb coma que en arrodonir-lo baixe.",
+        "en": "Make one up with a decimal number that goes down when rounded.",
+        "fr": "Invente une question avec un nombre à virgule qui descend quand on l'arrondit.",
+        "ar": "لنخترع مسألة بعدد عشري ينقص عند تقريبه."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "La media de cinco días es de 31 grados. ¿Quiere decir que algún día hizo justo 31? Convénceme con un ejemplo.",
+        "va": "La mitjana de cinc dies és de 31 graus. Vol dir que algun dia va fer just 31? Convenç-me amb un exemple.",
+        "en": "The mean over five days is 31 degrees. Does that mean some day was exactly 31? Convince me with an example.",
+        "fr": "La moyenne de cinq jours est de 31 degrés. Cela veut-il dire qu'un jour il a fait exactement 31 ? Convaincs-moi avec un exemple.",
+        "ar": "متوسّط خمسة أيام 31 درجة. هل يعني هذا أن أحد الأيام كان 31 تمامًا؟ أقنعوني بمثال."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Qué media tienen 30 y 32?».",
+        "va": "Si no sap per on començar: «Quina mitjana tenen 30 i 32?».",
+        "en": "If they don't know where to start: “What is the mean of 30 and 32?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Quelle est la moyenne de 30 et 32 ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «ما متوسّط 30 و32؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale cualquier ejemplo de días que den 31 sin que ninguno lo sea. Podéis preguntar: «¿Puede la media ser mayor que todos los días?».",
+          "va": "Val qualsevol exemple de dies que donen 31 sense que cap ho siga. Podeu preguntar: «Pot la mitjana ser major que tots els dies?».",
+          "en": "Any example of days that give 31 without any being 31 works. You can ask: “Can the mean be greater than every one of the days?”.",
+          "fr": "Tout exemple de jours donnant 31 sans qu'aucun n'ait 31 convient. Demandez : « La moyenne peut-elle dépasser tous les jours ? ».",
+          "ar": "يكفي أي مثال لأيام متوسّطها 31 دون أن يكون أحدها 31. ويمكنكم أن تسألوا: «هل يمكن أن يكون المتوسّط أكبر من كل الأيام؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "880d695307fb"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "880d695307fb"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "880d695307fb"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "880d695307fb"
+      }
+    }
+  }
+}

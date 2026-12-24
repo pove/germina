@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.v03",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "verano": 3,
+  "tipo": "verano",
+  "titulo": {
+    "es": "La jarra de los sextos",
+    "va": "La gerra dels sisens",
+    "en": "The jug of sixths",
+    "fr": "La carafe des sixièmes",
+    "ar": "إبريق الأسداس"
+  },
+  "objetivo": {
+    "es": "En verano, preparar una limonada en una jarra marcada en sextos ayuda a juntar medios y tercios: buscar trozos del mismo tamaño y ver cuánto falta.",
+    "va": "A l'estiu, preparar una llimonada en una gerra marcada en sisens ajuda a ajuntar mitjos i terços (tercios): buscar trossos de la mateixa grandària i vore quant falta.",
+    "en": "In summer, making lemonade in a jug marked in sixths helps to put halves and thirds (tercios) together: finding parts of the same size and seeing how much is missing.",
+    "fr": "En été, préparer une citronnade dans une carafe graduée en sixièmes aide à réunir demis et tiers (tercios) : chercher des parts de même taille et voir ce qui manque.",
+    "ar": "في الصيف، يساعد تحضير عصير الليمون في إبريق مقسّم إلى أسداس على جمع الأنصاف والأثلاث (tercios): البحث عن أجزاء متساوية، ومعرفة المقدار الناقص."
+  },
+  "comoAyudar": {
+    "es": "Antes de echar, preguntad «¿hasta qué raya llegará? ¿Cómo lo sabes?». Dejad que use la jarra para convenceros.",
+    "va": "Abans de tirar, pregunteu «fins a quina ratlla arribarà? Com ho saps?». Deixeu que faça servir la gerra per a convéncer-vos.",
+    "en": "Before pouring, ask “Which mark will it reach? How do you know?”. Let them use the jug to convince you.",
+    "fr": "Avant de verser, demandez « jusqu'à quel trait ça arrivera ? Comment le sais-tu ? ». Laissez votre enfant se servir de la carafe pour vous convaincre.",
+    "ar": "قبل السكب، اسألوا: «إلى أي علامة سيصل؟ وكيف عرفتم ذلك؟». ودعوهم يستعينون بالإبريق لإقناعكم."
+  },
+  "saberes": [
+    "matematicas.fracciones.suma-resta-fracciones",
+    "matematicas.fracciones.equivalentes"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.5.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Limonada por partes",
+      "va": "Llimonada per parts",
+      "en": "Lemonade in parts",
+      "fr": "Citronnade en parts",
+      "ar": "عصير ليمون على أجزاء"
+    },
+    "material": [
+      {
+        "es": "Una jarra o una botella de paredes rectas y transparente",
+        "va": "Una gerra o una botella de parets rectes i transparent",
+        "en": "A clear jug or bottle with straight sides",
+        "fr": "Une carafe ou une bouteille transparente aux bords droits",
+        "ar": "إبريق أو قارورة شفافة ذات جوانب مستقيمة"
+      },
+      {
+        "es": "Una regla, cinta adhesiva y un rotulador",
+        "va": "Un regle, cinta adhesiva i un retolador",
+        "en": "A ruler, sticky tape and a marker pen",
+        "fr": "Une règle, du ruban adhésif et un feutre",
+        "ar": "مسطرة وشريط لاصق وقلم تلوين"
+      },
+      {
+        "es": "Agua, unos limones y un poco de azúcar",
+        "va": "Aigua, unes llimes i un poc de sucre",
+        "en": "Water, a few lemons and a little sugar",
+        "fr": "De l'eau, quelques citrons et un peu de sucre",
+        "ar": "ماء وبضع حبات ليمون وقليل من السكر"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "regla",
+        "texto": {
+          "es": "Pegad una cinta por fuera de la jarra, medid la altura que vais a llenar y marcad seis partes iguales, de {{1/6}} a {{6/6}}.",
+          "va": "Apegueu una cinta per fora de la gerra, mesureu l'altura que ompliu i marqueu sis parts iguals, d'{{1/6}} a {{6/6}}.",
+          "en": "Stick tape up the outside of the jug, measure the height you will fill and mark six equal parts, from {{1/6}} to {{6/6}}.",
+          "fr": "Collez un ruban à l'extérieur de la carafe, mesurez la hauteur à remplir et marquez six parts égales, de {{1/6}} à {{6/6}}.",
+          "ar": "ألصقوا شريطًا على الإبريق من الخارج، وقيسوا الارتفاع الذي ستملؤونه، وقسّموه إلى ستة أجزاء متساوية، من {{1/6}} إلى {{6/6}}."
+        }
+      },
+      {
+        "pictograma": "botella",
+        "texto": {
+          "es": "Echad {{1/2}} de jarra de agua. Antes de seguir, decid hasta qué raya llegará si añadís {{1/3}} más. Probadlo.",
+          "va": "Tireu {{1/2}} de gerra d'aigua. Abans de continuar, digueu fins a quina ratlla arribarà si hi afegiu {{1/3}} més. Proveu-ho.",
+          "en": "Pour in {{1/2}} a jug of water. Before going on, say which mark it will reach if you add {{1/3}} more. Try it.",
+          "fr": "Versez {{1/2}} carafe d'eau. Avant de continuer, dites à quel trait elle arrivera si vous ajoutez {{1/3}}. Essayez.",
+          "ar": "اسكبوا {{1/2}} إبريق من الماء. قبل المتابعة، قولوا إلى أي علامة سيصل إذا أضفتم {{1/3}}. ثم جرّبوا."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Escribid lo que ha pasado solo con sextos: ¿cuántos sextos son {{1/2}}? ¿Y {{1/3}}? Sumadlos y mirad cuánto falta para llenar la jarra.",
+          "va": "Escriviu el que ha passat només amb sisens: quants sisens són {{1/2}}? I {{1/3}}? Sumeu-los i mireu quant falta per a omplir la gerra.",
+          "en": "Write what happened using only sixths: how many sixths make {{1/2}}? And {{1/3}}? Add them and see how much is missing to fill the jug.",
+          "fr": "Écrivez ce qui s'est passé avec des sixièmes : combien de sixièmes font {{1/2}} ? Et {{1/3}} ? Additionnez et voyez ce qui manque.",
+          "ar": "اكتبوا ما حدث بالأسداس فقط: كم سدسًا في {{1/2}}؟ وكم في {{1/3}}؟ اجمعوها وانظروا كم ينقص ليمتلئ الإبريق."
+        }
+      },
+      {
+        "pictograma": "vaso",
+        "texto": {
+          "es": "Completad con zumo de limón y agua hasta {{6/6}}, añadid azúcar al gusto y repartid. Decid qué fracción ha puesto cada persona.",
+          "va": "Completeu amb suc de llima i aigua fins a {{6/6}}, afegiu sucre al gust i repartiu. Digueu quina fracció ha posat cada persona.",
+          "en": "Top up with lemon juice and water to {{6/6}}, add sugar to taste and share it out. Say what fraction each person added.",
+          "fr": "Complétez avec du jus de citron et de l'eau jusqu'à {{6/6}}, sucrez à votre goût et servez. Dites quelle fraction chaque personne a versée.",
+          "ar": "أكملوا بعصير الليمون والماء حتى {{6/6}}، وأضيفوا السكر حسب الذوق ووزّعوه. قولوا أي كسر أضافه كل شخص."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad solo agua y comprobad con la jarra cuántos sextos son medio y un tercio.",
+      "va": "Feu servir només aigua i comproveu amb la gerra quants sisens són mig i un terç.",
+      "en": "Use only water and check with the jug how many sixths make a half and a third.",
+      "fr": "N'utilisez que de l'eau et vérifiez avec la carafe combien de sixièmes font une moitié et un tiers.",
+      "ar": "استعملوا الماء فقط وتحقّقوا بالإبريق كم سدسًا في النصف وفي الثلث."
+    },
+    "masDificil": {
+      "es": "Marcad la jarra en doceavos y preparad una mezcla con {{1/4}}, {{1/3}} y lo que falte.",
+      "va": "Marqueu la gerra en dotzens i prepareu una mescla amb {{1/4}}, {{1/3}} i el que falte.",
+      "en": "Mark the jug in twelfths and make a mix with {{1/4}}, {{1/3}} and whatever is left.",
+      "fr": "Graduez la carafe en douzièmes et préparez un mélange avec {{1/4}}, {{1/3}} et ce qui manque.",
+      "ar": "قسّموا الإبريق إلى أجزاء من اثني عشر، وحضّروا خليطًا من {{1/4}} و{{1/3}} وما تبقّى."
+    },
+    "paraQueSirve": {
+      "es": "Para juntar trozos distintos primero se buscan trozos iguales. Verlo en la jarra explica por qué se busca un denominador común.",
+      "va": "Per a ajuntar trossos diferents primer es busquen trossos iguals. Vore-ho en la gerra explica per què es busca un denominador comú.",
+      "en": "To put different parts together, you first find equal parts. Seeing it in the jug explains why we look for a common denominator.",
+      "fr": "Pour réunir des parts différentes, on cherche d'abord des parts égales. Le voir dans la carafe explique pourquoi on cherche un dénominateur commun.",
+      "ar": "لجمع أجزاء مختلفة نبحث أولًا عن أجزاء متساوية. ورؤية ذلك في الإبريق تبيّن لماذا نبحث عن مقام مشترك."
+    },
+    "aviso": {
+      "es": "Cortad y exprimid los limones con una persona adulta.",
+      "va": "Talleu i esprémeu les llimes amb una persona adulta.",
+      "en": "Cut and squeeze the lemons with an adult.",
+      "fr": "Coupez et pressez les citrons avec une personne adulte.",
+      "ar": "اقطعوا الليمون واعصروه مع شخص بالغ."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Una jarra tiene {{1/2}} de agua y añades {{1/3}} de zumo. ¿Qué fracción de la jarra está llena?",
+        "va": "Una gerra té {{1/2}} d'aigua i hi afigs {{1/3}} de suc. Quina fracció de la gerra està plena?",
+        "en": "A jug is {{1/2}} water and you add {{1/3}} juice. What fraction of the jug is full?",
+        "fr": "Une carafe contient {{1/2}} d'eau et tu ajoutes {{1/3}} de jus. Quelle fraction de la carafe est remplie ?",
+        "ar": "في إبريق {{1/2}} من الماء، وتضيفون {{1/3}} من العصير. أي كسر من الإبريق امتلأ؟"
+      },
+      "pista": {
+        "es": "Parte los dos en trozos del mismo tamaño antes de juntarlos.",
+        "va": "Partix els dos en trossos de la mateixa grandària abans d'ajuntar-los.",
+        "en": "Cut both into parts of the same size before putting them together.",
+        "fr": "Découpe les deux en parts de même taille avant de les réunir.",
+        "ar": "لنقسّم كليهما إلى أجزاء متساوية قبل جمعهما."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1/2 + 1/3",
+        "resultado": "5/6",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Está llena {{5/6}} de jarra.",
+          "va": "Està plena {{5/6}} de gerra.",
+          "en": "{{5/6}} of the jug is full.",
+          "fr": "La carafe est remplie aux {{5/6}}.",
+          "ar": "امتلأ {{5/6}} من الإبريق."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una mezcla de {{1/4}} y {{1/2}}.",
+        "va": "Inventa tu una mescla d'{{1/4}} i {{1/2}}.",
+        "en": "Make up a mix of {{1/4}} and {{1/2}}.",
+        "fr": "Invente un mélange de {{1/4}} et {{1/2}}.",
+        "ar": "لنخترع خليطًا من {{1/4}} و{{1/2}}."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Quieres llenar la jarra. Ya has puesto {{1/2}} de agua y {{1/6}} de zumo. ¿Qué fracción falta?",
+        "va": "Vols omplir la gerra. Ja has posat {{1/2}} d'aigua i {{1/6}} de suc. Quina fracció falta?",
+        "en": "You want to fill the jug. You have already put in {{1/2}} water and {{1/6}} juice. What fraction is missing?",
+        "fr": "Tu veux remplir la carafe. Tu as déjà mis {{1/2}} d'eau et {{1/6}} de jus. Quelle fraction manque-t-il ?",
+        "ar": "تريدون ملء الإبريق. وضعتم {{1/2}} من الماء و{{1/6}} من العصير. ما الكسر الناقص؟"
+      },
+      "pista": {
+        "es": "Piensa la jarra llena como {{6/6}}.",
+        "va": "Pensa la gerra plena com a {{6/6}}.",
+        "en": "Think of the full jug as {{6/6}}.",
+        "fr": "Imagine la carafe pleine comme {{6/6}}.",
+        "ar": "لنتخيّل الإبريق الممتلئ {{6/6}}."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1 - 1/2 - 1/6",
+        "resultado": "1/3",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Falta {{2/6 = 1/3}} de jarra.",
+          "va": "Falta {{2/6 = 1/3}} de gerra.",
+          "en": "{{2/6 = 1/3}} of the jug is missing.",
+          "fr": "Il manque {{2/6 = 1/3}} de la carafe.",
+          "ar": "ينقص {{2/6 = 1/3}} من الإبريق."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tres ingredientes y uno sin saber.",
+        "va": "Inventa'n tu una amb tres ingredients i un sense saber-lo.",
+        "en": "Make one up with three ingredients where one amount is unknown.",
+        "fr": "Invente une question avec trois ingrédients dont un est inconnu.",
+        "ar": "لنخترع مسألة بثلاثة مكوّنات أحدها مجهول المقدار."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En una jarra quedan {{3/4}} de limonada. Si se bebe {{1/3}} de jarra, ¿qué fracción de jarra queda?",
+        "va": "En una gerra queden {{3/4}} de llimonada. Si es beu {{1/3}} de gerra, quina fracció de gerra queda?",
+        "en": "A jug has {{3/4}} of lemonade left. If {{1/3}} of a jug is drunk, what fraction of a jug remains?",
+        "fr": "Il reste {{3/4}} de citronnade dans une carafe. Si l'on boit {{1/3}} de carafe, quelle fraction de carafe reste-t-il ?",
+        "ar": "بقي في إبريق {{3/4}} من عصير الليمون. إذا شُرب {{1/3}} إبريق، فأي كسر من الإبريق يبقى؟"
+      },
+      "pista": {
+        "es": "¿En cuántos trozos iguales puedes partir la jarra para ver cuartos y tercios?",
+        "va": "En quants trossos iguals pots partir la gerra per a vore quarts i terços?",
+        "en": "Into how many equal parts can you split the jug to see both quarters and thirds?",
+        "fr": "En combien de parts égales peux-tu partager la carafe pour voir quarts et tiers ?",
+        "ar": "إلى كم جزءًا متساويًا نقسّم الإبريق لنرى الأرباع والأثلاث معًا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/4 - 1/3",
+        "resultado": "5/12",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Quedan {{5/12}} de jarra.",
+          "va": "Queden {{5/12}} de gerra.",
+          "en": "{{5/12}} of a jug remains.",
+          "fr": "Il reste {{5/12}} de carafe.",
+          "ar": "يبقى {{5/12}} من الإبريق."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que se beba una parte dos veces.",
+        "va": "Inventa'n tu una en què es bega una part dos vegades.",
+        "en": "Make one up where part is drunk twice.",
+        "fr": "Invente une question où l'on boit une partie deux fois.",
+        "ar": "لنخترع مسألة يُشرب فيها جزء مرتين."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 14,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar: de un tablón de 3,6 metros quieres sacar baldas de 0,9 metros. ¿Cuántas salen?",
+        "va": "Per a recordar: d'un tauló de 3,6 metres vols traure prestatges de 0,9 metres. Quants n'ixen?",
+        "en": "Let's remember: from a plank 3,6 metres long you want to cut shelves of 0,9 metres. How many do you get?",
+        "fr": "Pour se souvenir : dans une planche de 3,6 mètres, tu veux couper des étagères de 0,9 mètre. Combien en obtiens-tu ?",
+        "ar": "لنتذكّر: من لوح خشب طوله 3,6 أمتار تريدون الحصول على رفوف طول كل منها 0,9 متر. كم رفًّا تحصلون عليه؟"
+      },
+      "pista": {
+        "es": "Pasa las dos medidas a décimas de metro. ¿Cambia el número de baldas?",
+        "va": "Passa les dos mesures a dècimes de metre. Canvia el nombre de prestatges?",
+        "en": "Turn both lengths into tenths of a metre. Does the number of shelves change?",
+        "fr": "Transforme les deux mesures en dixièmes de mètre. Le nombre d'étagères change-t-il ?",
+        "ar": "لنحوّل القياسين إلى أعشار المتر. هل يتغيّر عدد الرفوف؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3,6 : 0,9",
+        "resultado": 4,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Salen 4 baldas.",
+          "va": "N'ixen 4 prestatges.",
+          "en": "You get 4 shelves.",
+          "fr": "Tu obtiens 4 étagères.",
+          "ar": "تحصلون على 4 رفوف."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de cortar algo en trozos de 0,25 metros.",
+        "va": "Inventa'n tu una de tallar alguna cosa en trossos de 0,25 metres.",
+        "en": "Make one up about cutting something into pieces of 0,25 metres.",
+        "fr": "Invente une question où l'on coupe quelque chose en morceaux de 0,25 mètre.",
+        "ar": "لنخترع مسألة نقصّ فيها شيئًا إلى قطع طول كل منها 0,25 متر."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Para juntar {{1/2}} y {{1/3}} habéis marcado la jarra en sextos. ¿Servirían quintos? ¿Y doceavos? Convénceme con un dibujo.",
+        "va": "Per a ajuntar {{1/2}} i {{1/3}} heu marcat la gerra en sisens. Servirien quints? I dotzens? Convenç-me amb un dibuix.",
+        "en": "To put {{1/2}} and {{1/3}} together you marked the jug in sixths. Would fifths work? And twelfths? Convince me with a drawing.",
+        "fr": "Pour réunir {{1/2}} et {{1/3}}, vous avez gradué la carafe en sixièmes. Des cinquièmes iraient-ils ? Et des douzièmes ? Convaincs-moi avec un dessin.",
+        "ar": "لجمع {{1/2}} و{{1/3}} قسّمتم الإبريق إلى أسداس. هل تصلح الأخماس؟ وهل تصلح أجزاء من اثني عشر؟ أقنعوني برسم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «Con cinco partes iguales, ¿hay una raya justo en la mitad?».",
+        "va": "Si no sap per on començar: «Amb cinc parts iguals, hi ha una ratlla just en la meitat?».",
+        "en": "If they don't know where to start: “With five equal parts, is there a mark exactly halfway?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Avec cinq parts égales, y a-t-il un trait juste au milieu ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «مع خمسة أجزاء متساوية، هل توجد علامة في المنتصف تمامًا؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que con quintos ninguna raya cae en {{1/2}} ni en {{1/3}}, y que con doceavos sí. Podéis preguntar: «¿Qué otras partes servirían?».",
+          "va": "Val si veu que amb quints cap ratlla cau en {{1/2}} ni en {{1/3}}, i que amb dotzens sí. Podeu preguntar: «Quines altres parts servirien?».",
+          "en": "It works if they see that with fifths no mark falls on {{1/2}} or {{1/3}}, but with twelfths they do. You can ask: “Which other parts would work?”.",
+          "fr": "L'idée y est si votre enfant voit qu'avec des cinquièmes aucun trait ne tombe sur {{1/2}} ni sur {{1/3}}, mais qu'avec des douzièmes, oui. Demandez : « Quelles autres parts iraient ? ».",
+          "ar": "يكفي أن يُلاحَظ أنه مع الأخماس لا تقع أي علامة عند {{1/2}} ولا عند {{1/3}}، بخلاف الأجزاء من اثني عشر. ويمكنكم أن تسألوا: «ما الأجزاء الأخرى التي تصلح؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "5d6d01cbc93b"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "5d6d01cbc93b"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "5d6d01cbc93b"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "5d6d01cbc93b"
+      }
+    }
+  }
+}

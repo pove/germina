@@ -131,30 +131,30 @@
       "rol": "tema",
       "tipoProblema": "suma-repetida",
       "texto": {
-        "es": "En una parada, el autobús azul pasa cada 6 minutos y el verde cada 8. Ahora han pasado los dos. ¿Dentro de cuántos minutos volverán a coincidir por primera vez?",
-        "va": "En una parada, l'autobús blau passa cada 6 minuts i el verd cada 8. Ara han passat els dos. D'ací a quants minuts tornaran a coincidir per primera vegada?",
-        "en": "At a stop, the blue bus comes every 6 minutes and the green one every 8. Both have just arrived. In how many minutes will they first coincide again?",
-        "fr": "À un arrêt, le bus bleu passe toutes les 6 minutes et le vert toutes les 8. Les deux viennent de passer. Dans combien de minutes coïncideront-ils de nouveau pour la première fois ?",
-        "ar": "في موقف، تمرّ الحافلة الزرقاء كل 6 دقائق والخضراء كل 8. مرّت الاثنتان الآن. بعد كم دقيقة تلتقيان من جديد لأول مرة؟"
+        "es": "Un tambor suena cada 3 segundos y un platillo, cada 5. Acaban de sonar a la vez. ¿Dentro de cuántos segundos volverán a coincidir por primera vez?",
+        "va": "Un tambor sona cada 3 segons i un platet, cada 5. Acaben de sonar a la vegada. D'ací a quants segons tornaran a coincidir per primera vegada?",
+        "en": "A drum sounds every 3 seconds and a cymbal every 5. They have just sounded together. In how many seconds will they coincide again for the first time?",
+        "fr": "Un tambour sonne toutes les 3 secondes et une cymbale toutes les 5. Ils viennent de sonner ensemble. Dans combien de secondes coïncideront-ils de nouveau pour la première fois ?",
+        "ar": "يُقرع طبل كل 3 ثوانٍ وصنج كل 5 ثوانٍ. وقد سُمعا الآن معًا. بعد كم ثانية يلتقيان من جديد لأول مرة؟"
       },
       "pista": {
-        "es": "Escribe los primeros múltiplos de 8 y mira cuál está también en la tabla del 6.",
-        "va": "Escriu els primers múltiples de 8 i mira quin està també en la taula del 6.",
-        "en": "Write the first multiples of 8 and see which is also in the 6 times table.",
-        "fr": "Écris les premiers multiples de 8 et regarde lequel est aussi dans la table de 6.",
-        "ar": "لنكتب أول مضاعفات 8 وننظر أيها موجود أيضًا في جدول ضرب 6."
+        "es": "Escribe los primeros múltiplos de 5 y mira cuál está también en la tabla del 3.",
+        "va": "Escriu els primers múltiples de 5 i mira quin està també en la taula del 3.",
+        "en": "Write the first multiples of 5 and see which one is also in the 3 times table.",
+        "fr": "Écris les premiers multiples de 5 et regarde lequel est aussi dans la table de 3.",
+        "ar": "لنكتب أولى مضاعفات 5 ونرَ أيها موجود أيضًا في جدول 3."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "8 × 3",
-        "resultado": 24,
-        "unidad": "min",
+        "operacion": "5 × 3",
+        "resultado": 15,
+        "unidad": "unidades",
         "texto": {
-          "es": "Dentro de 24 minutos.",
-          "va": "D'ací a 24 minuts.",
-          "en": "In 24 minutes.",
-          "fr": "Dans 24 minutes.",
-          "ar": "بعد 24 دقيقة."
+          "es": "Dentro de 15 segundos.",
+          "va": "D'ací a 15 segons.",
+          "en": "In 15 seconds.",
+          "fr": "Dans 15 secondes.",
+          "ar": "بعد 15 ثانية."
         }
       },
       "inventala": {
@@ -320,19 +320,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "5a5d420c1680"
+        "huella": "69f151db8555"
       },
       "en": {
         "estado": "automatica",
-        "huella": "5a5d420c1680"
+        "huella": "69f151db8555"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "5a5d420c1680"
+        "huella": "69f151db8555"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "5a5d420c1680"
+        "huella": "69f151db8555"
       }
     }
   }

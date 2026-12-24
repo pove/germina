@@ -207,11 +207,11 @@
       "rol": "tema",
       "tipoProblema": "medida",
       "texto": {
-        "es": "Una pecera mide por dentro 30 cm de largo, 20 cm de ancho y 10 cm de alto. ¿Cuántos litros caben?",
-        "va": "Una peixera fa per dins 30 cm de llarg, 20 cm d'ample i 10 cm d'alt. Quants litres hi caben?",
-        "en": "A fish tank is 30 cm long, 20 cm wide and 10 cm high inside. How many litres does it hold?",
-        "fr": "Un aquarium mesure à l'intérieur 30 cm de long, 20 cm de large et 10 cm de haut. Combien de litres contient-il ?",
-        "ar": "حوض أسماك أبعاده من الداخل: الطول 30 سم والعرض 20 سم والارتفاع 10 سم. كم لترًا يتسع؟"
+        "es": "Una nevera de playa mide por dentro 40 cm de largo, 30 cm de ancho y 20 cm de alto. ¿Cuántos litros caben?",
+        "va": "Una nevera de platja fa per dins 40 cm de llarg, 30 cm d'ample i 20 cm d'alt. Quants litres hi caben?",
+        "en": "A cool box measures 40 cm long, 30 cm wide and 20 cm high inside. How many litres does it hold?",
+        "fr": "Une glacière mesure à l'intérieur 40 cm de long, 30 cm de large et 20 cm de haut. Combien de litres contient-elle ?",
+        "ar": "صندوق تبريد للشاطئ أبعاده من الداخل: الطول 40 سم والعرض 30 سم والارتفاع 20 سم. كم لترًا يتسع؟"
       },
       "pista": {
         "es": "Pasa las medidas a decímetros. ¿Cuánto cabe en 1 dm³?",
@@ -222,15 +222,15 @@
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "3 × 2 × 1",
-        "resultado": 6,
+        "operacion": "4 × 3 × 2",
+        "resultado": 24,
         "unidad": "l",
         "texto": {
-          "es": "Caben 6 litros.",
-          "va": "Hi caben 6 litres.",
-          "en": "It holds 6 litres.",
-          "fr": "Il contient 6 litres.",
-          "ar": "يتسع لستة لترات."
+          "es": "Caben 24 litros.",
+          "va": "Hi caben 24 litres.",
+          "en": "It holds 24 litres.",
+          "fr": "Elle contient 24 litres.",
+          "ar": "يتسع لـ24 لترًا."
         }
       },
       "inventala": {
@@ -247,38 +247,38 @@
       "recupera": 33,
       "tipoProblema": "probabilidad",
       "texto": {
-        "es": "Para recordar: en una bolsa hay 12 botones y la probabilidad de sacar uno rojo es {{1/3}}. ¿Cuántos botones rojos hay?",
-        "va": "Per a recordar: en una bossa hi ha 12 botons i la probabilitat (probabilidad) de traure'n un de roig és {{1/3}}. Quants botons rojos hi ha?",
-        "en": "Let's remember: a bag holds 12 buttons and the probability (probabilidad) of drawing a red one is {{1/3}}. How many red buttons are there?",
-        "fr": "Pour se souvenir : un sac contient 12 boutons et la probabilité (probabilidad) d'en tirer un rouge est {{1/3}}. Combien de boutons rouges y a-t-il ?",
-        "ar": "لنتذكّر: في كيس 12 زرًّا، واحتمال (probabilidad) سحب زر أحمر هو {{1/3}}. كم زرًّا أحمر فيه؟"
+        "es": "Para recordar: una ruleta de cartón tiene 20 partes iguales y la probabilidad de que salga azul es {{3/5}}. ¿Cuántas partes son azules?",
+        "va": "Per a recordar: una ruleta de cartó té 20 parts iguals i la probabilitat (probabilidad) que isca blau és {{3/5}}. Quantes parts són blaves?",
+        "en": "Let's remember: a card spinner has 20 equal parts and the probability (probabilidad) of getting blue is {{3/5}}. How many parts are blue?",
+        "fr": "Pour se souvenir : une roue en carton a 20 parts égales et la probabilité (probabilidad) d'obtenir du bleu est {{3/5}}. Combien de parts sont bleues ?",
+        "ar": "لنتذكّر: عجلة دوّارة من الورق المقوّى فيها 20 جزءًا متساويًا، واحتمال (probabilidad) ظهور الأزرق {{3/5}}. كم جزءًا أزرق فيها؟"
       },
       "pista": {
-        "es": "Reparte los botones en partes iguales. ¿Cuántas partes pide la fracción?",
-        "va": "Repartix els botons en parts iguals. Quantes parts demana la fracció?",
-        "en": "Share the buttons into equal groups. How many groups does the fraction call for?",
-        "fr": "Partage les boutons en parts égales. Combien de parts la fraction demande-t-elle ?",
-        "ar": "لنوزّع الأزرار إلى مجموعات متساوية. كم مجموعة يطلب الكسر؟"
+        "es": "Haz 5 grupos iguales con las 20 partes. ¿Cuántos grupos pide la fracción?",
+        "va": "Fes 5 grups iguals amb les 20 parts. Quants grups demana la fracció?",
+        "en": "Make 5 equal groups from the 20 parts. How many groups does the fraction ask for?",
+        "fr": "Fais 5 groupes égaux avec les 20 parts. Combien de groupes la fraction demande-t-elle ?",
+        "ar": "لنصنع 5 مجموعات متساوية من الأجزاء العشرين. كم مجموعة يطلب الكسر؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "12 : 3",
-        "resultado": 4,
+        "operacion": "20 : 5 × 3",
+        "resultado": 12,
         "unidad": "unidades",
         "texto": {
-          "es": "Hay 4 botones rojos.",
-          "va": "Hi ha 4 botons rojos.",
-          "en": "There are 4 red buttons.",
-          "fr": "Il y a 4 boutons rouges.",
-          "ar": "فيه 4 أزرار حمراء."
+          "es": "Hay 12 partes azules.",
+          "va": "Hi ha 12 parts blaves.",
+          "en": "12 parts are blue.",
+          "fr": "12 parts sont bleues.",
+          "ar": "فيها 12 جزءًا أزرق."
         }
       },
       "inventala": {
-        "es": "Inventa tú una bolsa con otra probabilidad y pregunta cuántos hay.",
-        "va": "Inventa tu una bossa amb una altra probabilitat i pregunta quants n'hi ha.",
-        "en": "Make up a bag with another probability and ask how many there are.",
-        "fr": "Invente un sac avec une autre probabilité et demande combien il y en a.",
-        "ar": "لنخترع كيسًا باحتمال آخر ونسأل كم فيه."
+        "es": "Inventa tú una ruleta con otra probabilidad y pregunta cuántas partes hay de un color.",
+        "va": "Inventa tu una ruleta amb una altra probabilitat i pregunta quantes parts hi ha d'un color.",
+        "en": "Make up a spinner with another probability and ask how many parts are one colour.",
+        "fr": "Invente une roue avec une autre probabilité et demande combien de parts sont d'une couleur.",
+        "ar": "لنخترع عجلة باحتمال آخر ونسأل كم جزءًا فيها من لون معيّن."
       }
     },
     {
@@ -318,19 +318,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "f1cb548049b8"
+        "huella": "f9e4b2c0d9c1"
       },
       "en": {
         "estado": "automatica",
-        "huella": "f1cb548049b8"
+        "huella": "f9e4b2c0d9c1"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "f1cb548049b8"
+        "huella": "f9e4b2c0d9c1"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "f1cb548049b8"
+        "huella": "f9e4b2c0d9c1"
       }
     }
   }

@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.v06",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "verano": 6,
+  "tipo": "verano",
+  "titulo": {
+    "es": "La caja que más guarda",
+    "va": "La caixa que més guarda",
+    "en": "The box that holds most",
+    "fr": "La boîte qui contient le plus",
+    "ar": "العلبة التي تتسع لأكثر"
+  },
+  "objetivo": {
+    "es": "En verano, con unos folios iguales se pueden hacer cajas distintas, comparar cuánto cabe en cada una y ver que el volumen depende de la forma.",
+    "va": "A l'estiu, amb uns folis iguals es poden fer caixes diferents, comparar quant cap en cada una i vore que el volum (volumen) depén de la forma.",
+    "en": "In summer, sheets of the same paper can make different boxes: comparing how much each one holds shows that volume (volumen) depends on the shape.",
+    "fr": "En été, avec des feuilles identiques, on peut faire des boîtes différentes, comparer ce que chacune contient et voir que le volume (volumen) dépend de la forme.",
+    "ar": "في الصيف، يمكن صنع علب مختلفة من أوراق متماثلة، ومقارنة ما تتسع له كل منها، وملاحظة أن الحجم (volumen) يتوقّف على الشكل."
+  },
+  "comoAyudar": {
+    "es": "Antes de llenar las cajas, preguntad «¿en cuál crees que cabrá más, y por qué?». Si falla la predicción, celebradlo: hay algo que descubrir.",
+    "va": "Abans d'omplir les caixes, pregunteu «en quina creus que cabrà més, i per què?». Si la predicció no s'encerta, celebreu-ho: hi ha alguna cosa per descobrir.",
+    "en": "Before filling the boxes, ask “Which one do you think will hold most, and why?”. If the prediction is wrong, enjoy it: there is something to discover.",
+    "fr": "Avant de remplir les boîtes, demandez « dans laquelle en tiendra-t-il le plus, et pourquoi ? ». Si la prévision est fausse, réjouissez-vous : il y a à découvrir.",
+    "ar": "قبل ملء العلب، اسألوا: «في أيها يتسع أكثر في رأيكم، ولماذا؟». وإذا لم يصحّ التوقّع فافرحوا: هناك ما نكتشفه."
+  },
+  "saberes": [
+    "matematicas.geometria.prismas-piramides",
+    "matematicas.medida.unidades"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.2.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Tres cajas de un folio",
+      "va": "Tres caixes d'un foli",
+      "en": "Three boxes from a sheet",
+      "fr": "Trois boîtes d'une feuille",
+      "ar": "ثلاث علب من ورقة"
+    },
+    "material": [
+      {
+        "es": "Tres folios iguales",
+        "va": "Tres folis iguals",
+        "en": "Three identical sheets of paper",
+        "fr": "Trois feuilles identiques",
+        "ar": "ثلاث أوراق متماثلة"
+      },
+      {
+        "es": "Regla, lápiz y tijeras",
+        "va": "Regle, llapis i tisores",
+        "en": "A ruler, a pencil and scissors",
+        "fr": "Une règle, un crayon et des ciseaux",
+        "ar": "مسطرة وقلم رصاص ومقص"
+      },
+      {
+        "es": "Cinta adhesiva",
+        "va": "Cinta adhesiva",
+        "en": "Sticky tape",
+        "fr": "Du ruban adhésif",
+        "ar": "شريط لاصق"
+      },
+      {
+        "es": "Un paquete de 1 kg de lentejas, garbanzos o arroz",
+        "va": "Un paquet d'1 kg de llentilles, cigrons o arròs",
+        "en": "A 1 kg packet of lentils, chickpeas or rice",
+        "fr": "Un paquet de 1 kg de lentilles, de pois chiches ou de riz",
+        "ar": "كيس وزنه 1 kg من العدس أو الحمّص أو الأرز"
+      },
+      {
+        "es": "Un vaso",
+        "va": "Un got",
+        "en": "A glass",
+        "fr": "Un verre",
+        "ar": "كأس"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tijeras",
+        "texto": {
+          "es": "En cada folio, dibujad un cuadrado en las cuatro esquinas y recortadlo: de 2 cm de lado en uno, de 4 en otro y de 6 en el tercero.",
+          "va": "En cada foli, dibuixeu un quadrat en els quatre cantons i retalleu-lo: de 2 cm de costat en un, de 4 en un altre i de 6 en el tercer.",
+          "en": "On each sheet, draw a square in all four corners and cut it out: with 2 cm sides on one, 4 on another and 6 on the third.",
+          "fr": "Sur chaque feuille, tracez un carré aux quatre coins et découpez-le : de 2 cm de côté sur l'une, de 4 sur une autre et de 6 sur la troisième.",
+          "ar": "على كل ورقة، ارسموا مربّعًا في كل زاوية من الزوايا الأربع وقصّوه: طول ضلعه 2 cm في الأولى، و4 في الثانية، و6 في الثالثة."
+        }
+      },
+      {
+        "pictograma": "caja",
+        "texto": {
+          "es": "Doblad los lados hacia arriba y pegad las esquinas. Antes de llenar, cada persona ordena las cajas según lo que cree que caben.",
+          "va": "Doblegueu els costats cap amunt i apegueu els cantons. Abans d'omplir-les, cada persona ordena les caixes segons el que creu que hi cap.",
+          "en": "Fold up the sides and tape the corners. Before filling, each person puts the boxes in order of how much they think they hold.",
+          "fr": "Repliez les bords vers le haut et collez les coins. Avant de remplir, chaque personne range les boîtes selon ce qu'elles contiennent, à son avis.",
+          "ar": "اطووا الجوانب إلى الأعلى وألصقوا الزوايا. قبل الملء، يرتّب كل شخص العلب بحسب ما يظن أنها تتسع له."
+        }
+      },
+      {
+        "pictograma": "legumbres",
+        "texto": {
+          "es": "Llenad cada caja a ras y contad cuántos vasos, o partes de vaso, salen de cada una. Apuntadlo.",
+          "va": "Ompliu cada caixa fins a la vora i compteu quants gots, o parts de got, ixen de cada una. Apunteu-ho.",
+          "en": "Fill each box level with the top and count how many glasses, or parts of a glass, come out of each. Write it down.",
+          "fr": "Remplissez chaque boîte à ras bord et comptez combien de verres, ou de parties de verre, chacune contient. Notez-le.",
+          "ar": "املؤوا كل علبة حتى الحافة، وعدّوا كم كأسًا أو جزءًا من كأس في كل منها. دوّنوا ذلك."
+        }
+      },
+      {
+        "pictograma": "regla",
+        "texto": {
+          "es": "Medid largo, ancho y alto de cada caja y multiplicadlos, con centímetros enteros. ¿Coincide el orden con el de los vasos?",
+          "va": "Mesureu llarg, ample i alt de cada caixa i multipliqueu-los, amb centímetres sencers. Coincidix l'orde amb el dels gots?",
+          "en": "Measure the length, width and height of each box and multiply them, in whole centimetres. Does the order match the one with the glasses?",
+          "fr": "Mesurez longueur, largeur et hauteur de chaque boîte et multipliez-les, en centimètres entiers. L'ordre est-il le même qu'avec les verres ?",
+          "ar": "قيسوا طول كل علبة وعرضها وارتفاعها بالسنتيمترات الصحيحة واضربوها. هل يوافق الترتيب ترتيب الكؤوس؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced solo dos cajas, con cuadrados de 2 y de 6 cm, y comparadlas pasando las legumbres de una a otra.",
+      "va": "Feu només dos caixes, amb quadrats de 2 i de 6 cm, i compareu-les passant els llegums d'una a l'altra.",
+      "en": "Make only two boxes, with 2 cm and 6 cm squares, and compare them by pouring the pulses from one to the other.",
+      "fr": "Faites seulement deux boîtes, avec des carrés de 2 et de 6 cm, et comparez-les en versant le contenu de l'une dans l'autre.",
+      "ar": "اصنعوا علبتين فقط، بمربّعين طول ضلعهما 2 و6 cm، وقارنوا بينهما بنقل البقول من واحدة إلى أخرى."
+    },
+    "masDificil": {
+      "es": "Probad con cuadrados de 3 y de 5 cm. ¿Encontráis una caja en la que quepa todavía más?",
+      "va": "Proveu amb quadrats de 3 i de 5 cm. Trobeu una caixa en què càpia encara més?",
+      "en": "Try squares of 3 cm and 5 cm. Can you find a box that holds even more?",
+      "fr": "Essayez avec des carrés de 3 et de 5 cm. Trouvez-vous une boîte qui contient encore plus ?",
+      "ar": "جرّبوا بمربّعات طول ضلعها 3 و5 cm. هل تجدون علبة تتسع لأكثر؟"
+    },
+    "paraQueSirve": {
+      "es": "Los envases se diseñan pensando cuánto cabe con cuánto material. Medir y comparar cajas deja ver que más alta no quiere decir más grande.",
+      "va": "Els envasos es dissenyen pensant quant hi cap amb quant de material. Mesurar i comparar caixes deixa vore que més alta no vol dir més gran.",
+      "en": "Packaging is designed by thinking how much fits for how much material. Measuring and comparing boxes shows that taller does not mean bigger.",
+      "fr": "On conçoit les emballages en pensant à ce qu'ils contiennent pour une quantité de matière donnée. Comparer des boîtes montre que plus haut ne veut pas dire plus grand.",
+      "ar": "تُصمَّم العبوات بالتفكير في مقدار ما تتسع له مقابل المادة المستعملة. وقياس العلب ومقارنتها يبيّنان أن الأعلى ليست بالضرورة الأكبر."
+    },
+    "aviso": {
+      "es": "Las tijeras, con cuidado. Las legumbres, lejos de hermanos o hermanas pequeños.",
+      "va": "Les tisores, amb compte. Els llegums, lluny de germans o germanes xicotets.",
+      "en": "Take care with the scissors. Keep the pulses away from younger brothers and sisters.",
+      "fr": "Attention avec les ciseaux. Gardez les légumes secs loin des petits frères et sœurs.",
+      "ar": "انتبهوا عند استعمال المقص. وأبعدوا البقول عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una caja mide 10 cm de largo, 6 cm de ancho y 4 cm de alto. ¿Cuántos cubitos de 1 cm de lado caben?",
+        "va": "Una caixa mesura 10 cm de llarg, 6 cm d'ample i 4 cm d'alt. Quants cubets d'1 cm de costat hi caben?",
+        "en": "A box is 10 cm long, 6 cm wide and 4 cm high. How many little cubes with 1 cm sides fit in it?",
+        "fr": "Une boîte mesure 10 cm de long, 6 cm de large et 4 cm de haut. Combien de petits cubes de 1 cm de côté y tiennent ?",
+        "ar": "علبة طولها 10 cm وعرضها 6 cm وارتفاعها 4 cm. كم مكعّبًا صغيرًا طول ضلعه 1 cm يتسع فيها؟"
+      },
+      "pista": {
+        "es": "Cuenta los cubitos que tapan el fondo y piensa cuántos pisos hay.",
+        "va": "Compta els cubets que tapen el fons i pensa quants pisos hi ha.",
+        "en": "Count the cubes that cover the bottom and think how many layers there are.",
+        "fr": "Compte les cubes qui couvrent le fond et demande-toi combien il y a d'étages.",
+        "ar": "لنعدّ المكعّبات التي تغطي القاع ونفكّر كم طبقة هناك."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 × 6 × 4",
+        "resultado": 240,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Caben 240 cubitos: un volumen de 240 cm³.",
+          "va": "Hi caben 240 cubets: un volum de 240 cm³.",
+          "en": "240 little cubes fit: a volume of 240 cm³.",
+          "fr": "Il y tient 240 petits cubes : un volume de 240 cm³.",
+          "ar": "تتسع لـ240 مكعّبًا: أي حجم 240 cm³."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una caja de tu casa.",
+        "va": "Inventa'n tu una amb una caixa de casa teua.",
+        "en": "Make one up with a box you have at home.",
+        "fr": "Invente une question avec une boîte de chez toi.",
+        "ar": "لنخترع مسألة عن علبة في بيتنا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "A un cuadrado de cartulina de 20 cm de lado le quitas cuadrados de 4 cm en las esquinas y lo doblas. ¿Qué volumen tiene la caja?",
+        "va": "A un quadrat de cartolina de 20 cm de costat li lleves quadrats de 4 cm en els cantons i el doblegues. Quin volum té la caixa?",
+        "en": "From a card square with 20 cm sides you cut 4 cm squares at the corners and fold it. What is the volume of the box?",
+        "fr": "Dans un carré de carton de 20 cm de côté, tu enlèves des carrés de 4 cm aux coins et tu plies. Quel est le volume de la boîte ?",
+        "ar": "من مربّع ورق مقوّى طول ضلعه 20 cm تقصّون مربّعات طول ضلعها 4 cm من الزوايا ثم تطوونه. ما حجم العلبة؟"
+      },
+      "pista": {
+        "es": "Dibújalo: ¿cuánto mide el lado del fondo después de quitar las dos esquinas?",
+        "va": "Dibuixa-ho: quant mesura el costat del fons després de llevar els dos cantons?",
+        "en": "Draw it: how long is each side of the bottom once both corners are gone?",
+        "fr": "Dessine-le : quelle est la longueur du côté du fond une fois les deux coins enlevés ?",
+        "ar": "لنرسمه: ما طول ضلع القاع بعد قصّ الزاويتين؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12 × 12 × 4",
+        "resultado": 576,
+        "unidad": "cm3",
+        "texto": {
+          "es": "El volumen es de 576 cm³.",
+          "va": "El volum és de 576 cm³.",
+          "en": "The volume is 576 cm³.",
+          "fr": "Le volume est de 576 cm³.",
+          "ar": "الحجم 576 cm³."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con el mismo cuadrado y esquinas de otro tamaño.",
+        "va": "Inventa'n tu una amb el mateix quadrat i cantons d'una altra mida.",
+        "en": "Make one up with the same square and corners of another size.",
+        "fr": "Invente une question avec le même carré et des coins d'une autre taille.",
+        "ar": "لنخترع مسألة بالمربّع نفسه وزوايا بقياس آخر."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un depósito de juguete mide 20 cm de largo, 10 cm de ancho y 10 cm de alto. ¿Cuántos litros de agua caben?",
+        "va": "Un depòsit de joguet mesura 20 cm de llarg, 10 cm d'ample i 10 cm d'alt. Quants litres d'aigua hi caben?",
+        "en": "A toy tank is 20 cm long, 10 cm wide and 10 cm high. How many litres of water does it hold?",
+        "fr": "Un réservoir en jouet mesure 20 cm de long, 10 cm de large et 10 cm de haut. Combien de litres d'eau contient-il ?",
+        "ar": "خزّان لعبة طوله 20 cm وعرضه 10 cm وارتفاعه 10 cm. كم لترًا من الماء يتسع له؟"
+      },
+      "pista": {
+        "es": "Un cubo de 10 cm de lado es un decímetro cúbico: ahí cabe 1 litro.",
+        "va": "Un cub de 10 cm de costat és un decímetre cúbic: hi cap 1 litre.",
+        "en": "A cube with 10 cm sides is one cubic decimetre: it holds 1 litre.",
+        "fr": "Un cube de 10 cm de côté est un décimètre cube : il contient 1 litre.",
+        "ar": "المكعّب الذي ضلعه 10 cm هو ديسيمتر مكعّب ويتسع للتر واحد."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "20 × 10 × 10 : 1000",
+        "resultado": 2,
+        "unidad": "l",
+        "texto": {
+          "es": "Caben 2 litros.",
+          "va": "Hi caben 2 litres.",
+          "en": "It holds 2 litres.",
+          "fr": "Il contient 2 litres.",
+          "ar": "يتسع للترين."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un recipiente en el que quepan unos 5 litros.",
+        "va": "Inventa'n tu una amb un recipient en què càpien uns 5 litres.",
+        "en": "Make one up with a container that holds about 5 litres.",
+        "fr": "Invente une question avec un récipient d'environ 5 litres.",
+        "ar": "لنخترع مسألة عن وعاء يتسع لنحو 5 لترات."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 28,
+      "tipoProblema": "escala-ascendente",
+      "texto": {
+        "es": "Para recordar: los dos ángulos iguales de un triángulo isósceles miden 75 grados cada uno. ¿Cuánto mide el tercero?",
+        "va": "Per a recordar: els dos angles iguals d'un triangle isòsceles mesuren 75 graus cada un. Quant mesura el tercer?",
+        "en": "Let's remember: the two equal angles of an isosceles triangle are 75 degrees each. How big is the third?",
+        "fr": "Pour se souvenir : les deux angles égaux d'un triangle isocèle mesurent 75 degrés chacun. Combien mesure le troisième ?",
+        "ar": "لنتذكّر: قياس كل من الزاويتين المتساويتين في مثلث متساوي الساقين 75 درجة. ما قياس الزاوية الثالثة؟"
+      },
+      "pista": {
+        "es": "¿Cuánto suman los tres ángulos de cualquier triángulo?",
+        "va": "Quant sumen els tres angles de qualsevol triangle?",
+        "en": "What do the three angles of any triangle add up to?",
+        "fr": "Que vaut la somme des trois angles d'un triangle quelconque ?",
+        "ar": "ما مجموع زوايا أي مثلث؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "180 - 2 × 75",
+        "resultado": 30,
+        "unidad": "grados",
+        "texto": {
+          "es": "Mide 30 grados.",
+          "va": "Mesura 30 graus.",
+          "en": "It is 30 degrees.",
+          "fr": "Il mesure 30 degrés.",
+          "ar": "قياسها 30 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un triángulo que tenga un ángulo recto.",
+        "va": "Inventa'n tu una amb un triangle que tinga un angle recte.",
+        "en": "Make one up with a triangle that has a right angle.",
+        "fr": "Invente une question avec un triangle qui a un angle droit.",
+        "ar": "لنخترع مسألة عن مثلث فيه زاوية قائمة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Las tres cajas salen de folios iguales y en una cabe más que en otra. ¿Cómo puede ser? Convénceme señalando tus cajas.",
+        "va": "Les tres caixes ixen de folis iguals i en una en cap més que en una altra. Com pot ser? Convenç-me assenyalant les teues caixes.",
+        "en": "All three boxes come from identical sheets, yet one holds more than another. How can that be? Convince me by pointing at your boxes.",
+        "fr": "Les trois boîtes viennent de feuilles identiques et l'une contient plus qu'une autre. Comment est-ce possible ? Convaincs-moi en montrant tes boîtes.",
+        "ar": "العلب الثلاث مصنوعة من أوراق متماثلة، ومع ذلك تتسع إحداها لأكثر من الأخرى. كيف يكون ذلك؟ أقنعوني بالإشارة إلى علبكم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Qué gana y qué pierde la caja cuando el cuadrado recortado es más grande?».",
+        "va": "Si no sap per on començar: «Què guanya i què perd la caixa quan el quadrat retallat és més gran?».",
+        "en": "If they don't know where to start: “What does the box gain and lose when the square cut out is bigger?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Que gagne et que perd la boîte quand le carré découpé est plus grand ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «ماذا تكسب العلبة وماذا تخسر حين يكبر المربّع المقصوص؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que al subir las paredes el fondo se hace pequeño. Podéis preguntar: «¿Qué pasaría con cuadrados de 10 cm?».",
+          "va": "Val si veu que en pujar les parets el fons es fa xicotet. Podeu preguntar: «Què passaria amb quadrats de 10 cm?».",
+          "en": "It works if they see that as the walls get taller the bottom gets smaller. You can ask: “What would happen with 10 cm squares?”.",
+          "fr": "L'idée y est si votre enfant voit que le fond rétrécit quand les parois montent. Vous pouvez demander : « Et avec des carrés de 10 cm ? ».",
+          "ar": "يكفي أن يُلاحَظ أن القاع يصغر كلما ارتفعت الجوانب. ويمكنكم أن تسألوا: «ماذا يحدث بمربّعات طول ضلعها 10 cm؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "29dd10f8d3e5"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "29dd10f8d3e5"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "29dd10f8d3e5"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "29dd10f8d3e5"
+      }
+    }
+  }
+}

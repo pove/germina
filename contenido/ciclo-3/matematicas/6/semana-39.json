@@ -270,38 +270,38 @@
       "recupera": 21,
       "tipoProblema": "proporcionalidad",
       "texto": {
-        "es": "Para recordar: en un plano, cada centímetro son 50 cm de verdad. Una estantería mide 3 cm en el plano. ¿Cuánto mide de verdad?",
-        "va": "Per a recordar: en un plànol, cada centímetre són 50 cm de veres. Una estanteria fa 3 cm en el plànol. Quant fa de veres?",
-        "en": "Let's remember: on a plan, each centimetre stands for 50 real cm. A shelf unit is 3 cm on the plan. How long is it really?",
-        "fr": "Pour se souvenir : sur un plan, chaque centimètre représente 50 cm réels. Une étagère mesure 3 cm sur le plan. Quelle est sa vraie longueur ?",
-        "ar": "لنتذكّر: على مخطط، كل سنتيمتر يمثّل 50 سم في الواقع. طول رفّ على المخطط 3 سم. كم طوله الحقيقي؟"
+        "es": "Para recordar: en un mapa, cada centímetro son 5 km de verdad. Dos pueblos están a 35 km en línea recta. ¿Cuántos centímetros los separan en el mapa?",
+        "va": "Per a recordar: en un mapa, cada centímetre són 5 km de veres. Dos pobles estan a 35 km en línia recta. Quants centímetres els separen en el mapa?",
+        "en": "Let's remember: on a map, each centimetre stands for 5 real km. Two villages are 35 km apart in a straight line. How many centimetres apart are they on the map?",
+        "fr": "Pour se souvenir : sur une carte, chaque centimètre représente 5 km réels. Deux villages sont à 35 km en ligne droite. Combien de centimètres les séparent sur la carte ?",
+        "ar": "لنتذكّر: على خريطة، كل سنتيمتر يمثّل 5 كم في الواقع. تبعد قريتان إحداهما عن الأخرى 35 كم على خط مستقيم. كم سنتيمترًا بينهما على الخريطة؟"
       },
       "pista": {
-        "es": "Si 1 cm son 50 cm, ¿cuánto son 2 cm? Sigue así.",
-        "va": "Si 1 cm són 50 cm, quant són 2 cm? Continua així.",
-        "en": "If 1 cm is 50 cm, how much is 2 cm? Carry on like that.",
-        "fr": "Si 1 cm vaut 50 cm, combien valent 2 cm ? Continue ainsi.",
-        "ar": "إذا كان 1 سم يمثّل 50 سم، فكم يمثّل 2 سم؟ لنتابع هكذا."
+        "es": "Si 1 cm son 5 km, ¿cuántos kilómetros son 2 cm? Sigue así.",
+        "va": "Si 1 cm són 5 km, quants quilòmetres són 2 cm? Continua així.",
+        "en": "If 1 cm is 5 km, how many kilometres is 2 cm? Carry on like that.",
+        "fr": "Si 1 cm représente 5 km, combien de kilomètres font 2 cm ? Continue ainsi.",
+        "ar": "إذا كان 1 سم يمثّل 5 كم، فكم كيلومترًا يمثّل 2 سم؟ لنتابع هكذا."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "3 × 50",
-        "resultado": 150,
+        "operacion": "35 : 5",
+        "resultado": 7,
         "unidad": "cm",
         "texto": {
-          "es": "Mide 150 cm, es decir, 1,5 m.",
-          "va": "Fa 150 cm, és a dir, 1,5 m.",
-          "en": "It is 150 cm, that is, 1,5 m.",
-          "fr": "Elle mesure 150 cm, soit 1,5 m.",
-          "ar": "طوله 150 سم، أي 1,5 متر."
+          "es": "Los separan 7 cm.",
+          "va": "Els separen 7 cm.",
+          "en": "They are 7 cm apart.",
+          "fr": "7 cm les séparent.",
+          "ar": "بينهما 7 سم."
         }
       },
       "inventala": {
-        "es": "Mide un mueble de casa y di cuánto mediría en ese plano.",
-        "va": "Mesura un moble de casa i digues quant mesuraria en eixe plànol.",
-        "en": "Measure a piece of furniture and say how big it would be on that plan.",
-        "fr": "Mesure un meuble et dis combien il mesurerait sur ce plan.",
-        "ar": "لنقِس قطعة أثاث ونقول كم يكون طولها على ذلك المخطط."
+        "es": "Inventa tú una con dos sitios que conozcas y ese mismo mapa.",
+        "va": "Inventa'n tu una amb dos llocs que conegues i eixe mateix mapa.",
+        "en": "Make one up with two places you know and that same map.",
+        "fr": "Invente une question avec deux endroits que tu connais et cette même carte.",
+        "ar": "لنخترع مسألة عن مكانين نعرفهما بالخريطة نفسها."
       }
     },
     {
@@ -341,19 +341,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "6b63489b9b26"
+        "huella": "022dd79f7572"
       },
       "en": {
         "estado": "automatica",
-        "huella": "6b63489b9b26"
+        "huella": "022dd79f7572"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "6b63489b9b26"
+        "huella": "022dd79f7572"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "6b63489b9b26"
+        "huella": "022dd79f7572"
       }
     }
   }

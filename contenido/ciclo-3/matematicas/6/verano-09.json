@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.v09",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "verano": 9,
+  "tipo": "verano",
+  "titulo": {
+    "es": "La encuesta del verano",
+    "va": "L'enquesta de l'estiu",
+    "en": "The summer survey",
+    "fr": "L'enquête de l'été",
+    "ar": "استطلاع الصيف"
+  },
+  "objetivo": {
+    "es": "En verano, una pequeña encuesta sobre helados permite contar respuestas, dibujar sectores y pensar si lo que dicen diez personas vale para todo un barrio.",
+    "va": "A l'estiu, una enquesta (encuesta) xicoteta sobre gelats permet comptar respostes, dibuixar sectors i pensar si el que diuen deu persones val per a tot un barri.",
+    "en": "In summer, a small survey (encuesta) about ice cream lets them count answers, draw sectors and think about whether what ten people say holds for a whole neighbourhood.",
+    "fr": "En été, une petite enquête (encuesta) sur les glaces permet de compter les réponses, de dessiner des secteurs et de se demander si l'avis de dix personnes vaut pour tout un quartier.",
+    "ar": "في الصيف، يتيح استطلاع (encuesta) صغير عن المثلجات عدّ الإجابات ورسم القطاعات، والتفكير هل ما يقوله عشرة أشخاص يصحّ على حيّ كامل."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿a quién no habéis preguntado?». Dejad que piense en quién podría responder otra cosa, sin darle la respuesta.",
+    "va": "Pregunteu «a qui no heu preguntat?». Deixeu que pense qui podria respondre una altra cosa, sense donar-li la resposta.",
+    "en": "Ask “Who haven't you asked?”. Let them think about who might answer differently, without telling them.",
+    "fr": "Demandez « à qui n'avez-vous pas demandé ? ». Laissez votre enfant chercher qui pourrait répondre autre chose, sans lui souffler.",
+    "ar": "اسألوا: «من الذين لم تسألوهم؟». ودعوهم يفكّرون فيمن قد يجيب إجابة مختلفة، دون أن تخبروهم."
+  },
+  "saberes": [
+    "matematicas.datos.encuestas",
+    "matematicas.datos.poblacion-muestra",
+    "matematicas.datos.representaciones"
+  ],
+  "criterios": [
+    "matematicas.c3.3.2",
+    "matematicas.c3.6.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Diez personas, un sabor",
+      "va": "Deu persones, un sabor",
+      "en": "Ten people, one flavour",
+      "fr": "Dix personnes, un parfum",
+      "ar": "عشرة أشخاص ونكهة واحدة"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      },
+      {
+        "es": "Un vaso o un plato para dibujar un círculo",
+        "va": "Un got o un plat per a dibuixar un cercle",
+        "en": "A glass or a plate to draw a circle",
+        "fr": "Un verre ou une assiette pour tracer un cercle",
+        "ar": "كأس أو صحن لرسم دائرة"
+      },
+      {
+        "es": "Un transportador de ángulos, si lo tenéis",
+        "va": "Un transportador d'angles, si en teniu",
+        "en": "A protractor, if you have one",
+        "fr": "Un rapporteur, si vous en avez un",
+        "ar": "منقلة، إن وُجدت"
+      },
+      {
+        "es": "Lápices de colores",
+        "va": "Llapis de colors",
+        "en": "Colouring pencils",
+        "fr": "Des crayons de couleur",
+        "ar": "أقلام تلوين"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Elegid tres sabores de helado y «otro». Antes de preguntar, predecid cuál ganará. Preguntad a 10 personas de la familia o del vecindario, con una persona adulta.",
+          "va": "Trieu tres sabors de gelat i «un altre». Abans de preguntar, digueu quin creieu que guanyarà. Pregunteu a 10 persones de la família o del veïnat, amb una persona adulta.",
+          "en": "Choose three ice cream flavours plus “other”. Before asking, predict which will win. Ask 10 relatives or neighbours, with an adult.",
+          "fr": "Choisissez trois parfums de glace et « autre ». Avant de demander, devinez lequel gagnera. Interrogez 10 personnes de la famille ou du voisinage, avec une personne adulte.",
+          "ar": "اختاروا ثلاث نكهات مثلجات وخيار «غيرها». قبل السؤال، توقّعوا أيها سيفوز. اسألوا 10 أشخاص من الأسرة أو الجيران، برفقة شخص بالغ."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced una tabla con las respuestas de cada sabor. Escribidlas como fracción de 10 y como porcentaje.",
+          "va": "Feu una taula amb les respostes de cada sabor. Escriviu-les com a fracció de 10 i com a percentatge.",
+          "en": "Make a table with the answers for each flavour. Write them as a fraction of 10 and as a percentage.",
+          "fr": "Faites un tableau des réponses par parfum. Écrivez-les en fraction de 10 et en pourcentage.",
+          "ar": "اعملوا جدولًا بإجابات كل نكهة. واكتبوها في صورة كسر من 10 ونسبة مئوية."
+        }
+      },
+      {
+        "pictograma": "sectores",
+        "texto": {
+          "es": "Dibujad un círculo y partidlo en 10 trozos iguales, de 36 grados cada uno. Coloread tantos trozos como respuestas tenga cada sabor.",
+          "va": "Dibuixeu un cercle i partiu-lo en 10 trossos iguals, de 36 graus cada un. Pinteu tants trossos com respostes tinga cada sabor.",
+          "en": "Draw a circle and divide it into 10 equal slices of 36 degrees each. Colour as many slices as each flavour has answers.",
+          "fr": "Tracez un cercle et partagez-le en 10 parts égales de 36 degrés chacune. Coloriez autant de parts que de réponses pour chaque parfum.",
+          "ar": "ارسموا دائرة وقسّموها إلى 10 أجزاء متساوية، قياس كل منها 36 درجة. لوّنوا من الأجزاء بعدد إجابات كل نكهة."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Mirad el gráfico: ¿podríais decir que en todo el barrio gana ese sabor? ¿A quién más preguntaríais para estar más seguros?",
+          "va": "Mireu el gràfic: podríeu dir que en tot el barri guanya eixe sabor? A qui més preguntaríeu per a estar més segurs?",
+          "en": "Look at the chart: could you say that flavour wins across the whole neighbourhood? Who else would you ask to be more sure?",
+          "fr": "Regardez le graphique : peut-on dire que ce parfum gagne dans tout le quartier ? Qui interrogeriez-vous encore pour en être plus sûrs ?",
+          "ar": "انظروا إلى المخطّط: هل يمكن القول إن هذه النكهة تفوز في الحي كله؟ ومن تسألون أيضًا لتكونوا أكثر تأكّدًا؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Preguntad entre dos sabores y coloread las 10 partes con dos colores.",
+      "va": "Pregunteu entre dos sabors i pinteu les 10 parts amb dos colors.",
+      "en": "Ask people to choose between two flavours and colour the 10 slices in two colours.",
+      "fr": "Proposez seulement deux parfums et coloriez les 10 parts en deux couleurs.",
+      "ar": "اسألوا عن نكهتين فقط ولوّنوا الأجزاء العشرة بلونين."
+    },
+    "masDificil": {
+      "es": "Preguntad a 20 personas. ¿Cuántos grados le tocan ahora a cada respuesta? ¿Cambia el gráfico?",
+      "va": "Pregunteu a 20 persones. Quants graus li toquen ara a cada resposta? Canvia el gràfic?",
+      "en": "Ask 20 people. How many degrees does each answer get now? Does the chart change?",
+      "fr": "Interrogez 20 personnes. Combien de degrés vaut maintenant chaque réponse ? Le graphique change-t-il ?",
+      "ar": "اسألوا 20 شخصًا. كم درجة لكل إجابة الآن؟ وهل يتغيّر المخطّط؟"
+    },
+    "paraQueSirve": {
+      "es": "Las encuestas salen en las noticias. Saber a cuánta gente se ha preguntado, y a quién, ayuda a decidir cuánto fiarse.",
+      "va": "Les enquestes ixen en les notícies. Saber a quanta gent s'ha preguntat, i a qui, ajuda a decidir quant fiar-se'n.",
+      "en": "Surveys appear in the news. Knowing how many people were asked, and who, helps to decide how much to trust them.",
+      "fr": "On voit des enquêtes aux informations. Savoir combien de personnes ont été interrogées, et lesquelles, aide à juger de leur fiabilité.",
+      "ar": "تظهر الاستطلاعات في الأخبار. ومعرفة عدد من سُئلوا ومن هم تساعد على تقدير مدى الثقة فيها."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "De 10 personas, 4 prefieren helado de chocolate. ¿Qué porcentaje es?",
+        "va": "De 10 persones, 4 preferixen gelat de xocolata. Quin percentatge és?",
+        "en": "Out of 10 people, 4 prefer chocolate ice cream. What percentage is that?",
+        "fr": "Sur 10 personnes, 4 préfèrent la glace au chocolat. Quel pourcentage cela fait-il ?",
+        "ar": "من 10 أشخاص، يفضّل 4 مثلجات الشوكولاتة. ما النسبة المئوية؟"
+      },
+      "pista": {
+        "es": "Si fueran 100 personas y contestaran igual, ¿cuántas serían?",
+        "va": "Si foren 100 persones i contestaren igual, quantes serien?",
+        "en": "If there were 100 people answering the same way, how many would it be?",
+        "fr": "S'il y avait 100 personnes répondant de la même façon, combien seraient-elles ?",
+        "ar": "لو كانوا 100 شخص وأجابوا بالطريقة نفسها، فكم سيكونون؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4/10 × 100",
+        "resultado": 40,
+        "unidad": "por-ciento",
+        "texto": {
+          "es": "Es el {{40 %}}.",
+          "va": "És el {{40 %}}.",
+          "en": "It is {{40 %}}.",
+          "fr": "Cela fait {{40 %}}.",
+          "ar": "إنها {{40 %}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con 3 respuestas de 20.",
+        "va": "Inventa'n tu una amb 3 respostes de 20.",
+        "en": "Make one up with 3 answers out of 20.",
+        "fr": "Invente une question avec 3 réponses sur 20.",
+        "ar": "لنخترع مسألة عن 3 إجابات من 20."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En otra encuesta contestan 40 personas y {{1/4}} eligen limón. ¿Cuántas son?",
+        "va": "En una altra enquesta contesten 40 persones i {{1/4}} trien llima. Quantes són?",
+        "en": "In another survey, 40 people answer and {{1/4}} of them choose lemon. How many is that?",
+        "fr": "Dans une autre enquête, 40 personnes répondent et {{1/4}} choisissent le citron. Combien cela fait-il ?",
+        "ar": "في استطلاع آخر يجيب 40 شخصًا، ويختار {{1/4}} منهم الليمون. كم شخصًا هم؟"
+      },
+      "pista": {
+        "es": "Haz 4 grupos iguales con las 40 personas.",
+        "va": "Fes 4 grups iguals amb les 40 persones.",
+        "en": "Make 4 equal groups from the 40 people.",
+        "fr": "Fais 4 groupes égaux avec les 40 personnes.",
+        "ar": "لنقسّم الأشخاص الأربعين إلى 4 مجموعات متساوية."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1/4 × 40",
+        "resultado": 10,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son 10 personas.",
+          "va": "Són 10 persones.",
+          "en": "It is 10 people.",
+          "fr": "Cela fait 10 personnes.",
+          "ar": "إنهم 10 أشخاص."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con {{2/5}} de las respuestas.",
+        "va": "Inventa'n tu una amb {{2/5}} de les respostes.",
+        "en": "Make one up with {{2/5}} of the answers.",
+        "fr": "Invente une question avec {{2/5}} des réponses.",
+        "ar": "لنخترع مسألة عن {{2/5}} من الإجابات."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En un gráfico de sectores, la vainilla tiene {{3/10}} del círculo. El círculo entero son 360 grados. ¿Cuántos grados tiene?",
+        "va": "En un gràfic de sectors, la vainilla té {{3/10}} del cercle. El cercle sencer són 360 graus. Quants graus té?",
+        "en": "On a pie chart, vanilla has {{3/10}} of the circle. The whole circle is 360 degrees. How many degrees does it have?",
+        "fr": "Sur un diagramme circulaire, la vanille occupe {{3/10}} du disque. Le disque entier fait 360 degrés. Combien de degrés a-t-elle ?",
+        "ar": "في مخطّط دائري، للفانيليا {{3/10}} من الدائرة. والدائرة الكاملة 360 درجة. كم درجة لها؟"
+      },
+      "pista": {
+        "es": "Calcula primero cuántos grados son {{1/10}}.",
+        "va": "Calcula primer quants graus són {{1/10}}.",
+        "en": "First work out how many degrees {{1/10}} is.",
+        "fr": "Calcule d'abord combien de degrés font {{1/10}}.",
+        "ar": "لنحسب أولًا كم درجة في {{1/10}}."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3/10 × 360",
+        "resultado": 108,
+        "unidad": "grados",
+        "texto": {
+          "es": "Tiene 108 grados.",
+          "va": "Té 108 graus.",
+          "en": "It has 108 degrees.",
+          "fr": "Elle a 108 degrés.",
+          "ar": "لها 108 درجات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con el sabor que ha ganado en tu encuesta.",
+        "va": "Inventa'n tu una amb el sabor que ha guanyat en la teua enquesta.",
+        "en": "Make one up with the flavour that won in your survey.",
+        "fr": "Invente une question avec le parfum gagnant de ton enquête.",
+        "ar": "لنخترع مسألة عن النكهة الفائزة في استطلاعنا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 30,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para recordar: en cinco días se vendieron 3, 4, 4, 5 y 19 helados. ¿Cuál es la mediana? ¿Y la media?",
+        "va": "Per a recordar: en cinc dies es van vendre 3, 4, 4, 5 i 19 gelats. Quina és la mediana? I la mitjana?",
+        "en": "Let's remember: over five days, 3, 4, 4, 5 and 19 ice creams were sold. What is the median? And the mean?",
+        "fr": "Pour se souvenir : en cinq jours, on a vendu 3, 4, 4, 5 et 19 glaces. Quelle est la médiane ? Et la moyenne ?",
+        "ar": "لنتذكّر: بيعت في خمسة أيام 3 و4 و4 و5 و19 قطعة مثلجات. ما الوسيط؟ وما المتوسّط؟"
+      },
+      "pista": {
+        "es": "Para la mediana, mira el dato del centro; para la media, reparte todos los helados por igual.",
+        "va": "Per a la mediana, mira la dada del centre; per a la mitjana, repartix tots els gelats per igual.",
+        "en": "For the median, look at the middle value; for the mean, share all the ice creams equally.",
+        "fr": "Pour la médiane, regarde la valeur du milieu ; pour la moyenne, partage toutes les glaces également.",
+        "ar": "للوسيط ننظر إلى القيمة الوسطى، وللمتوسّط نوزّع كل المثلجات بالتساوي."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "La mediana es 4 y la media, 7: {{(3 + 4 + 4 + 5 + 19) : 5 = 7}}.",
+          "va": "La mediana és 4 i la mitjana, 7: {{(3 + 4 + 4 + 5 + 19) : 5 = 7}}.",
+          "en": "The median is 4 and the mean is 7: {{(3 + 4 + 4 + 5 + 19) : 5 = 7}}.",
+          "fr": "La médiane est 4 et la moyenne 7 : {{(3 + 4 + 4 + 5 + 19) : 5 = 7}}.",
+          "ar": "الوسيط 4 والمتوسّط 7: {{(3 + 4 + 4 + 5 + 19) : 5 = 7}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú cinco datos en los que la media y la mediana sean iguales.",
+        "va": "Inventa tu cinc dades en què la mitjana i la mediana siguen iguals.",
+        "en": "Make up five values where the mean and median are the same.",
+        "fr": "Invente cinq valeurs dont la moyenne et la médiane sont égales.",
+        "ar": "لنخترع خمس قيم يتساوى فيها المتوسّط والوسيط."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Habéis preguntado a 10 personas. ¿Se puede decir lo mismo de todo el barrio? Convénceme diciendo a quién preguntarías y por qué.",
+        "va": "Heu preguntat a 10 persones. Es pot dir el mateix de tot el barri? Convenç-me dient a qui preguntaries i per què.",
+        "en": "You have asked 10 people. Can you say the same about the whole neighbourhood? Convince me by saying who you would ask and why.",
+        "fr": "Vous avez interrogé 10 personnes. Peut-on dire la même chose de tout le quartier ? Convaincs-moi en disant qui tu interrogerais et pourquoi.",
+        "ar": "سألتم 10 أشخاص. هل يمكن قول الشيء نفسه عن الحي كله؟ أقنعوني بذكر من تسألون ولماذا."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Contestarían igual diez personas mayores que diez niños?».",
+        "va": "Si no sap per on començar: «Contestarien igual deu persones majors que deu xiquets?».",
+        "en": "If they don't know where to start: “Would ten older people answer the same as ten children?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Dix personnes âgées répondraient-elles comme dix enfants ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «هل يجيب عشرة من كبار السن مثل عشرة أطفال؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si habla de preguntar a más gente y de edades o sitios distintos. Podéis preguntar: «¿Y si preguntas solo en la heladería?».",
+          "va": "Val si parla de preguntar a més gent i d'edats o llocs diferents. Podeu preguntar: «I si preguntes només a la gelateria?».",
+          "en": "It works if they mention asking more people, of different ages or in different places. You can ask: “What if you only asked at the ice cream shop?”.",
+          "fr": "L'idée y est si votre enfant parle d'interroger plus de monde, d'âges ou de lieux différents. Demandez : « Et si tu ne demandais qu'au glacier ? ».",
+          "ar": "يكفي الحديث عن سؤال عدد أكبر من أعمار وأماكن مختلفة. ويمكنكم أن تسألوا: «وماذا لو سألتم في محل المثلجات فقط؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "91051de61295"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "91051de61295"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "91051de61295"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "91051de61295"
+      }
+    }
+  }
+}

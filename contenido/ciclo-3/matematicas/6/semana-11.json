@@ -258,38 +258,38 @@
       "recupera": 3,
       "tipoProblema": "particion",
       "texto": {
-        "es": "Para recordar: 12 personas comparten a partes iguales los 90 € que cuesta alquilar una pista. ¿Cuánto pone cada una?",
-        "va": "Per a recordar: 12 persones compartixen a parts iguals els 90 € que costa llogar una pista. Quant posa cada una?",
-        "en": "Let's remember: 12 people share equally the 90 € it costs to hire a court. How much does each one pay?",
-        "fr": "Pour se souvenir : 12 personnes partagent en parts égales les 90 € de la location d'un terrain. Combien chacune paie-t-elle ?",
-        "ar": "لنتذكّر: يتقاسم 12 شخصًا بالتساوي 90 € ثمن استئجار ملعب. كم يدفع كل شخص؟"
+        "es": "Para recordar: 8 pelotas de ping-pong iguales pesan juntas 22 gramos. ¿Cuántos gramos pesa cada una?",
+        "va": "Per a recordar: 8 pilotes de ping-pong iguals pesen juntes 22 grams. Quants grams pesa cada una?",
+        "en": "Let's remember: 8 identical ping-pong balls weigh 22 grams altogether. How many grams does each one weigh?",
+        "fr": "Pour se souvenir : 8 balles de ping-pong identiques pèsent ensemble 22 grammes. Combien de grammes pèse chacune ?",
+        "ar": "لنتذكّر: تزن 8 كرات متماثلة لتنس الطاولة معًا 22 غرامًا. كم غرامًا تزن كل كرة؟"
       },
       "pista": {
-        "es": "Cuando ya no quede un número entero de euros para cada persona, sigue con décimas.",
-        "va": "Quan ja no quede un nombre enter d'euros per a cada persona, continua amb dècimes.",
-        "en": "When there is no longer a whole euro for each person, carry on with tenths.",
-        "fr": "Quand il ne reste plus un euro entier par personne, continue avec les dixièmes.",
-        "ar": "عندما لا يبقى يورو كامل لكل شخص، لنتابع بالأعشار."
+        "es": "Cuando ya no quede un número entero de gramos para cada pelota, sigue con décimas.",
+        "va": "Quan ja no quede un nombre sencer de grams per a cada pilota, continua amb dècimes.",
+        "en": "When there are no more whole grams for each ball, carry on with tenths.",
+        "fr": "Quand il n'y a plus de gramme entier pour chaque balle, continue avec les dixièmes.",
+        "ar": "حين لا يبقى عدد صحيح من الغرامات لكل كرة، لنتابع بالأعشار."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "90 : 12",
-        "resultado": "7,5",
-        "unidad": "euros",
+        "operacion": "22 : 8",
+        "resultado": "2,75",
+        "unidad": "g",
         "texto": {
-          "es": "Cada persona pone 7,50 €.",
-          "va": "Cada persona posa 7,50 €.",
-          "en": "Each person pays 7,50 €.",
-          "fr": "Chaque personne paie 7,50 €.",
-          "ar": "يدفع كل شخص 7,50 €."
+          "es": "Cada pelota pesa 2,75 gramos.",
+          "va": "Cada pilota pesa 2,75 grams.",
+          "en": "Each ball weighs 2,75 grams.",
+          "fr": "Chaque balle pèse 2,75 grammes.",
+          "ar": "تزن كل كرة 2,75 غرام."
         }
       },
       "inventala": {
-        "es": "Inventa tú una de repartir un gasto en la que no salga un número entero de euros.",
-        "va": "Inventa'n tu una de repartir una despesa en què no isca un nombre enter d'euros.",
-        "en": "Make one up about splitting a cost that doesn't come out in whole euros.",
-        "fr": "Invente une question de dépense à partager qui ne tombe pas sur un nombre entier d'euros.",
-        "ar": "لنخترع مسألة عن تقاسم مصروف لا يكون ناتجها عددًا صحيحًا من اليورو."
+        "es": "Inventa tú una con varias cosas iguales que se pesan juntas y en la que no salga un número entero.",
+        "va": "Inventa'n tu una amb diverses coses iguals que es pesen juntes i en què no isca un nombre sencer.",
+        "en": "Make one up with several identical things weighed together where the answer is not a whole number.",
+        "fr": "Invente une question avec plusieurs objets identiques pesés ensemble, dont le résultat n'est pas entier.",
+        "ar": "لنخترع مسألة عن أشياء متماثلة نزنها معًا ولا يكون الناتج عددًا صحيحًا."
       }
     },
     {
@@ -329,19 +329,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "1899fd6cd65a"
+        "huella": "9a149891137a"
       },
       "en": {
         "estado": "automatica",
-        "huella": "1899fd6cd65a"
+        "huella": "9a149891137a"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "1899fd6cd65a"
+        "huella": "9a149891137a"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "1899fd6cd65a"
+        "huella": "9a149891137a"
       }
     }
   }

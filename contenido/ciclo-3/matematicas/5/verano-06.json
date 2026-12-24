@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.v06",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "verano": 6,
+  "tipo": "verano",
+  "titulo": {
+    "es": "Cuerpos con palillos",
+    "va": "Cossos amb escuradents",
+    "en": "Solids from toothpicks",
+    "fr": "Des solides en cure-dents",
+    "ar": "مجسّمات من عيدان الأسنان"
+  },
+  "objetivo": {
+    "es": "En verano, construir un cubo y una pirámide con palillos deja tocar las caras, los vértices y las aristas, contarlos y buscar qué relación guardan.",
+    "va": "A l'estiu, construir un cub i una piràmide amb escuradents deixa tocar les cares, els vèrtexs (vértices) i les arestes (aristas), comptar-los i buscar quina relació tenen.",
+    "en": "In summer, building a cube and a pyramid with toothpicks lets them touch the faces, vertices (vértices) and edges (aristas), count them and look for how they are related.",
+    "fr": "En été, construire un cube et une pyramide avec des cure-dents permet de toucher les faces, les sommets (vértices) et les arêtes (aristas), de les compter et de chercher leur lien.",
+    "ar": "في الصيف، يتيح بناء مكعّب وهرم بعيدان الأسنان لمس الأوجه والرؤوس (vértices) والأحرف (aristas)، وعدّها، والبحث عن العلاقة بينها."
+  },
+  "comoAyudar": {
+    "es": "Cuando cuente, preguntad «¿cómo sabes que no has contado ninguna dos veces?». Dejad que busque su propia manera de ordenar la cuenta.",
+    "va": "Quan compte, pregunteu «com saps que no n'has comptat cap dos vegades?». Deixeu que busque la seua manera d'ordenar el compte.",
+    "en": "While they count, ask “How do you know you haven't counted any twice?”. Let them find their own way to organise the counting.",
+    "fr": "Pendant le comptage, demandez « comment sais-tu que tu n'en as pas compté deux fois ? ». Laissez votre enfant organiser son comptage à sa façon.",
+    "ar": "أثناء العدّ، اسألوا: «كيف نعرف أننا لم نعدّ شيئًا مرتين؟». ودعوهم يجدون طريقتهم في تنظيم العدّ."
+  },
+  "saberes": [
+    "matematicas.geometria.poliedros",
+    "matematicas.geometria.vertices-lados"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.5.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Esqueletos de cuerpos",
+      "va": "Esquelets de cossos",
+      "en": "Skeleton solids",
+      "fr": "Des squelettes de solides",
+      "ar": "هياكل المجسّمات"
+    },
+    "material": [
+      {
+        "es": "45 palillos del mismo largo",
+        "va": "45 escuradents igual de llargs",
+        "en": "45 toothpicks of the same length",
+        "fr": "45 cure-dents de même longueur",
+        "ar": "45 عود أسنان بالطول نفسه"
+      },
+      {
+        "es": "Plastilina o miga de pan para las uniones",
+        "va": "Plastilina o molla de pa per a les unions",
+        "en": "Modelling clay or soft bread for the joints",
+        "fr": "De la pâte à modeler ou de la mie de pain pour les assemblages",
+        "ar": "معجون تشكيل أو لُبّ خبز للوصل"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "palillos",
+        "texto": {
+          "es": "Antes de empezar, decid cuántos palillos y cuántas bolitas harán falta para un cubo. Construidlo y comprobadlo.",
+          "va": "Abans de començar, digueu quants escuradents i quantes boletes faran falta per a un cub. Construïu-lo i comproveu-ho.",
+          "en": "Before you start, say how many toothpicks and how many balls a cube will take. Build it and check.",
+          "fr": "Avant de commencer, dites combien de cure-dents et de boulettes il faudra pour un cube. Construisez-le et vérifiez.",
+          "ar": "قبل البدء، قولوا كم عودًا وكم كرة صغيرة نحتاج لصنع مكعّب. ابنوه وتحقّقوا."
+        }
+      },
+      {
+        "pictograma": "cubo",
+        "texto": {
+          "es": "Haced ahora una pirámide de base cuadrada: cuatro palillos en el suelo y otros cuatro que se juntan arriba.",
+          "va": "Feu ara una piràmide de base quadrada: quatre escuradents en terra i quatre més que s'ajunten dalt.",
+          "en": "Now make a square-based pyramid: four toothpicks on the table and four more that meet at the top.",
+          "fr": "Faites maintenant une pyramide à base carrée : quatre cure-dents à plat et quatre autres qui se rejoignent au sommet.",
+          "ar": "اصنعوا الآن هرمًا قاعدته مربّعة: أربعة عيدان على الطاولة وأربعة أخرى تلتقي في الأعلى."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced una tabla con las caras, los vértices y las aristas de los dos. Sumad caras y vértices y comparad con las aristas. ¿Qué pasa?",
+          "va": "Feu una taula amb les cares, els vèrtexs i les arestes dels dos. Sumeu cares i vèrtexs i compareu-ho amb les arestes. Què passa?",
+          "en": "Make a table with the faces, vertices and edges of both. Add faces and vertices and compare with the edges. What happens?",
+          "fr": "Faites un tableau des faces, des sommets et des arêtes des deux. Additionnez faces et sommets et comparez avec les arêtes. Que remarquez-vous ?",
+          "ar": "اعملوا جدولًا بأوجه المجسّمين ورؤوسهما وأحرفهما. اجمعوا الأوجه والرؤوس وقارنوا بعدد الأحرف. ماذا تلاحظون؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Antes de construir otro cuerpo, como una pirámide de base triangular, predecid si pasará lo mismo y comprobadlo.",
+          "va": "Abans de construir un altre cos, com una piràmide de base triangular, predigueu si passarà el mateix i comproveu-ho.",
+          "en": "Before building another solid, such as a triangle-based pyramid, predict whether the same will happen and check.",
+          "fr": "Avant de construire un autre solide, comme une pyramide à base triangulaire, dites si la même chose se produira, puis vérifiez.",
+          "ar": "قبل بناء مجسّم آخر، مثل هرم قاعدته مثلثة، توقّعوا هل سيحدث الأمر نفسه وتحقّقوا."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Construid solo cuadrados y triángulos planos y contad lados y esquinas antes de levantar el cuerpo.",
+      "va": "Construïu només quadrats i triangles plans i compteu costats i cantons abans d'alçar el cos.",
+      "en": "Build flat squares and triangles only and count sides and corners before going up into a solid.",
+      "fr": "Construisez d'abord des carrés et des triangles à plat et comptez côtés et coins avant de monter le solide.",
+      "ar": "ابنوا أولًا مربّعات ومثلثات مسطّحة وعدّوا أضلاعها وزواياها قبل رفع المجسّم."
+    },
+    "masDificil": {
+      "es": "Construid un prisma de base pentagonal y comprobad si la relación se sigue cumpliendo.",
+      "va": "Construïu un prisma de base pentagonal i comproveu si la relació es continua complint.",
+      "en": "Build a prism with a pentagon as its base and check whether the relationship still holds.",
+      "fr": "Construisez un prisme à base pentagonale et vérifiez si la relation reste vraie.",
+      "ar": "ابنوا موشورًا قاعدته خماسية وتحقّقوا هل تبقى العلاقة صحيحة."
+    },
+    "paraQueSirve": {
+      "es": "Con el esqueleto en la mano se ven las partes escondidas de un cuerpo. Así se aprende a imaginar en tres dimensiones, como al montar un mueble o una tienda de campaña.",
+      "va": "Amb l'esquelet en la mà es veuen les parts amagades d'un cos. Així s'aprén a imaginar en tres dimensions, com quan es munta un moble o una tenda de campanya.",
+      "en": "With the skeleton in your hands you can see the hidden parts of a solid. It trains them to picture things in three dimensions, as when putting up a tent or a piece of furniture.",
+      "fr": "Avec le squelette en main, on voit les parties cachées d'un solide. On apprend ainsi à imaginer en trois dimensions, comme pour monter une tente ou un meuble.",
+      "ar": "حين يكون الهيكل في أيدينا نرى الأجزاء المخفية من المجسّم. وهكذا نتعلّم التخيّل بثلاثة أبعاد، كما عند تركيب خيمة أو قطعة أثاث."
+    },
+    "aviso": {
+      "es": "Los palillos pinchan: usadlos con cuidado y lejos de hermanos o hermanas pequeños.",
+      "va": "Els escuradents punxen: feu-los servir amb compte i lluny de germans o germanes xicotets.",
+      "en": "Toothpicks are sharp: use them carefully and keep them away from younger brothers and sisters.",
+      "fr": "Les cure-dents piquent : utilisez-les avec précaution, loin des petits frères et sœurs.",
+      "ar": "عيدان الأسنان حادّة: استعملوها بحذر وأبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Un cubo lleva 12 palillos y una pirámide de base cuadrada, 8. ¿Cuántos palillos hacen falta para 2 cubos y 1 pirámide?",
+        "va": "Un cub porta 12 escuradents i una piràmide de base quadrada, 8. Quants escuradents fan falta per a 2 cubs i 1 piràmide?",
+        "en": "A cube uses 12 toothpicks and a square-based pyramid, 8. How many toothpicks does it take for 2 cubes and 1 pyramid?",
+        "fr": "Un cube demande 12 cure-dents et une pyramide à base carrée, 8. Combien de cure-dents faut-il pour 2 cubes et 1 pyramide ?",
+        "ar": "يحتاج المكعّب إلى 12 عودًا، والهرم مربّع القاعدة إلى 8. كم عودًا نحتاج لصنع مكعّبين وهرم واحد؟"
+      },
+      "pista": {
+        "es": "Calcula primero los palillos de los dos cubos.",
+        "va": "Calcula primer els escuradents dels dos cubs.",
+        "en": "First work out the toothpicks for the two cubes.",
+        "fr": "Calcule d'abord les cure-dents des deux cubes.",
+        "ar": "لنحسب أولًا عيدان المكعّبين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2 × 12 + 8",
+        "resultado": 32,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hacen falta 32 palillos.",
+          "va": "Fan falta 32 escuradents.",
+          "en": "32 toothpicks.",
+          "fr": "32 cure-dents.",
+          "ar": "نحتاج إلى 32 عودًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con los cuerpos que quieras construir y sus palillos.",
+        "va": "Inventa'n tu una amb els cossos que vulgues construir i els seus escuradents.",
+        "en": "Make one up with the solids you want to build and their toothpicks.",
+        "fr": "Invente une question avec les solides que tu veux construire et leurs cure-dents.",
+        "ar": "لنخترع مسألة عن المجسّمات التي نريد بناءها وعيدانها."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Tienes 40 palillos y haces 2 cubos. Con los que sobran, ¿cuántas pirámides de base cuadrada puedes construir?",
+        "va": "Tens 40 escuradents i fas 2 cubs. Amb els que sobren, quantes piràmides de base quadrada pots construir?",
+        "en": "You have 40 toothpicks and make 2 cubes. With the ones left over, how many square-based pyramids can you build?",
+        "fr": "Tu as 40 cure-dents et tu fais 2 cubes. Avec ceux qui restent, combien de pyramides à base carrée peux-tu construire ?",
+        "ar": "لدينا 40 عودًا ونصنع مكعّبين. بالعيدان المتبقية، كم هرمًا مربّع القاعدة يمكن أن نبني؟"
+      },
+      "pista": {
+        "es": "¿Cuántos palillos quedan después de los cubos? Haz con ellos grupos de 8.",
+        "va": "Quants escuradents queden després dels cubs? Fes-ne grups de 8.",
+        "en": "How many toothpicks are left after the cubes? Make groups of 8 with them.",
+        "fr": "Combien de cure-dents reste-t-il après les cubes ? Fais-en des groupes de 8.",
+        "ar": "كم عودًا يبقى بعد المكعّبين؟ لنصنع منها مجموعات من 8."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(40 - 2 × 12) : 8",
+        "resultado": 2,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Puedes construir 2 pirámides.",
+          "va": "Pots construir 2 piràmides.",
+          "en": "You can build 2 pyramids.",
+          "fr": "Tu peux construire 2 pyramides.",
+          "ar": "يمكن أن نبني هرمين."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que sobren palillos sin usar.",
+        "va": "Inventa'n tu una en què sobren escuradents sense usar.",
+        "en": "Make one up where some toothpicks are left over.",
+        "fr": "Invente une question où il reste des cure-dents.",
+        "ar": "لنخترع مسألة تبقى فيها عيدان دون استعمال."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Un prisma de base triangular tiene un triángulo abajo, otro arriba y los une un palillo en cada vértice. ¿Cuántas aristas tiene?",
+        "va": "Un prisma de base triangular té un triangle baix, un altre dalt i els unix un escuradents en cada vèrtex. Quantes arestes té?",
+        "en": "A triangular prism has one triangle at the bottom, another at the top, joined by a toothpick at each corner. How many edges does it have?",
+        "fr": "Un prisme à base triangulaire a un triangle en bas, un autre en haut, reliés par un cure-dent à chaque sommet. Combien a-t-il d'arêtes ?",
+        "ar": "للموشور مثلثي القاعدة مثلث في الأسفل وآخر في الأعلى، يصل بينهما عود عند كل رأس. كم حرفًا له؟"
+      },
+      "pista": {
+        "es": "Cuenta por partes: las de abajo, las de arriba y las que están de pie.",
+        "va": "Compta per parts: les de baix, les de dalt i les que estan dretes.",
+        "en": "Count in parts: those at the bottom, those at the top and those standing up.",
+        "fr": "Compte par parties : celles du bas, celles du haut et celles qui sont debout.",
+        "ar": "لنعدّ على أجزاء: السفلية، ثم العلوية، ثم الواقفة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 × 3",
+        "resultado": 9,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Tiene 9 aristas.",
+          "va": "Té 9 arestes.",
+          "en": "It has 9 edges.",
+          "fr": "Il a 9 arêtes.",
+          "ar": "له 9 أحرف."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un prisma cuya base tenga más lados.",
+        "va": "Inventa'n tu una amb un prisma que tinga més costats en la base.",
+        "en": "Make one up with a prism whose base has more sides.",
+        "fr": "Invente une question avec un prisme dont la base a plus de côtés.",
+        "ar": "لنخترع مسألة عن موشور لقاعدته أضلاع أكثر."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 10,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar: con 64 cubitos iguales haces un cubo grande y macizo, sin que sobre ninguno. ¿Cuántos cubitos tiene de alto?",
+        "va": "Per a recordar: amb 64 cubets iguals fas un cub gran i massís, sense que en sobre cap. Quants cubets té d'alt?",
+        "en": "Let's remember: with 64 identical little cubes you make a big solid cube, with none left over. How many little cubes high is it?",
+        "fr": "Pour se souvenir : avec 64 petits cubes identiques, tu fais un grand cube plein, sans qu'il en reste. Combien de petits cubes a-t-il en hauteur ?",
+        "ar": "لنتذكّر: بـ64 مكعّبًا صغيرًا متماثلًا نبني مكعّبًا كبيرًا مصمتًا دون أن يبقى شيء. كم مكعّبًا صغيرًا ارتفاعه؟"
+      },
+      "pista": {
+        "es": "Empieza con cubos pequeños: ¿cuántos cubitos gasta uno de 2 de lado? ¿Y uno de 3?",
+        "va": "Comença amb cubs xicotets: quants cubets gasta un de 2 de costat? I un de 3?",
+        "en": "Try small cubes first: how many little cubes does one with side 2 use? And side 3?",
+        "fr": "Essaie avec de plus petits : combien de petits cubes faut-il pour un cube de côté 2 ? Et de côté 3 ?",
+        "ar": "لنجرّب بمكعّبات أصغر: كم مكعّبًا صغيرًا يحتاج مكعّب ضلعه 2؟ وضلعه 3؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "64 : 4²",
+        "resultado": 4,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Tiene 4 de alto: {{4³ = 64}}.",
+          "va": "En té 4 d'alt: {{4³ = 64}}.",
+          "en": "It is 4 high: {{4³ = 64}}.",
+          "fr": "Il en a 4 en hauteur : {{4³ = 64}}.",
+          "ar": "ارتفاعه 4 مكعّبات: {{4³ = 64}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un cubo más grande: estima primero cuántos cubitos lleva.",
+        "va": "Inventa'n tu una amb un cub més gran: estima primer quants cubets porta.",
+        "en": "Make one up with a bigger cube: estimate first how many little cubes it takes.",
+        "fr": "Invente une question avec un cube plus grand : estime d'abord combien de petits cubes il contient.",
+        "ar": "لنخترع مسألة عن مكعّب أكبر: نقدّر أولًا كم مكعّبًا صغيرًا يحتاج."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Un cubo y una pirámide no tienen las mismas caras. ¿En qué se parecen y en qué se diferencian? Explícamelo señalando los tuyos.",
+        "va": "Un cub i una piràmide no tenen les mateixes cares. En què s'assemblen i en què es diferencien? Explica-m'ho assenyalant els teus.",
+        "en": "A cube and a pyramid do not have the same faces. How are they alike and how are they different? Explain it to me by pointing at yours.",
+        "fr": "Un cube et une pyramide n'ont pas les mêmes faces. En quoi se ressemblent-ils, en quoi diffèrent-ils ? Explique-le-moi en montrant les tiens.",
+        "ar": "أوجه المكعّب والهرم ليست متماثلة. فيمَ يتشابهان وفيمَ يختلفان؟ اشرحوا لي بالإشارة إلى مجسّميكم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar: «¿Qué forma tienen las caras de cada uno?».",
+        "va": "Si no sap per on començar: «Quina forma tenen les cares de cada un?».",
+        "en": "If they don't know where to start: “What shape are the faces of each one?”.",
+        "fr": "Si votre enfant ne sait pas par où commencer : « Quelle forme ont les faces de chacun ? ».",
+        "ar": "إذا صعُبت البداية، اسألوا: «ما شكل أوجه كل منهما؟»."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si habla de la forma de las caras, del número de vértices o de dónde se juntan las aristas. Podéis preguntar: «¿Cuántas aristas llegan a cada vértice?».",
+          "va": "Val si parla de la forma de les cares, del nombre de vèrtexs o d'on s'ajunten les arestes. Podeu preguntar: «Quantes arestes arriben a cada vèrtex?».",
+          "en": "It works if they talk about the shape of the faces, the number of vertices or where the edges meet. You can ask: “How many edges meet at each vertex?”.",
+          "fr": "L'idée y est si votre enfant parle de la forme des faces, du nombre de sommets ou de la rencontre des arêtes. Demandez : « Combien d'arêtes arrivent à chaque sommet ? ».",
+          "ar": "يكفي الحديث عن شكل الأوجه أو عدد الرؤوس أو أماكن التقاء الأحرف. ويمكنكم أن تسألوا: «كم حرفًا يصل إلى كل رأس؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "58b8fbf8a12e"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "58b8fbf8a12e"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "58b8fbf8a12e"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "58b8fbf8a12e"
+      }
+    }
+  }
+}

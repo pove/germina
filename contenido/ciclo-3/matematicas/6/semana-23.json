@@ -249,38 +249,38 @@
       "recupera": 19,
       "tipoProblema": "porcentaje",
       "texto": {
-        "es": "Para recordar: unas zapatillas cuestan 40 € y tienen un descuento del {{25 %}}. ¿Cuánto se paga?",
-        "va": "Per a recordar: unes sabatilles costen 40 € i tenen un descompte del {{25 %}}. Quant es paga?",
-        "en": "Let's remember: a pair of trainers costs 40 € and has a {{25 %}} discount. How much do you pay?",
-        "fr": "Pour se souvenir : des baskets coûtent 40 € et ont une réduction de {{25 %}}. Combien paie-t-on ?",
-        "ar": "لنتذكّر: ثمن حذاء رياضي 40 € وعليه تخفيض {{25 %}}. كم ندفع؟"
+        "es": "Para recordar: un abono de autobús cuesta 50 € y sube un {{6 %}}. ¿Cuánto cuesta después de la subida?",
+        "va": "Per a recordar: un abonament d'autobús costa 50 € i puja un {{6 %}}. Quant costa després de la pujada?",
+        "en": "Let's remember: a bus pass costs 50 € and goes up by {{6 %}}. How much does it cost after the rise?",
+        "fr": "Pour se souvenir : un abonnement de bus coûte 50 € et augmente de {{6 %}}. Combien coûte-t-il après la hausse ?",
+        "ar": "لنتذكّر: ثمن اشتراك الحافلة 50 €، ثم زاد بنسبة {{6 %}}. كم ثمنه بعد الزيادة؟"
       },
       "pista": {
-        "es": "Piensa qué parte de los 40 € es ese tanto por ciento y si te lo quitan o te lo suman.",
-        "va": "Pensa quina part dels 40 € és eixe tant per cent i si te'l lleven o te'l sumen.",
-        "en": "Think what part of 40 € that percentage is, and whether it is taken off or added on.",
-        "fr": "Demande-toi quelle part de 40 € représente ce pourcentage, et si on l'enlève ou si on l'ajoute.",
-        "ar": "لنفكّر أي جزء من 40 € تمثّل هذه النسبة، وهل تُطرح أم تُضاف."
+        "es": "Calcula primero el {{1 %}} de 50 €. ¿Te lo quitan o te lo suman?",
+        "va": "Calcula primer l'{{1 %}} de 50 €. T'ho lleven o t'ho sumen?",
+        "en": "First work out {{1 %}} of 50 €. Is it taken off or added on?",
+        "fr": "Calcule d'abord {{1 %}} de 50 €. Est-ce qu'on l'enlève ou qu'on l'ajoute ?",
+        "ar": "لنحسب أولًا {{1 %}} من 50 €. هل يُطرح أم يُضاف؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "40 - 25 % × 40",
-        "resultado": 30,
+        "operacion": "50 + 6 % × 50",
+        "resultado": 53,
         "unidad": "euros",
         "texto": {
-          "es": "Se pagan 30 €.",
-          "va": "Es paguen 30 €.",
-          "en": "You pay 30 €.",
-          "fr": "On paie 30 €.",
-          "ar": "ندفع 30 €."
+          "es": "Cuesta 53 €.",
+          "va": "Costa 53 €.",
+          "en": "It costs 53 €.",
+          "fr": "Il coûte 53 €.",
+          "ar": "ثمنه 53 €."
         }
       },
       "inventala": {
-        "es": "Inventa tú una con algo que te gustaría y una rebaja.",
-        "va": "Inventa'n tu una amb alguna cosa que t'agradaria i una rebaixa.",
-        "en": "Make one up about something you would like and a sale price.",
-        "fr": "Invente une question avec un objet que tu aimerais et une réduction.",
-        "ar": "لنخترع مسألة عن شيء نرغب فيه وعليه تخفيض."
+        "es": "Inventa tú una con un precio que suba un poco.",
+        "va": "Inventa'n tu una amb un preu que puge un poc.",
+        "en": "Make one up with a price that goes up a little.",
+        "fr": "Invente une question avec un prix qui augmente un peu.",
+        "ar": "لنخترع مسألة عن سعر يزيد قليلًا."
       }
     },
     {
@@ -320,19 +320,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "5d8dd47dfa56"
+        "huella": "2129ae23e664"
       },
       "en": {
         "estado": "automatica",
-        "huella": "5d8dd47dfa56"
+        "huella": "2129ae23e664"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "5d8dd47dfa56"
+        "huella": "2129ae23e664"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "5d8dd47dfa56"
+        "huella": "2129ae23e664"
       }
     }
   }

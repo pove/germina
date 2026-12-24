@@ -248,38 +248,38 @@
       "recupera": 19,
       "tipoProblema": "porcentaje",
       "texto": {
-        "es": "Unas zapatillas cuestan 40 € y tienen una rebaja del {{25 %}}. Antes de calcular, estima. ¿Cuánto cuestan ahora?",
-        "va": "Unes sabatilles costen 40 € i tenen una rebaixa del {{25 %}}. Abans de calcular, estima. Quant costen ara?",
-        "en": "A pair of trainers costs 40 € and is reduced by {{25 %}}. Estimate first. How much are they now?",
-        "fr": "Des baskets coûtent 40 € et ont une réduction de {{25 %}}. Estime d'abord. Combien coûtent-elles maintenant ?",
-        "ar": "ثمن حذاء رياضي 40 € وعليه تخفيض بنسبة {{25 %}}. قدّروا أولًا. كم ثمنه الآن؟"
+        "es": "Una biblioteca prestaba 400 libros al mes y ahora presta un {{12 %}} más. Antes de calcular, di si llega a 500. ¿Cuántos presta ahora?",
+        "va": "Una biblioteca prestava 400 llibres al mes i ara en presta un {{12 %}} més. Abans de calcular, digues si arriba a 500. Quants en presta ara?",
+        "en": "A library used to lend 400 books a month and now it lends {{12 %}} more. Before calculating, say whether it reaches 500. How many does it lend now?",
+        "fr": "Une bibliothèque prêtait 400 livres par mois et en prête maintenant {{12 %}} de plus. Avant de calculer, dis si elle atteint 500. Combien en prête-t-elle maintenant ?",
+        "ar": "كانت مكتبة تعير 400 كتاب في الشهر، وصارت تعير {{12 %}} أكثر. قبل الحساب، هل تصل إلى 500؟ وكم كتابًا تعير الآن؟"
       },
       "pista": {
-        "es": "¿Qué fracción de 40 es el {{25 %}}? Recuerda que lo que calculas es lo que se quita.",
-        "va": "Quina fracció de 40 és el {{25 %}}? Recorda que el que calcules és el que es lleva.",
-        "en": "What fraction of 40 is {{25 %}}? Remember that what you work out is what comes off.",
-        "fr": "Quelle fraction de 40 représente {{25 %}} ? Rappelle-toi que tu calcules ce qu'on enlève.",
-        "ar": "أي كسر من 40 هو {{25 %}}؟ لنتذكّر أن ما نحسبه هو ما يُطرح."
+        "es": "¿Cuánto es el {{1 %}} de 400? Recuerda que lo que calculas es lo que aumenta.",
+        "va": "Quant és l'{{1 %}} de 400? Recorda que el que calcules és el que augmenta.",
+        "en": "What is {{1 %}} of 400? Remember that what you work out is the increase.",
+        "fr": "Combien fait {{1 %}} de 400 ? N'oublie pas que tu calcules l'augmentation.",
+        "ar": "كم يساوي {{1 %}} من 400؟ لنتذكّر أن ما نحسبه هو مقدار الزيادة."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "40 - 25 % × 40",
-        "resultado": 30,
-        "unidad": "euros",
+        "operacion": "400 + 12 % × 400",
+        "resultado": 448,
+        "unidad": "unidades",
         "texto": {
-          "es": "Ahora cuestan 30 €.",
-          "va": "Ara costen 30 €.",
-          "en": "They cost 30 € now.",
-          "fr": "Elles coûtent maintenant 30 €.",
-          "ar": "ثمنه الآن 30 €."
+          "es": "Presta 448 libros: no llega a 500.",
+          "va": "Presta 448 llibres: no arriba a 500.",
+          "en": "It lends 448 books: it does not reach 500.",
+          "fr": "Elle en prête 448 : elle n'atteint pas 500.",
+          "ar": "تعير 448 كتابًا: لا تصل إلى 500."
         }
       },
       "inventala": {
-        "es": "Inventa tú una con un precio y una rebaja que puedas calcular de cabeza.",
-        "va": "Inventa'n tu una amb un preu i una rebaixa que pugues calcular de cap.",
-        "en": "Make one up with a price and a discount you can work out in your head.",
-        "fr": "Invente une question avec un prix et une réduction que tu peux calculer de tête.",
-        "ar": "لنخترع مسألة بسعر وتخفيض يمكن حسابهما ذهنيًا."
+        "es": "Inventa tú una con una cantidad que aumente y que puedas calcular de cabeza.",
+        "va": "Inventa'n tu una amb una quantitat que augmente i que pugues calcular de cap.",
+        "en": "Make one up with an amount that goes up and that you can work out in your head.",
+        "fr": "Invente une question avec une quantité qui augmente et que tu peux calculer de tête.",
+        "ar": "لنخترع مسألة عن كمية تزيد ويمكن حسابها ذهنيًّا."
       }
     },
     {
@@ -319,19 +319,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "31e2ae4ba992"
+        "huella": "cff1ec16d914"
       },
       "en": {
         "estado": "automatica",
-        "huella": "31e2ae4ba992"
+        "huella": "cff1ec16d914"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "31e2ae4ba992"
+        "huella": "cff1ec16d914"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "31e2ae4ba992"
+        "huella": "cff1ec16d914"
       }
     }
   }

@@ -255,38 +255,38 @@
       "recupera": 10,
       "tipoProblema": "fraccion",
       "texto": {
-        "es": "Para recordar la suma de fracciones: en una jarra echas {{1/2}} litro de zumo y {{1/5}} de litro de agua. ¿Qué fracción de litro hay?",
-        "va": "Per a recordar la suma de fraccions: en una gerra poses {{1/2}} litre de suc i {{1/5}} de litre d'aigua. Quina fracció de litre hi ha?",
-        "en": "Let's remember adding fractions: you pour {{1/2}} litre of juice and {{1/5}} of a litre of water into a jug. What fraction of a litre is there?",
-        "fr": "Pour se souvenir de l'addition des fractions : tu verses dans un pichet {{1/2}} litre de jus et {{1/5}} de litre d'eau. Quelle fraction de litre y a-t-il ?",
-        "ar": "لنتذكّر جمع الكسور: نصبّ في إبريق {{1/2}} لتر من العصير و{{1/5}} لتر من الماء. ما الكسر من اللتر الموجود فيه؟"
+        "es": "Para recordar la suma de fracciones: el sábado pintas {{2/3}} de una valla y el domingo, {{1/4}}. ¿Qué fracción de la valla está pintada?",
+        "va": "Per a recordar la suma de fraccions: dissabte pintes {{2/3}} d'una tanca i diumenge, {{1/4}}. Quina fracció de la tanca està pintada?",
+        "en": "Let's remember adding fractions: on Saturday you paint {{2/3}} of a fence and on Sunday, {{1/4}}. What fraction of the fence is painted?",
+        "fr": "Pour se souvenir de l'addition des fractions : samedi, tu peins {{2/3}} d'une clôture et dimanche, {{1/4}}. Quelle fraction de la clôture est peinte ?",
+        "ar": "لنتذكّر جمع الكسور: تطلون يوم السبت {{2/3}} من سياج، ويوم الأحد {{1/4}} منه. أي كسر من السياج صار مطليًّا؟"
       },
       "pista": {
-        "es": "Busca un tamaño de trozo que sirva para las dos: ¿en cuántas partes partes el litro?",
-        "va": "Busca una grandària de tros que servisca per a les dos: en quantes parts partixes el litre?",
-        "en": "Find a size of piece that works for both: how many parts do you split the litre into?",
-        "fr": "Cherche une taille de part qui convienne aux deux : en combien de parts partages-tu le litre ?",
-        "ar": "لنبحث عن حجم قطعة يناسب الكسرين: إلى كم جزءًا نقسم اللتر؟"
+        "es": "Busca un tamaño de trozo que sirva para las dos: ¿en cuántas partes partes la valla?",
+        "va": "Busca una grandària de tros que servisca per a les dos: en quantes parts partixes la tanca?",
+        "en": "Find a size of part that works for both: how many parts will you split the fence into?",
+        "fr": "Cherche une taille de part qui convienne aux deux : en combien de parts partages-tu la clôture ?",
+        "ar": "لنبحث عن حجم جزء يصلح للكسرين: إلى كم جزءًا نقسّم السياج؟"
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "1/2 + 1/5",
-        "resultado": "7/10",
-        "unidad": "l",
+        "operacion": "2/3 + 1/4",
+        "resultado": "11/12",
+        "unidad": "unidades",
         "texto": {
-          "es": "Hay {{7/10}} de litro.",
-          "va": "Hi ha {{7/10}} de litre.",
-          "en": "There is {{7/10}} of a litre.",
-          "fr": "Il y a {{7/10}} de litre.",
-          "ar": "فيه {{7/10}} من اللتر."
+          "es": "Está pintada {{11/12}} de la valla.",
+          "va": "Està pintada {{11/12}} de la tanca.",
+          "en": "{{11/12}} of the fence is painted.",
+          "fr": "{{11/12}} de la clôture sont peints.",
+          "ar": "صار {{11/12}} من السياج مطليًّا."
         }
       },
       "inventala": {
-        "es": "Inventa tú una mezcla con dos fracciones de litro distintas.",
-        "va": "Inventa'n tu una mescla amb dos fraccions de litre diferents.",
-        "en": "Make up a mixture with two different fractions of a litre.",
-        "fr": "Invente un mélange avec deux fractions de litre différentes.",
-        "ar": "لنخترع خليطًا بكسرين مختلفين من اللتر."
+        "es": "Inventa tú una con algo que se haga en dos días y dos fracciones distintas.",
+        "va": "Inventa'n tu una amb alguna cosa que es faça en dos dies i dos fraccions diferents.",
+        "en": "Make one up with something done over two days and two different fractions.",
+        "fr": "Invente une question avec quelque chose fait en deux jours et deux fractions différentes.",
+        "ar": "لنخترع مسألة عن شيء يُنجَز في يومين بكسرين مختلفين."
       }
     },
     {
@@ -326,19 +326,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "e6084e3629b0"
+        "huella": "2f7e68b7438f"
       },
       "en": {
         "estado": "automatica",
-        "huella": "e6084e3629b0"
+        "huella": "2f7e68b7438f"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "e6084e3629b0"
+        "huella": "2f7e68b7438f"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "e6084e3629b0"
+        "huella": "2f7e68b7438f"
       }
     }
   }

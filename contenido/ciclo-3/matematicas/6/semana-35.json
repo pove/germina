@@ -255,38 +255,38 @@
       "recupera": 7,
       "tipoProblema": "comparar",
       "texto": {
-        "es": "En un pueblo de montaña, a las 7:00 había {{−3}} grados y a mediodía, 8 grados. ¿Cuántos grados ha subido la temperatura?",
-        "va": "En un poble de muntanya, a les 7:00 hi havia {{−3}} graus i al migdia, 8 graus. Quants graus ha pujat la temperatura?",
-        "en": "In a mountain village it was {{−3}} degrees at 7:00 and 8 degrees at midday. By how many degrees did the temperature rise?",
-        "fr": "Dans un village de montagne, il faisait {{−3}} degrés à 7:00 et 8 degrés à midi. De combien de degrés la température a-t-elle monté ?",
-        "ar": "في قرية جبلية كانت الحرارة {{−3}} درجات عند 7:00، و8 درجات عند الظهر. بكم درجة ارتفعت الحرارة؟"
+        "es": "En una liga, un equipo tiene {{−5}} de diferencia de goles y otro tiene 7. ¿Cuántos goles hay de una diferencia a la otra?",
+        "va": "En una lliga, un equip té {{−5}} de diferència de gols i un altre en té 7. Quants gols hi ha d'una diferència a l'altra?",
+        "en": "In a league, one team has a goal difference of {{−5}} and another has 7. How many goals are there from one to the other?",
+        "fr": "Dans un championnat, une équipe a une différence de buts de {{−5}} et une autre de 7. Combien de buts séparent ces deux nombres ?",
+        "ar": "في دوري، فارق أهداف فريق {{−5}} وفارق أهداف فريق آخر 7. كم هدفًا بين الفارقين؟"
       },
       "pista": {
         "es": "Dibuja la recta y cuenta primero hasta el cero, y después desde el cero.",
         "va": "Dibuixa la recta i compta primer fins al zero, i després des del zero.",
-        "en": "Draw the number line and count first up to zero, and then on from zero.",
+        "en": "Draw the number line and count up to zero first, and then on from zero.",
         "fr": "Dessine la droite et compte d'abord jusqu'à zéro, puis à partir de zéro.",
-        "ar": "لنرسم خط الأعداد ونعدّ أولًا حتى الصفر، ثم من الصفر."
+        "ar": "لنرسم خط الأعداد ونعدّ أولًا حتى الصفر ثم من الصفر."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "3 + 8",
-        "resultado": 11,
-        "unidad": "grados",
+        "operacion": "5 + 7",
+        "resultado": 12,
+        "unidad": "unidades",
         "texto": {
-          "es": "Ha subido 11 grados.",
-          "va": "Ha pujat 11 graus.",
-          "en": "It rose by 11 degrees.",
-          "fr": "Elle a monté de 11 degrés.",
-          "ar": "ارتفعت 11 درجة."
+          "es": "Hay 12 goles.",
+          "va": "Hi ha 12 gols.",
+          "en": "There are 12 goals.",
+          "fr": "12 buts les séparent.",
+          "ar": "بينهما 12 هدفًا."
         }
       },
       "inventala": {
-        "es": "Inventa tú una con un ascensor que baje al sótano.",
-        "va": "Inventa'n tu una amb un ascensor que baixe al soterrani.",
-        "en": "Make one up with a lift that goes down to the basement.",
-        "fr": "Invente une question avec un ascenseur qui descend au sous-sol.",
-        "ar": "لنخترع مسألة عن مصعد ينزل إلى الطابق السفلي."
+        "es": "Inventa tú una con los puntos de un juego en el que se pueda bajar de cero.",
+        "va": "Inventa'n tu una amb els punts d'un joc en què es puga baixar de zero.",
+        "en": "Make one up with the points in a game where you can go below zero.",
+        "fr": "Invente une question avec les points d'un jeu où l'on peut descendre sous zéro.",
+        "ar": "لنخترع مسألة عن نقاط لعبة يمكن فيها النزول تحت الصفر."
       }
     },
     {
@@ -326,19 +326,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "5fc9077dd3ff"
+        "huella": "c594da2ab297"
       },
       "en": {
         "estado": "automatica",
-        "huella": "5fc9077dd3ff"
+        "huella": "c594da2ab297"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "5fc9077dd3ff"
+        "huella": "c594da2ab297"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "5fc9077dd3ff"
+        "huella": "c594da2ab297"
       }
     }
   }

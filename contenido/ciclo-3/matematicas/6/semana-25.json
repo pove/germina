@@ -269,38 +269,38 @@
       "recupera": 20,
       "tipoProblema": "proporcionalidad",
       "texto": {
-        "es": "Para recordar: 3 cuadernos iguales cuestan 4,50 €. Al mismo precio, ¿cuánto cuestan 7?",
-        "va": "Per a recordar: 3 quaderns iguals costen 4,50 €. Al mateix preu, quant en costen 7?",
-        "en": "Let's remember: 3 identical notebooks cost 4,50 €. At the same price, how much do 7 cost?",
-        "fr": "Pour se souvenir : 3 cahiers identiques coûtent 4,50 €. Au même prix, combien coûtent 7 cahiers ?",
-        "ar": "لنتذكّر: ثمن 3 دفاتر متماثلة 4,50 €. بالسعر نفسه، كم ثمن 7 دفاتر؟"
+        "es": "Para recordar: con 4 litros de pintura se cubren 50 m² de pared. Con la misma pintura, ¿cuántos metros cuadrados se cubren con 6 litros?",
+        "va": "Per a recordar: amb 4 litres de pintura es cobrixen 50 m² de paret. Amb la mateixa pintura, quants metres quadrats es cobrixen amb 6 litres?",
+        "en": "Let's remember: 4 litres of paint cover 50 m² of wall. With the same paint, how many square metres do 6 litres cover?",
+        "fr": "Pour se souvenir : avec 4 litres de peinture, on couvre 50 m² de mur. Avec la même peinture, combien de mètres carrés couvre-t-on avec 6 litres ?",
+        "ar": "لنتذكّر: تغطي 4 لترات من الطلاء 50 m² من الجدار. بالطلاء نفسه، كم مترًا مربّعًا تغطي 6 لترات؟"
       },
       "pista": {
-        "es": "¿Cuánto cuesta uno solo?",
-        "va": "Quant costa només un?",
-        "en": "How much does just one cost?",
-        "fr": "Combien coûte un seul cahier ?",
-        "ar": "كم ثمن دفتر واحد؟"
+        "es": "¿Cuánto se cubre con 1 litro? Si lo ves mejor, piensa en 2 litros.",
+        "va": "Quant es cobrix amb 1 litre? Si ho veus millor, pensa en 2 litres.",
+        "en": "How much does 1 litre cover? If it is easier, think of 2 litres.",
+        "fr": "Combien couvre-t-on avec 1 litre ? Si c'est plus facile, pense à 2 litres.",
+        "ar": "كم يغطي لتر واحد؟ وإذا كان أسهل، فلنفكّر في لترين."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "4,50 : 3 × 7",
-        "resultado": "10,50",
-        "unidad": "euros",
+        "operacion": "50 : 4 × 6",
+        "resultado": 75,
+        "unidad": "m2",
         "texto": {
-          "es": "Cuestan 10,50 €.",
-          "va": "Costen 10,50 €.",
-          "en": "They cost 10,50 €.",
-          "fr": "Ils coûtent 10,50 €.",
-          "ar": "ثمنها 10,50 €."
+          "es": "Se cubren 75 m².",
+          "va": "Es cobrixen 75 m².",
+          "en": "They cover 75 m².",
+          "fr": "On couvre 75 m².",
+          "ar": "تغطي 75 m²."
         }
       },
       "inventala": {
-        "es": "Inventa tú una en la que convenga calcular primero cuánto cuesta uno.",
-        "va": "Inventa'n tu una en què convinga calcular primer quant costa un.",
-        "en": "Make one up where it helps to find the price of one first.",
-        "fr": "Invente une question où il vaut mieux chercher d'abord le prix d'un objet.",
-        "ar": "لنخترع مسألة يفيد فيها أن نحسب ثمن القطعة الواحدة أولًا."
+        "es": "Inventa tú una en la que convenga calcular primero cuánto es para uno.",
+        "va": "Inventa'n tu una en què convinga calcular primer quant és per a un.",
+        "en": "Make one up where it helps to work out the amount for one first.",
+        "fr": "Invente une question où il est utile de chercher d'abord combien cela fait pour un.",
+        "ar": "لنخترع مسألة يفيد فيها أن نحسب أولًا مقدار الواحد."
       }
     },
     {
@@ -340,19 +340,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "291599ff60e0"
+        "huella": "9d9e1bf6a990"
       },
       "en": {
         "estado": "automatica",
-        "huella": "291599ff60e0"
+        "huella": "9d9e1bf6a990"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "291599ff60e0"
+        "huella": "9d9e1bf6a990"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "291599ff60e0"
+        "huella": "9d9e1bf6a990"
       }
     }
   }
