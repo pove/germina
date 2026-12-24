@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s35",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 35,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Recetas que crecen",
+    "va": "Receptes que creixen",
+    "en": "Recipes that grow",
+    "fr": "Des recettes qui grandissent",
+    "ar": "وصفات تكبر"
+  },
+  "objetivo": {
+    "es": "Esta semana adaptan una receta para más o menos personas: con el doble, el triple y la mitad, todo cambia a la vez y en la misma medida.",
+    "va": "Aquesta setmana adapten una recepta per a més o menys persones: amb el doble, el triple (triple) i la meitat (mitad), tot canvia alhora i en la mateixa mesura.",
+    "en": "This week they adapt a recipe for more or fewer people: with double, triple and half (mitad), everything changes together and by the same factor.",
+    "fr": "Cette semaine, on adapte une recette pour plus ou moins de personnes : avec le double, le triple et la moitié (mitad), tout change en même temps et dans la même proportion.",
+    "ar": "هذا الأسبوع يعدّلون وصفة لعدد أكبر أو أقل من الأشخاص: مع الضعف وثلاثة الأمثال والنصف (mitad) يتغيّر كل شيء معًا وبالنسبة نفسها."
+  },
+  "comoAyudar": {
+    "es": "Si suma lo mismo a todo, no lo paréis enseguida: preguntad «¿sabrá igual?» y dejad que lo compare con la receta del principio.",
+    "va": "Si suma el mateix a tot, no l'atureu de seguida: pregunteu «tindrà el mateix gust?» i deixeu que ho compare amb la recepta del principi.",
+    "en": "If they add the same amount to everything, don't stop them straight away: ask “Will it taste the same?” and let them compare with the first recipe.",
+    "fr": "Si votre enfant ajoute la même chose à tout, ne l'arrêtez pas tout de suite : demandez « est-ce que ça aura le même goût ? » et laissez comparer avec la recette de départ.",
+    "ar": "إذا أضافوا المقدار نفسه إلى كل شيء، فلا توقفوهم فورًا: اسألوا «هل سيكون الطعم نفسه؟» ودعوهم يقارنون بالوصفة الأولى."
+  },
+  "saberes": [
+    "matematicas.fracciones.proporcionalidad",
+    "matematicas.fracciones.utilidad"
+  ],
+  "criterios": [
+    "matematicas.c3.3.1",
+    "matematicas.c3.3.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La receta para más gente",
+      "va": "La recepta per a més gent",
+      "en": "A recipe for more people",
+      "fr": "La recette pour plus de monde",
+      "ar": "وصفة لعدد أكبر"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      },
+      {
+        "es": "Si os apetece prepararlo: leche, plátanos, fresas, un vaso medidor y una batidora",
+        "va": "Si vos ve de gust preparar-lo: llet, plàtans, maduixes, un got mesurador i una batedora",
+        "en": "If you fancy making it: milk, bananas, strawberries, a measuring jug and a blender",
+        "fr": "Si vous voulez le préparer : du lait, des bananes, des fraises, un verre doseur et un mixeur",
+        "ar": "إذا رغبتم في تحضيرها: حليب وموز وفراولة وكأس معيارية وخلّاط"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced una tabla con esta receta de batido para 4 personas: 400 mililitros de leche, 2 plátanos y 8 fresas. Dejad columnas para 2, 8 y 6 personas.",
+          "va": "Feu una taula amb esta recepta de batut per a 4 persones: 400 mil·lilitres de llet, 2 plàtans i 8 maduixes. Deixeu columnes per a 2, 8 i 6 persones.",
+          "en": "Make a table with this smoothie recipe for 4 people: 400 millilitres of milk, 2 bananas and 8 strawberries. Leave columns for 2, 8 and 6 people.",
+          "fr": "Faites un tableau avec cette recette de boisson aux fruits pour 4 personnes : 400 millilitres de lait, 2 bananes et 8 fraises. Laissez des colonnes pour 2, 8 et 6 personnes.",
+          "ar": "اعملوا جدولًا بهذه الوصفة لمشروب الفواكه لـ4 أشخاص: 400 مليلتر من الحليب، وموزتان، و8 حبات فراولة. اتركوا أعمدة لشخصين و8 و6 أشخاص."
+        }
+      },
+      {
+        "pictograma": "vaso",
+        "texto": {
+          "es": "Rellenad primero las columnas de 2 y de 8. ¿Qué le habéis hecho a cada ingrediente?",
+          "va": "Ompliu primer les columnes de 2 i de 8. Què li heu fet a cada ingredient?",
+          "en": "Fill in the columns for 2 and 8 first. What did you do to each ingredient?",
+          "fr": "Remplissez d'abord les colonnes pour 2 et pour 8. Qu'avez-vous fait à chaque ingrédient ?",
+          "ar": "املؤوا أولًا عمودي الشخصين و8 أشخاص. ماذا فعلتم بكل مكوّن؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Ahora, la de 6. Antes de calcular, cada persona cuenta cómo lo haría. Probad también a sumar 2 a todo: ¿salen cantidades con sentido?",
+          "va": "Ara, la de 6. Abans de calcular, cada persona conta com ho faria. Proveu també de sumar 2 a tot: ixen quantitats amb sentit?",
+          "en": "Now the one for 6. Before calculating, each person says how they would do it. Also try adding 2 to everything: do the amounts make sense?",
+          "fr": "Maintenant, celle pour 6. Avant de calculer, chaque personne explique comment elle ferait. Essayez aussi d'ajouter 2 à tout : les quantités ont-elles un sens ?",
+          "ar": "والآن عمود الـ6. قبل الحساب يقول كل شخص كيف سيفعل. جرّبوا أيضًا إضافة 2 إلى كل شيء: هل تبدو الكميات معقولة؟"
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Comprobadlo juntando la columna de 4 con la de 2. ¿Coincide con lo que habéis puesto en la de 6?",
+          "va": "Comproveu-ho ajuntant la columna de 4 amb la de 2. Coincidix amb el que heu posat en la de 6?",
+          "en": "Check it by putting together the column for 4 and the column for 2. Does it match what you wrote for 6?",
+          "fr": "Vérifiez en réunissant la colonne pour 4 et la colonne pour 2. Cela correspond-il à ce que vous avez écrit pour 6 ?",
+          "ar": "تحقّقوا بجمع عمود الـ4 مع عمود الشخصين. هل يطابق ما كتبتموه في عمود الـ6؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced solo las columnas de 2 y de 8 personas.",
+      "va": "Feu només les columnes de 2 i de 8 persones.",
+      "en": "Do only the columns for 2 and 8 people.",
+      "fr": "Ne faites que les colonnes pour 2 et 8 personnes.",
+      "ar": "اكتفوا بعمودي الشخصين و8 أشخاص."
+    },
+    "masDificil": {
+      "es": "Calculad la receta para 10 personas y para 5, usando las columnas que ya tenéis.",
+      "va": "Calculeu la recepta per a 10 persones i per a 5, usant les columnes que ja teniu.",
+      "en": "Work out the recipe for 10 people and for 5, using the columns you already have.",
+      "fr": "Calculez la recette pour 10 personnes et pour 5, à partir des colonnes que vous avez déjà.",
+      "ar": "احسبوا الوصفة لـ10 أشخاص ولـ5، مستعينين بالأعمدة التي لديكم."
+    },
+    "paraQueSirve": {
+      "es": "Comprenden que en una receta las cantidades crecen multiplicando, todas a la vez, y no sumando lo mismo a cada una.",
+      "va": "Comprenen que en una recepta les quantitats creixen multiplicant, totes alhora, i no sumant el mateix a cada una.",
+      "en": "They see that the amounts in a recipe grow by multiplying, all together, not by adding the same to each one.",
+      "fr": "On comprend que les quantités d'une recette grandissent en multipliant, toutes à la fois, et non en ajoutant la même chose à chacune.",
+      "ar": "يدركون أن كميات الوصفة تكبر بالضرب، كلها معًا، لا بإضافة المقدار نفسه إلى كل منها."
+    },
+    "aviso": {
+      "es": "El reto se hace entero con la tabla; preparar el batido es opcional. Si lo hacéis, con una persona adulta, que se encarga de cortar y de la batidora, y mirando antes si alguien tiene alergias.",
+      "va": "El repte es fa sencer amb la taula; preparar el batut és opcional. Si el feu, amb una persona adulta, que s'encarrega de tallar i de la batedora, i mirant abans si algú té al·lèrgies.",
+      "en": "The whole challenge works with just the table; making the smoothie is optional. If you do, an adult does the cutting and uses the blender. Check first whether anyone has allergies.",
+      "fr": "Le défi se fait entièrement avec le tableau ; préparer la boisson est facultatif. Si vous la faites, un adulte se charge de couper et du mixeur. Vérifiez d'abord si quelqu'un a des allergies.",
+      "ar": "التحدي كله يتمّ بالجدول، أما تحضير المشروب فاختياري. إذا حضّرتموه، فليتولَّ شخص بالغ التقطيع والخلّاط، وتأكّدوا أولًا من عدم وجود حساسية لدى أحد."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Para 4 personas se cuecen 300 gramos de pasta. ¿Cuántos gramos hacen falta para 8 personas?",
+        "va": "Per a 4 persones es couen 300 grams de pasta. Quants grams fan falta per a 8 persones?",
+        "en": "300 grams of pasta are enough for 4 people. How many grams are needed for 8 people?",
+        "fr": "Pour 4 personnes, on fait cuire 300 grammes de pâtes. Combien de grammes faut-il prévoir pour 8 personnes ?",
+        "ar": "لـ4 أشخاص نطهو 300 غرام من المعكرونة. كم غرامًا يلزم لـ8 أشخاص؟"
+      },
+      "pista": {
+        "es": "¿Cuántos grupos de 4 personas hay en 8?",
+        "va": "Quants grups de 4 persones hi ha en 8?",
+        "en": "How many groups of 4 people are there in 8?",
+        "fr": "Combien de groupes de 4 personnes y a-t-il dans 8 ?",
+        "ar": "كم مجموعة من 4 أشخاص في 8؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "300 × 2",
+        "resultado": 600,
+        "unidad": "g",
+        "texto": {
+          "es": "600 gramos: el doble.",
+          "va": "600 grams: el doble.",
+          "en": "600 grams: twice as much.",
+          "fr": "600 grammes : le double.",
+          "ar": "600 غرام: الضعف."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una receta que te guste y el doble de gente.",
+        "va": "Inventa'n tu una amb una recepta que t'agrade i el doble de gent.",
+        "en": "Make one up with a recipe you like and twice as many people.",
+        "fr": "Invente une question avec une recette que tu aimes et deux fois plus de monde.",
+        "ar": "لنخترع مسألة بوصفة نحبّها وضعف عدد الأشخاص."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Una ensalada para 4 personas lleva 6 tomates. ¿Cuántos tomates hacen falta para 10 personas?",
+        "va": "Una ensalada per a 4 persones porta 6 tomaques. Quantes tomaques fan falta per a 10 persones?",
+        "en": "A salad for 4 people uses 6 tomatoes. How many tomatoes are needed for 10 people?",
+        "fr": "Une salade pour 4 personnes contient 6 tomates. Combien de tomates faut-il pour 10 personnes ?",
+        "ar": "سلطة لـ4 أشخاص فيها 6 حبات طماطم. كم حبة طماطم تلزم لـ10 أشخاص؟"
+      },
+      "pista": {
+        "es": "Busca primero cuántos tomates van para 2 personas.",
+        "va": "Busca primer quantes tomaques van per a 2 persones.",
+        "en": "First find how many tomatoes go with 2 people.",
+        "fr": "Cherche d'abord combien de tomates vont avec 2 personnes.",
+        "ar": "لنجد أولًا كم حبة تلزم لشخصين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 : 2 × 5",
+        "resultado": 15,
+        "unidad": "unidades",
+        "texto": {
+          "es": "15 tomates: 3 por cada 2 personas.",
+          "va": "15 tomaques: 3 per cada 2 persones.",
+          "en": "15 tomatoes: 3 for every 2 people.",
+          "fr": "15 tomates : 3 pour 2 personnes.",
+          "ar": "15 حبة: 3 لكل شخصين."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una para un número de personas que no sea el doble.",
+        "va": "Inventa'n tu una per a un nombre de persones que no siga el doble.",
+        "en": "Make one up for a number of people that isn't double.",
+        "fr": "Invente une question pour un nombre de personnes qui ne soit pas le double.",
+        "ar": "لنخترع مسألة لعدد أشخاص ليس الضعف."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Con 2 botes de pintura se pintan 3 sillas iguales. ¿Cuántas sillas se pueden pintar con 8 botes?",
+        "va": "Amb 2 pots de pintura es pinten 3 cadires iguals. Quantes cadires es poden pintar amb 8 pots?",
+        "en": "2 tins of paint are enough for 3 identical chairs. How many chairs can you paint with 8 tins?",
+        "fr": "Avec 2 pots de peinture, on peint 3 chaises identiques. Combien de chaises peut-on peindre avec 8 pots ?",
+        "ar": "بعلبتي طلاء نطلي 3 كراسي متماثلة. كم كرسيًا يمكن طلاؤه بـ8 علب؟"
+      },
+      "pista": {
+        "es": "Haz una tabla: 2 botes, 3 sillas. ¿Cuántas veces 2 botes hay en 8?",
+        "va": "Fes una taula: 2 pots, 3 cadires. Quantes vegades 2 pots hi ha en 8?",
+        "en": "Make a table: 2 tins, 3 chairs. How many lots of 2 tins are there in 8?",
+        "fr": "Fais un tableau : 2 pots, 3 chaises. Combien de fois 2 pots y a-t-il dans 8 ?",
+        "ar": "لنعمل جدولًا: علبتان، 3 كراسي. كم مرة توجد العلبتان في 8؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 × (8 : 2)",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "12 sillas.",
+          "va": "12 cadires.",
+          "en": "12 chairs.",
+          "fr": "12 chaises.",
+          "ar": "12 كرسيًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo que se haga de 3 en 3.",
+        "va": "Inventa'n tu una amb alguna cosa que es faça de 3 en 3.",
+        "en": "Make one up with something that comes in threes.",
+        "fr": "Invente une question avec quelque chose qui va par 3.",
+        "ar": "لنخترع مسألة عن شيء يأتي ثلاثًا ثلاثًا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 21,
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Un pan cuesta 1,85 €, un queso 3,20 € y unas uvas 2,90 €. Redondea cada precio al euro: ¿cuánto pagarás, más o menos?",
+        "va": "Un pa costa 1,85 €, un formatge 3,20 € i un raïm 2,90 €. Arrodonix cada preu a l'euro: quant pagaràs, més o menys?",
+        "en": "Bread costs 1,85 €, cheese 3,20 € and grapes 2,90 €. Round each price to the nearest euro: roughly how much will you pay?",
+        "fr": "Un pain coûte 1,85 €, un fromage 3,20 € et du raisin 2,90 €. Arrondis chaque prix à l'euro : combien paieras-tu environ ?",
+        "ar": "ثمن الخبز 1,85 € والجبن 3,20 € والعنب 2,90 €. قرّبوا كل سعر إلى أقرب يورو: كم ستدفعون تقريبًا؟"
+      },
+      "pista": {
+        "es": "Mira para cada precio de qué número de euros está más cerca.",
+        "va": "Mira per a cada preu de quin nombre d'euros està més prop.",
+        "en": "For each price, see which whole number of euros it is closest to.",
+        "fr": "Pour chaque prix, regarde de quel nombre entier d'euros il est le plus proche.",
+        "ar": "لكل سعر، لننظر إلى أي عدد صحيح من اليوروهات هو أقرب."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2 + 3 + 3",
+        "resultado": 8,
+        "unidad": "euros",
+        "texto": {
+          "es": "Unos 8 €.",
+          "va": "Uns 8 €.",
+          "en": "About 8 €.",
+          "fr": "Environ 8 €.",
+          "ar": "نحو 8 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tres cosas de un folleto.",
+        "va": "Inventa'n tu una amb tres coses d'un fullet.",
+        "en": "Make one up with three things from a leaflet.",
+        "fr": "Invente une question avec trois articles d'un prospectus.",
+        "ar": "لنخترع مسألة بثلاثة أشياء من منشور إعلاني."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Una receta para 4 personas lleva 2 plátanos. Alguien dice: «Para 6 somos 2 más, así que 4 plátanos». ¿Qué le dirías?",
+        "va": "Una recepta per a 4 persones porta 2 plàtans. Algú diu: «Per a 6 som 2 més, així que 4 plàtans». Què li diries?",
+        "en": "A recipe for 4 people uses 2 bananas. Someone says: “For 6 there are 2 more of us, so 4 bananas”. What would you tell them?",
+        "fr": "Une recette pour 4 personnes contient 2 bananes. Quelqu'un dit : « Pour 6, on est 2 de plus, donc 4 bananes ». Que lui répondrais-tu ?",
+        "ar": "وصفة لـ4 أشخاص فيها موزتان. يقول أحدهم: «لـ6 أشخاص نزيد شخصين، إذن 4 موزات». ماذا تقولون له؟"
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, dibujad las 4 personas y sus 2 plátanos, y preguntad cuánto le toca a cada una.",
+        "va": "Si no sap per on començar, dibuixeu les 4 persones i els seus 2 plàtans, i pregunteu quant en toca a cada una.",
+        "en": "If they don't know where to start, draw the 4 people and their 2 bananas and ask how much each one gets.",
+        "fr": "Si votre enfant ne sait pas par où commencer, dessinez les 4 personnes et leurs 2 bananes, et demandez la part de chacune.",
+        "ar": "إذا صعُبت البداية، ارسموا الأشخاص الأربعة والموزتين، واسألوا عن نصيب كل واحد."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si explica que a cada persona le toca medio plátano, así que 6 personas necesitan 3. Podéis seguir: «¿y para 2 personas?, ¿saldría bien sumando o restando?».",
+          "va": "Val si explica que a cada persona li toca mig plàtan, de manera que 6 persones en necessiten 3. Podeu continuar: «i per a 2 persones? eixiria bé sumant o restant?».",
+          "en": "It works if they explain that each person gets half a banana, so 6 people need 3. You can carry on: “And for 2 people? Would adding or subtracting work?”.",
+          "fr": "L'idée y est si votre enfant explique que chaque personne a une demi-banane, donc qu'il en faut 3 pour 6. Vous pouvez continuer : « et pour 2 personnes ? est-ce que ça marcherait en ajoutant ou en enlevant ? ».",
+          "ar": "يكفي أن يُشرح أن لكل شخص نصف موزة، فيحتاج 6 أشخاص إلى 3. ويمكنكم المتابعة: «ولشخصين؟ هل ينجح الأمر بالجمع أو الطرح؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "3c68ca48d9dd"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "3c68ca48d9dd"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "3c68ca48d9dd"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "3c68ca48d9dd"
+      }
+    }
+  }
+}

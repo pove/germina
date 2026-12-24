@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s32",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 32,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Datos por tramos",
+    "va": "Dades per trams",
+    "en": "Data in bands",
+    "fr": "Des données par tranches",
+    "ar": "معطيات في فئات"
+  },
+  "objetivo": {
+    "es": "Esta semana miden muchas distancias, las agrupan en tramos y dibujan un histograma para ver dónde se juntan más.",
+    "va": "Aquesta setmana mesuren moltes distàncies, les agrupen en trams i dibuixen un histograma per a vore on se n'ajunten més.",
+    "en": "This week they measure lots of distances, group them into bands and draw a histogram (histograma) to see where most of them fall.",
+    "fr": "Cette semaine, on mesure de nombreuses distances, on les regroupe par tranches et on dessine un histogramme (histograma) pour voir où il y en a le plus.",
+    "ar": "هذا الأسبوع يقيسون مسافات كثيرة، ويجمعونها في فئات، ويرسمون مدرّجًا تكراريًا (histograma) ليروا أين يتركّز أكثرها."
+  },
+  "comoAyudar": {
+    "es": "Antes de lanzar, preguntad «¿dónde crees que caerán casi todos?». Al final, comparad lo que dijo con el dibujo.",
+    "va": "Abans de llançar, pregunteu «on creus que cauran quasi tots?». Al final, compareu el que va dir amb el dibuix.",
+    "en": "Before flicking, ask “Where do you think most of them will land?”. At the end, compare the guess with the drawing.",
+    "fr": "Avant de lancer, demandez « à ton avis, où tomberont presque tous les lancers ? ». À la fin, comparez sa réponse avec le dessin.",
+    "ar": "قبل الرمي، اسألوا: «أين تظنّون أن يسقط معظمها؟». وفي النهاية قارنوا التخمين بالرسم."
+  },
+  "saberes": [
+    "matematicas.datos.histogramas",
+    "matematicas.datos.frecuencias",
+    "matematicas.datos.representaciones"
+  ],
+  "criterios": [
+    "matematicas.c3.5.2",
+    "matematicas.c3.3.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Quince palmos de recorrido",
+      "va": "Quinze pams de recorregut",
+      "en": "Fifteen hand spans of track",
+      "fr": "Quinze empans de parcours",
+      "ar": "مسار من خمسة عشر شبرًا"
+    },
+    "material": [
+      {
+        "es": "Un tapón de botella",
+        "va": "Un tap de botella",
+        "en": "A bottle cap",
+        "fr": "Un bouchon de bouteille",
+        "ar": "غطاء قنينة"
+      },
+      {
+        "es": "Una cinta métrica",
+        "va": "Una cinta mètrica",
+        "en": "A tape measure",
+        "fr": "Un mètre ruban",
+        "ar": "شريط قياس"
+      },
+      {
+        "es": "Cinta adhesiva",
+        "va": "Cinta adhesiva",
+        "en": "Sticky tape",
+        "fr": "Du ruban adhésif",
+        "ar": "شريط لاصق"
+      },
+      {
+        "es": "Papel cuadriculado y lápiz",
+        "va": "Paper quadriculat i llapis",
+        "en": "Squared paper and a pencil",
+        "fr": "Du papier quadrillé et un crayon",
+        "ar": "ورق مربّعات وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "cinta",
+        "texto": {
+          "es": "Pegad en el suelo una línea de salida y medid desde ella quince palmos: ese es el recorrido. Por turnos, impulsad el tapón con el dedo, 20 veces en total, y apuntad en centímetros hasta dónde llega. Si se sale, repetid ese lanzamiento.",
+          "va": "Apegueu a terra una línia d'eixida i mesureu des d'ella quinze pams (palmos): eixe és el recorregut. Per torns, impulseu el tap amb el dit, 20 vegades en total, i apunteu en centímetres fins on arriba. Si se n'ix, repetiu eixe llançament.",
+          "en": "Tape a starting line on the floor and measure fifteen hand spans (palmos) from it: that is the track. Take turns flicking the cap, 20 times in all, and write down in centimetres how far it goes. If it leaves the track, do that flick again.",
+          "fr": "Collez une ligne de départ au sol et mesurez quinze empans (palmos) à partir d'elle : c'est le parcours. À tour de rôle, poussez le bouchon d'une pichenette, 20 fois en tout, et notez en centimètres jusqu'où il va. S'il sort, refaites ce lancer.",
+          "ar": "ألصقوا على الأرض خط انطلاق وقيسوا ابتداءً منه خمسة عشر شبرًا (palmos): هذا هو المسار. ادفعوا الغطاء بالإصبع بالدور، 20 مرة في المجموع، وسجّلوا بالسنتيمترات المسافة التي يقطعها. إذا خرج عن المسار فأعيدوا تلك الرمية."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced una tabla con tramos de 20 cm: de 0 a menos de 20, de 20 a menos de 40, y así. Poned una rayita por cada lanzamiento en su tramo.",
+          "va": "Feu una taula amb trams de 20 cm: de 0 a menys de 20, de 20 a menys de 40, i així. Poseu una ratlleta per cada llançament en el seu tram.",
+          "en": "Make a table with 20 cm bands: from 0 to under 20, from 20 to under 40, and so on. Make a tally mark for each flick in its band.",
+          "fr": "Faites un tableau avec des tranches de 20 cm : de 0 à moins de 20, de 20 à moins de 40, etc. Faites un bâton pour chaque lancer dans sa tranche.",
+          "ar": "اعملوا جدولًا بفئات من 20 cm: من 0 إلى أقل من 20، ومن 20 إلى أقل من 40، وهكذا. ضعوا خطًا صغيرًا لكل رمية في فئتها."
+        }
+      },
+      {
+        "pictograma": "barras",
+        "texto": {
+          "es": "Dibujad el histograma: una barra por tramo, todas pegadas, tan alta como lanzamientos tenga. Comprobad que las alturas suman 20.",
+          "va": "Dibuixeu l'histograma: una barra per tram, totes apegades, tan alta com llançaments tinga. Comproveu que les altures sumen 20.",
+          "en": "Draw the histogram: one bar per band, all touching, as tall as its number of flicks. Check that the heights add up to 20.",
+          "fr": "Dessinez l'histogramme : une barre par tranche, toutes collées, aussi haute que son nombre de lancers. Vérifiez que les hauteurs font 20 en tout.",
+          "ar": "ارسموا المدرّج التكراري: عمود لكل فئة، والأعمدة متلاصقة، وارتفاع كل منها بعدد رمياتها. تحقّقوا من أن مجموع الارتفاعات 20."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Qué tramo tiene la barra más alta? ¿Dónde pondríais un lanzamiento de 40 cm justos? ¿Acertó alguien dónde caerían?",
+          "va": "Quin tram té la barra més alta? On posaríeu un llançament de 40 cm justos? Algú va encertar on caurien?",
+          "en": "Which band has the tallest bar? Where would you put a flick of exactly 40 cm? Did anyone guess where they would land?",
+          "fr": "Quelle tranche a la barre la plus haute ? Où placeriez-vous un lancer de 40 cm pile ? Quelqu'un avait-il deviné où ils tomberaient ?",
+          "ar": "أي فئة لها أعلى عمود؟ أين تضعون رمية طولها 40 cm بالضبط؟ هل أصاب أحد في تخمين أين ستسقط؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced 10 lanzamientos y usad tramos de 50 cm.",
+      "va": "Feu 10 llançaments i useu trams de 50 cm.",
+      "en": "Do 10 flicks and use 50 cm bands.",
+      "fr": "Faites 10 lancers et utilisez des tranches de 50 cm.",
+      "ar": "ارموا 10 مرات واستعملوا فئات من 50 cm."
+    },
+    "masDificil": {
+      "es": "Dibujad un histograma por persona, con los mismos tramos y el mismo número de lanzamientos, y comparadlos: ¿quién lanza más lejos? ¿Quién de forma más parecida cada vez?",
+      "va": "Dibuixeu un histograma per persona, amb els mateixos trams i el mateix nombre de llançaments, i compareu-los: qui llança més lluny? Qui de manera més pareguda cada vegada?",
+      "en": "Draw one histogram per person, with the same bands and the same number of flicks, and compare: who flicks furthest? Who is most consistent?",
+      "fr": "Dessinez un histogramme par personne, avec les mêmes tranches et le même nombre de lancers, et comparez : qui lance le plus loin ? Qui lance de la façon la plus régulière ?",
+      "ar": "ارسموا مدرّجًا لكل شخص بالفئات نفسها وبعدد الرميات نفسه، وقارنوا: من يرمي أبعد؟ ومن رمياته أكثر تقاربًا؟"
+    },
+    "paraQueSirve": {
+      "es": "Las distancias casi nunca se repiten exactas; agruparlas en tramos deja ver la forma de los datos.",
+      "va": "Les distàncies quasi mai es repetixen exactes; agrupar-les en trams deixa vore la forma de les dades.",
+      "en": "Distances hardly ever repeat exactly; grouping them into bands lets you see the shape of the data.",
+      "fr": "Les distances ne se répètent presque jamais exactement ; les regrouper par tranches fait voir la forme des données.",
+      "ar": "نادرًا ما تتكرّر المسافات نفسها تمامًا، وجمعها في فئات يُظهر شكل المعطيات."
+    },
+    "aviso": {
+      "es": "El tapón es pequeño: cuidado si hay niños o niñas menores en casa.",
+      "va": "El tap és menut: compte si hi ha xiquets o xiquetes més menuts a casa.",
+      "en": "The cap is small: take care if there are younger children at home.",
+      "fr": "Le bouchon est petit : attention s'il y a de jeunes enfants à la maison.",
+      "ar": "الغطاء صغير: انتبهوا إذا كان في البيت أطفال صغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Un histograma de duración de vídeos tiene estas barras, en minutos: de 0 a menos de 10, 4; de 10 a menos de 20, 9; de 20 a 30, 5. ¿Cuántos vídeos más hay de menos de 20 minutos que de 20 o más?",
+        "va": "Un histograma de duració de vídeos té estes barres, en minuts: de 0 a menys de 10, 4; de 10 a menys de 20, 9; de 20 a 30, 5. Quants vídeos més duren menys de 20 minuts que 20 o més?",
+        "en": "A histogram of how long some videos last has these bars, in minutes: 0 to under 10, 4; 10 to under 20, 9; 20 to 30, 5. How many more videos are under 20 minutes than 20 or over?",
+        "fr": "Un histogramme de la durée de quelques vidéos a ces barres, en minutes : de 0 à moins de 10, 4 ; de 10 à moins de 20, 9 ; de 20 à 30, 5. Combien y a-t-il de vidéos de moins de 20 minutes de plus que de vidéos de 20 minutes ou plus ?",
+        "ar": "مدرّج تكراري لمدة بعض الفيديوهات، أعمدته بالدقائق: من 0 إلى أقل من 10: 4، ومن 10 إلى أقل من 20: 9، ومن 20 إلى 30: 5. كم يزيد عدد الفيديوهات التي تقلّ عن 20 دقيقة على التي مدّتها 20 أو أكثر؟"
+      },
+      "pista": {
+        "es": "¿Qué barras son de menos de 20 minutos? Júntalas y compáralas con la otra.",
+        "va": "Quines barres són de menys de 20 minuts? Ajunta-les i compara-les amb l'altra.",
+        "en": "Which bars are under 20 minutes? Put them together and compare them with the other one.",
+        "fr": "Quelles barres sont à moins de 20 minutes ? Réunis-les et compare-les avec l'autre.",
+        "ar": "أي الأعمدة لأقل من 20 دقيقة؟ لنجمعها ونقارنها بالعمود الآخر."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(4 + 9) - 5",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "8 más: son 13 frente a 5.",
+          "va": "8 més: són 13 davant de 5.",
+          "en": "8 more: 13 compared with 5.",
+          "fr": "8 de plus : 13 contre 5.",
+          "ar": "يزيد بـ8: 13 مقابل 5."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una sobre este mismo histograma.",
+        "va": "Inventa'n tu una sobre este mateix histograma.",
+        "en": "Make one up about this same histogram.",
+        "fr": "Invente une question sur ce même histogramme.",
+        "ar": "لنخترع مسألة عن هذا المدرّج نفسه."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "En el histograma de Aitor, la barra de 40 a 60 cm tiene 11 lanzamientos; en el de Lina, 7. Los dos lanzaron 20 veces. ¿Cuántos más tiene Aitor en ese tramo?",
+        "va": "En l'histograma d'Aitor, la barra de 40 a 60 cm té 11 llançaments; en el de Lina, 7. Els dos van llançar 20 vegades. Quants més en té Aitor en eixe tram?",
+        "en": "In Aitor's histogram, the 40 to 60 cm bar has 11 flicks; in Lina's, 7. They both flicked 20 times. How many more does Aitor have in that band?",
+        "fr": "Sur l'histogramme d'Aitor, la barre de 40 à 60 cm compte 11 lancers ; sur celui de Lina, 7. Chaque personne a lancé 20 fois. Combien de lancers de plus Aitor a-t-il dans cette tranche ?",
+        "ar": "في مدرّج أيتور 11 رمية في العمود من 40 إلى 60 cm، وفي مدرّج لينا 7 في العمود نفسه. رمى كل منهما 20 مرة. بكم يزيد عدد رميات أيتور في هذه الفئة؟"
+      },
+      "pista": {
+        "es": "Fíjate solo en la barra de ese tramo en los dos dibujos. ¿Hace falta el 20?",
+        "va": "Fixa't només en la barra d'eixe tram en els dos dibuixos. Fa falta el 20?",
+        "en": "Look only at that band's bar in both drawings. Do you need the 20?",
+        "fr": "Regarde seulement la barre de cette tranche sur les deux dessins. As-tu besoin du 20 ?",
+        "ar": "لننظر فقط إلى عمود هذه الفئة في الرسمين. هل نحتاج إلى العدد 20؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "11 - 7",
+        "resultado": 4,
+        "unidad": "unidades",
+        "texto": {
+          "es": "4 lanzamientos más.",
+          "va": "4 llançaments més.",
+          "en": "4 more flicks.",
+          "fr": "4 lancers de plus.",
+          "ar": "4 رميات أكثر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una comparando dos histogramas vuestros.",
+        "va": "Inventa'n tu una comparant dos histogrames vostres.",
+        "en": "Make one up comparing two of your own histograms.",
+        "fr": "Invente une question en comparant deux de vos histogrammes.",
+        "ar": "لنخترع مسألة نقارن فيها مدرّجين من صنعنا."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "De 20 lanzamientos, 5 caen en el tramo de 60 a 80 cm. ¿Qué tanto por ciento de los lanzamientos es?",
+        "va": "De 20 llançaments, 5 cauen en el tram de 60 a 80 cm. Quin tant per cent dels llançaments és?",
+        "en": "Out of 20 flicks, 5 land in the 60 to 80 cm band. What percentage of the flicks is that?",
+        "fr": "Sur 20 lancers, 5 tombent dans la tranche de 60 à 80 cm. Quel pourcentage des lancers cela fait-il ?",
+        "ar": "من 20 رمية سقطت 5 في الفئة من 60 إلى 80 cm. ما النسبة المئوية لها من الرميات؟"
+      },
+      "pista": {
+        "es": "¿Qué fracción de los 20 son 5? Después piensa en esa parte de 100.",
+        "va": "Quina fracció dels 20 són 5? Després pensa en eixa part de 100.",
+        "en": "What fraction of 20 is 5? Then think of that share of 100.",
+        "fr": "Quelle fraction de 20 représentent 5 ? Pense ensuite à cette part de 100.",
+        "ar": "أي كسر من 20 تمثّل 5؟ ثم لنفكّر في هذا الجزء من 100."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 : 20 × 100",
+        "resultado": 25,
+        "unidad": "por-ciento",
+        "texto": {
+          "es": "El {{25 %}}: uno de cada cuatro.",
+          "va": "El {{25 %}}: un de cada quatre.",
+          "en": "{{25 %}}: one in every four.",
+          "fr": "{{25 %}} : un sur quatre.",
+          "ar": "{{25 %}}: واحدة من كل أربع."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con el tramo que tenga la barra más alta en vuestro histograma.",
+        "va": "Inventa'n tu una amb el tram que tinga la barra més alta en el vostre histograma.",
+        "en": "Make one up with the band that has the tallest bar in your histogram.",
+        "fr": "Invente une question avec la tranche qui a la barre la plus haute dans votre histogramme.",
+        "ar": "لنخترع مسألة عن الفئة ذات العمود الأعلى في مدرّجنا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 21,
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "En un plano, 1 cm son 2 m de verdad. El salón mide 3 cm de largo en el plano. ¿Cuántos metros mide en realidad?",
+        "va": "En un plànol, 1 cm són 2 m de veritat. El menjador fa 3 cm de llarg al plànol. Quants metres fa en realitat?",
+        "en": "On a plan, 1 cm stands for 2 m. The living room is 3 cm long on the plan. How many metres long is it really?",
+        "fr": "Sur un plan, 1 cm représente 2 m. Le salon mesure 3 cm de long sur le plan. Combien de mètres mesure-t-il en réalité ?",
+        "ar": "في مخطّط، كل 1 cm يمثّل 2 m في الواقع. طول غرفة الجلوس في المخطّط 3 cm. كم مترًا طولها في الواقع؟"
+      },
+      "pista": {
+        "es": "Dibuja los 3 cm y escribe debajo de cada uno los metros que representa.",
+        "va": "Dibuixa els 3 cm i escriu davall de cada un els metres que representa.",
+        "en": "Draw the 3 cm and write under each one the metres it stands for.",
+        "fr": "Dessine les 3 cm et écris sous chacun les mètres qu'il représente.",
+        "ar": "لنرسم السنتيمترات الثلاثة ونكتب تحت كل منها عدد الأمتار التي يمثّلها."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 × 2",
+        "resultado": 6,
+        "unidad": "m",
+        "texto": {
+          "es": "Mide 6 m de largo.",
+          "va": "Fa 6 m de llarg.",
+          "en": "It is 6 m long.",
+          "fr": "Il mesure 6 m de long.",
+          "ar": "طولها 6 m."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un plano de tu habitación.",
+        "va": "Inventa'n tu una amb un plànol de la teua habitació.",
+        "en": "Make one up with a plan of your room.",
+        "fr": "Invente une question avec un plan de ta chambre.",
+        "ar": "لنخترع مسألة عن مخطّط لغرفتنا."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué en un histograma las barras van pegadas y en un gráfico de instrumentos favoritos van separadas? Explícamelo.",
+        "va": "Per què en un histograma les barres van apegades i en un gràfic de instruments favorits van separades? Explica-m'ho.",
+        "en": "Why do the bars touch in a histogram but stay apart in a chart of favourite instruments? Explain it to me.",
+        "fr": "Pourquoi les barres se touchent-elles dans un histogramme et sont-elles séparées dans un diagramme d'instruments préférés ? Explique-le-moi.",
+        "ar": "لماذا تكون الأعمدة متلاصقة في المدرّج التكراري ومتباعدة في مخطّط الآلات الموسيقية المفضّلة؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, preguntad qué hay entre 39 cm y 41 cm, y qué hay entre «guitarra» y «batería».",
+        "va": "Si no sap per on començar, pregunteu què hi ha entre 39 cm i 41 cm, i què hi ha entre «guitarra» i «bateria».",
+        "en": "If they don't know where to start, ask what lies between 39 cm and 41 cm, and what lies between “guitar” and “drums”.",
+        "fr": "Si votre enfant ne sait pas par où commencer, demandez ce qu'il y a entre 39 cm et 41 cm, et entre « guitare » et « batterie ».",
+        "ar": "إذا صعُبت البداية، اسألوا: ماذا يوجد بين 39 cm و41 cm؟ وماذا يوجد بين «الغيتار» و«الطبول»؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que las distancias siguen una detrás de otra, sin huecos, y los instrumentos son cosas sueltas. Podéis seguir: «¿se podrían cambiar de orden las barras?».",
+          "va": "Val si conta que les distàncies van una darrere de l'altra, sense buits, i els instruments són coses soltes. Podeu continuar: «es podrien canviar d'orde les barres?».",
+          "en": "It works if they say that distances run on one after another with no gaps, while instruments are separate things. You can carry on: “Could you change the order of the bars?”.",
+          "fr": "L'idée y est si votre enfant dit que les distances se suivent sans trou, alors que les instruments sont des choses séparées. Vous pouvez continuer : « pourrait-on changer l'ordre des barres ? ».",
+          "ar": "يكفي أن يُقال إن المسافات متتابعة دون فراغات، أما الآلات فأشياء منفصلة. ويمكنكم المتابعة: «هل يمكن تغيير ترتيب الأعمدة؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "5aafabbc1f1d"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "5aafabbc1f1d"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "5aafabbc1f1d"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "5aafabbc1f1d"
+      }
+    }
+  }
+}

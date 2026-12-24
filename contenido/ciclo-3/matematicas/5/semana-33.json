@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s33",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 33,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Tres maneras de decirlo",
+    "va": "Tres maneres de dir-ho",
+    "en": "Three ways to say it",
+    "fr": "Trois façons de le dire",
+    "ar": "ثلاث طرق لقولها"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren que una misma parte se puede decir como fracción, como decimal y como porcentaje: {{1/2 = 0,5 = 50 %}}.",
+    "va": "Aquesta setmana descobrixen que una mateixa part es pot dir com a fracció (fracción), com a decimal i com a percentatge (porcentaje): {{1/2 = 0,5 = 50 %}}.",
+    "en": "This week they find out that the same share can be said as a fraction (fracción), a decimal and a percentage (porcentaje): {{1/2 = 0,5 = 50 %}}.",
+    "fr": "Cette semaine, on découvre qu'une même part peut se dire en fraction (fracción), en nombre décimal (decimal) et en pourcentage (porcentaje) : {{1/2 = 0,5 = 50 %}}.",
+    "ar": "هذا الأسبوع يكتشفون أن الجزء نفسه يمكن قوله كسرًا (fracción) وعددًا عشريًا (decimal) ونسبة مئوية (porcentaje): {{1/2 = 0,5 = 50 %}}."
+  },
+  "comoAyudar": {
+    "es": "Cuando dude si dos tarjetas valen lo mismo, preguntad «¿cómo podrías dibujarlo?». Una cuadrícula de 100 suele sacar de dudas.",
+    "va": "Quan dubte si dos targetes valen el mateix, pregunteu «com ho podries dibuixar?». Una quadrícula de 100 sol traure de dubtes.",
+    "en": "When they're unsure whether two cards are worth the same, ask “How could you draw it?”. A grid of 100 usually settles it.",
+    "fr": "En cas de doute sur deux cartes qui vaudraient pareil, demandez « comment pourrais-tu le dessiner ? ». Une grille de 100 lève souvent le doute.",
+    "ar": "إذا شكّوا في تساوي بطاقتين، اسألوا: «كيف يمكنكم رسم ذلك؟». شبكة من 100 تزيل الشك غالبًا."
+  },
+  "saberes": [
+    "matematicas.fracciones.porcentajes",
+    "matematicas.fracciones.equivalentes",
+    "matematicas.fracciones.decimales"
+  ],
+  "criterios": [
+    "matematicas.c3.5.2",
+    "matematicas.c3.5.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Tríos de cartas",
+      "va": "Trios de cartes",
+      "en": "Card trios",
+      "fr": "Trios de cartes",
+      "ar": "ثلاثيات البطاقات"
+    },
+    "material": [
+      {
+        "es": "24 trozos de cartulina o papel",
+        "va": "24 trossos de cartolina o paper",
+        "en": "24 pieces of card or paper",
+        "fr": "24 morceaux de carton ou de papier",
+        "ar": "24 قطعة من الورق المقوّى أو الورق"
+      },
+      {
+        "es": "Lápiz",
+        "va": "Llapis",
+        "en": "A pencil",
+        "fr": "Un crayon",
+        "ar": "قلم رصاص"
+      },
+      {
+        "es": "Papel cuadriculado",
+        "va": "Paper quadriculat",
+        "en": "Squared paper",
+        "fr": "Du papier quadrillé",
+        "ar": "ورق مربّعات"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tarjetas",
+        "texto": {
+          "es": "Escribid un número en cada tarjeta, para formar estos 8 tríos en fracción, decimal y porcentaje: {{1/2}}, {{1/4}}, {{3/4}}, {{1/5}}, {{2/5}}, {{1/10}}, {{3/10}} y {{7/10}}. Repartíos el trabajo.",
+          "va": "Escriviu un nombre en cada targeta, per a formar estos 8 trios en fracció, decimal i percentatge: {{1/2}}, {{1/4}}, {{3/4}}, {{1/5}}, {{2/5}}, {{1/10}}, {{3/10}} i {{7/10}}. Repartiu-vos la faena.",
+          "en": "Write one number on each card to make these 8 trios as fraction, decimal and percentage: {{1/2}}, {{1/4}}, {{3/4}}, {{1/5}}, {{2/5}}, {{1/10}}, {{3/10}} and {{7/10}}. Share out the writing.",
+          "fr": "Écrivez un nombre par carte, pour former ces 8 trios en fraction, nombre décimal et pourcentage : {{1/2}}, {{1/4}}, {{3/4}}, {{1/5}}, {{2/5}}, {{1/10}}, {{3/10}} et {{7/10}}. Partagez-vous l'écriture.",
+          "ar": "اكتبوا عددًا على كل بطاقة لتكوّنوا هذه الثلاثيات الثماني كسرًا وعددًا عشريًا ونسبة مئوية: {{1/2}} و{{1/4}} و{{3/4}} و{{1/5}} و{{2/5}} و{{1/10}} و{{3/10}} و{{7/10}}. تقاسموا الكتابة."
+        }
+      },
+      {
+        "pictograma": "cartas",
+        "texto": {
+          "es": "Poned las cartas boca arriba. Por turnos, cada persona junta un trío que valga lo mismo y convence a las demás, dibujando en la cuadrícula si hace falta.",
+          "va": "Poseu les cartes cap per amunt. Per torns, cada persona ajunta un trio que valga el mateix i convenç les altres, dibuixant en la quadrícula si fa falta.",
+          "en": "Lay the cards face up. Take turns putting together a trio worth the same and convincing the others, drawing on the grid if needed.",
+          "fr": "Posez les cartes face visible. À tour de rôle, chaque personne réunit un trio de même valeur et convainc les autres, en dessinant sur la grille au besoin.",
+          "ar": "ضعوا البطاقات مكشوفة. يجمع كل شخص بالدور ثلاثية متساوية القيمة ويقنع الآخرين، مع الرسم على الشبكة إذا لزم."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Ahora boca abajo, en tres grupos separados: fracciones, decimales y porcentajes. Dad la vuelta a una de cada grupo. Si valen lo mismo, os las quedáis; si no, volved a taparlas donde estaban.",
+          "va": "Ara cap per avall, en tres grups separats: fraccions, decimals i percentatges. Gireu-ne una de cada grup. Si valen el mateix, vos les quedeu; si no, torneu a tapar-les on estaven.",
+          "en": "Now face down, in three separate groups: fractions, decimals and percentages. Turn over one from each group. If they are worth the same, keep them; if not, turn them back where they were.",
+          "fr": "Maintenant face cachée, en trois groupes séparés : fractions, nombres décimaux et pourcentages. Retournez-en une de chaque groupe. Si elles ont la même valeur, gardez-les ; sinon, recachez-les à leur place.",
+          "ar": "والآن والبطاقات مقلوبة، في ثلاث مجموعات منفصلة: كسور وأعداد عشرية ونسب مئوية. اقلبوا بطاقة من كل مجموعة. إذا تساوت فخذوها، وإلا فأعيدوها مقلوبة إلى مكانها."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Qué trío ha costado más? ¿Hay algún truco para pasar de décimas a porcentaje?",
+          "va": "Quin trio ha costat més? Hi ha algun truc per a passar de dècimes a percentatge?",
+          "en": "Which trio was hardest? Is there a shortcut for going from tenths to a percentage?",
+          "fr": "Quel trio a été le plus difficile ? Y a-t-il une astuce pour passer des dixièmes au pourcentage ?",
+          "ar": "أي ثلاثية كانت الأصعب؟ هل هناك طريقة سريعة للانتقال من الأعشار إلى النسبة المئوية؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad solo con los tríos de {{1/2}}, {{1/4}}, {{3/4}} y {{1/10}}, siempre boca arriba.",
+      "va": "Jugueu només amb els trios de {{1/2}}, {{1/4}}, {{3/4}} i {{1/10}}, sempre cap per amunt.",
+      "en": "Play only with the trios for {{1/2}}, {{1/4}}, {{3/4}} and {{1/10}}, always face up.",
+      "fr": "Jouez seulement avec les trios de {{1/2}}, {{1/4}}, {{3/4}} et {{1/10}}, toujours face visible.",
+      "ar": "العبوا بثلاثيات {{1/2}} و{{1/4}} و{{3/4}} و{{1/10}} فقط، والبطاقات مكشوفة دائمًا."
+    },
+    "masDificil": {
+      "es": "Inventad dos tríos nuevos con veinteavos o centésimas y añadidlos al juego.",
+      "va": "Inventeu dos trios nous amb vintens o centèsimes i afegiu-los al joc.",
+      "en": "Make up two new trios with twentieths or hundredths and add them to the game.",
+      "fr": "Inventez deux nouveaux trios avec des vingtièmes ou des centièmes et ajoutez-les au jeu.",
+      "ar": "اخترعوا ثلاثيتين جديدتين بأجزاء من عشرين أو من مئة وأضيفوهما إلى اللعبة."
+    },
+    "paraQueSirve": {
+      "es": "Reconocer que tres escrituras distintas valen lo mismo ayuda a entender ofertas, gráficos y noticias, y a elegir la forma más cómoda para calcular.",
+      "va": "Reconéixer que tres escriptures distintes valen el mateix ajuda a entendre ofertes, gràfics i notícies, i a triar la forma més còmoda per a calcular.",
+      "en": "Seeing that three different ways of writing are worth the same helps with offers, charts and news, and with picking the easiest form to calculate with.",
+      "fr": "Reconnaître que trois écritures différentes valent la même chose aide à comprendre les promotions, les graphiques et les informations, et à choisir la forme la plus commode pour calculer.",
+      "ar": "إدراك أن ثلاث كتابات مختلفة لها القيمة نفسها يساعد على فهم العروض والمخطّطات والأخبار، وعلى اختيار الشكل الأسهل للحساب."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Ya has recorrido {{3/4}} de un sendero. Antes de calcular, di si has pasado del {{50 %}}. ¿Qué tanto por ciento del camino llevas?",
+        "va": "Ja has recorregut {{3/4}} d'un sender. Abans de calcular, digues si has passat del {{50 %}}. Quin tant per cent del camí portes?",
+        "en": "You have walked {{3/4}} of a trail. Before working it out, say whether you are past {{50 %}}. What percentage of the way have you done?",
+        "fr": "Tu as parcouru {{3/4}} d'un sentier. Avant de calculer, dis si tu as dépassé {{50 %}}. Quel pourcentage du chemin as-tu fait ?",
+        "ar": "قطعتم {{3/4}} من مسار. قبل الحساب، قولوا هل تجاوزتم {{50 %}}. ما النسبة المئوية التي قطعتموها من الطريق؟"
+      },
+      "pista": {
+        "es": "Parte 100 en 4 trozos iguales. ¿Cuánto vale cada uno? ¿Y tres?",
+        "va": "Partix 100 en 4 trossos iguals. Quant val cada un? I tres?",
+        "en": "Split 100 into 4 equal parts. How much is each one? And three of them?",
+        "fr": "Partage 100 en 4 parts égales. Combien vaut chacune ? Et trois ?",
+        "ar": "لنقسم 100 إلى 4 أجزاء متساوية. كم قيمة كل جزء؟ وثلاثة أجزاء؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 : 4 × 100",
+        "resultado": 75,
+        "unidad": "por-ciento",
+        "texto": {
+          "es": "{{3/4 = 75 %}} del camino: más de la mitad.",
+          "va": "{{3/4 = 75 %}} del camí: més de la meitat.",
+          "en": "{{3/4 = 75 %}} of the way: more than half.",
+          "fr": "{{3/4 = 75 %}} du chemin : plus de la moitié.",
+          "ar": "{{3/4 = 75 %}} من الطريق: أكثر من النصف."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un camino y otra fracción.",
+        "va": "Inventa'n tu una amb un camí i una altra fracció.",
+        "en": "Make one up with a route and another fraction.",
+        "fr": "Invente une question avec un trajet et une autre fraction.",
+        "ar": "لنخترع مسألة بطريق وكسر آخر."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Tienes 45 pegatinas y regalas el {{20 %}}. Usa la fracción que vale lo mismo: ¿cuántas regalas?",
+        "va": "Tens 45 adhesius i en regales el {{20 %}}. Usa la fracció que val el mateix: quants en regales?",
+        "en": "You have 45 stickers and give away {{20 %}}. Use the fraction that is worth the same: how many do you give away?",
+        "fr": "Tu as 45 autocollants et tu en offres {{20 %}}. Utilise la fraction de même valeur : combien en offres-tu ?",
+        "ar": "لديكم 45 ملصقًا وتهدون {{20 %}} منها. استعملوا الكسر المساوي: كم ملصقًا تهدون؟"
+      },
+      "pista": {
+        "es": "¿Cuántas veces cabe 20 en 100? Eso te dice en cuántos montones repartir.",
+        "va": "Quantes vegades cap 20 en 100? Això et diu quants munts fer.",
+        "en": "How many times does 20 go into 100? That tells you how many piles to make.",
+        "fr": "Combien de fois 20 entre-t-il dans 100 ? Cela indique en combien de tas partager.",
+        "ar": "كم مرة تدخل 20 في 100؟ هذا يبيّن عدد الأكوام."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "45 : 5",
+        "resultado": 9,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Regalas 9: {{20 % = 1/5}}.",
+          "va": "En regales 9: {{20 % = 1/5}}.",
+          "en": "You give away 9: {{20 % = 1/5}}.",
+          "fr": "Tu en offres 9 : {{20 % = 1/5}}.",
+          "ar": "تهدون 9: لأن {{20 % = 1/5}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con el {{10 %}} y di qué fracción es.",
+        "va": "Inventa'n tu una amb el {{10 %}} i digues quina fracció és.",
+        "en": "Make one up with {{10 %}} and say which fraction it is.",
+        "fr": "Invente une question avec {{10 %}} et dis quelle fraction c'est.",
+        "ar": "لنخترع مسألة بنسبة {{10 %}} ونذكر أي كسر هي."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Iris ha visto {{2/5}} de un documental y Samir, el {{35 %}} del mismo documental. ¿Cuántos minutos de cada 100 lleva Iris más que Samir?",
+        "va": "Iris ha vist {{2/5}} d'un documental i Samir, el {{35 %}} del mateix documental. Quants minuts de cada 100 en porta Iris més que Samir?",
+        "en": "Iris has watched {{2/5}} of a documentary and Samir {{35 %}} of the same one. Out of every 100 minutes, how many more has Iris watched than Samir?",
+        "fr": "Iris a vu {{2/5}} d'un documentaire et Samir {{35 %}} du même documentaire. Sur 100 minutes, combien Iris en a-t-elle vu de plus que Samir ?",
+        "ar": "شاهدت إيريس {{2/5}} من فيلم وثائقي، وشاهد سمير {{35 %}} من الفيلم نفسه. من كل 100 دقيقة، بكم دقيقة تزيد مشاهدة إيريس على سمير؟"
+      },
+      "pista": {
+        "es": "Pasa la parte de Iris a tanto por ciento para poder comparar.",
+        "va": "Passa la part d'Iris a tant per cent per a poder comparar.",
+        "en": "Change Iris's share into a percentage so you can compare.",
+        "fr": "Transforme la part d'Iris en pourcentage pour pouvoir comparer.",
+        "ar": "لنحوّل ما شاهدته إيريس إلى نسبة مئوية لنتمكّن من المقارنة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2/5 × 100 - 35",
+        "resultado": 5,
+        "unidad": "unidades",
+        "texto": {
+          "es": "5 minutos más de cada 100: {{40 % > 35 %}}.",
+          "va": "5 minuts més de cada 100: {{40 % > 35 %}}.",
+          "en": "5 more minutes out of every 100: {{40 % > 35 %}}.",
+          "fr": "5 minutes de plus sur 100 : {{40 % > 35 %}}.",
+          "ar": "تزيد بـ5 دقائق من كل 100: {{40 % > 35 %}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una comparando una fracción y un porcentaje.",
+        "va": "Inventa'n tu una comparant una fracció i un percentatge.",
+        "en": "Make one up comparing a fraction and a percentage.",
+        "fr": "Invente une question qui compare une fraction et un pourcentage.",
+        "ar": "لنخترع مسألة نقارن فيها كسرًا بنسبة مئوية."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 7,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "A una excursión van 30 personas, sin contar a quienes conducen. En cada coche caben 4 de ellas. ¿Cuántos coches hacen falta?",
+        "va": "A una excursió van 30 persones, sense comptar qui conduïx. En cada cotxe en caben 4. Quants cotxes fan falta?",
+        "en": "30 people are going on a trip, not counting the drivers. Each car takes 4 of them. How many cars are needed?",
+        "fr": "30 personnes partent en excursion, sans compter celles qui conduisent. Chaque voiture en transporte 4. Combien de voitures faut-il ?",
+        "ar": "يذهب 30 شخصًا في رحلة، دون احتساب السائقين. تتّسع كل سيارة لـ4 منهم. كم سيارة تلزم؟"
+      },
+      "pista": {
+        "es": "Después de llenar los coches, mira si queda alguien sin sitio.",
+        "va": "Després d'omplir els cotxes, mira si queda algú sense lloc.",
+        "en": "After filling the cars, check whether anyone is left without a seat.",
+        "fr": "Après avoir rempli les voitures, regarde s'il reste quelqu'un sans place.",
+        "ar": "بعد ملء السيارات، لننظر هل بقي أحد بلا مقعد."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(30 - 2) : 4 + 1",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "8 coches: con 7 quedarían 2 personas sin sitio.",
+          "va": "8 cotxes: amb 7 quedarien 2 persones sense lloc.",
+          "en": "8 cars: with 7, 2 people would be left without a seat.",
+          "fr": "8 voitures : avec 7, 2 personnes resteraient sans place.",
+          "ar": "8 سيارات: فمع 7 يبقى شخصان بلا مقعد."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que lo que sobra obligue a usar uno más.",
+        "va": "Inventa'n tu una en què el que sobra faça usar-ne un més.",
+        "en": "Make one up where the leftovers mean one more is needed.",
+        "fr": "Invente une question où le reste oblige à en prendre un de plus.",
+        "ar": "لنخترع مسألة يجعلنا فيها الباقي نستعمل واحدًا إضافيًا."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que {{1/4}} es lo mismo que 0,4 porque los dos llevan un 4. ¿Cómo le convences de que no?",
+        "va": "Algú diu que {{1/4}} és el mateix que 0,4 perquè els dos porten un 4. Com el convences que no?",
+        "en": "Someone says {{1/4}} is the same as 0,4 because both have a 4. How would you convince them it isn't?",
+        "fr": "Quelqu'un dit que {{1/4}} est égal à 0,4 parce qu'il y a un 4 dans les deux. Comment le convaincre que non ?",
+        "ar": "يقول أحدهم إن {{1/4}} هو نفسه 0,4 لأن في كليهما الرقم 4. كيف تقنعونه بأن ذلك غير صحيح؟"
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, proponed pintar {{1/4}} en una cuadrícula de 100 y, en otra, cuatro columnas.",
+        "va": "Si no sap per on començar, proposeu pintar {{1/4}} en una quadrícula de 100 i, en una altra, quatre columnes.",
+        "en": "If they don't know where to start, suggest colouring {{1/4}} of a grid of 100 and, on another, four columns.",
+        "fr": "Si votre enfant ne sait pas par où commencer, proposez de colorier {{1/4}} d'une grille de 100 et, sur une autre, quatre colonnes.",
+        "ar": "إذا صعُبت البداية، اقترحوا تلوين {{1/4}} من شبكة من 100، وتلوين أربعة أعمدة في شبكة أخرى."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si muestra que {{1/4 = 0,25}} y que 0,4 son 40 de cada 100. Podéis seguir: «¿qué fracción es entonces 0,4?».",
+          "va": "Val si mostra que {{1/4 = 0,25}} i que 0,4 són 40 de cada 100. Podeu continuar: «quina fracció és, llavors, 0,4?».",
+          "en": "It works if they show that {{1/4 = 0,25}} and that 0,4 is 40 out of every 100. You can carry on: “So which fraction is 0,4?”.",
+          "fr": "L'idée y est si votre enfant montre que {{1/4 = 0,25}} et que 0,4 représente 40 sur 100. Vous pouvez continuer : « alors, quelle fraction est 0,4 ? ».",
+          "ar": "يكفي أن يُبيَّن أن {{1/4 = 0,25}} وأن 0,4 هي 40 من كل 100. ويمكنكم المتابعة: «فأي كسر هو 0,4 إذن؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "31738b3aa1d1"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "31738b3aa1d1"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "31738b3aa1d1"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "31738b3aa1d1"
+      }
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s32",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 32,
+  "tipo": "tema",
+  "titulo": {
+    "es": "De cada cien",
+    "va": "De cada cent",
+    "en": "Out of every hundred",
+    "fr": "Sur cent",
+    "ar": "من كل مئة"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren qué significa «tanto por ciento»: cuántos de cada 100. Empiezan por el {{50 %}}, el {{25 %}}, el {{75 %}} y el {{10 %}}.",
+    "va": "Aquesta setmana descobrixen què significa «tant per cent» (porcentaje): quants de cada 100. Comencen pel {{50 %}}, el {{25 %}}, el {{75 %}} i el {{10 %}}.",
+    "en": "This week they find out what a percentage (porcentaje) means: how many out of every 100. They start with {{50 %}}, {{25 %}}, {{75 %}} and {{10 %}}.",
+    "fr": "Cette semaine, on découvre ce qu'est un pourcentage (porcentaje) : combien sur 100. On commence par {{50 %}}, {{25 %}}, {{75 %}} et {{10 %}}.",
+    "ar": "هذا الأسبوع يكتشفون معنى النسبة المئوية (porcentaje): كم من كل 100. ويبدؤون بـ{{50 %}} و{{25 %}} و{{75 %}} و{{10 %}}."
+  },
+  "comoAyudar": {
+    "es": "Cuando veáis un porcentaje en una etiqueta o en la pantalla del móvil, preguntad «de cada 100, ¿cuántos son?, ¿eso es mucho o poco?».",
+    "va": "Quan veieu un percentatge en una etiqueta o en la pantalla del mòbil, pregunteu «de cada 100, quants són?, això és molt o poc?».",
+    "en": "When you see a percentage on a label or a phone screen, ask “Out of every 100, how many is that? Is that a lot or a little?”.",
+    "fr": "Quand vous voyez un pourcentage sur une étiquette ou l'écran du téléphone, demandez « sur 100, ça fait combien ? C'est beaucoup ou peu ? ».",
+    "ar": "حين ترون نسبة مئوية على ملصق أو على شاشة الهاتف، اسألوا: «من كل 100، كم هذا؟ وهل هو كثير أم قليل؟»."
+  },
+  "saberes": [
+    "matematicas.fracciones.porcentajes",
+    "matematicas.fracciones.utilidad"
+  ],
+  "criterios": [
+    "matematicas.c3.5.2",
+    "matematicas.c3.7.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La batería de papel",
+      "va": "La bateria de paper",
+      "en": "The paper battery",
+      "fr": "La batterie en papier",
+      "ar": "البطارية الورقية"
+    },
+    "material": [
+      {
+        "es": "Papel cuadriculado",
+        "va": "Paper quadriculat",
+        "en": "Squared paper",
+        "fr": "Du papier quadrillé",
+        "ar": "ورق مربّعات"
+      },
+      {
+        "es": "Lápices de colores",
+        "va": "Llapis de colors",
+        "en": "Coloured pencils",
+        "fr": "Des crayons de couleur",
+        "ar": "أقلام ملوّنة"
+      },
+      {
+        "es": "Etiquetas de ropa o envases de comida",
+        "va": "Etiquetes de roba o envasos de menjar",
+        "en": "Clothes labels or food packaging",
+        "fr": "Des étiquettes de vêtements ou des emballages alimentaires",
+        "ar": "ملصقات ملابس أو علب طعام"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Dibujad tres cuadrados de 10 por 10 cuadritos. Son tres baterías vacías. ¿Cuántos cuadritos tiene cada una?",
+          "va": "Dibuixeu tres quadrats de 10 per 10 quadrets. Són tres bateries buides. Quants quadrets té cada una?",
+          "en": "Draw three squares, each 10 by 10 little squares. They are three empty batteries. How many little squares does each one have?",
+          "fr": "Dessinez trois carrés de 10 sur 10 carreaux. Ce sont trois batteries vides. Combien de carreaux chacune a-t-elle ?",
+          "ar": "ارسموا ثلاثة مربّعات، كل منها 10 في 10 مربّعات صغيرة. إنها ثلاث بطاريات فارغة. كم مربّعًا صغيرًا في كل منها؟"
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Cargad una al {{50 %}}, otra al {{25 %}} y otra al {{10 %}}, con la forma que queráis. Antes de pintar, decid cuántos cuadritos serán.",
+          "va": "Carregueu-ne una al {{50 %}}, una altra al {{25 %}} i una altra al {{10 %}}, amb la forma que vulgueu. Abans de pintar, digueu quants quadrets seran.",
+          "en": "Charge one to {{50 %}}, another to {{25 %}} and another to {{10 %}}, in any shape you like. Before colouring, say how many little squares that will be.",
+          "fr": "Chargez-en une à {{50 %}}, une autre à {{25 %}} et une autre à {{10 %}}, avec la forme que vous voulez. Avant de colorier, dites combien de carreaux cela fera.",
+          "ar": "اشحنوا واحدة إلى {{50 %}}، وأخرى إلى {{25 %}}، وأخرى إلى {{10 %}}، بالشكل الذي تريدون. قبل التلوين، قولوا كم مربّعًا صغيرًا سيكون."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Mirad los dibujos: ¿cuál es la mitad? ¿Cuál es un cuarto? ¿Cuánto le falta a cada batería para estar llena?",
+          "va": "Mireu els dibuixos: quin és la meitat? Quin és un quart? Quant li falta a cada bateria per a estar plena?",
+          "en": "Look at the drawings: which is a half? Which is a quarter? How much is each battery missing to be full?",
+          "fr": "Regardez les dessins : lequel est la moitié ? Lequel est un quart ? Combien manque-t-il à chaque batterie pour être pleine ?",
+          "ar": "انظروا إلى الرسوم: أيها النصف؟ وأيها الربع؟ كم ينقص كل بطارية لتمتلئ؟"
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Buscad porcentajes en etiquetas o envases, como en «algodón {{100 %}}». Leed cada uno como «de cada 100…» y explicad qué quiere decir.",
+          "va": "Busqueu percentatges en etiquetes o envasos, com en «cotó {{100 %}}». Llegiu cada un com «de cada 100…» i expliqueu què vol dir.",
+          "en": "Look for percentages on labels or packaging, such as “cotton {{100 %}}”. Read each one as “out of every 100…” and explain what it means.",
+          "fr": "Cherchez des pourcentages sur des étiquettes ou des emballages, comme « coton {{100 %}} ». Lisez chacun comme « sur 100… » et expliquez ce qu'il veut dire.",
+          "ar": "ابحثوا عن نسب مئوية على الملصقات أو العلب، مثل «قطن {{100 %}}». اقرؤوا كل واحدة هكذا: «من كل 100…» واشرحوا معناها."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Cargad solo al {{50 %}} y al {{10 %}}, pintando filas enteras.",
+      "va": "Carregueu només al {{50 %}} i al {{10 %}}, pintant files senceres.",
+      "en": "Charge only to {{50 %}} and {{10 %}}, colouring whole rows.",
+      "fr": "Chargez seulement à {{50 %}} et à {{10 %}}, en coloriant des rangées entières.",
+      "ar": "اشحنوا إلى {{50 %}} و{{10 %}} فقط، بتلوين صفوف كاملة."
+    },
+    "masDificil": {
+      "es": "Cargad una al {{75 %}} y otra al {{5 %}}. Decid cuánto le falta a cada una sin contar los cuadritos blancos uno a uno.",
+      "va": "Carregueu-ne una al {{75 %}} i una altra al {{5 %}}. Digueu quant li falta a cada una sense comptar els quadrets blancs un a un.",
+      "en": "Charge one to {{75 %}} and another to {{5 %}}. Say how much each one is missing without counting the white squares one by one.",
+      "fr": "Chargez-en une à {{75 %}} et une autre à {{5 %}}. Dites combien il manque à chacune sans compter les carreaux blancs un par un.",
+      "ar": "اشحنوا واحدة إلى {{75 %}} وأخرى إلى {{5 %}}. قولوا كم ينقص كل منهما دون عدّ المربّعات البيضاء واحدًا واحدًا."
+    },
+    "paraQueSirve": {
+      "es": "Ver el porcentaje como cuadritos de 100 hace que deje de ser un signo raro y se pueda estimar de un vistazo.",
+      "va": "Vore el percentatge com quadrets de 100 fa que deixe de ser un signe estrany i es puga estimar d'una ullada.",
+      "en": "Seeing a percentage as squares out of 100 turns it from a strange sign into something you can estimate at a glance.",
+      "fr": "Voir un pourcentage comme des carreaux sur 100 en fait autre chose qu'un signe bizarre : on peut l'estimer d'un coup d'œil.",
+      "ar": "رؤية النسبة المئوية مربّعاتٍ من 100 تجعلها شيئًا يمكن تقديره بنظرة، لا مجرد رمز غريب."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Una cuadrícula tiene 100 cuadritos y pintas el {{25 %}}. ¿Cuántos quedan sin pintar?",
+        "va": "Una quadrícula té 100 quadrets i en pintes el {{25 %}}. Quants en queden sense pintar?",
+        "en": "A grid has 100 little squares and you colour {{25 %}} of them. How many are left uncoloured?",
+        "fr": "Une grille a 100 carreaux et tu en colories {{25 %}}. Combien restent sans couleur ?",
+        "ar": "في شبكة 100 مربّع صغير، ولوّنتم {{25 %}} منها. كم مربّعًا يبقى دون تلوين؟"
+      },
+      "pista": {
+        "es": "De cada 100, ¿cuántos dice el {{25 %}} que se pintan? Después mira lo que falta hasta 100.",
+        "va": "De cada 100, quants diu el {{25 %}} que es pinten? Després mira el que falta fins a 100.",
+        "en": "Out of 100, how many does {{25 %}} tell you to colour? Then see what is left up to 100.",
+        "fr": "Sur 100, combien {{25 %}} dit-il d'en colorier ? Ensuite, regarde ce qui manque pour aller à 100.",
+        "ar": "من كل 100، كم تقول {{25 %}} إننا نلوّن؟ ثم لننظر كم ينقص للوصول إلى 100."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "100 - 25 % × 100",
+        "resultado": 75,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Quedan 75 sin pintar: el {{75 %}}.",
+          "va": "En queden 75 sense pintar: el {{75 %}}.",
+          "en": "75 are left uncoloured: {{75 %}}.",
+          "fr": "Il en reste 75 sans couleur : {{75 %}}.",
+          "ar": "يبقى 75 دون تلوين: أي {{75 %}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otro porcentaje y una cuadrícula de 100.",
+        "va": "Inventa'n tu una amb un altre percentatge i una quadrícula de 100.",
+        "en": "Make one up with another percentage and a grid of 100.",
+        "fr": "Invente une question avec un autre pourcentage et une grille de 100.",
+        "ar": "لنخترع مسألة بنسبة مئوية أخرى وشبكة من 100."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "Omar está leyendo un libro de 240 páginas y lleva el {{25 %}}. Antes de calcular, estima. ¿Cuántas páginas ha leído?",
+        "va": "Omar està llegint un llibre de 240 pàgines i en porta el {{25 %}}. Abans de calcular, estima. Quantes pàgines ha llegit?",
+        "en": "Omar is reading a 240-page book and has got through {{25 %}} of it. Estimate first. How many pages has he read?",
+        "fr": "Omar lit un livre de 240 pages et en a lu {{25 %}}. Estime d'abord. Combien de pages a-t-il lues ?",
+        "ar": "يقرأ عمر كتابًا من 240 صفحة وقد قرأ منه {{25 %}}. قدّروا أولًا. كم صفحة قرأ؟"
+      },
+      "pista": {
+        "es": "El {{25 %}} es la mitad de la mitad. Parte el libro dos veces.",
+        "va": "El {{25 %}} és la meitat de la meitat. Partix el llibre dos vegades.",
+        "en": "{{25 %}} is half of a half. Split the book twice.",
+        "fr": "{{25 %}}, c'est la moitié de la moitié. Partage le livre deux fois.",
+        "ar": "{{25 %}} هي نصف النصف. لنقسم الكتاب مرتين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "25 % × 240",
+        "resultado": 60,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Ha leído 60 páginas.",
+          "va": "Ha llegit 60 pàgines.",
+          "en": "He has read 60 pages.",
+          "fr": "Il a lu 60 pages.",
+          "ar": "قرأ 60 صفحة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un libro tuyo y el {{50 %}}.",
+        "va": "Inventa'n tu una amb un llibre teu i el {{50 %}}.",
+        "en": "Make one up with one of your books and {{50 %}}.",
+        "fr": "Invente une question avec un de tes livres et {{50 %}}.",
+        "ar": "لنخترع مسألة بكتاب من كتبنا وبنسبة {{50 %}}."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "porcentaje",
+      "texto": {
+        "es": "En un coro cantan 40 personas y el {{75 %}} se sabe la canción de memoria. ¿Cuántas personas son?",
+        "va": "En un cor canten 40 persones i el {{75 %}} se sap la cançó de memòria. Quantes persones són?",
+        "en": "There are 40 people in a choir and {{75 %}} know the song by heart. How many people is that?",
+        "fr": "Une chorale compte 40 personnes et {{75 %}} connaissent la chanson par cœur. Combien de personnes cela fait-il ?",
+        "ar": "في جوقة 40 شخصًا، و{{75 %}} منهم يحفظون الأغنية عن ظهر قلب. كم شخصًا هم؟"
+      },
+      "pista": {
+        "es": "Primero piensa cuántas son el {{25 %}}. ¿Cuántas veces cabe el {{25 %}} en el {{75 %}}?",
+        "va": "Primer pensa quantes són el {{25 %}}. Quantes vegades cap el {{25 %}} en el {{75 %}}?",
+        "en": "First think how many are {{25 %}}. How many times does {{25 %}} go into {{75 %}}?",
+        "fr": "Trouve d'abord combien font {{25 %}}. Combien de fois {{25 %}} entre-t-il dans {{75 %}} ?",
+        "ar": "لنفكّر أولًا كم تمثّل {{25 %}}. كم مرة تدخل {{25 %}} في {{75 %}}؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "40 : 4 × 3",
+        "resultado": 30,
+        "unidad": "unidades",
+        "texto": {
+          "es": "30 personas se la saben de memoria.",
+          "va": "30 persones se la saben de memòria.",
+          "en": "30 people know it by heart.",
+          "fr": "30 personnes la connaissent par cœur.",
+          "ar": "30 شخصًا يحفظونها."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un grupo de 20 personas y un porcentaje.",
+        "va": "Inventa'n tu una amb un grup de 20 persones i un percentatge.",
+        "en": "Make one up with a group of 20 people and a percentage.",
+        "fr": "Invente une question avec un groupe de 20 personnes et un pourcentage.",
+        "ar": "لنخترع مسألة بمجموعة من 20 شخصًا ونسبة مئوية."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 15,
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En una bolsa hay 32 canicas y {{3/8}} son verdes. ¿Cuántas canicas verdes hay?",
+        "va": "En una bossa hi ha 32 bales i {{3/8}} són verdes. Quantes bales verdes hi ha?",
+        "en": "A bag has 32 marbles and {{3/8}} of them are green. How many green marbles are there?",
+        "fr": "Un sac contient 32 billes dont {{3/8}} sont vertes. Combien y a-t-il de billes vertes ?",
+        "ar": "في كيس 32 كرة زجاجية، و{{3/8}} منها خضراء. كم كرة خضراء فيه؟"
+      },
+      "pista": {
+        "es": "Reparte las 32 en 8 montones iguales. ¿Cuántos montones son verdes?",
+        "va": "Repartix les 32 en 8 munts iguals. Quants munts són verds?",
+        "en": "Share the 32 into 8 equal piles. How many piles are green?",
+        "fr": "Partage les 32 en 8 tas égaux. Combien de tas sont verts ?",
+        "ar": "لنوزّع الـ32 على 8 أكوام متساوية. كم كومة خضراء؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "32 : 8 × 3",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 12 canicas verdes.",
+          "va": "Hi ha 12 bales verdes.",
+          "en": "There are 12 green marbles.",
+          "fr": "Il y a 12 billes vertes.",
+          "ar": "فيه 12 كرة خضراء."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una cantidad que se pueda partir en quintos.",
+        "va": "Inventa'n tu una amb una quantitat que es puga partir en quints.",
+        "en": "Make one up with an amount that can be split into fifths.",
+        "fr": "Invente une question avec une quantité qu'on peut partager en cinquièmes.",
+        "ar": "لنخترع مسألة بكمية يمكن تقسيمها إلى أخماس."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "El {{50 %}} de una pizza pequeña y el {{50 %}} de una grande, ¿son la misma cantidad de pizza? Convénceme.",
+        "va": "El {{50 %}} d'una pizza menuda i el {{50 %}} d'una gran, són la mateixa quantitat de pizza? Convenç-me.",
+        "en": "Is {{50 %}} of a small pizza the same amount of pizza as {{50 %}} of a large one? Convince me.",
+        "fr": "{{50 %}} d'une petite pizza et {{50 %}} d'une grande, est-ce la même quantité de pizza ? Convaincs-moi.",
+        "ar": "هل {{50 %}} من بيتزا صغيرة و{{50 %}} من بيتزا كبيرة هما الكمية نفسها؟ أقنعوني."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, dibujad dos círculos de distinto tamaño y pintad la mitad de cada uno.",
+        "va": "Si no sap per on començar, dibuixeu dos cercles de mida diferent i pinteu la meitat de cada un.",
+        "en": "If they don't know where to start, draw two circles of different sizes and colour half of each.",
+        "fr": "Si votre enfant ne sait pas par où commencer, dessinez deux disques de tailles différentes et coloriez la moitié de chacun.",
+        "ar": "إذا صعُبت البداية، ارسموا دائرتين مختلفتي الحجم ولوّنوا نصف كل منهما."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si explica que las dos son la mitad, pero de cosas distintas: la mitad de la grande es más pizza. Podéis seguir: «¿cuándo serían iguales?».",
+          "va": "Val si explica que les dos són la meitat, però de coses diferents: la meitat de la gran és més pizza. Podeu continuar: «quan serien iguals?».",
+          "en": "It works if they explain that both are a half, but of different things: half of the large one is more pizza. You can carry on: “When would they be equal?”.",
+          "fr": "L'idée y est si votre enfant explique que les deux sont des moitiés, mais de choses différentes : la moitié de la grande fait plus de pizza. Vous pouvez continuer : « quand seraient-elles égales ? ».",
+          "ar": "يكفي أن يُشرح أن كلتيهما نصف، لكن من شيئين مختلفين: نصف الكبيرة بيتزا أكثر. ويمكنكم المتابعة: «متى تكونان متساويتين؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "7791d629a2b2"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "7791d629a2b2"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "7791d629a2b2"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "7791d629a2b2"
+      }
+    }
+  }
+}

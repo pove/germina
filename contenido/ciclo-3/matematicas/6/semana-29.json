@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s29",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 29,
+  "tipo": "recordar",
+  "titulo": {
+    "es": "Semana de recordar: figuras y espacio",
+    "va": "Setmana de recordar: figures i espai",
+    "en": "Remembering week: shapes and space",
+    "fr": "Semaine de rappel : figures et espace",
+    "ar": "أسبوع التذكّر: الأشكال والفضاء"
+  },
+  "objetivo": {
+    "es": "Esta semana vuelven al perímetro y al área, al círculo, a los cuerpos, al volumen y a los ángulos, con objetos de casa. No hay nada nuevo: es para que se asiente.",
+    "va": "Aquesta setmana tornen al perímetre (perímetro) i a l'àrea (área), al cercle (círculo), als cossos, al volum (volumen) i als angles (ángulos), amb objectes de casa. No hi ha res nou: és perquè s'assente.",
+    "en": "This week they go back to perimeter (perímetro) and area (área), the circle (círculo), solids, volume (volumen) and angles (ángulos), using things from home. There is nothing new: it's so it all settles in.",
+    "fr": "Cette semaine, on revient au périmètre (perímetro) et à l'aire (área), au disque (círculo), aux solides, au volume (volumen) et aux angles (ángulos), avec des objets de la maison. Rien de nouveau : c'est pour que tout se mette bien en place.",
+    "ar": "هذا الأسبوع يعودون إلى المحيط (perímetro) والمساحة (área) والدائرة (círculo) والمجسّمات والحجم (volumen) والزوايا (ángulos)، مستعينين بأشياء من البيت. لا جديد: الهدف أن يترسّخ ما تعلّموه."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿qué es lo que quieres medir: el borde, lo que cubre o lo que cabe?». Elegir bien eso ya es media pregunta contestada.",
+    "va": "Pregunteu «què vols mesurar: la vora, el que cobrix o el que hi cap?». Triar bé això ja és mitja pregunta contestada.",
+    "en": "Ask “What do you want to measure: the edge, what it covers or what fits inside?”. Choosing that well is half the question answered.",
+    "fr": "Demandez « qu'est-ce que tu veux mesurer : le tour, ce que ça couvre ou ce que ça contient ? ». Bien choisir cela, c'est déjà la moitié de la réponse.",
+    "ar": "اسألوا: «ماذا تريدون أن تقيسوا: الحافة، أم ما يغطّيه الشيء، أم ما يتّسع له؟». حسن اختيار ذلك نصف الإجابة."
+  },
+  "saberes": [
+    "matematicas.geometria.perimetros-areas",
+    "matematicas.geometria.pi",
+    "matematicas.medida.unidades"
+  ],
+  "criterios": [
+    "matematicas.c3.1.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La caja de los retos",
+      "va": "La caixa dels reptes",
+      "en": "The challenge box",
+      "fr": "La boîte à défis",
+      "ar": "صندوق التحديات"
+    },
+    "material": [
+      {
+        "es": "Una caja vacía",
+        "va": "Una caixa buida",
+        "en": "An empty box",
+        "fr": "Une boîte vide",
+        "ar": "علبة فارغة"
+      },
+      {
+        "es": "Objetos de casa: un plato, un libro, un envase de cartón",
+        "va": "Objectes de casa: un plat, un llibre, un envàs de cartó",
+        "en": "Things from home: a plate, a book, a cardboard carton",
+        "fr": "Des objets de la maison : une assiette, un livre, un emballage en carton",
+        "ar": "أشياء من البيت: صحن وكتاب وعلبة كرتون"
+      },
+      {
+        "es": "Una cinta métrica y una cuerda",
+        "va": "Una cinta mètrica i una corda",
+        "en": "A tape measure and a piece of string",
+        "fr": "Un mètre ruban et une ficelle",
+        "ar": "شريط قياس وخيط"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "caja",
+        "texto": {
+          "es": "Cada persona elige un objeto y escribe en un papel una pregunta sobre él: cuánto mide su borde, cuánta superficie tiene una cara o cuánto cabe dentro. Meted los papeles en la caja.",
+          "va": "Cada persona tria un objecte i escriu en un paper una pregunta sobre ell: quant mesura la vora, quanta superfície (superficie) té una cara o quant hi cap dins. Fiqueu els papers en la caixa.",
+          "en": "Each person picks an object and writes a question about it on a slip of paper: how long its edge is, how much surface (superficie) one face has or how much fits inside. Put the slips in the box.",
+          "fr": "Chaque personne choisit un objet et écrit une question sur un papier : la longueur de son tour, la surface (superficie) d'une face ou ce qu'il peut contenir. Mettez les papiers dans la boîte.",
+          "ar": "يختار كل شخص شيئًا ويكتب على ورقة سؤالًا عنه: كم طول حافته، أو كم مساحة سطح (superficie) أحد وجوهه، أو كم يتّسع. ضعوا الأوراق في العلبة."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Sacad un papel. Antes de medir, cada persona dice lo que cree que saldrá y en qué unidad: centímetros, centímetros cuadrados o centímetros cúbicos.",
+          "va": "Traieu un paper. Abans de mesurar, cada persona diu el que creu que eixirà i en quina unitat: centímetres, centímetres quadrats o centímetres cúbics.",
+          "en": "Draw a slip. Before measuring, everyone says what they think the result will be and in which unit: centimetres, square centimetres or cubic centimetres.",
+          "fr": "Tirez un papier. Avant de mesurer, chaque personne dit ce qu'elle pense trouver et dans quelle unité : centimètres, centimètres carrés ou centimètres cubes.",
+          "ar": "اسحبوا ورقة. قبل القياس، يقول كل شخص ما يتوقّعه وبأي وحدة: سنتيمترات أو سنتيمترات مربّعة أو سنتيمترات مكعّبة."
+        }
+      },
+      {
+        "pictograma": "cinta",
+        "texto": {
+          "es": "Medid juntos y calculad, redondeando a centímetros. Si el objeto es redondo, rodeadlo con la cuerda, o medid su diámetro y multiplicad por {{3,14}}.",
+          "va": "Mesureu junts i calculeu, arrodonint a centímetres. Si l'objecte és redó, rodegeu-lo amb la corda, o mesureu el diàmetre (diámetro) i multipliqueu per {{3,14}}.",
+          "en": "Measure together and work it out, rounding to whole centimetres. If the object is round, wrap the string around it, or measure its diameter (diámetro) and multiply by {{3,14}}.",
+          "fr": "Mesurez ensemble et calculez, en arrondissant au centimètre. Si l'objet est rond, entourez-le avec la ficelle, ou mesurez son diamètre (diámetro) et multipliez par {{3,14}}.",
+          "ar": "قيسوا معًا واحسبوا مع التقريب إلى السنتيمتر. إذا كان الشيء دائريًا فلفّوا الخيط حوله، أو قيسوا قُطره (diámetro) واضربوه في {{3,14}}."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Quién se ha acercado más? Contad por qué habéis usado esa unidad y no otra. Repetid con otro papel.",
+          "va": "Qui s'ha acostat més? Conteu per què heu usat eixa unitat i no una altra. Repetiu amb un altre paper.",
+          "en": "Who got closest? Explain why you used that unit and not another. Do it again with another slip.",
+          "fr": "Qui a été le plus près ? Expliquez pourquoi vous avez utilisé cette unité et pas une autre. Recommencez avec un autre papier.",
+          "ar": "من كان الأقرب؟ اشرحوا لماذا استعملتم تلك الوحدة دون غيرها. كرّروا بورقة أخرى."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced solo preguntas sobre el borde de cosas rectas, como un libro o una mesa.",
+      "va": "Feu només preguntes sobre la vora de coses rectes, com un llibre o una taula.",
+      "en": "Only ask about the edges of straight things, such as a book or a table.",
+      "fr": "Ne posez des questions que sur le tour d'objets à bords droits, comme un livre ou une table.",
+      "ar": "اسألوا فقط عن حواف الأشياء المستقيمة، مثل كتاب أو طاولة."
+    },
+    "masDificil": {
+      "es": "Con un plato, medid el borde con la cuerda y también calculadlo con el diámetro. ¿Cuánto se parecen? ¿Por qué no salen iguales del todo?",
+      "va": "Amb un plat, mesureu la vora amb la corda i també calculeu-la amb el diàmetre. Quant s'assemblen? Per què no ixen iguals del tot?",
+      "en": "With a plate, measure the edge with the string and also work it out from the diameter. How close are they? Why aren't they exactly the same?",
+      "fr": "Avec une assiette, mesurez le tour avec la ficelle et calculez-le aussi avec le diamètre. Les résultats sont-ils proches ? Pourquoi ne sont-ils pas tout à fait égaux ?",
+      "ar": "خذوا صحنًا، وقيسوا حافته بالخيط واحسبوها أيضًا من القُطر. ما مدى تقارب النتيجتين؟ ولماذا لا تتساويان تمامًا؟"
+    },
+    "paraQueSirve": {
+      "es": "Inventar la pregunta obliga a distinguir el borde, la superficie y lo que cabe, que es donde más fácil resulta confundirse.",
+      "va": "Inventar la pregunta obliga a distingir la vora, la superfície i el que hi cap, que és on és més fàcil confondre's.",
+      "en": "Making up the question means telling apart the edge, the surface and what fits inside, which are easy to mix up.",
+      "fr": "Inventer la question oblige à distinguer le tour, la surface et la contenance, qu'on confond facilement.",
+      "ar": "ابتكار السؤال يدفع إلى التمييز بين الحافة والسطح وما يتّسع له الشيء، وهي أمور يسهل الخلط بينها."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una terraza tiene forma de L: un rectángulo de 4 m por 3 m y, pegado a él, un cuadrado de 2 m de lado. ¿Qué área tiene en total?",
+        "va": "Una terrassa té forma de L: un rectangle de 4 m per 3 m i, apegat a ell, un quadrat de 2 m de costat. Quina àrea (área) té en total?",
+        "en": "A terrace is L-shaped: a rectangle 4 m by 3 m and, joined to it, a square with 2 m sides. What is its total area (área)?",
+        "fr": "Une terrasse est en forme de L : un rectangle de 4 m sur 3 m et, collé à lui, un carré de 2 m de côté. Quelle est son aire (área) totale ?",
+        "ar": "شرفة على شكل حرف L: مستطيل أبعاده 4 m و3 m، ويلتصق به مربّع طول ضلعه 2 m. ما مساحتها (área) الكلية؟"
+      },
+      "pista": {
+        "es": "Dibuja la L y pártela en dos figuras que conozcas. Calcula cada una por separado.",
+        "va": "Dibuixa la L i partix-la en dos figures que conegues. Calcula cada una per separat.",
+        "en": "Draw the L and split it into two shapes you know. Work out each one separately.",
+        "fr": "Dessine le L et découpe-le en deux figures que tu connais. Calcule chacune séparément.",
+        "ar": "لنرسم الشكل ونقسمه إلى شكلين نعرفهما، ثم نحسب كلًّا منهما على حدة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 × 3 + 2 × 2",
+        "resultado": 16,
+        "unidad": "m2",
+        "texto": {
+          "es": "Tiene 16 m²: 12 del rectángulo y 4 del cuadrado.",
+          "va": "Té 16 m²: 12 del rectangle i 4 del quadrat.",
+          "en": "It is 16 m²: 12 from the rectangle and 4 from the square.",
+          "fr": "Elle mesure 16 m² : 12 pour le rectangle et 4 pour le carré.",
+          "ar": "مساحتها 16 m²: 12 للمستطيل و4 للمربّع."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una habitación de forma rara que se pueda partir en rectángulos.",
+        "va": "Inventa'n tu una amb una habitació de forma rara que es puga partir en rectangles.",
+        "en": "Make one up with an oddly shaped room that can be split into rectangles.",
+        "fr": "Invente une question avec une pièce de forme bizarre qu'on peut découper en rectangles.",
+        "ar": "لنخترع مسألة عن غرفة شكلها غريب يمكن تقسيمها إلى مستطيلات."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una fuente redonda mide 5 m de diámetro. ¿Cuánto mide su borde? Usa {{π ≈ 3,14}} y piensa antes si pasará de 15 m.",
+        "va": "Una font redona fa 5 m de diàmetre (diámetro). Quant mesura la vora? Usa {{π ≈ 3,14}} i pensa abans si passarà de 15 m.",
+        "en": "A round fountain is 5 m in diameter (diámetro). How long is its edge? Use {{π ≈ 3,14}} and first think whether it will be more than 15 m.",
+        "fr": "Une fontaine ronde a 5 m de diamètre (diámetro). Combien mesure son tour ? Utilise {{π ≈ 3,14}} et demande-toi d'abord s'il dépassera 15 m.",
+        "ar": "نافورة دائرية قُطرها (diámetro) 5 m. كم طول حافتها؟ استعملوا {{π ≈ 3,14}}، وفكّروا أولًا هل سيتجاوز 15 m."
+      },
+      "pista": {
+        "es": "El borde mide un poco más de 3 diámetros. Calcula 5 veces 3 y 5 veces {{0,14}}.",
+        "va": "La vora mesura un poc més de 3 diàmetres. Calcula 5 vegades 3 i 5 vegades {{0,14}}.",
+        "en": "The edge is a bit more than 3 diameters long. Work out 5 times 3 and 5 times {{0,14}}.",
+        "fr": "Le tour mesure un peu plus de 3 diamètres. Calcule 5 fois 3 et 5 fois {{0,14}}.",
+        "ar": "طول الحافة أكبر بقليل من 3 أقطار. لنحسب 5 مرات 3 و5 مرات {{0,14}}."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 × 3,14",
+        "resultado": "15,7",
+        "unidad": "m",
+        "texto": {
+          "es": "Mide unos 15,7 m.",
+          "va": "Fa uns 15,7 m.",
+          "en": "It is about 15,7 m long.",
+          "fr": "Il mesure environ 15,7 m.",
+          "ar": "طولها نحو 15,7 m."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo redondo que hayas visto en la calle y estima su diámetro.",
+        "va": "Inventa'n tu una amb una cosa redona que hages vist al carrer i estima'n el diàmetre.",
+        "en": "Make one up with something round you have seen outdoors and estimate its diameter.",
+        "fr": "Invente une question avec un objet rond vu dans la rue et estime son diamètre.",
+        "ar": "لنخترع مسألة عن شيء دائري رأيناه في الشارع ونقدّر قُطره."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una pecera mide 5 dm de largo, 3 dm de ancho y 2 dm de alto. ¿Cuántos litros caben si se llena hasta arriba?",
+        "va": "Una peixera mesura 5 dm de llarg, 3 dm d'ample i 2 dm d'alt. Quants litres hi caben si s'omple fins dalt?",
+        "en": "A fish tank is 5 dm long, 3 dm wide and 2 dm high. How many litres does it hold if filled to the top?",
+        "fr": "Un aquarium mesure 5 dm de long, 3 dm de large et 2 dm de haut. Combien de litres contient-il rempli à ras bord ?",
+        "ar": "حوض سمك طوله 5 dm وعرضه 3 dm وارتفاعه 2 dm. كم لترًا يتّسع إذا امتلأ حتى الأعلى؟"
+      },
+      "pista": {
+        "es": "En 1 decímetro cúbico cabe 1 litro. ¿Cuántos cubos de 1 dm hay en el fondo? ¿Y cuántas capas?",
+        "va": "En 1 decímetre cúbic hi cap 1 litre. Quants cubs d'1 dm hi ha al fons? I quantes capes?",
+        "en": "1 cubic decimetre holds 1 litre. How many 1 dm cubes cover the bottom? And how many layers are there?",
+        "fr": "1 décimètre cube contient 1 litre. Combien de cubes de 1 dm y a-t-il au fond ? Et combien de couches ?",
+        "ar": "الديسيمتر المكعّب يتّسع للتر واحد. كم مكعّبًا ضلعه 1 dm يغطّي القاع؟ وكم طبقة هناك؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 × 3 × 2",
+        "resultado": 30,
+        "unidad": "l",
+        "texto": {
+          "es": "Caben 30 litros.",
+          "va": "Hi caben 30 litres.",
+          "en": "It holds 30 litres.",
+          "fr": "Il contient 30 litres.",
+          "ar": "يتّسع لـ30 لترًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una caja y di cuántos litros crees que caben antes de calcular.",
+        "va": "Inventa'n tu una amb una caixa i digues quants litres creus que hi caben abans de calcular.",
+        "en": "Make one up with a box and say how many litres you think it holds before working it out.",
+        "fr": "Invente une question avec une boîte et dis combien de litres elle contient à ton avis avant de calculer.",
+        "ar": "لنخترع مسألة عن صندوق ونقول كم لترًا نظنّ أنه يتّسع قبل الحساب."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 28,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un triángulo tiene un ángulo de 90 grados y otro de 35 grados. ¿Cuánto mide el tercero?",
+        "va": "Un triangle té un angle (ángulo) de 90 graus (grados) i un altre de 35 graus. Quant mesura el tercer?",
+        "en": "A triangle has one angle (ángulo) of 90 degrees (grados) and another of 35 degrees. How big is the third one?",
+        "fr": "Un triangle a un angle (ángulo) de 90 degrés (grados) et un autre de 35 degrés. Combien mesure le troisième ?",
+        "ar": "في مثلّث زاوية (ángulo) قياسها 90 درجة (grados) وأخرى قياسها 35 درجة. كم قياس الثالثة؟"
+      },
+      "pista": {
+        "es": "Recuerda lo que forman las tres esquinas de un triángulo cuando las juntas una al lado de otra.",
+        "va": "Recorda què formen els tres cantons d'un triangle quan els ajuntes un al costat de l'altre.",
+        "en": "Remember what the three corners of a triangle make when you put them side by side.",
+        "fr": "Rappelle-toi ce que forment les trois coins d'un triangle quand on les met côte à côte.",
+        "ar": "لنتذكّر ماذا تشكّل زوايا المثلّث الثلاث حين نضعها جنبًا إلى جنب."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "180 - 90 - 35",
+        "resultado": 55,
+        "unidad": "grados",
+        "texto": {
+          "es": "El tercero mide 55 grados.",
+          "va": "El tercer fa 55 graus.",
+          "en": "The third one is 55 degrees.",
+          "fr": "Le troisième mesure 55 degrés.",
+          "ar": "قياس الزاوية الثالثة 55 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un triángulo que tenga dos ángulos iguales.",
+        "va": "Inventa'n tu una amb un triangle que tinga dos angles iguals.",
+        "en": "Make one up with a triangle that has two equal angles.",
+        "fr": "Invente une question avec un triangle qui a deux angles égaux.",
+        "ar": "لنخترع مسألة عن مثلّث فيه زاويتان متساويتان."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Si dos figuras tienen el mismo perímetro, ¿tienen siempre la misma área? Convénceme con un dibujo.",
+        "va": "Si dos figures tenen el mateix perímetre (perímetro), tenen sempre la mateixa àrea? Convenç-me amb un dibuix.",
+        "en": "If two shapes have the same perimeter (perímetro), do they always have the same area? Convince me with a drawing.",
+        "fr": "Si deux figures ont le même périmètre (perímetro), ont-elles toujours la même aire ? Convaincs-moi avec un dessin.",
+        "ar": "إذا كان لشكلين المحيط (perímetro) نفسه، فهل تكون لهما المساحة نفسها دائمًا؟ أقنعوني برسم."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, proponed dibujar en cuadrícula varios rectángulos cuyo borde mida 12 lados de cuadrito.",
+        "va": "Si no sap per on començar, proposeu dibuixar en quadrícula uns quants rectangles amb una vora de 12 costats de quadret.",
+        "en": "If they don't know where to start, suggest drawing on squared paper several rectangles whose edge is 12 square sides long.",
+        "fr": "Si votre enfant ne sait pas par où commencer, proposez de dessiner sur quadrillage plusieurs rectangles dont le tour mesure 12 côtés de carreau.",
+        "ar": "إذا صعُبت البداية، اقترحوا رسم عدة مستطيلات على ورق مربّعات، طول محيط كل منها 12 ضلعًا من أضلاع المربّعات الصغيرة."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No. Vale con un ejemplo: un rectángulo de 5 por 1 y un cuadrado de 3 por 3 tienen el mismo borde, pero cubren 5 y 9 cuadritos. Podéis seguir: «¿cuál cubre más?».",
+          "va": "No. Val amb un exemple: un rectangle de 5 per 1 i un quadrat de 3 per 3 tenen la mateixa vora, però cobrixen 5 i 9 quadrets. Podeu continuar: «quin cobrix més?».",
+          "en": "No. One example is enough: a 5 by 1 rectangle and a 3 by 3 square have the same edge but cover 5 and 9 little squares. You can carry on: “Which covers more?”.",
+          "fr": "Non. Un exemple suffit : un rectangle de 5 sur 1 et un carré de 3 sur 3 ont le même tour, mais couvrent 5 et 9 carreaux. Vous pouvez continuer : « lequel couvre le plus ? ».",
+          "ar": "لا. يكفي مثال واحد: مستطيل 5 في 1 ومربّع 3 في 3 لهما المحيط نفسه، لكنهما يغطّيان 5 و9 مربّعات. ويمكنكم المتابعة: «أيهما يغطّي أكثر؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "83d9d34f68bf"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "83d9d34f68bf"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "83d9d34f68bf"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "83d9d34f68bf"
+      }
+    }
+  }
+}

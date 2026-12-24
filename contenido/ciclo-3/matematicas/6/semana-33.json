@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s33",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 33,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Los que valen entre todos los que hay",
+    "va": "Els que valen entre tots els que hi ha",
+    "en": "The ones that count out of all there are",
+    "fr": "Ceux qui conviennent parmi tous",
+    "ar": "الحالات الملائمة من بين كل الممكنة"
+  },
+  "objetivo": {
+    "es": "Esta semana calculan probabilidades contando: cuántos casos valen entre todos los que pueden salir, cuando todos son igual de fáciles.",
+    "va": "Aquesta setmana calculen probabilitats (probabilidad) comptant: quants casos valen entre tots els que poden eixir, quan tots són igual de fàcils.",
+    "en": "This week they work out probabilities (probabilidad) by counting: how many outcomes count out of all that can happen, when all are equally likely.",
+    "fr": "Cette semaine, on calcule des probabilités (probabilidad) en comptant : combien de cas conviennent parmi tous les cas possibles, quand tous ont la même chance.",
+    "ar": "هذا الأسبوع يحسبون الاحتمالات (probabilidad) بالعدّ: كم حالة ملائمة من بين كل الحالات الممكنة، حين تكون كلها متساوية الفرص."
+  },
+  "comoAyudar": {
+    "es": "Si dice «casi seguro» o «muy difícil», preguntad «¿cuántos casos te sirven y cuántos hay en total?». Así pasa de la corazonada al recuento.",
+    "va": "Si diu «quasi segur» o «molt difícil», pregunteu «quants casos et servixen i quants n'hi ha en total?». Així passa del pressentiment al recompte.",
+    "en": "If they say “almost certain” or “very unlikely”, ask “How many outcomes work for you, and how many are there altogether?”. That moves them from a hunch to counting.",
+    "fr": "Si votre enfant dit « presque sûr » ou « très difficile », demandez « combien de cas te conviennent, et combien y en a-t-il en tout ? ». On passe ainsi de l'intuition au comptage.",
+    "ar": "إذا قالوا «شبه مؤكّد» أو «صعب جدًا»، فاسألوا: «كم حالة تناسبكم، وكم حالة في المجموع؟». هكذا ينتقلون من الحدس إلى العدّ."
+  },
+  "saberes": [
+    "matematicas.probabilidad.laplace",
+    "matematicas.probabilidad.concepto",
+    "matematicas.probabilidad.espacio-muestral"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.5.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La bolsa a vuestra medida",
+      "va": "La bossa a la vostra mida",
+      "en": "A bag made to order",
+      "fr": "Le sac sur mesure",
+      "ar": "كيس على مقاسكم"
+    },
+    "material": [
+      {
+        "es": "Una bolsa que no deje ver dentro",
+        "va": "Una bossa que no deixe vore dins",
+        "en": "A bag you can't see into",
+        "fr": "Un sac opaque",
+        "ar": "كيس لا يُرى ما بداخله"
+      },
+      {
+        "es": "Botones o tapones del mismo tamaño, rojos y de otro color, unos 12 de cada",
+        "va": "Botons o taps de la mateixa mida, rojos i d'un altre color, uns 12 de cada",
+        "en": "Buttons or caps of the same size, in red and another colour, about 12 of each",
+        "fr": "Des boutons ou des bouchons de même taille, rouges et d'une autre couleur, une douzaine de chaque",
+        "ar": "أزرار أو أغطية متساوية الحجم، حمراء وأخرى بلون آخر، نحو 12 من كل لون"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "bolsa",
+        "texto": {
+          "es": "Una persona pide una probabilidad de sacar rojo: {{1/2}}, {{1/3}} o {{3/4}}. La otra prepara la bolsa con los botones que hagan falta, sin que mire nadie más.",
+          "va": "Una persona demana una probabilitat de traure roig: {{1/2}}, {{1/3}} o {{3/4}}. L'altra prepara la bossa amb els botons que facen falta, sense que mire ningú més.",
+          "en": "One person asks for a probability of drawing red: {{1/2}}, {{1/3}} or {{3/4}}. The other fills the bag with the buttons needed, without anyone else looking.",
+          "fr": "Une personne demande une probabilité de tirer un rouge : {{1/2}}, {{1/3}} ou {{3/4}}. L'autre prépare le sac avec les boutons nécessaires, sans que personne d'autre regarde.",
+          "ar": "يطلب شخص احتمالًا لسحب الأحمر: {{1/2}} أو {{1/3}} أو {{3/4}}. ويجهّز الآخر الكيس بالأزرار اللازمة دون أن ينظر غيره."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Vaciadla y comprobadlo contando: rojos entre todos. Buscad otra bolsa distinta, con más botones, que dé la misma probabilidad.",
+          "va": "Buideu-la i comproveu-ho comptant: rojos entre tots. Busqueu una altra bossa diferent, amb més botons, que done la mateixa probabilitat.",
+          "en": "Empty it and check by counting: red ones out of all of them. Find a different bag, with more buttons, that gives the same probability.",
+          "fr": "Videz-le et vérifiez en comptant : les rouges sur le total. Trouvez un autre sac, avec plus de boutons, qui donne la même probabilité.",
+          "ar": "أفرغوه وتحقّقوا بالعدّ: الأحمر من المجموع. ابحثوا عن كيس آخر بأزرار أكثر يعطي الاحتمال نفسه."
+        }
+      },
+      {
+        "pictograma": "boton",
+        "texto": {
+          "es": "Meted los botones y sacad uno sin mirar 12 veces, devolviéndolo cada vez. Antes, decid cuántos rojos esperáis. Apuntad lo que sale.",
+          "va": "Fiqueu els botons i traieu-ne un sense mirar 12 vegades, tornant-lo cada vegada. Abans, digueu quants rojos espereu. Apunteu el que ix.",
+          "en": "Put the buttons back in and draw one without looking 12 times, returning it each time. First say how many reds you expect. Note what comes out.",
+          "fr": "Remettez les boutons et tirez-en un sans regarder, 12 fois, en le remettant à chaque fois. Avant, dites combien de rouges vous attendez. Notez les tirages.",
+          "ar": "أعيدوا الأزرار واسحبوا زرًّا دون نظر 12 مرة، مع إرجاعه كل مرة. قبل ذلك قولوا كم أحمر تتوقّعون. سجّلوا ما يخرج."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Ha salido justo lo esperado? Explicad por qué puede no coincidir aunque la bolsa esté bien preparada.",
+          "va": "Ha eixit just el que esperàveu? Expliqueu per què pot no coincidir encara que la bossa estiga ben preparada.",
+          "en": "Did you get exactly what you expected? Explain why it might not match even though the bag is set up correctly.",
+          "fr": "Avez-vous obtenu exactement ce que vous attendiez ? Expliquez pourquoi cela peut différer même si le sac est bien préparé.",
+          "ar": "هل خرج ما توقّعتموه بالضبط؟ اشرحوا لماذا قد لا يتطابق مع أن الكيس مجهّز جيدًا."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Preparad solo bolsas con probabilidad {{1/2}} y usad pocos botones.",
+      "va": "Prepareu només bosses amb probabilitat {{1/2}} i useu pocs botons.",
+      "en": "Only make bags with a probability of {{1/2}} and use few buttons.",
+      "fr": "Ne préparez que des sacs de probabilité {{1/2}}, avec peu de boutons.",
+      "ar": "جهّزوا أكياسًا احتمالها {{1/2}} فقط وبأزرار قليلة."
+    },
+    "masDificil": {
+      "es": "Con un tercer color, preparad una bolsa con rojo {{1/2}}, el segundo color {{1/3}} y el resto del tercero.",
+      "va": "Amb un tercer color, prepareu una bossa amb roig {{1/2}}, el segon color {{1/3}} i la resta del tercer.",
+      "en": "With a third colour, make a bag with red {{1/2}}, the second colour {{1/3}} and the rest in the third.",
+      "fr": "Avec une troisième couleur, préparez un sac avec rouge {{1/2}}, la deuxième couleur {{1/3}} et le reste de la troisième.",
+      "ar": "بلون ثالث، جهّزوا كيسًا فيه الأحمر {{1/2}}، واللون الثاني {{1/3}}، والباقي من الثالث."
+    },
+    "paraQueSirve": {
+      "es": "Construir la bolsa al revés, desde la probabilidad, obliga a entender que lo que importa es la parte y no la cantidad de botones.",
+      "va": "Construir la bossa al revés, des de la probabilitat, obliga a entendre que el que importa és la part i no la quantitat de botons.",
+      "en": "Building the bag backwards, starting from the probability, shows that what matters is the share, not the number of buttons.",
+      "fr": "Construire le sac à l'envers, en partant de la probabilité, fait comprendre que c'est la part qui compte, et non le nombre de boutons.",
+      "ar": "بناء الكيس بالعكس انطلاقًا من الاحتمال يبيّن أن المهم هو النسبة لا عدد الأزرار."
+    },
+    "aviso": {
+      "es": "Los botones y tapones son pequeños: cuidado si hay niños o niñas menores en casa.",
+      "va": "Els botons i taps són menuts: compte si hi ha xiquets o xiquetes més menuts a casa.",
+      "en": "Buttons and caps are small: take care if there are younger children at home.",
+      "fr": "Les boutons et les bouchons sont petits : attention s'il y a de jeunes enfants à la maison.",
+      "ar": "الأزرار والأغطية صغيرة: انتبهوا إذا كان في البيت أطفال صغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "En una bolsa hay 3 botones rojos y 9 azules. Sacas uno sin mirar. ¿Qué probabilidad hay de que sea rojo?",
+        "va": "En una bossa hi ha 3 botons rojos i 9 blaus. En traus un sense mirar. Quina probabilitat (probabilidad) hi ha que siga roig?",
+        "en": "A bag has 3 red buttons and 9 blue ones. You take one without looking. What is the probability (probabilidad) that it is red?",
+        "fr": "Un sac contient 3 boutons rouges et 9 bleus. Tu en tires un sans regarder. Quelle est la probabilité (probabilidad) qu'il soit rouge ?",
+        "ar": "في كيس 3 أزرار حمراء و9 زرقاء. تسحبون واحدًا دون نظر. ما احتمال (probabilidad) أن يكون أحمر؟"
+      },
+      "pista": {
+        "es": "Cuenta primero cuántos botones hay en total. ¿Cuántos de ellos te sirven?",
+        "va": "Compta primer quants botons hi ha en total. Quants d'ells et servixen?",
+        "en": "First count how many buttons there are altogether. How many of them work for you?",
+        "fr": "Compte d'abord combien de boutons il y a en tout. Combien te conviennent ?",
+        "ar": "لنعدّ أولًا كل الأزرار. كم منها يناسبنا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 : (3 + 9)",
+        "resultado": "1/4",
+        "unidad": "unidades",
+        "texto": {
+          "es": "{{3/12 = 1/4}}: uno de cada cuatro.",
+          "va": "{{3/12 = 1/4}}: un de cada quatre.",
+          "en": "{{3/12 = 1/4}}: one in every four.",
+          "fr": "{{3/12 = 1/4}} : un sur quatre.",
+          "ar": "{{3/12 = 1/4}}: واحد من كل أربعة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una bolsa con dos colores y pregunta una probabilidad.",
+        "va": "Inventa tu una bossa amb dos colors i pregunta una probabilitat.",
+        "en": "Make up a bag with two colours and ask for a probability.",
+        "fr": "Invente un sac à deux couleurs et demande une probabilité.",
+        "ar": "لنخترع كيسًا بلونين ونسأل عن احتمال."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Tiras un dado de 6 caras. ¿Qué probabilidad hay de sacar más de 4?",
+        "va": "Tires un dau de 6 cares. Quina és la probabilitat de traure més de 4?",
+        "en": "You roll a six-sided dice. What is the probability of getting more than 4?",
+        "fr": "Tu lances un dé à 6 faces. Quelle est la probabilité d'obtenir plus de 4 ?",
+        "ar": "ترمون نردًا بستة أوجه. ما احتمال الحصول على أكثر من 4؟"
+      },
+      "pista": {
+        "es": "Escribe todo lo que puede salir y rodea lo que te sirve. ¿Cuenta el 4?",
+        "va": "Escriu tot el que pot eixir i encercla el que et servix. Compta el 4?",
+        "en": "Write down everything that can come up and circle what works. Does 4 count?",
+        "fr": "Écris tout ce qui peut sortir et entoure ce qui convient. Le 4 compte-t-il ?",
+        "ar": "لنكتب كل ما يمكن أن يظهر ونحيط ما يناسبنا. هل يُحتسب العدد 4؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2 : 6",
+        "resultado": "1/3",
+        "unidad": "unidades",
+        "texto": {
+          "es": "{{2/6 = 1/3}}: solo valen el 5 y el 6.",
+          "va": "{{2/6 = 1/3}}: només valen el 5 i el 6.",
+          "en": "{{2/6 = 1/3}}: only 5 and 6 count.",
+          "fr": "{{2/6 = 1/3}} : seuls le 5 et le 6 conviennent.",
+          "ar": "{{2/6 = 1/3}}: العددان 5 و6 فقط."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un suceso con el dado que tenga probabilidad {{1/2}}.",
+        "va": "Inventa tu un succés amb el dau que tinga probabilitat {{1/2}}.",
+        "en": "Make up a dice event with a probability of {{1/2}}.",
+        "fr": "Invente un évènement avec le dé qui ait une probabilité de {{1/2}}.",
+        "ar": "لنخترع حدثًا بالنرد احتماله {{1/2}}."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "probabilidad",
+      "texto": {
+        "es": "Quieres una bolsa de 12 botones en la que la probabilidad de sacar rojo sea {{2/3}}. ¿Cuántos rojos pones?",
+        "va": "Vols una bossa de 12 botons en què la probabilitat de traure roig siga {{2/3}}. Quants rojos hi poses?",
+        "en": "You want a bag of 12 buttons where the probability of drawing red is {{2/3}}. How many red ones do you put in?",
+        "fr": "Tu veux un sac de 12 boutons où la probabilité de tirer un rouge est {{2/3}}. Combien de rouges mets-tu ?",
+        "ar": "تريدون كيسًا فيه 12 زرًّا واحتمال سحب الأحمر منه {{2/3}}. كم زرًّا أحمر تضعون؟"
+      },
+      "pista": {
+        "es": "Parte los 12 botones en 3 grupos iguales. ¿Cuántos grupos serán rojos?",
+        "va": "Partix els 12 botons en 3 grups iguals. Quants grups seran rojos?",
+        "en": "Split the 12 buttons into 3 equal groups. How many of the groups will be red?",
+        "fr": "Partage les 12 boutons en 3 groupes égaux. Combien de groupes seront rouges ?",
+        "ar": "لنقسم الأزرار الـ12 إلى 3 مجموعات متساوية. كم مجموعة تكون حمراء؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12 : 3 × 2",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "8 rojos y 4 de otro color.",
+          "va": "8 rojos i 4 d'un altre color.",
+          "en": "8 red ones and 4 of another colour.",
+          "fr": "8 rouges et 4 d'une autre couleur.",
+          "ar": "8 حمراء و4 بلون آخر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con 20 botones y otra probabilidad.",
+        "va": "Inventa'n tu una amb 20 botons i una altra probabilitat.",
+        "en": "Make one up with 20 buttons and another probability.",
+        "fr": "Invente une question avec 20 boutons et une autre probabilité.",
+        "ar": "لنخترع مسألة بـ20 زرًّا واحتمال آخر."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 14,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "En casa queda un saco con 3 kg de pienso y la perra come 0,25 kg al día. ¿Para cuántos días hay?",
+        "va": "A casa queda un sac amb 3 kg de pinso i la gossa menja 0,25 kg al dia. Per a quants dies n'hi ha?",
+        "en": "There is a sack with 3 kg of dog food left at home, and the dog eats 0,25 kg a day. How many days will it last?",
+        "fr": "Il reste à la maison un sac de 3 kg de croquettes et la chienne mange 0,25 kg par jour. Pour combien de jours y en a-t-il ?",
+        "ar": "بقي في البيت كيس فيه 3 kg من طعام الكلاب، والكلبة تأكل 0,25 kg في اليوم. كم يومًا يكفي؟"
+      },
+      "pista": {
+        "es": "Piensa para cuántos días habría con 1 kilo solo.",
+        "va": "Pensa per a quants dies n'hi hauria amb 1 quilo només.",
+        "en": "Think how many days just 1 kilo would last.",
+        "fr": "Cherche d'abord pour combien de jours suffirait un seul kilo.",
+        "ar": "لنفكّر كم يومًا يكفي كيلوغرام واحد."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 : 0,25",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Para 12 días.",
+          "va": "Per a 12 dies.",
+          "en": "12 days.",
+          "fr": "Pour 12 jours.",
+          "ar": "يكفي 12 يومًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otro alimento y otra cantidad para cada día.",
+        "va": "Inventa'n tu una amb un altre aliment i una altra quantitat per a cada dia.",
+        "en": "Make one up with another food and another amount for each day.",
+        "fr": "Invente une question avec un autre aliment et une autre quantité par jour.",
+        "ar": "لنخترع مسألة عن طعام آخر وكمية أخرى لكل يوم."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que con un dado el 6 es el número que más cuesta sacar. ¿Qué le dirías y cómo lo comprobaríais?",
+        "va": "Algú diu que amb un dau el 6 és el nombre que més costa de traure. Què li diries i com ho comprovaríeu?",
+        "en": "Someone says 6 is the hardest number to roll on a dice. What would you tell them, and how would you check it?",
+        "fr": "Quelqu'un dit que, avec un dé, le 6 est le numéro le plus difficile à obtenir. Que lui répondrais-tu, et comment le vérifier ?",
+        "ar": "يقول أحدهم إن العدد 6 هو الأصعب ظهورًا في النرد. ماذا تقولون له، وكيف تتحقّقون من ذلك؟"
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, preguntad cuántas caras tiene el dado y cuántas llevan cada número.",
+        "va": "Si no sap per on començar, pregunteu quantes cares té el dau i quantes porten cada nombre.",
+        "en": "If they don't know where to start, ask how many faces the dice has and how many show each number.",
+        "fr": "Si votre enfant ne sait pas par où commencer, demandez combien de faces a le dé et combien portent chaque numéro.",
+        "ar": "إذا صعُبت البداية، اسألوا: كم وجهًا للنرد، وكم وجهًا يحمل كل عدد؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si explica que cada número está en una cara, así que todos tienen {{1/6}}, y propone muchas tiradas sabiendo que no saldrán iguales del todo. Podéis seguir: «¿por qué a veces parece que el 6 no llega?».",
+          "va": "Val si explica que cada nombre està en una cara, de manera que tots tenen {{1/6}}, i proposa moltes tirades sabent que no eixiran iguals del tot. Podeu continuar: «per què a vegades sembla que el 6 no arriba?».",
+          "en": "It works if they explain that each number is on one face, so each has {{1/6}}, and suggest lots of rolls, knowing they won't come out exactly even. You can carry on: “Why does it sometimes seem that 6 never comes?”.",
+          "fr": "L'idée y est si votre enfant explique que chaque numéro est sur une face, donc que tous ont {{1/6}}, et propose de nombreux lancers en sachant que les résultats ne seront pas parfaitement égaux. Vous pouvez continuer : « pourquoi a-t-on parfois l'impression que le 6 ne vient jamais ? ».",
+          "ar": "يكفي أن يُشرح أن كل عدد على وجه واحد، فاحتمال كل منها {{1/6}}، وأن تُقترح رميات كثيرة مع العلم أنها لن تتساوى تمامًا. ويمكنكم المتابعة: «لماذا يبدو أحيانًا أن العدد 6 لا يأتي؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "b5959a813851"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "b5959a813851"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "b5959a813851"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "b5959a813851"
+      }
+    }
+  }
+}

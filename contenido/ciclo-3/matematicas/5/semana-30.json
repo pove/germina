@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s30",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 30,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Medio rectángulo",
+    "va": "Mig rectangle",
+    "en": "Half a rectangle",
+    "fr": "La moitié d'un rectangle",
+    "ar": "نصف مستطيل"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren por qué el área de un paralelogramo y la de un triángulo salen de la del rectángulo, cortando y moviendo papel.",
+    "va": "Aquesta setmana descobrixen per què l'àrea (área) d'un paral·lelogram (paralelogramo) i la d'un triangle ixen de la del rectangle, tallant i movent paper.",
+    "en": "This week they find out why the area (área) of a parallelogram (paralelogramo) and of a triangle come from that of a rectangle, by cutting and moving paper.",
+    "fr": "Cette semaine, on découvre pourquoi l'aire (área) d'un parallélogramme (paralelogramo) et celle d'un triangle viennent de celle du rectangle, en découpant et en déplaçant du papier.",
+    "ar": "هذا الأسبوع يكتشفون لماذا تأتي مساحة (área) متوازي الأضلاع (paralelogramo) ومساحة المثلّث من مساحة المستطيل، بقصّ الورق ونقله."
+  },
+  "comoAyudar": {
+    "es": "No deis la regla por adelantado. Preguntad «¿qué ha cambiado y qué sigue igual?» y dejad que la encuentre moviendo los trozos.",
+    "va": "No avanceu la regla. Pregunteu «què ha canviat i què continua igual?» i deixeu que la trobe movent els trossos.",
+    "en": "Don't give the rule away first. Ask “What has changed and what is the same?” and let them find it by moving the pieces.",
+    "fr": "Ne donnez pas la règle à l'avance. Demandez « qu'est-ce qui a changé et qu'est-ce qui reste pareil ? » et laissez votre enfant la trouver en déplaçant les morceaux.",
+    "ar": "لا تعطوا القاعدة مسبقًا. اسألوا: «ما الذي تغيّر وما الذي بقي كما هو؟» ودعوهم يكتشفونها بتحريك القطع."
+  },
+  "saberes": [
+    "matematicas.geometria.perimetros-areas",
+    "matematicas.geometria.poligonos"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.2.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Cortar y mover",
+      "va": "Tallar i moure",
+      "en": "Cut and move",
+      "fr": "Couper et déplacer",
+      "ar": "قصّ ونقل"
+    },
+    "material": [
+      {
+        "es": "Papel cuadriculado",
+        "va": "Paper quadriculat",
+        "en": "Squared paper",
+        "fr": "Du papier quadrillé",
+        "ar": "ورق مربّعات"
+      },
+      {
+        "es": "Regla y lápiz",
+        "va": "Regle i llapis",
+        "en": "A ruler and a pencil",
+        "fr": "Une règle et un crayon",
+        "ar": "مسطرة وقلم رصاص"
+      },
+      {
+        "es": "Tijeras",
+        "va": "Tisores",
+        "en": "Scissors",
+        "fr": "Des ciseaux",
+        "ar": "مقص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Dibujad un paralelogramo inclinado: la base mide 6 cuadritos, la altura 4 y el lado de arriba está desplazado 2 cuadritos. Recortadlo. ¿Cuántos cuadritos creéis que ocupa?",
+          "va": "Dibuixeu un paral·lelogram inclinat: la base fa 6 quadrets, l'altura 4 i el costat de dalt està desplaçat 2 quadrets. Retalleu-lo. Quants quadrets creieu que ocupa?",
+          "en": "Draw a slanted parallelogram: the base is 6 squares, the height 4, and the top side is shifted 2 squares. Cut it out. How many squares do you think it covers?",
+          "fr": "Dessinez un parallélogramme penché : la base mesure 6 carreaux, la hauteur 4 et le côté du haut est décalé de 2 carreaux. Découpez-le. Combien de carreaux couvre-t-il, à votre avis ?",
+          "ar": "ارسموا متوازي أضلاع مائلًا: قاعدته 6 مربّعات، وارتفاعه 4، وضلعه العلوي مزاح بمقدار مربّعين. قصّوه. كم مربّعًا تظنّون أنه يشغل؟"
+        }
+      },
+      {
+        "pictograma": "tijeras",
+        "texto": {
+          "es": "Cortad recto hacia abajo desde la esquina de arriba que queda encima de la base, siguiendo la cuadrícula. Llevad el triángulo que sale al otro extremo. ¿Qué figura queda? Contad sus cuadritos.",
+          "va": "Talleu recte cap avall des del cantó de dalt que queda damunt de la base, seguint la quadrícula. Porteu el triangle que ix a l'altre extrem. Quina figura queda? Compteu-ne els quadrets.",
+          "en": "Cut straight down from the top corner that sits above the base, following the grid. Move the triangle you get to the other end. What shape do you have now? Count its squares.",
+          "fr": "Coupez tout droit vers le bas depuis le coin du haut situé au-dessus de la base, en suivant le quadrillage. Placez le triangle obtenu à l'autre bout. Quelle figure obtenez-vous ? Comptez ses carreaux.",
+          "ar": "قصّوا بشكل مستقيم نحو الأسفل من الزاوية العلوية الواقعة فوق القاعدة، متّبعين خطوط المربّعات. انقلوا المثلّث الناتج إلى الطرف الآخر. ما الشكل الذي حصلتم عليه؟ عدّوا مربّعاته."
+        }
+      },
+      {
+        "pictograma": "formas",
+        "texto": {
+          "es": "Ahora dibujad un rectángulo de 6 por 4, recortadlo y cortadlo de una esquina a la opuesta. Poned un triángulo encima del otro, girándolo. ¿Qué parte del rectángulo es cada uno?",
+          "va": "Ara dibuixeu un rectangle de 6 per 4, retalleu-lo i talleu-lo d'un cantó a l'oposat. Poseu un triangle damunt de l'altre, girant-lo. Quina part del rectangle és cada un?",
+          "en": "Now draw a 6 by 4 rectangle, cut it out and cut it from one corner to the opposite one. Turn one triangle and lay it on the other. What part of the rectangle is each?",
+          "fr": "Dessinez maintenant un rectangle de 6 sur 4, découpez-le, puis coupez-le d'un coin au coin opposé. Tournez un triangle et posez-le sur l'autre. Quelle partie du rectangle est chacun ?",
+          "ar": "ارسموا الآن مستطيلًا 6 في 4، وقصّوه ثم اقطعوه من زاوية إلى الزاوية المقابلة. أديروا أحد المثلّثين وضعوه فوق الآخر. أي جزء من المستطيل يمثّل كل منهما؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Contad con vuestras palabras cómo calcular el área de cada figura sin contar cuadritos. Probadlo con otras medidas.",
+          "va": "Conteu amb les vostres paraules com calcular l'àrea de cada figura sense comptar quadrets. Proveu-ho amb altres mesures.",
+          "en": "Explain in your own words how to find the area of each shape without counting squares. Try it with other sizes.",
+          "fr": "Expliquez avec vos mots comment trouver l'aire de chaque figure sans compter les carreaux. Essayez avec d'autres mesures.",
+          "ar": "اشرحوا بكلماتكم كيف نحسب مساحة كل شكل دون عدّ المربّعات. جرّبوا ذلك بقياسات أخرى."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced solo el paralelogramo y contad los cuadritos antes y después de moverlo.",
+      "va": "Feu només el paral·lelogram i compteu els quadrets abans i després de moure'l.",
+      "en": "Do only the parallelogram and count the squares before and after moving the piece.",
+      "fr": "Ne faites que le parallélogramme et comptez les carreaux avant et après le déplacement.",
+      "ar": "اكتفوا بمتوازي الأضلاع وعدّوا المربّعات قبل نقل القطعة وبعده."
+    },
+    "masDificil": {
+      "es": "Dibujad en el rectángulo un triángulo con la misma base y la punta en cualquier sitio del lado de arriba. ¿Sigue siendo la mitad? Recortad y comprobad.",
+      "va": "Dibuixeu en el rectangle un triangle amb la mateixa base i la punta en qualsevol lloc del costat de dalt. Continua sent la meitat? Retalleu i comproveu-ho.",
+      "en": "Inside the rectangle, draw a triangle with the same base and its tip anywhere on the top side. Is it still half? Cut it out and check.",
+      "fr": "Dans le rectangle, dessinez un triangle avec la même base et la pointe n'importe où sur le côté du haut. Est-ce toujours la moitié ? Découpez et vérifiez.",
+      "ar": "ارسموا داخل المستطيل مثلّثًا له القاعدة نفسها ورأسه في أي موضع من الضلع العلوي. هل يبقى نصفه؟ قصّوا وتحقّقوا."
+    },
+    "paraQueSirve": {
+      "es": "Al ver que los trozos solo cambian de sitio, entienden de dónde sale cada área en vez de aprender tres reglas sueltas.",
+      "va": "En vore que els trossos només canvien de lloc, entenen d'on ix cada àrea en lloc d'aprendre tres regles soltes.",
+      "en": "Seeing that the pieces only change place, they understand where each area comes from instead of learning three separate rules.",
+      "fr": "En voyant que les morceaux changent seulement de place, on comprend d'où vient chaque aire au lieu d'apprendre trois règles sans lien.",
+      "ar": "حين يرون أن القطع تغيّر مكانها فقط، يفهمون من أين تأتي كل مساحة بدل حفظ ثلاث قواعد متفرّقة."
+    },
+    "aviso": {
+      "es": "Las tijeras, con cuidado.",
+      "va": "Les tisores, amb compte.",
+      "en": "Take care with the scissors.",
+      "fr": "Attention avec les ciseaux.",
+      "ar": "استعملوا المقص بحذر."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un paralelogramo tiene 8 cm de base y 5 cm de altura. Si cortas un triángulo y lo mueves hasta hacer un rectángulo, ¿qué área tiene?",
+        "va": "Un paral·lelogram (paralelogramo) té 8 cm de base i 5 cm d'altura. Si talles un triangle i el mous fins a fer un rectangle, quina àrea té?",
+        "en": "A parallelogram (paralelogramo) has a base of 8 cm and a height of 5 cm. If you cut off a triangle and move it to make a rectangle, what is its area?",
+        "fr": "Un parallélogramme (paralelogramo) a 8 cm de base et 5 cm de hauteur. Si tu coupes un triangle et le déplaces pour faire un rectangle, quelle est son aire ?",
+        "ar": "متوازي أضلاع (paralelogramo) قاعدته 8 cm وارتفاعه 5 cm. إذا قصصنا مثلّثًا ونقلناه لنكوّن مستطيلًا، فما مساحته؟"
+      },
+      "pista": {
+        "es": "Piensa cuánto miden los lados del rectángulo que queda: ¿cuántas filas de cuadraditos de 1 cm tiene?",
+        "va": "Pensa quant mesuren els costats del rectangle que queda: quantes files de quadrets d'1 cm té?",
+        "en": "Think how long the sides of the new rectangle are: how many rows of 1 cm squares does it have?",
+        "fr": "Demande-toi combien mesurent les côtés du rectangle obtenu : combien de rangées de carrés de 1 cm a-t-il ?",
+        "ar": "لنفكّر في طول ضلعي المستطيل الناتج: كم صفًّا من المربّعات ذات الضلع 1 cm فيه؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "8 × 5",
+        "resultado": 40,
+        "unidad": "cm2",
+        "texto": {
+          "es": "Tiene 40 cm², igual que el paralelogramo.",
+          "va": "Té 40 cm², igual que el paral·lelogram.",
+          "en": "It is 40 cm², the same as the parallelogram.",
+          "fr": "Elle est de 40 cm², comme le parallélogramme.",
+          "ar": "مساحته 40 cm²، مثل متوازي الأضلاع."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un paralelogramo, dibújalo en cuadrícula y pregunta su área.",
+        "va": "Inventa tu un paral·lelogram, dibuixa'l en quadrícula i pregunta'n l'àrea.",
+        "en": "Make up a parallelogram, draw it on squared paper and ask for its area.",
+        "fr": "Invente un parallélogramme, dessine-le sur quadrillage et demande son aire.",
+        "ar": "لنخترع متوازي أضلاع ونرسمه على ورق مربّعات ونسأل عن مساحته."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un banderín con forma de triángulo tiene 10 cm de base y 12 cm de altura. ¿Cuántos centímetros cuadrados de tela ocupa?",
+        "va": "Un banderí en forma de triangle té 10 cm de base i 12 cm d'altura. Quants centímetres quadrats de tela ocupa?",
+        "en": "A triangle-shaped pennant has a base of 10 cm and a height of 12 cm. How many square centimetres of cloth is it?",
+        "fr": "Un fanion en forme de triangle a 10 cm de base et 12 cm de hauteur. Combien de centimètres carrés de tissu occupe-t-il ?",
+        "ar": "راية صغيرة على شكل مثلّث قاعدتها 10 cm وارتفاعها 12 cm. كم سنتيمترًا مربّعًا من القماش تشغل؟"
+      },
+      "pista": {
+        "es": "Dibuja alrededor el rectángulo que lo encierra. ¿Qué parte de ese rectángulo es el banderín?",
+        "va": "Dibuixa al voltant el rectangle que el tanca. Quina part d'eixe rectangle és el banderí?",
+        "en": "Draw the rectangle that fits around it. What part of that rectangle is the pennant?",
+        "fr": "Dessine le rectangle qui l'entoure. Quelle partie de ce rectangle est le fanion ?",
+        "ar": "لنرسم المستطيل الذي يحيط به. أي جزء من هذا المستطيل هو الراية؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 × 12 : 2",
+        "resultado": 60,
+        "unidad": "cm2",
+        "texto": {
+          "es": "Ocupa 60 cm² de tela.",
+          "va": "Ocupa 60 cm² de tela.",
+          "en": "It is 60 cm² of cloth.",
+          "fr": "Il occupe 60 cm² de tissu.",
+          "ar": "تشغل 60 cm² من القماش."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un triángulo que veas en casa y estima su base y su altura.",
+        "va": "Inventa'n tu una amb un triangle que veges a casa i estima'n la base i l'altura.",
+        "en": "Make one up with a triangle you can see at home, estimating its base and height.",
+        "fr": "Invente une question avec un triangle vu à la maison, en estimant sa base et sa hauteur.",
+        "ar": "لنخترع مسألة عن مثلّث نراه في البيت ونقدّر قاعدته وارتفاعه."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Farid dibuja un rectángulo de 36 cm² que mide 9 cm de base. ¿Cuánto mide de altura?",
+        "va": "Farid dibuixa un rectangle de 36 cm² que fa 9 cm de base. Quant fa d'altura?",
+        "en": "Farid draws a rectangle of 36 cm² with a base of 9 cm. How high is it?",
+        "fr": "Farid dessine un rectangle de 36 cm² dont la base mesure 9 cm. Quelle est sa hauteur ?",
+        "ar": "يرسم فريد مستطيلًا مساحته 36 cm² وطول قاعدته 9 cm. ما ارتفاعه؟"
+      },
+      "pista": {
+        "es": "En cada fila caben 9 cuadraditos de 1 cm². ¿Cuántas filas hacen falta para tener 36?",
+        "va": "En cada fila hi caben 9 quadrets d'1 cm². Quantes files fan falta per a tindre'n 36?",
+        "en": "Each row holds 9 squares of 1 cm². How many rows does it take to get 36?",
+        "fr": "Chaque rangée contient 9 carrés de 1 cm². Combien de rangées pour en avoir 36 ?",
+        "ar": "يتّسع كل صف لـ9 مربّعات مساحة كل منها 1 cm². كم صفًّا يلزم لنصل إلى 36؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "36 : 9",
+        "resultado": 4,
+        "unidad": "cm",
+        "texto": {
+          "es": "Mide 4 cm de altura.",
+          "va": "Fa 4 cm d'altura.",
+          "en": "It is 4 cm high.",
+          "fr": "Sa hauteur est de 4 cm.",
+          "ar": "ارتفاعه 4 cm."
+        }
+      },
+      "inventala": {
+        "es": "Di un área y pide a otra persona que dibuje dos rectángulos distintos con ella.",
+        "va": "Digues una àrea i demana a una altra persona que dibuixe dos rectangles diferents amb ella.",
+        "en": "Say an area and ask someone else to draw two different rectangles with it.",
+        "fr": "Donne une aire et demande à quelqu'un de dessiner deux rectangles différents de cette aire.",
+        "ar": "لنذكر مساحة ونطلب من شخص آخر أن يرسم مستطيلين مختلفين لهما هذه المساحة."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 8,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "En una feria, el tiovivo arranca cada 6 minutos y la noria, cada 9. Acaban de arrancar a la vez. ¿Dentro de cuántos minutos volverán a arrancar juntos por primera vez?",
+        "va": "En una fira, els cavallets arranquen cada 6 minuts i la nòria, cada 9. Acaben d'arrancar alhora. D'ací a quants minuts tornaran a arrancar junts per primera vegada?",
+        "en": "At a funfair, the merry-go-round starts every 6 minutes and the big wheel every 9. They have just started together. In how many minutes will they next start together?",
+        "fr": "À la fête foraine, le manège démarre toutes les 6 minutes et la grande roue toutes les 9. Ils viennent de démarrer ensemble. Dans combien de minutes redémarreront-ils ensemble pour la première fois ?",
+        "ar": "في مدينة ملاهٍ، تنطلق دوّامة الخيل كل 6 دقائق، والعجلة الكبيرة كل 9. وقد انطلقتا معًا للتوّ. بعد كم دقيقة تنطلقان معًا من جديد لأول مرة؟"
+      },
+      "pista": {
+        "es": "Escribe los minutos en que arranca cada atracción: 6, 12… y 9… ¿Cuál es el primero que está en las dos listas?",
+        "va": "Escriu els minuts en què arranca cada atracció: 6, 12… i 9… Quin és el primer que està en les dos llistes?",
+        "en": "Write the minutes when each ride starts: 6, 12… and 9… What is the first number in both lists?",
+        "fr": "Écris les minutes où démarre chaque attraction : 6, 12… et 9… Quel est le premier nombre présent dans les deux listes ?",
+        "ar": "لنكتب الدقائق التي تنطلق فيها كل لعبة: 6، 12… و9… ما أول عدد يوجد في القائمتين؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 × 3",
+        "resultado": 18,
+        "unidad": "min",
+        "texto": {
+          "es": "Dentro de 18 minutos: 18 es múltiplo de 6 y de 9.",
+          "va": "D'ací a 18 minuts: 18 és múltiple (múltiplo) de 6 i de 9.",
+          "en": "In 18 minutes: 18 is a multiple (múltiplo) of both 6 and 9.",
+          "fr": "Dans 18 minutes : 18 est un multiple (múltiplo) de 6 et de 9.",
+          "ar": "بعد 18 دقيقة: العدد 18 مضاعف (múltiplo) لـ6 ولـ9."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos cosas que se repiten cada cierto tiempo.",
+        "va": "Inventa'n tu una amb dos coses que es repetixen cada cert temps.",
+        "en": "Make one up with two things that repeat every so often.",
+        "fr": "Invente une question avec deux choses qui se répètent à intervalles réguliers.",
+        "ar": "لنخترع مسألة عن شيئين يتكرّران كل مدة معيّنة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Dibujas un triángulo dentro de un rectángulo, con la misma base y la punta en el lado de arriba. ¿Por qué ocupa justo la mitad? Explícamelo con un papel y unas tijeras.",
+        "va": "Dibuixes un triangle dins d'un rectangle, amb la mateixa base i la punta en el costat de dalt. Per què ocupa just la meitat? Explica-m'ho amb un paper i unes tisores.",
+        "en": "You draw a triangle inside a rectangle, with the same base and its tip on the top side. Why does it take up exactly half? Explain it to me with paper and scissors.",
+        "fr": "Tu dessines un triangle dans un rectangle, avec la même base et la pointe sur le côté du haut. Pourquoi occupe-t-il exactement la moitié ? Explique-le-moi avec une feuille et des ciseaux.",
+        "ar": "ترسمون مثلّثًا داخل مستطيل، له القاعدة نفسها ورأسه على الضلع العلوي. لماذا يشغل النصف تمامًا؟ اشرحوا لي بورقة ومقص."
+      },
+      "pista": {
+        "es": "Si no sabe por dónde empezar, proponed recortar los trozos que sobran alrededor del triángulo y ponerlos encima de él.",
+        "va": "Si no sap per on començar, proposeu retallar els trossos que sobren al voltant del triangle i posar-los damunt d'ell.",
+        "en": "If they don't know where to start, suggest cutting off the leftover pieces around the triangle and laying them on top of it.",
+        "fr": "Si votre enfant ne sait pas par où commencer, proposez de découper les morceaux autour du triangle et de les poser dessus.",
+        "ar": "إذا صعُبت البداية، اقترحوا قصّ القطع الزائدة حول المثلّث ووضعها فوقه."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si muestra que los trozos de fuera cubren justo el triángulo, así que el rectángulo son dos veces el triángulo. Podéis seguir: «¿pasa igual si movemos la punta por el lado de arriba?».",
+          "va": "Val si mostra que els trossos de fora cobrixen just el triangle, de manera que el rectangle són dos vegades el triangle. Podeu continuar: «passa igual si movem la punta pel costat de dalt?».",
+          "en": "It works if they show that the outside pieces cover the triangle exactly, so the rectangle is two triangles' worth. You can carry on: “Does it still work if we slide the tip along the top side?”.",
+          "fr": "L'idée y est si votre enfant montre que les morceaux extérieurs recouvrent exactement le triangle : le rectangle vaut donc deux fois le triangle. Vous pouvez continuer : « est-ce pareil si on déplace la pointe sur le côté du haut ? ».",
+          "ar": "يكفي أن يُبيَّن أن القطع الخارجية تغطّي المثلّث تمامًا، أي أن المستطيل ضعف المثلّث. ويمكنكم المتابعة: «هل يحدث الأمر نفسه إذا حرّكنا الرأس على الضلع العلوي؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "dc75414cd1e9"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "dc75414cd1e9"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "dc75414cd1e9"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "dc75414cd1e9"
+      }
+    }
+  }
+}
