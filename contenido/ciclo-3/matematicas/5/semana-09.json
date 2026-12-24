@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s09",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 9,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Números que no se dejan repartir",
+    "va": "Nombres que no es deixen repartir",
+    "en": "Numbers that refuse to be shared",
+    "fr": "Les nombres qui ne se laissent pas partager",
+    "ar": "أعداد لا تقبل التوزيع"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren que hay números que solo se pueden repartir en filas iguales de una manera, los números primos, y usan pistas rápidas para saber si un número se reparte entre 2, 3, 5 o 10.",
+    "va": "Aquesta setmana descobrixen que hi ha nombres que només es poden repartir en files iguals d'una manera, els nombres primers (números primos), i usen pistes ràpides per a saber si un nombre es repartix entre 2, 3, 5 o 10.",
+    "en": "This week they discover that some numbers can only be arranged in equal rows in one way, prime numbers (números primos), and use quick clues to tell whether a number can be shared into 2, 3, 5 or 10 equal groups.",
+    "fr": "Cette semaine, on découvre que certains nombres ne se rangent en rangées égales que d'une seule façon, les nombres premiers (números primos), et on utilise des indices rapides pour savoir si un nombre se partage en 2, 3, 5 ou 10.",
+    "ar": "هذا الأسبوع يكتشفون أن بعض الأعداد لا تُرتَّب في صفوف متساوية إلا بطريقة واحدة، وهي الأعداد الأولية (números primos)، ويستعملون علامات سريعة لمعرفة هل يُقسم العدد على 2 أو 3 أو 5 أو 10."
+  },
+  "comoAyudar": {
+    "es": "Cuando afirme que un número no se puede repartir, preguntad «¿cómo lo sabes? ¿Con cuántas filas has probado?».",
+    "va": "Quan afirme que un nombre no es pot repartir, pregunteu «com ho saps? Amb quantes files ho has provat?».",
+    "en": "When they say a number cannot be shared out, ask “How do you know? How many rows did you try?”.",
+    "fr": "Quand votre enfant affirme qu'un nombre ne se partage pas, demandez « comment le sais-tu ? Avec combien de rangées as-tu essayé ? ».",
+    "ar": "عندما يقال إن عددًا ما لا يمكن توزيعه، اسألوا: «كيف عرفنا ذلك؟ كم عدد الصفوف التي جرّبناها؟»."
+  },
+  "saberes": [
+    "matematicas.numeros.multiplos-divisores",
+    "matematicas.numeros.usos-sociales"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.2.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La criba de Eratóstenes",
+      "va": "El garbell d'Eratòstenes",
+      "en": "The sieve of Eratosthenes",
+      "fr": "Le crible d'Ératosthène",
+      "ar": "غربال إراتوستينس"
+    },
+    "material": [
+      {
+        "es": "Papel de cuadros",
+        "va": "Paper de quadrets",
+        "en": "Squared paper",
+        "fr": "Du papier à carreaux",
+        "ar": "ورقة مربعات"
+      },
+      {
+        "es": "Lápiz y cuatro colores",
+        "va": "Llapis i quatre colors",
+        "en": "A pencil and four colours",
+        "fr": "Un crayon et quatre couleurs",
+        "ar": "قلم رصاص وأربعة ألوان"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Escribid los números del 1 al 50 en filas de 10. Tachad el 1, que solo da para un cuadrito suelto. ¿Cuántos creéis que quedarán sin tachar al final?",
+          "va": "Escriviu els nombres de l'1 al 50 en files de 10. Ratlleu l'1, que només dona per a un quadret solt. Quants creieu que quedaran sense ratllar al final?",
+          "en": "Write the numbers from 1 to 50 in rows of 10. Cross out the 1, which only makes a single square. How many do you think will be left at the end?",
+          "fr": "Écrivez les nombres de 1 à 50 en rangées de 10. Barrez le 1, qui ne donne qu'un seul petit carré. Combien en restera-t-il à la fin, à votre avis ?",
+          "ar": "اكتبوا الأعداد من 1 إلى 50 في صفوف من 10. اشطبوا العدد 1، فهو لا يعطي إلا مربعًا واحدًا. كم عددًا تظنون أنه سيبقى دون شطب في النهاية؟"
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Rodead el 2 y tachad de un color los demás números de su tabla. Haced lo mismo con el 3, el 5 y el 7, cada uno con su color.",
+          "va": "Encercleu el 2 i ratlleu d'un color els altres nombres de la seua taula. Feu el mateix amb el 3, el 5 i el 7, cada un amb el seu color.",
+          "en": "Circle the 2 and cross out the other numbers in its times table in one colour. Do the same with 3, 5 and 7, each with its own colour.",
+          "fr": "Entourez le 2 et barrez d'une couleur les autres nombres de sa table. Faites pareil avec le 3, le 5 et le 7, chacun avec sa couleur.",
+          "ar": "ضعوا دائرة حول 2 واشطبوا بلون واحد باقي أعداد جدوله. افعلوا مثل ذلك مع 3 و5 و7، ولكل عدد لونه."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Contad los que se han librado. Elegid dos e intentad dibujarlos como rectángulos de cuadritos: ¿cuántos rectángulos distintos salen?",
+          "va": "Compteu els que s'han salvat. Trieu-ne dos i intenteu dibuixar-los com a rectangles de quadrets: quants rectangles diferents ixen?",
+          "en": "Count the ones that escaped. Pick two and try drawing them as rectangles of squares: how many different rectangles can you make?",
+          "fr": "Comptez ceux qui ont échappé. Choisissez-en deux et essayez de les dessiner en rectangles de carreaux : combien de rectangles différents obtenez-vous ?",
+          "ar": "عدّوا الأعداد التي نجت من الشطب. اختاروا اثنين منها وحاولوا رسمهما على شكل مستطيلات من المربعات: كم مستطيلًا مختلفًا نحصل عليه؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Por qué no ha hecho falta pintar la tabla del 4? Buscad en el dibujo qué colores tienen el 30 y el 42.",
+          "va": "Per què no ha calgut acolorir la taula del 4? Busqueu en el dibuix quins colors tenen el 30 i el 42.",
+          "en": "Why was it not necessary to colour the 4 times table? Look at which colours 30 and 42 have.",
+          "fr": "Pourquoi n'a-t-il pas été nécessaire de colorier la table de 4 ? Cherchez quelles couleurs portent le 30 et le 42.",
+          "ar": "لماذا لم نحتج إلى تلوين جدول ضرب 4؟ ابحثوا عن الألوان التي على العددين 30 و42."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Llegad solo hasta el 30 y usad las tablas del 2, del 3 y del 5.",
+      "va": "Arribeu només fins al 30 i useu les taules del 2, del 3 i del 5.",
+      "en": "Go only up to 30 and use the 2, 3 and 5 times tables.",
+      "fr": "Allez seulement jusqu'à 30 avec les tables de 2, de 3 et de 5.",
+      "ar": "توقفوا عند 30 واستعملوا جداول 2 و3 و5."
+    },
+    "masDificil": {
+      "es": "Seguid hasta el 100. Antes de empezar, decid si os hará falta la tabla del 11 y por qué.",
+      "va": "Continueu fins al 100. Abans de començar, digueu si us farà falta la taula de l'11 i per què.",
+      "en": "Carry on to 100. Before starting, say whether you will need the 11 times table, and why.",
+      "fr": "Continuez jusqu'à 100. Avant de commencer, dites si la table de 11 sera utile et pourquoi.",
+      "ar": "تابعوا حتى 100. قبل البدء، قولوا هل سنحتاج إلى جدول ضرب 11 ولماذا."
+    },
+    "paraQueSirve": {
+      "es": "Ver qué números se quedan solos ayuda a entender qué es un primo sin aprenderlo de memoria, y a dar un sentido a las tablas.",
+      "va": "Vore quins nombres es queden sols ajuda a entendre què és un primer sense aprendre-ho de memòria, i a donar un sentit a les taules.",
+      "en": "Seeing which numbers are left on their own helps them understand what a prime is without learning it by heart, and gives meaning to the times tables.",
+      "fr": "Voir quels nombres restent seuls aide à comprendre ce qu'est un nombre premier sans l'apprendre par cœur, et à donner du sens aux tables.",
+      "ar": "رؤية الأعداد التي تبقى وحدها تساعد على فهم العدد الأولي دون حفظه غيبًا، وتعطي معنى لجداول الضرب."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "En un concierto del barrio hay 45 sillas. Se quieren poner en filas de 5, sin que sobre ninguna. ¿Se puede? ¿Cuántas filas salen?",
+        "va": "En un concert del barri hi ha 45 cadires. Es volen posar en files de 5, sense que en sobre cap. Es pot? Quantes files ixen?",
+        "en": "There are 45 chairs at a neighbourhood concert. They want rows of 5 with none left over. Can it be done? How many rows are there?",
+        "fr": "À un concert de quartier, il y a 45 chaises. On veut des rangées de 5 sans qu'il en reste. Est-ce possible ? Combien de rangées ?",
+        "ar": "في حفلة موسيقية في الحي 45 كرسيًا. يراد ترتيبها في صفوف من 5 دون أن يبقى أي كرسي. هل يمكن ذلك؟ وكم صفًا نحصل عليه؟"
+      },
+      "pista": {
+        "es": "Mira solo la última cifra de 45. ¿En qué cifras acaban los números de la tabla del 5?",
+        "va": "Mira només l'última xifra (cifra) de 45. En quines xifres acaben els nombres de la taula del 5?",
+        "en": "Look only at the last digit (cifra) of 45. Which digits do the numbers in the 5 times table end in?",
+        "fr": "Regarde seulement le dernier chiffre (cifra) de 45. Par quels chiffres finissent les nombres de la table de 5 ?",
+        "ar": "لننظر إلى الرقم (cifra) الأخير من 45 فقط. بأي أرقام تنتهي أعداد جدول ضرب 5؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "45 : 5",
+        "resultado": 9,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Sí: salen 9 filas.",
+          "va": "Sí: ixen 9 files.",
+          "en": "Yes: there are 9 rows.",
+          "fr": "Oui : on obtient 9 rangées.",
+          "ar": "نعم: نحصل على 9 صفوف."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con sillas, plantas o cromos que se pueda poner en filas de 10.",
+        "va": "Inventa'n tu una amb cadires, plantes o cromos que es puga posar en files de 10.",
+        "en": "Make one up with chairs, plants or stickers that can be put in rows of 10.",
+        "fr": "Invente une question avec des chaises, des plantes ou des images qu'on peut ranger par 10.",
+        "ar": "لنخترع مسألة عن كراسٍ أو نباتات أو ملصقات يمكن ترتيبها في صفوف من 10."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Mateo quiere pegar 51 fotos de un viaje en un álbum, 3 en cada página. ¿Llenará justas las páginas? ¿Cuántas usará?",
+        "va": "Mateo vol apegar 51 fotos d'un viatge en un àlbum, 3 en cada pàgina. Omplirà justes les pàgines? Quantes n'usarà?",
+        "en": "Mateo wants to stick 51 trip photos in an album, 3 on each page. Will the pages fill exactly? How many pages will be used?",
+        "fr": "Mateo veut coller 51 photos de voyage dans un album, 3 par page. Les pages seront-elles toutes pleines ? Combien en faut-il ?",
+        "ar": "يريد ماتيو إلصاق 51 صورة من رحلة في ألبوم، 3 في كل صفحة. هل تمتلئ الصفحات تمامًا؟ وكم صفحة نستعمل؟"
+      },
+      "pista": {
+        "es": "Suma las cifras de 51 y mira si el resultado está en la tabla del 3. Para las páginas, reparte primero 30.",
+        "va": "Suma les xifres de 51 i mira si el resultat està en la taula del 3. Per a les pàgines, repartix primer 30.",
+        "en": "Add the digits of 51 and see if the result is in the 3 times table. For the pages, share out 30 first.",
+        "fr": "Additionne les chiffres de 51 et regarde si le résultat est dans la table de 3. Pour les pages, partage d'abord 30.",
+        "ar": "لنجمع رقمي العدد 51 وننظر هل الناتج في جدول ضرب 3. ولحساب الصفحات، لنوزّع أولًا 30."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "51 : 3",
+        "resultado": 17,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Sí, quedan justas: usa 17 páginas.",
+          "va": "Sí, queden justes: usa 17 pàgines.",
+          "en": "Yes, they fill exactly: 17 pages are used.",
+          "fr": "Oui, elles sont toutes pleines : cela fait 17 pages.",
+          "ar": "نعم، تمتلئ تمامًا: 17 صفحة."
+        }
+      },
+      "inventala": {
+        "es": "Piensa un número de dos cifras cuyas cifras sumen 9 y pregunta si se reparte entre 3.",
+        "va": "Pensa un nombre de dos xifres les xifres del qual sumen 9 i pregunta si es repartix entre 3.",
+        "en": "Think of a two-digit number whose digits add up to 9 and ask whether it can be shared equally into 3.",
+        "fr": "Pense à un nombre de deux chiffres dont les chiffres font 9 en tout et demande s'il se partage en 3.",
+        "ar": "لنفكّر في عدد من رقمين مجموعهما 9 ونسأل هل يُقسم على 3."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Yuto cree que 39 es un número primo porque acaba en 9. Compruébalo: reparte 39 en 3 filas iguales. ¿Cuántos van en cada fila?",
+        "va": "Yuto creu que 39 és un nombre primer perquè acaba en 9. Comprova-ho: repartix 39 en 3 files iguals. Quants en van en cada fila?",
+        "en": "Yuto thinks 39 is a prime number because it ends in 9. Check it: share 39 into 3 equal rows. How many go in each row?",
+        "fr": "Yuto pense que 39 est un nombre premier parce qu'il finit par 9. Vérifie : partage 39 en 3 rangées égales. Combien par rangée ?",
+        "ar": "يظن يوتو أن 39 عدد أولي لأنه ينتهي بالرقم 9. لنتحقق: نوزّع 39 على 3 صفوف متساوية. كم في كل صف؟"
+      },
+      "pista": {
+        "es": "Parte 39 en dos trozos fáciles de repartir entre 3, como 30 y el resto.",
+        "va": "Partix 39 en dos trossos fàcils de repartir entre 3, com 30 i la resta.",
+        "en": "Split 39 into two parts that are easy to share into 3, such as 30 and the rest.",
+        "fr": "Coupe 39 en deux morceaux faciles à partager en 3, comme 30 et le reste.",
+        "ar": "لنقسم 39 إلى جزأين يسهل توزيعهما على 3، مثل 30 وما تبقّى."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "39 : 3",
+        "resultado": 13,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Van 13 en cada fila, así que 39 no es primo.",
+          "va": "En van 13 en cada fila, així que 39 no és primer.",
+          "en": "13 go in each row, so 39 is not prime.",
+          "fr": "Il y en a 13 par rangée, donc 39 n'est pas premier.",
+          "ar": "في كل صف 13، إذن 39 ليس عددًا أوليًا."
+        }
+      },
+      "inventala": {
+        "es": "Busca otro número que parezca primo y no lo sea, y rétalo en casa.",
+        "va": "Busca un altre nombre que parega primer i no ho siga, i repta algú de casa.",
+        "en": "Find another number that looks prime but isn't, and challenge someone at home.",
+        "fr": "Cherche un autre nombre qui a l'air premier sans l'être et propose-le à quelqu'un de la maison.",
+        "ar": "لنبحث عن عدد آخر يبدو أوليًا وهو ليس كذلك، ونتحدّى به شخصًا في البيت."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 7,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar: 30 personas quieren cruzar un lago en barcas de 4 plazas. ¿Cuántas barcas hacen falta para que crucen todas a la vez?",
+        "va": "Per a recordar: 30 persones volen creuar un llac en barques de 4 places. Quantes barques fan falta perquè creuen totes alhora?",
+        "en": "Let's remember: 30 people want to cross a lake in boats that seat 4. How many boats does it take for everyone to cross at once?",
+        "fr": "Pour se souvenir : 30 personnes veulent traverser un lac dans des barques de 4 places. Combien de barques pour que tout le monde traverse en même temps ?",
+        "ar": "لنتذكّر: يريد 30 شخصًا عبور بحيرة في قوارب يتسع كل منها لـ 4 أشخاص. كم قاربًا نحتاج ليعبر الجميع معًا؟"
+      },
+      "pista": {
+        "es": "Divide y mira lo que sobra. Esas personas, ¿se pueden quedar en la orilla?",
+        "va": "Dividix i mira el que sobra. Eixes persones es poden quedar a la vora?",
+        "en": "Divide and look at what is left over. Can those people stay on the shore?",
+        "fr": "Divise et regarde ce qui reste. Ces personnes peuvent-elles rester sur la rive ?",
+        "ar": "لنقسم وننظر إلى الباقي (resto). هل يمكن أن يبقى هؤلاء على الضفة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(30 - 2) : 4 + 1",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hacen falta 8 barcas: 7 llenas y una para las 2 personas que sobran.",
+          "va": "Fan falta 8 barques: 7 plenes i una per a les 2 persones que sobren.",
+          "en": "It takes 8 boats: 7 full ones and one for the 2 people left over.",
+          "fr": "Avec 8 barques, tout le monde passe : 7 pleines et une pour les 2 personnes restantes.",
+          "ar": "نحتاج إلى 8 قوارب: 7 ممتلئة وواحد للشخصين الباقيين."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que lo que sobra se deje sin más.",
+        "va": "Inventa'n tu una en què el que sobra es deixe i prou.",
+        "en": "Make one up where what is left over is simply left out.",
+        "fr": "Invente une question où ce qui reste est simplement laissé de côté.",
+        "ar": "لنخترع مسألة نترك فيها الباقي دون أي شيء."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "2 es un número primo, pero ningún otro número par lo es. ¿Por qué? Convénceme.",
+        "va": "2 és un nombre primer, però cap altre nombre parell no ho és. Per què? Convenç-me.",
+        "en": "2 is a prime number, but no other even number is. Why? Convince me.",
+        "fr": "2 est un nombre premier, mais aucun autre nombre pair ne l'est. Pourquoi ? Convaincs-moi.",
+        "ar": "العدد 2 أولي، لكن لا يوجد عدد زوجي آخر أولي. لماذا؟ أقنعوني."
+      },
+      "pista": {
+        "es": "Si no arranca, dibujad 8 y 12 cuadritos en dos filas iguales y preguntad qué pasa con cualquier número par.",
+        "va": "Si no arranca, dibuixeu 8 i 12 quadrets en dos files iguals i pregunteu què passa amb qualsevol nombre parell.",
+        "en": "If they get stuck, draw 8 and 12 squares in two equal rows and ask what happens with any even number.",
+        "fr": "Si cela bloque, dessinez 8 puis 12 carreaux sur deux rangées égales et demandez ce qui se passe avec n'importe quel nombre pair.",
+        "ar": "إذا صعُبت البداية، ارسموا 8 مربعات ثم 12 في صفين متساويين واسألوا: ماذا يحدث مع أي عدد زوجي؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que un número par mayor que 2 se puede poner en dos filas de más de un cuadrito, así que tiene otra manera de repartirse. Con el 2, cada fila tiene uno solo: no sale nada nuevo.",
+          "va": "Val si conta que un nombre parell major que 2 es pot posar en dos files de més d'un quadret, així que té una altra manera de repartir-se. Amb el 2, cada fila en té només un: no ix res de nou.",
+          "en": "It works if they say that an even number greater than 2 can be put in two rows of more than one square, so it has another way of being shared. With 2, each row has just one: nothing new appears.",
+          "fr": "L'idée y est si votre enfant dit qu'un nombre pair plus grand que 2 se range en deux rangées de plus d'un carreau, il a donc une autre façon de se partager. Avec 2, chaque rangée n'en a qu'un : rien de nouveau.",
+          "ar": "يكفي أن يقال إن العدد الزوجي الأكبر من 2 يمكن ترتيبه في صفين في كل منهما أكثر من مربع، فله إذن طريقة أخرى للتوزيع. أما مع 2 ففي كل صف مربع واحد فقط: لا يظهر شيء جديد."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "997a496db641"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "997a496db641"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "997a496db641"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "997a496db641"
+      }
+    }
+  }
+}

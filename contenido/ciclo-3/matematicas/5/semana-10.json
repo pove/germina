@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s10",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 10,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Cuadrados y cubos",
+    "va": "Quadrats i cubs",
+    "en": "Squares and cubes",
+    "fr": "Carrés et cubes",
+    "ar": "مربّعات ومكعّبات"
+  },
+  "objetivo": {
+    "es": "Esta semana construyen cuadrados y cubos para ver qué significan {{4²}} o {{2³}}: una multiplicación en la que el mismo número sale dos o tres veces.",
+    "va": "Aquesta setmana construïxen quadrats (cuadrados) i cubs (cubos) per a vore què signifiquen {{4²}} o {{2³}}: una multiplicació en què el mateix nombre ix dos o tres vegades.",
+    "en": "This week they build squares (cuadrados) and cubes (cubos) to see what {{4²}} or {{2³}} mean: a multiplication where the same number appears two or three times.",
+    "fr": "Cette semaine, on construit des carrés (cuadrados) et des cubes (cubos) pour voir ce que veulent dire {{4²}} ou {{2³}} : une multiplication où le même nombre apparaît deux ou trois fois.",
+    "ar": "هذا الأسبوع يبنون مربعات (cuadrados) ومكعبات (cubos) ليروا معنى {{4²}} أو {{2³}}: عملية ضرب يظهر فيها العدد نفسه مرتين أو ثلاث مرات."
+  },
+  "comoAyudar": {
+    "es": "Si confunde el cuadrado con el doble, no hace falta explicárselo: preguntad «¿me enseñas con legumbres cómo es {{3²}}?».",
+    "va": "Si confon el quadrat amb el doble, no és necessari explicar-li-ho: pregunteu «m'ensenyes amb llegums com és {{3²}}?».",
+    "en": "If they mix up squaring with doubling, you don't need to explain it: ask “Can you show me with pulses what {{3²}} looks like?”.",
+    "fr": "Si votre enfant confond le carré avec le double, inutile de l'expliquer : demandez « tu me montres avec des légumes secs à quoi ressemble {{3²}} ? ».",
+    "ar": "إذا التبس المربع بالضعف، لا داعي إلى الشرح: اسألوا: «هل نرى بالبقول كيف يكون {{3²}}؟»."
+  },
+  "saberes": [
+    "matematicas.operaciones.potencias",
+    "matematicas.operaciones.producto-cociente"
+  ],
+  "criterios": [
+    "matematicas.c3.5.2",
+    "matematicas.c3.2.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Cuadrados de legumbres",
+      "va": "Quadrats de llegums",
+      "en": "Squares made of pulses",
+      "fr": "Des carrés en légumes secs",
+      "ar": "مربعات من البقول"
+    },
+    "material": [
+      {
+        "es": "40 garbanzos o alubias",
+        "va": "40 cigrons o fesols",
+        "en": "40 chickpeas or beans",
+        "fr": "40 pois chiches ou haricots",
+        "ar": "40 حبة حمص أو فاصولياء"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "legumbres",
+        "texto": {
+          "es": "Formad en la mesa cuadrados con 1, 2, 3 y 4 legumbres por lado. ¿Cuántas legumbres tiene cada uno?",
+          "va": "Formeu damunt la taula quadrats amb 1, 2, 3 i 4 llegums per costat. Quants llegums té cada un?",
+          "en": "Make squares on the table with 1, 2, 3 and 4 pulses on each side. How many pulses are there in each one?",
+          "fr": "Formez sur la table des carrés de 1, 2, 3 et 4 légumes secs de côté. Combien y en a-t-il dans chacun ?",
+          "ar": "كوّنوا على الطاولة مربعات ضلعها حبة واحدة، ثم حبتان، ثم 3 حبات، ثم 4. كم حبة في كل مربع؟"
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Antes de construir el de 5 por lado, decid cuántas legumbres añadiréis al de 4. Después hacedlo por dos bordes y contad.",
+          "va": "Abans de construir el de 5 per costat, digueu quants llegums afegireu al de 4. Després feu-ho per dos vores i compteu.",
+          "en": "Before building the one with 5 on each side, say how many pulses you will add to the 4 one. Then add them along two edges and count.",
+          "fr": "Avant de construire le carré de 5 de côté, dites combien de légumes secs vous ajouterez à celui de 4. Puis placez-les sur deux bords et comptez.",
+          "ar": "قبل بناء المربع الذي ضلعه 5، قولوا كم حبة سنضيف إلى مربع الأربعة. ثم أضيفوها على حافتين وعدّوا."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Apuntad en una tabla: el lado, el total y lo añadido. Por ejemplo, lado 3: {{3² = 9}}, se han añadido 5. ¿Qué pasa con los números añadidos?",
+          "va": "Apunteu en una taula: el costat, el total i el que s'ha afegit. Per exemple, costat 3: {{3² = 9}}, se n'han afegit 5. Què passa amb els nombres afegits?",
+          "en": "Write a table: the side, the total and what was added. For example, side 3: {{3² = 9}}, 5 were added. What happens to the numbers added?",
+          "fr": "Notez dans un tableau : le côté, le total et ce qu'on a ajouté. Par exemple, côté 3 : {{3² = 9}}, on en a ajouté 5. Que remarquez-vous sur les nombres ajoutés ?",
+          "ar": "سجّلوا في جدول: الضلع والمجموع والمضاف. مثلًا، الضلع 3: {{3² = 9}}، وقد أضفنا 5. ماذا يحدث للأعداد المضافة؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Sin hacerlo, ¿cuántas legumbres tendría un cuadrado de 10 por lado? ¿Y cuántas habría que añadir para el de 7 desde el de 6?",
+          "va": "Sense fer-ho, quants llegums tindria un quadrat de 10 per costat? I quants en caldrien per a passar del de 6 al de 7?",
+          "en": "Without building it, how many pulses would a square with 10 on each side have? And how many are added to go from the 6 square to the 7 one?",
+          "fr": "Sans le construire, combien de légumes secs aurait un carré de 10 de côté ? Et combien en ajoute-t-on pour passer du carré de 6 à celui de 7 ?",
+          "ar": "دون بنائه، كم حبة في مربع ضلعه 10؟ وكم حبة نضيف للانتقال من مربع الستة إلى مربع السبعة؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced solo los cuadrados de 2, 3 y 4 por lado, usando dos colores de legumbre para lo añadido.",
+      "va": "Feu només els quadrats de 2, 3 i 4 per costat, usant dos colors de llegum per al que s'afig.",
+      "en": "Make only the squares with 2, 3 and 4 on each side, using a different colour of pulse for the ones added.",
+      "fr": "Faites seulement les carrés de 2, 3 et 4 de côté, avec des légumes secs d'une autre couleur pour ceux qu'on ajoute.",
+      "ar": "اكتفوا بالمربعات ذات الضلع 2 و3 و4، واستعملوا لونًا آخر للحبات المضافة."
+    },
+    "masDificil": {
+      "es": "Imaginad un cubo de 3 por lado hecho de dados. ¿Cuántos harían falta? ¿Y de 4 por lado?",
+      "va": "Imagineu un cub de 3 per costat fet de daus. Quants en farien falta? I de 4 per costat?",
+      "en": "Imagine a cube with 3 on each side made of dice. How many would you use? And with 4 on each side?",
+      "fr": "Imaginez un cube de 3 de côté fait de dés. Combien en utiliseriez-vous ? Et de 4 de côté ?",
+      "ar": "تخيّلوا مكعبًا من أحجار النرد ضلعه 3. كم حجرًا نستعمل؟ وماذا لو كان ضلعه 4؟"
+    },
+    "paraQueSirve": {
+      "es": "Ver el cuadrado hecho ayuda a no confundir {{3²}} con {{3 × 2}}, y prepara para medir superficies.",
+      "va": "Vore el quadrat fet ajuda a no confondre {{3²}} amb {{3 × 2}}, i prepara per a mesurar superfícies.",
+      "en": "Seeing the square built helps them not to mix up {{3²}} with {{3 × 2}}, and gets them ready for measuring areas.",
+      "fr": "Voir le carré construit aide à ne pas confondre {{3²}} avec {{3 × 2}} et prépare à mesurer des surfaces.",
+      "ar": "رؤية المربع مبنيًا تساعد على عدم الخلط بين {{3²}} و{{3 × 2}}، وتهيّئ لقياس المساحات."
+    },
+    "aviso": {
+      "es": "Las legumbres son pequeñas: guardadlas lejos de hermanos o hermanas pequeños.",
+      "va": "Els llegums són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "Pulses are small: keep them away from younger brothers and sisters.",
+      "fr": "Les légumes secs sont petits : gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "حبات البقول صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para un mosaico cuadrado, Amina pone 6 filas con 6 azulejos en cada una. ¿Cuántos azulejos usa?",
+        "va": "Per a un mosaic quadrat, Amina posa 6 files amb 6 taulells en cada una. Quants taulells usa?",
+        "en": "For a square mosaic, Amina lays 6 rows with 6 tiles in each. How many tiles does she use?",
+        "fr": "Pour une mosaïque carrée, Amina pose 6 rangées de 6 carreaux. Combien de carreaux utilise-t-elle ?",
+        "ar": "لصنع فسيفساء مربعة، تضع أمينة 6 صفوف في كل صف 6 بلاطات. كم بلاطة تستعمل؟"
+      },
+      "pista": {
+        "es": "Haz un dibujo pequeño. ¿Cuántas veces se repite una fila de 6?",
+        "va": "Fes un dibuix menut. Quantes vegades es repetix una fila de 6?",
+        "en": "Make a small drawing. How many times is a row of 6 repeated?",
+        "fr": "Fais un petit dessin. Combien de fois la rangée de 6 se répète-t-elle ?",
+        "ar": "لنرسم رسمًا صغيرًا. كم مرة يتكرر صف من 6؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6²",
+        "resultado": 36,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Usa {{6² = 36}} azulejos.",
+          "va": "Usa {{6² = 36}} taulells.",
+          "en": "She uses {{6² = 36}} tiles.",
+          "fr": "Elle utilise {{6² = 36}} carreaux.",
+          "ar": "تستعمل {{6² = 36}} بلاطة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo colocado en tantas filas como columnas.",
+        "va": "Inventa'n tu una amb alguna cosa col·locada en tantes files com columnes.",
+        "en": "Make one up with something laid out in as many rows as columns.",
+        "fr": "Invente une question avec des objets rangés en autant de rangées que de colonnes.",
+        "ar": "لنخترع مسألة عن أشياء مرتبة في صفوف بعدد الأعمدة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Diego apila cajas pequeñas formando un cubo: 3 de largo, 3 de ancho y 3 de alto. ¿Cuántas cajas tiene el cubo?",
+        "va": "Diego apila caixes menudes formant un cub: 3 de llarg, 3 d'ample i 3 d'alt. Quantes caixes té el cub?",
+        "en": "Diego stacks small boxes into a cube: 3 long, 3 wide and 3 high. How many boxes are in the cube?",
+        "fr": "Diego empile de petites boîtes en un cube : 3 de long, 3 de large et 3 de haut. Combien de boîtes y a-t-il dans le cube ?",
+        "ar": "يرصّ دييغو علبًا صغيرة على شكل مكعب: 3 طولًا و3 عرضًا و3 ارتفاعًا. كم علبة في المكعب؟"
+      },
+      "pista": {
+        "es": "Cuenta primero las cajas de un piso. ¿Cuántos pisos hay?",
+        "va": "Compta primer les caixes d'un pis. Quants pisos hi ha?",
+        "en": "First count the boxes in one layer. How many layers are there?",
+        "fr": "Compte d'abord les boîtes d'un étage. Combien d'étages y a-t-il ?",
+        "ar": "لنعدّ أولًا علب طبقة واحدة. كم طبقة هناك؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3³",
+        "resultado": 27,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Tiene {{3³ = 27}} cajas: 3 pisos de 9.",
+          "va": "Té {{3³ = 27}} caixes: 3 pisos de 9.",
+          "en": "It has {{3³ = 27}} boxes: 3 layers of 9.",
+          "fr": "Il contient {{3³ = 27}} boîtes : 3 étages de 9.",
+          "ar": "فيه {{3³ = 27}} علبة: 3 طبقات في كل منها 9."
+        }
+      },
+      "inventala": {
+        "es": "Imagina un cubo de 2 cajas por lado y pregunta cuántas tiene.",
+        "va": "Imagina un cub de 2 caixes per costat i pregunta quantes en té.",
+        "en": "Imagine a cube with 2 boxes on each side and ask how many it has.",
+        "fr": "Imagine un cube de 2 boîtes de côté et demande combien il en contient.",
+        "ar": "لنتخيّل مكعبًا في كل ضلع منه علبتان ونسأل كم علبة فيه."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Tienes un cuadrado de 8 cuadraditos por lado y quieres pasar a uno de 9 por lado. ¿Cuántos cuadraditos más hacen falta? Dilo a ojo antes de calcular.",
+        "va": "Tens un quadrat de 8 quadrets per costat i vols passar a un de 9 per costat. Quants quadrets més fan falta? Digues-ho a ull abans de calcular.",
+        "en": "You have a square with 8 small squares on each side and want one with 9 on each side. How many more small squares? Guess before working it out.",
+        "fr": "Tu as un carré de 8 petits carreaux de côté et tu veux passer à 9 de côté. Combien de carreaux en plus ? Estime avant de calculer.",
+        "ar": "عندنا مربع في كل ضلع منه 8 مربعات صغيرة ونريد مربعًا ضلعه 9. كم مربعًا صغيرًا إضافيًا نحتاج؟ لنقدّر قبل الحساب."
+      },
+      "pista": {
+        "es": "Dibuja el borde que añades: una fila arriba, una columna a un lado y una esquina.",
+        "va": "Dibuixa la vora que afegixes: una fila dalt, una columna a un costat i un cantó.",
+        "en": "Draw the border you add: a row on top, a column on one side and a corner.",
+        "fr": "Dessine le bord que tu ajoutes : une rangée en haut, une colonne sur le côté et un coin.",
+        "ar": "لنرسم الحافة التي نضيفها: صف في الأعلى وعمود على الجانب وزاوية."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "9² - 8²",
+        "resultado": 17,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hacen falta 17: {{9² − 8² = 17}}.",
+          "va": "Fan falta 17: {{9² − 8² = 17}}.",
+          "en": "17 more: {{9² − 8² = 17}}.",
+          "fr": "On en ajoute 17 : {{9² − 8² = 17}}.",
+          "ar": "نحتاج إلى 17: {{9² − 8² = 17}}."
+        }
+      },
+      "inventala": {
+        "es": "Elige otro cuadrado y pregunta cuánto crece al añadir una fila y una columna.",
+        "va": "Tria un altre quadrat i pregunta quant creix en afegir una fila i una columna.",
+        "en": "Choose another square and ask how much it grows when you add a row and a column.",
+        "fr": "Choisis un autre carré et demande de combien il grandit quand on ajoute une rangée et une colonne.",
+        "ar": "لنختر مربعًا آخر ونسأل كم يكبر عند إضافة صف وعمود."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 4,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar: un cine tiene 24 filas de 18 butacas. Estima primero y calcula después cuántas butacas hay.",
+        "va": "Per a recordar: un cine té 24 files de 18 butaques. Estima primer i calcula després quantes butaques hi ha.",
+        "en": "Let's remember: a cinema has 24 rows of 18 seats. First estimate, then work out how many seats there are.",
+        "fr": "Pour se souvenir : un cinéma a 24 rangées de 18 fauteuils. Estime d'abord, puis calcule le nombre de fauteuils.",
+        "ar": "لنتذكّر: في دار سينما 24 صفًا في كل صف 18 مقعدًا. لنقدّر أولًا ثم نحسب عدد المقاعد."
+      },
+      "pista": {
+        "es": "18 es casi 20. Calcula con 20 y quita después lo que has puesto de más en cada fila.",
+        "va": "18 és quasi 20. Calcula amb 20 i lleva després el que has posat de més en cada fila.",
+        "en": "18 is nearly 20. Work it out with 20 and then take away the extra in each row.",
+        "fr": "18, c'est presque 20. Calcule avec 20, puis enlève ce que tu as mis en trop dans chaque rangée.",
+        "ar": "18 قريب من 20. لنحسب بـ 20 ثم ننزع ما زدناه في كل صف."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "24 × 18",
+        "resultado": 432,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 432 butacas.",
+          "va": "Hi ha 432 butaques.",
+          "en": "There are 432 seats.",
+          "fr": "Il y a 432 fauteuils.",
+          "ar": "فيها 432 مقعدًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con las filas y asientos de un autobús, un teatro o un estadio.",
+        "va": "Inventa'n tu una amb les files i seients d'un autobús, un teatre o un estadi.",
+        "en": "Make one up with the rows and seats of a bus, a theatre or a stadium.",
+        "fr": "Invente une question avec les rangées et les sièges d'un bus, d'un théâtre ou d'un stade.",
+        "ar": "لنخترع مسألة عن صفوف ومقاعد حافلة أو مسرح أو ملعب."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que {{5²}} es 10. ¿Cómo le convencerías de que no? Usa un dibujo.",
+        "va": "Algú diu que {{5²}} és 10. Com el convenceries que no? Usa un dibuix.",
+        "en": "Someone says that {{5²}} is 10. How would you convince them it isn't? Use a drawing.",
+        "fr": "Quelqu'un dit que {{5²}} vaut 10. Comment le convaincre que non ? Sers-toi d'un dessin.",
+        "ar": "يقول أحدهم إن {{5²}} يساوي 10. كيف نقنعه بأن ذلك غير صحيح؟ لنستعمل رسمًا."
+      },
+      "pista": {
+        "es": "Si hace falta, proponed dibujar un cuadrado con 5 cuadritos de lado y compararlo con dos filas de 5.",
+        "va": "Si fa falta, proposeu dibuixar un quadrat amb 5 quadrets de costat i comparar-lo amb dos files de 5.",
+        "en": "If it helps, suggest drawing a square with 5 small squares on each side and comparing it with two rows of 5.",
+        "fr": "Au besoin, proposez de dessiner un carré de 5 carreaux de côté et de le comparer à deux rangées de 5.",
+        "ar": "عند الحاجة، اقترحوا رسم مربع ضلعه 5 مربعات صغيرة ومقارنته بصفين من 5."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que son 5 filas de 5, es decir 25, y que 10 serían solo dos filas. Podéis preguntar: «¿Hay algún número en el que el cuadrado y el doble coincidan?» (el 2 y el 0).",
+          "va": "Val si conta que són 5 files de 5, és a dir 25, i que 10 serien només dos files. Podeu preguntar: «Hi ha algun nombre en què el quadrat i el doble coincidisquen?» (el 2 i el 0).",
+          "en": "It works if they say it is 5 rows of 5, that is 25, and 10 would be just two rows. You can ask: “Is there any number whose square and double are the same?” (2 and 0).",
+          "fr": "L'idée y est si votre enfant dit que ce sont 5 rangées de 5, soit 25, et que 10 ne ferait que deux rangées. Vous pouvez demander : « Existe-t-il un nombre dont le carré et le double sont égaux ? » (2 et 0).",
+          "ar": "يكفي أن يقال إنها 5 صفوف من 5، أي 25، وإن 10 لا تمثل إلا صفين. ويمكنكم أن تسألوا: «هل هناك عدد مربعه يساوي ضعفه؟» (2 و0)."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "377b233d9fd0"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "377b233d9fd0"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "377b233d9fd0"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "377b233d9fd0"
+      }
+    }
+  }
+}

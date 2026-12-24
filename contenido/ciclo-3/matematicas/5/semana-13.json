@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s13",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 13,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Más de un entero",
+    "va": "Més d'un enter",
+    "en": "More than one whole",
+    "fr": "Plus qu'une unité",
+    "ar": "أكثر من واحد كامل"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren que una fracción puede ser mayor que 1, como {{5/4}}, y la colocan en la recta para compararla y ordenarla con otras.",
+    "va": "Aquesta setmana descobrixen que una fracció (fracción) pot ser major que 1, com {{5/4}}, i la col·loquen en la recta per a comparar-la i ordenar-la amb altres.",
+    "en": "This week they discover that a fraction (fracción) can be greater than 1, like {{5/4}}, and place it on a number line to compare and order it with others.",
+    "fr": "Cette semaine, on découvre qu'une fraction (fracción) peut être plus grande que 1, comme {{5/4}}, et on la place sur une droite pour la comparer et l'ordonner avec d'autres.",
+    "ar": "هذا الأسبوع يكتشفون أن الكسر (fracción) قد يكون أكبر من 1، مثل {{5/4}}، ويضعونه على خط الأعداد لمقارنته وترتيبه مع كسور أخرى."
+  },
+  "comoAyudar": {
+    "es": "Si duda, preguntad «¿cuántos trozos hacen un entero? ¿Tienes más o menos que eso?».",
+    "va": "Si dubta, pregunteu «quants trossos fan un enter? En tens més o menys que això?».",
+    "en": "If they hesitate, ask “How many pieces make a whole? Do you have more or fewer than that?”.",
+    "fr": "En cas d'hésitation, demandez « combien de morceaux font une unité ? En as-tu plus ou moins que cela ? ».",
+    "ar": "عند التردد، اسألوا: «كم قطعة تكوّن واحدًا كاملًا؟ هل لدينا أكثر من ذلك أم أقل؟»."
+  },
+  "saberes": [
+    "matematicas.fracciones.fraccion",
+    "matematicas.fracciones.comparar"
+  ],
+  "criterios": [
+    "matematicas.c3.5.2",
+    "matematicas.c3.6.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La cuerda de las fracciones",
+      "va": "La corda de les fraccions",
+      "en": "The fraction string",
+      "fr": "La ficelle des fractions",
+      "ar": "حبل الكسور"
+    },
+    "material": [
+      {
+        "es": "Una cuerda de unos 3 metros y medio",
+        "va": "Una corda d'uns 3 metres i mig",
+        "en": "A string about 3 and a half metres long",
+        "fr": "Une ficelle d'environ 3 mètres et demi",
+        "ar": "حبل طوله نحو 3 أمتار ونصف"
+      },
+      {
+        "es": "Pinzas de la ropa",
+        "va": "Pinces de la roba",
+        "en": "Clothes pegs",
+        "fr": "Des pinces à linge",
+        "ar": "ملاقط غسيل"
+      },
+      {
+        "es": "Papelitos y lápiz",
+        "va": "Paperets i llapis",
+        "en": "Slips of paper and a pencil",
+        "fr": "Des petits papiers et un crayon",
+        "ar": "أوراق صغيرة وقلم رصاص"
+      },
+      {
+        "es": "Un metro",
+        "va": "Un metre",
+        "en": "A tape measure",
+        "fr": "Un mètre ruban",
+        "ar": "شريط قياس"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "cuerda",
+        "texto": {
+          "es": "Extended la cuerda en el suelo y colgad las tarjetas 0, 1, 2 y 3, separadas 1 metro. Cada metro es un entero.",
+          "va": "Esteneu la corda en terra i pengeu les targetes 0, 1, 2 i 3, separades 1 metre. Cada metre és un enter.",
+          "en": "Stretch out the string on the floor and hang the cards 0, 1, 2 and 3, 1 metre apart. Each metre is one whole.",
+          "fr": "Tendez la ficelle au sol et accrochez les cartes 0, 1, 2 et 3, à 1 mètre l'une de l'autre. Chaque mètre est une unité.",
+          "ar": "مدّوا الحبل على الأرض وعلّقوا البطاقات 0 و1 و2 و3 بين كل اثنتين متر واحد. كل متر هو واحد كامل."
+        }
+      },
+      {
+        "pictograma": "tarjetas",
+        "texto": {
+          "es": "Escribid en papelitos {{1/2}}, {{3/4}}, {{5/4}}, {{3/2}}, {{2/3}}, {{4/4}}, {{5/3}}, {{7/3}}, {{9/4}} y {{11/4}}. Mezcladlos boca abajo.",
+          "va": "Escriviu en paperets {{1/2}}, {{3/4}}, {{5/4}}, {{3/2}}, {{2/3}}, {{4/4}}, {{5/3}}, {{7/3}}, {{9/4}} i {{11/4}}. Mescleu-los cap per avall.",
+          "en": "Write on slips {{1/2}}, {{3/4}}, {{5/4}}, {{3/2}}, {{2/3}}, {{4/4}}, {{5/3}}, {{7/3}}, {{9/4}} and {{11/4}}. Mix them face down.",
+          "fr": "Écrivez sur des papiers {{1/2}}, {{3/4}}, {{5/4}}, {{3/2}}, {{2/3}}, {{4/4}}, {{5/3}}, {{7/3}}, {{9/4}} et {{11/4}}. Mélangez-les face cachée.",
+          "ar": "اكتبوا على أوراق {{1/2}} و{{3/4}} و{{5/4}} و{{3/2}} و{{2/3}} و{{4/4}} و{{5/3}} و{{7/3}} و{{9/4}} و{{11/4}}. اخلطوها مقلوبة."
+        }
+      },
+      {
+        "pictograma": "pinza",
+        "texto": {
+          "es": "Sacad un papelito, decid entre qué dos enteros va y después colgadlo. Para afinar, doblad cada tramo en mitades y cuartos, o medid tercios con el metro.",
+          "va": "Traieu un paperet, digueu entre quins dos enters va i després pengeu-lo. Per a afinar, doblegueu cada tram en meitats i quarts, o mesureu terços amb el metre.",
+          "en": "Draw a slip, say which two whole numbers it goes between and then hang it. To be precise, fold each section into halves and quarters, or measure thirds with the tape.",
+          "fr": "Tirez un papier, dites entre quels entiers il se place, puis accrochez-le. Pour être précis, pliez chaque portion en moitiés et en quarts, ou mesurez les tiers avec le mètre.",
+          "ar": "اسحبوا ورقة وقولوا بين أي عددين صحيحين تقع ثم علّقوها. وللدقة، اطووا كل جزء أنصافًا وأرباعًا، أو قيسوا الأثلاث بالشريط."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Mirad la cuerda entera: ¿qué tarjeta ha caído sobre el 1? ¿Cómo se reconoce una fracción mayor que 1 sin colgarla?",
+          "va": "Mireu la corda sencera: quina targeta ha caigut damunt l'1? Com es reconeix una fracció major que 1 sense penjar-la?",
+          "en": "Look at the whole string: which card landed on 1? How can you spot a fraction greater than 1 without hanging it?",
+          "fr": "Regardez toute la ficelle : quelle carte est tombée sur le 1 ? Comment reconnaître une fraction plus grande que 1 sans l'accrocher ?",
+          "ar": "انظروا إلى الحبل كاملًا: أي بطاقة وقعت على 1؟ وكيف نتعرّف على كسر أكبر من 1 دون تعليقه؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad solo medios y cuartos, y una cuerda del 0 al 2.",
+      "va": "Useu només mitjos i quarts, i una corda del 0 al 2.",
+      "en": "Use only halves and quarters, and a string from 0 to 2.",
+      "fr": "Utilisez seulement des demis et des quarts, et une ficelle de 0 à 2.",
+      "ar": "استعملوا الأنصاف والأرباع فقط، وحبلًا من 0 إلى 2."
+    },
+    "masDificil": {
+      "es": "Inventad tarjetas con denominador 6 o 8 y colgadlas sin doblar: razonad entre qué dos ya puestas van.",
+      "va": "Inventeu targetes amb denominador 6 o 8 i pengeu-les sense doblegar: raoneu entre quines dos ja posades van.",
+      "en": "Make up cards with denominator 6 or 8 and hang them without folding: reason which two cards already there they go between.",
+      "fr": "Inventez des cartes de dénominateur 6 ou 8 et accrochez-les sans plier : dites entre quelles cartes déjà placées elles vont.",
+      "ar": "ابتكروا بطاقات مقامها 6 أو 8 وعلّقوها دون طيّ: فكّروا بين أي بطاقتين معلّقتين تقع."
+    },
+    "paraQueSirve": {
+      "es": "En la recta se ve que una fracción es un número como los demás, que puede pasar de 1, y no solo un trozo de pizza.",
+      "va": "En la recta es veu que una fracció és un nombre com els altres, que pot passar d'1, i no només un tros de pizza.",
+      "en": "On a line they see that a fraction is a number like any other, which can go past 1, and not just a slice of pizza.",
+      "fr": "Sur la droite, on voit qu'une fraction est un nombre comme les autres, qui peut dépasser 1, et pas seulement une part de pizza.",
+      "ar": "على خط الأعداد يتبيّن أن الكسر عدد كغيره يمكن أن يتجاوز 1، وليس مجرد قطعة بيتزا."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En una merienda, cada bizcocho se corta en 4 trozos iguales. En total se comen 7 trozos. ¿Qué fracción de bizcocho han comido? ¿Es más de uno entero?",
+        "va": "En un berenar, cada bescuit es talla en 4 trossos iguals. En total es mengen 7 trossos. Quina fracció de bescuit han menjat? És més d'un d'enter?",
+        "en": "At a snack time, each sponge cake is cut into 4 equal pieces. Between them they eat 7 pieces. What fraction of a cake is that? Is it more than one whole cake?",
+        "fr": "Au goûter, chaque gâteau est coupé en 4 parts égales. En tout, on mange 7 parts. Quelle fraction de gâteau cela fait-il ? Est-ce plus qu'un gâteau entier ?",
+        "ar": "في وقت اللمجة تُقطَّع كل كعكة إلى 4 قطع متساوية، ويأكلون معًا 7 قطع. ما الكسر الذي أُكل من الكعك؟ وهل هو أكثر من كعكة كاملة؟"
+      },
+      "pista": {
+        "es": "Cada trozo es un cuarto. ¿Cuántos cuartos caben en un bizcocho?",
+        "va": "Cada tros és un quart. Quants quarts caben en un bescuit?",
+        "en": "Each piece is a quarter. How many quarters fit into one cake?",
+        "fr": "Chaque part est un quart. Combien de quarts y a-t-il dans un gâteau ?",
+        "ar": "كل قطعة هي ربع. كم ربعًا في الكعكة الواحدة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "7/4",
+        "resultado": "7/4",
+        "texto": {
+          "es": "{{7/4}} de bizcocho: uno entero y {{3/4}} de otro.",
+          "va": "{{7/4}} de bescuit: un d'enter i {{3/4}} d'un altre.",
+          "en": "{{7/4}} of a cake: one whole cake and {{3/4}} of another.",
+          "fr": "{{7/4}} de gâteau : un entier et {{3/4}} d'un autre.",
+          "ar": "{{7/4}} كعكة: كعكة كاملة و{{3/4}} من أخرى."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tabletas, pizzas o sandías en la que se pase de un entero.",
+        "va": "Inventa'n tu una amb tauletes, pizzes o melons d'Alger en què es passe d'un enter.",
+        "en": "Make one up with chocolate bars, pizzas or watermelons that goes past one whole.",
+        "fr": "Invente une question avec des tablettes, des pizzas ou des pastèques où l'on dépasse une unité.",
+        "ar": "لنخترع مسألة بألواح شوكولاتة أو بيتزا أو بطيخ يتجاوز فيها المقدار واحدًا كاملًا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "En un parque, Ali ha corrido {{5/4}} de kilómetro y Noa, {{7/8}}. ¿Quién ha corrido más? Explícalo sin dibujar, mirando el kilómetro entero.",
+        "va": "En un parc, Ali ha corregut {{5/4}} de quilòmetre i Noa, {{7/8}}. Qui ha corregut més? Explica-ho sense dibuixar, mirant el quilòmetre sencer.",
+        "en": "In a park, Ali has run {{5/4}} of a kilometre and Noa {{7/8}}. Who has run further? Explain without drawing, by looking at the whole kilometre.",
+        "fr": "Dans un parc, Ali a couru {{5/4}} de kilomètre et Noa {{7/8}}. Qui a couru le plus ? Explique sans dessiner, en regardant le kilomètre entier.",
+        "ar": "في حديقة، جرى علي {{5/4}} كيلومتر وجرت نوى {{7/8}}. من جرى أكثر؟ لنشرح دون رسم بالنظر إلى الكيلومتر الكامل."
+      },
+      "pista": {
+        "es": "Para cada fracción: ¿llega a un kilómetro o se pasa?",
+        "va": "Per a cada fracció: arriba a un quilòmetre o se'l passa?",
+        "en": "For each fraction: does it reach a kilometre or go past it?",
+        "fr": "Pour chaque fraction : atteint-elle un kilomètre ou le dépasse-t-elle ?",
+        "ar": "لكل كسر: هل يبلغ الكيلومتر أم يتجاوزه؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Ali: {{5/4}} pasa de un kilómetro, porque un kilómetro son {{4/4}}, y {{7/8}} no llega, porque harían falta {{8/8}}.",
+          "va": "Ali: {{5/4}} passa d'un quilòmetre, perquè un quilòmetre són {{4/4}}, i {{7/8}} no hi arriba, perquè en farien falta {{8/8}}.",
+          "en": "Ali: {{5/4}} is more than a kilometre, because a kilometre is {{4/4}}, and {{7/8}} falls short, because it would take {{8/8}}.",
+          "fr": "Ali : {{5/4}} dépasse le kilomètre, qui vaut {{4/4}}, et {{7/8}} ne l'atteint pas, car il faudrait {{8/8}}.",
+          "ar": "علي: {{5/4}} أكثر من كيلومتر لأن الكيلومتر {{4/4}}، و{{7/8}} لا يبلغه لأن الكيلومتر يحتاج إلى {{8/8}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una fracción un poco mayor que 1 y otra un poco menor.",
+        "va": "Inventa'n tu una amb una fracció un poc major que 1 i una altra un poc menor.",
+        "en": "Make one up with one fraction a bit more than 1 and another a bit less.",
+        "fr": "Invente une question avec une fraction un peu plus grande que 1 et une autre un peu plus petite.",
+        "ar": "لنخترع مسألة بكسر أكبر من 1 بقليل وآخر أصغر منه بقليل."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En una fiesta se sirven vasos de {{1/3}} de litro. ¿Cuántos vasos salen de {{2 + 1/3}} litros de zumo?",
+        "va": "En una festa se servixen gots de {{1/3}} de litre. Quants gots ixen de {{2 + 1/3}} litres de suc?",
+        "en": "At a party, juice is served in glasses of {{1/3}} of a litre. How many glasses come out of {{2 + 1/3}} litres of juice?",
+        "fr": "À une fête, on sert des verres de {{1/3}} de litre. Combien de verres obtient-on avec {{2 + 1/3}} litres de jus ?",
+        "ar": "في حفلة يُقدَّم العصير في كؤوس سعة الواحدة {{1/3}} لتر. كم كأسًا نملأ من {{2 + 1/3}} لتر من العصير؟"
+      },
+      "pista": {
+        "es": "¿Cuántos vasos se llenan con 1 litro?",
+        "va": "Quants gots s'omplin amb 1 litre?",
+        "en": "How many glasses can be filled with 1 litre?",
+        "fr": "Combien de verres remplit-on avec 1 litre ?",
+        "ar": "كم كأسًا يملأ لتر واحد؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2 × 3 + 1",
+        "resultado": 7,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Salen 7 vasos: 3 de cada litro y 1 más con el tercio que queda. Son 7 tercios: {{2 + 1/3 = 7/3}}.",
+          "va": "Ixen 7 gots: 3 de cada litre i 1 més amb el terç que queda. Són 7 terços: {{2 + 1/3 = 7/3}}.",
+          "en": "7 glasses: 3 from each litre and 1 more from the third that is left. That is 7 thirds: {{2 + 1/3 = 7/3}}.",
+          "fr": "On obtient 7 verres : 3 par litre et 1 de plus avec le tiers qui reste. Cela fait 7 tiers : {{2 + 1/3 = 7/3}}.",
+          "ar": "نملأ 7 كؤوس: 3 من كل لتر وواحدة أخرى من الثلث الباقي. أي 7 أثلاث: {{2 + 1/3 = 7/3}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con cucharones de {{1/4}} de litro y una olla.",
+        "va": "Inventa'n tu una amb cullerots de {{1/4}} de litre i una olla.",
+        "en": "Make one up with ladles of {{1/4}} of a litre and a pot.",
+        "fr": "Invente une question avec des louches de {{1/4}} de litre et une casserole.",
+        "ar": "لنخترع مسألة بمغرفة سعتها {{1/4}} لتر وقِدر."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 2,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para recordar: a un concierto han ido {{38 750}} personas. Redondea a los millares, como lo diría una noticia.",
+        "va": "Per a recordar: a un concert han anat {{38 750}} persones. Arrodonix als milers, com ho diria una notícia.",
+        "en": "Let's remember: {{38 750}} people went to a concert. Round it to the nearest thousand, as a news report would say it.",
+        "fr": "Pour se souvenir : {{38 750}} personnes sont allées à un concert. Arrondis au millier, comme le dirait un journal.",
+        "ar": "لنتذكّر: حضر {{38 750}} شخصًا حفلة موسيقية. لنقرّب العدد إلى أقرب ألف كما يقال في الأخبار."
+      },
+      "pista": {
+        "es": "¿Entre qué dos millares está? Mira cuál queda más cerca.",
+        "va": "Entre quins dos milers està? Mira quin queda més prop.",
+        "en": "Which two thousands is it between? See which one is closer.",
+        "fr": "Entre quels milliers se trouve-t-il ? Regarde le plus proche.",
+        "ar": "بين أي ألفين يقع؟ لننظر أيهما أقرب."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "38750 + 250",
+        "resultado": 39000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unas {{39 000}} personas.",
+          "va": "Unes {{39 000}} persones.",
+          "en": "About {{39 000}} people.",
+          "fr": "Environ {{39 000}} personnes.",
+          "ar": "نحو {{39 000}} شخص."
+        }
+      },
+      "inventala": {
+        "es": "Busca un número grande en un cartel o una noticia y redondéalo.",
+        "va": "Busca un nombre gran en un cartell o una notícia i arrodonix-lo.",
+        "en": "Find a large number on a poster or in the news and round it.",
+        "fr": "Cherche un grand nombre sur une affiche ou dans une information et arrondis-le.",
+        "ar": "لنبحث عن عدد كبير في إعلان أو خبر ونقرّبه."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué {{7/3}} es mayor que 2? Convénceme con un dibujo.",
+        "va": "Per què {{7/3}} és major que 2? Convenç-me amb un dibuix.",
+        "en": "Why is {{7/3}} greater than 2? Convince me with a drawing.",
+        "fr": "Pourquoi {{7/3}} est-il plus grand que 2 ? Convaincs-moi avec un dessin.",
+        "ar": "لماذا {{7/3}} أكبر من 2؟ أقنعوني برسم."
+      },
+      "pista": {
+        "es": "Si no sabe cómo empezar, dibujad un entero partido en 3 y preguntad cuántos hacen falta para juntar 7 trozos.",
+        "va": "Si no sap com començar, dibuixeu un enter partit en 3 i pregunteu quants en fan falta per a ajuntar 7 trossos.",
+        "en": "If they don't know how to start, draw one whole cut into 3 and ask how many are needed to get 7 pieces.",
+        "fr": "Si votre enfant ne sait pas par où commencer, dessinez une unité coupée en 3 et demandez combien il en faut pour avoir 7 morceaux.",
+        "ar": "إذا صعُبت البداية، ارسموا واحدًا كاملًا مقسمًا إلى 3 واسألوا كم نحتاج منه لنجمع 7 قطع."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que 2 enteros son 6 tercios, y con 7 tercios sobra uno. Podéis preguntar: «¿Y cuánto le falta para llegar a 3?».",
+          "va": "Val si conta que 2 enters són 6 terços, i amb 7 terços en sobra un. Podeu preguntar: «I quant li falta per a arribar a 3?».",
+          "en": "It works if they say that 2 wholes are 6 thirds, and with 7 thirds there is one extra. You can ask: “And how much more to reach 3?”.",
+          "fr": "L'idée y est si votre enfant dit que 2 unités font 6 tiers et qu'avec 7 tiers il en reste un de plus. Vous pouvez demander : « Et combien manque-t-il pour arriver à 3 ? ».",
+          "ar": "يكفي أن يقال إن واحدين كاملين هما 6 أثلاث، ومع 7 أثلاث يزيد ثلث. ويمكنكم أن تسألوا: «وكم ينقص للوصول إلى 3؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "a9c884720fda"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "a9c884720fda"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "a9c884720fda"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "a9c884720fda"
+      }
+    }
+  }
+}

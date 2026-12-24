@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s15",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 15,
+  "tipo": "tema",
+  "titulo": {
+    "es": "La parte de una cantidad",
+    "va": "La part d'una quantitat",
+    "en": "Part of an amount",
+    "fr": "Une partie d'une quantité",
+    "ar": "جزء من كمية"
+  },
+  "objetivo": {
+    "es": "Esta semana calculan la fracción de una cantidad, como {{3/4}} de 24: primero reparten en partes iguales y después cogen las que dice el numerador.",
+    "va": "Aquesta setmana calculen la fracció (fracción) d'una quantitat, com {{3/4}} de 24: primer repartixen en parts iguals i després agafen les que diu el numerador (numerador).",
+    "en": "This week they work out a fraction (fracción) of an amount, like {{3/4}} of 24: first they share into equal parts and then take as many as the numerator (numerador) says.",
+    "fr": "Cette semaine, on calcule la fraction (fracción) d'une quantité, comme {{3/4}} de 24 : on partage d'abord en parts égales, puis on prend autant de parts que l'indique le numérateur (numerador).",
+    "ar": "هذا الأسبوع يحسبون كسرًا (fracción) من كمية، مثل {{3/4}} من 24: يوزّعون أولًا إلى أجزاء متساوية ثم يأخذون العدد الذي يدل عليه البسط (numerador)."
+  },
+  "comoAyudar": {
+    "es": "Antes de contar, preguntad «¿será más o menos que la mitad? ¿Cómo lo sabes?».",
+    "va": "Abans de comptar, pregunteu «serà més o menys que la meitat? Com ho saps?».",
+    "en": "Before counting, ask “Will it be more or less than half? How do you know?”.",
+    "fr": "Avant de compter, demandez « sera-ce plus ou moins que la moitié ? Comment le sais-tu ? ».",
+    "ar": "قبل العدّ، اسألوا: «هل سيكون أكثر من النصف أم أقل؟ كيف عرفنا؟»."
+  },
+  "saberes": [
+    "matematicas.fracciones.fraccion",
+    "matematicas.fracciones.utilidad"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.5.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El botín repartido",
+      "va": "El botí repartit",
+      "en": "Sharing the treasure",
+      "fr": "Le butin partagé",
+      "ar": "توزيع الغنيمة"
+    },
+    "material": [
+      {
+        "es": "24 legumbres",
+        "va": "24 llegums",
+        "en": "24 pulses",
+        "fr": "24 légumes secs",
+        "ar": "24 حبة بقول"
+      },
+      {
+        "es": "Papelitos con {{1/2}}, {{1/3}}, {{3/4}}, {{5/8}}, {{2/3}} y {{5/6}}",
+        "va": "Paperets amb {{1/2}}, {{1/3}}, {{3/4}}, {{5/8}}, {{2/3}} i {{5/6}}",
+        "en": "Slips with {{1/2}}, {{1/3}}, {{3/4}}, {{5/8}}, {{2/3}} and {{5/6}}",
+        "fr": "Des papiers avec {{1/2}}, {{1/3}}, {{3/4}}, {{5/8}}, {{2/3}} et {{5/6}}",
+        "ar": "أوراق عليها {{1/2}} و{{1/3}} و{{3/4}} و{{5/8}} و{{2/3}} و{{5/6}}"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "legumbres",
+        "texto": {
+          "es": "Poned las 24 legumbres en el centro: son el botín. Sacad un papelito y, antes de tocarlas, decid si tocarán más de 12, menos o justo 12.",
+          "va": "Poseu els 24 llegums al centre: són el botí. Traieu un paperet i, abans de tocar-los, digueu si en tocaran més de 12, menys o just 12.",
+          "en": "Put the 24 pulses in the middle: they are the treasure. Draw a slip and, before touching them, say whether it will be more than 12, fewer or exactly 12.",
+          "fr": "Mettez les 24 légumes secs au centre : c'est le butin. Tirez un papier et, avant de les toucher, dites si ce sera plus de 12, moins ou exactement 12.",
+          "ar": "ضعوا 24 حبة في الوسط: إنها الغنيمة. اسحبوا ورقة، وقبل لمس الحبات قولوا هل ستكون أكثر من 12 أم أقل أم 12 بالضبط."
+        }
+      },
+      {
+        "pictograma": "plato",
+        "texto": {
+          "es": "Haced tantos montones iguales como diga el denominador y coged los que diga el numerador. Contad cuántas legumbres son.",
+          "va": "Feu tants munts iguals com diga el denominador i agafeu els que diga el numerador. Compteu quants llegums són.",
+          "en": "Make as many equal piles as the denominator says and take as many as the numerator says. Count the pulses.",
+          "fr": "Faites autant de tas égaux que l'indique le dénominateur et prenez-en autant que l'indique le numérateur. Comptez les légumes secs.",
+          "ar": "كوّنوا أكوامًا متساوية بعدد المقام، وخذوا منها بعدد البسط. عدّوا الحبات."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Apuntad cada vez la fracción y la cuenta, por ejemplo: {{24 : 4 × 3 = 18}}. Jugad por turnos con todos los papelitos.",
+          "va": "Apunteu cada vegada la fracció i el compte, per exemple: {{24 : 4 × 3 = 18}}. Jugueu per torns amb tots els paperets.",
+          "en": "Write down the fraction and the calculation each time, for example: {{24 : 4 × 3 = 18}}. Take turns with all the slips.",
+          "fr": "Notez à chaque fois la fraction et le calcul, par exemple : {{24 : 4 × 3 = 18}}. Jouez à tour de rôle avec tous les papiers.",
+          "ar": "سجّلوا كل مرة الكسر والعملية، مثلًا: {{24 : 4 × 3 = 18}}. العبوا بالتناوب بكل الأوراق."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Mirad vuestra lista: ¿qué fracción se ha llevado más? ¿Cómo podríais haberlo sabido sin hacer los montones?",
+          "va": "Mireu la vostra llista: quina fracció s'ha emportat més? Com ho podríeu haver sabut sense fer els munts?",
+          "en": "Look at your list: which fraction took the most? How could you have known without making the piles?",
+          "fr": "Regardez votre liste : quelle fraction a emporté le plus ? Comment auriez-vous pu le savoir sans faire les tas ?",
+          "ar": "انظروا إلى قائمتكم: أي كسر أخذ أكثر؟ وكيف كان يمكن معرفة ذلك دون تكوين الأكوام؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad solo {{1/2}}, {{1/3}} y {{1/4}}.",
+      "va": "Useu només {{1/2}}, {{1/3}} i {{1/4}}.",
+      "en": "Use only {{1/2}}, {{1/3}} and {{1/4}}.",
+      "fr": "Utilisez seulement {{1/2}}, {{1/3}} et {{1/4}}.",
+      "ar": "استعملوا {{1/2}} و{{1/3}} و{{1/4}} فقط."
+    },
+    "masDificil": {
+      "es": "Ahora al revés: si {{2/3}} del botín son 12 legumbres, ¿cuántas había en total? Probadlo con los montones.",
+      "va": "Ara al revés: si {{2/3}} del botí són 12 llegums, quants n'hi havia en total? Proveu-ho amb els munts.",
+      "en": "Now the other way round: if {{2/3}} of the treasure is 12 pulses, how many were there altogether? Try it with piles.",
+      "fr": "À l'envers : si {{2/3}} du butin font 12 légumes secs, combien y en avait-il en tout ? Essayez avec des tas.",
+      "ar": "والآن بالعكس: إذا كان {{2/3}} من الغنيمة 12 حبة، فكم كان المجموع؟ جرّبوا بالأكوام."
+    },
+    "paraQueSirve": {
+      "es": "Repartir con las manos muestra qué hace cada número de la fracción: el de abajo reparte y el de arriba coge. Así la cuenta se entiende.",
+      "va": "Repartir amb les mans mostra què fa cada nombre de la fracció: el de baix repartix i el de dalt agafa. Així el compte s'entén.",
+      "en": "Sharing by hand shows what each number of the fraction does: the bottom one shares and the top one takes. Then the calculation makes sense.",
+      "fr": "Partager avec les mains montre le rôle de chaque nombre de la fraction : celui du bas partage, celui du haut prend. Le calcul prend alors du sens.",
+      "ar": "التوزيع باليدين يُظهر وظيفة كل عدد في الكسر: الأسفل يوزّع والأعلى يأخذ، فتصير العملية مفهومة."
+    },
+    "aviso": {
+      "es": "Las legumbres son pequeñas: guardadlas lejos de hermanos o hermanas pequeños.",
+      "va": "Els llegums són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "Pulses are small: keep them away from younger brothers and sisters.",
+      "fr": "Les légumes secs sont petits : gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "حبات البقول صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Una ruta en bici mide 20 km y Ana ya ha hecho {{3/4}}. ¿Cuántos kilómetros lleva?",
+        "va": "Una ruta amb bici té 20 km i Ana ja n'ha fet {{3/4}}. Quants quilòmetres porta?",
+        "en": "A bike route is 20 km long and Ana has already done {{3/4}} of it. How many kilometres has she covered?",
+        "fr": "Un parcours à vélo fait 20 km et Ana en a déjà fait {{3/4}}. Combien de kilomètres a-t-elle parcourus ?",
+        "ar": "مسار بالدراجة طوله 20 كم، وقطعت آنا {{3/4}} منه. كم كيلومترًا قطعت؟"
+      },
+      "pista": {
+        "es": "Parte los 20 km en 4 tramos iguales en un dibujo.",
+        "va": "Partix els 20 km en 4 trams iguals en un dibuix.",
+        "en": "Draw the 20 km split into 4 equal sections.",
+        "fr": "Sur un dessin, partage les 20 km en 4 portions égales.",
+        "ar": "لنرسم المسافة 20 كم مقسمة إلى 4 أجزاء متساوية."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "20 : 4 × 3",
+        "resultado": 15,
+        "unidad": "km",
+        "texto": {
+          "es": "Lleva 15 km.",
+          "va": "Porta 15 km.",
+          "en": "She has covered 15 km.",
+          "fr": "Elle a parcouru 15 km.",
+          "ar": "قطعت 15 كم."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una fracción de la distancia de casa a algún sitio.",
+        "va": "Inventa'n tu una amb una fracció de la distància de casa a algun lloc.",
+        "en": "Make one up with a fraction of the distance from home to somewhere.",
+        "fr": "Invente une question avec une fraction de la distance de chez toi à un endroit.",
+        "ar": "لنخترع مسألة بكسر من المسافة بين البيت ومكان ما."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En una banda de música hay 30 personas y {{2/5}} tocan instrumentos de viento. ¿Cuántas son?",
+        "va": "En una banda de música hi ha 30 persones i {{2/5}} toquen instruments de vent. Quantes són?",
+        "en": "A music band has 30 people and {{2/5}} of them play wind instruments. How many is that?",
+        "fr": "Une fanfare compte 30 personnes et {{2/5}} jouent d'un instrument à vent. Combien sont-elles ?",
+        "ar": "في فرقة موسيقية 30 شخصًا، و{{2/5}} منهم يعزفون على آلات النفخ. كم عددهم؟"
+      },
+      "pista": {
+        "es": "Haz 5 grupos iguales con las 30 personas. ¿Cuántas hay en cada uno?",
+        "va": "Fes 5 grups iguals amb les 30 persones. Quantes n'hi ha en cada un?",
+        "en": "Make 5 equal groups with the 30 people. How many are in each?",
+        "fr": "Fais 5 groupes égaux avec les 30 personnes. Combien par groupe ?",
+        "ar": "لنقسم 30 شخصًا إلى 5 مجموعات متساوية. كم شخصًا في كل منها؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "30 : 5 × 2",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son 12 personas.",
+          "va": "Són 12 persones.",
+          "en": "It is 12 people.",
+          "fr": "Elles sont 12.",
+          "ar": "عددهم 12 شخصًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tu equipo, tu clase o tu familia y una fracción que salga justa.",
+        "va": "Inventa'n tu una amb el teu equip, la teua classe o la teua família i una fracció que isca justa.",
+        "en": "Make one up with your team, class or family and a fraction that comes out exactly.",
+        "fr": "Invente une question avec ton équipe, ta classe ou ta famille et une fraction qui tombe juste.",
+        "ar": "لنخترع مسألة عن الفريق أو القسم أو العائلة بكسر يعطي عددًا صحيحًا."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Una mochila cuesta 36 € y la tienda rebaja {{1/4}} del precio. ¿Cuánto cuesta ahora?",
+        "va": "Una motxilla costa 36 € i la botiga rebaixa {{1/4}} del preu. Quant costa ara?",
+        "en": "A backpack costs 36 € and the shop takes {{1/4}} off the price. How much does it cost now?",
+        "fr": "Un sac à dos coûte 36 € et le magasin baisse le prix de {{1/4}}. Combien coûte-t-il maintenant ?",
+        "ar": "ثمن حقيبة ظهر 36 €، ويخفّض المتجر {{1/4}} من ثمنها. كم ثمنها الآن؟"
+      },
+      "pista": {
+        "es": "Calcula primero cuánto se rebaja. ¿Eso es lo que pagas o lo que te quitan?",
+        "va": "Calcula primer quant es rebaixa. Això és el que pagues o el que et lleven?",
+        "en": "First work out how much comes off. Is that what you pay or what is taken away?",
+        "fr": "Calcule d'abord la réduction. Est-ce ce que tu paies ou ce qu'on enlève ?",
+        "ar": "لنحسب أولًا مقدار التخفيض. هل هو ما ندفعه أم ما يُنقص من الثمن؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "36 - 36 : 4",
+        "resultado": 27,
+        "unidad": "euros",
+        "texto": {
+          "es": "Ahora cuesta 27 €.",
+          "va": "Ara costa 27 €.",
+          "en": "It now costs 27 €.",
+          "fr": "Il coûte maintenant 27 €.",
+          "ar": "ثمنها الآن 27 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de rebajas con {{1/2}} o {{1/3}} del precio.",
+        "va": "Inventa'n tu una de rebaixes amb {{1/2}} o {{1/3}} del preu.",
+        "en": "Make one up about a sale with {{1/2}} or {{1/3}} off the price.",
+        "fr": "Invente une question de soldes avec {{1/2}} ou {{1/3}} du prix en moins.",
+        "ar": "لنخترع مسألة عن تخفيضات بمقدار {{1/2}} أو {{1/3}} من الثمن."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 3,
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Para recordar: compramos 3 libros de 12 € y usamos un vale de 5 € para el total. ¿Cuánto pagamos?",
+        "va": "Per a recordar: comprem 3 llibres de 12 € i usem un val de 5 € per al total. Quant paguem?",
+        "en": "Let's remember: we buy 3 books at 12 € each and use a 5 € voucher on the total. How much do we pay?",
+        "fr": "Pour se souvenir : on achète 3 livres à 12 € et on utilise un bon de 5 € sur le total. Combien paie-t-on ?",
+        "ar": "لنتذكّر: نشتري 3 كتب بـ 12 € للواحد ونستعمل قسيمة بقيمة 5 € على المجموع. كم ندفع؟"
+      },
+      "pista": {
+        "es": "¿Qué va primero, juntar los libros o quitar el vale? Escríbelo en una sola línea.",
+        "va": "Què va primer, ajuntar els llibres o llevar el val? Escriu-ho en una sola línia.",
+        "en": "What comes first, adding up the books or taking off the voucher? Write it on one line.",
+        "fr": "Qu'est-ce qui vient d'abord, additionner les livres ou enlever le bon ? Écris-le sur une seule ligne.",
+        "ar": "ما الذي يأتي أولًا: جمع ثمن الكتب أم طرح القسيمة؟ لنكتب ذلك في سطر واحد."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 × 12 - 5",
+        "resultado": 31,
+        "unidad": "euros",
+        "texto": {
+          "es": "Pagamos 31 €: {{3 × 12 − 5 = 31}}.",
+          "va": "Paguem 31 €: {{3 × 12 − 5 = 31}}.",
+          "en": "We pay 31 €: {{3 × 12 − 5 = 31}}.",
+          "fr": "On paie 31 € : {{3 × 12 − 5 = 31}}.",
+          "ar": "ندفع 31 €: {{3 × 12 − 5 = 31}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de compra con un vale y escríbela en una línea.",
+        "va": "Inventa'n tu una de compra amb un val i escriu-la en una línia.",
+        "en": "Make up a shopping one with a voucher and write it on one line.",
+        "fr": "Invente une question d'achat avec un bon et écris-la sur une ligne.",
+        "ar": "لنخترع مسألة شراء بقسيمة ونكتبها في سطر واحد."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Puede ser que la mitad de una cosa sea más que la mitad de otra? Explícamelo con un ejemplo.",
+        "va": "Pot ser que la meitat d'una cosa siga més que la meitat d'una altra? Explica-m'ho amb un exemple.",
+        "en": "Can half of one thing be more than half of another? Explain it to me with an example.",
+        "fr": "Est-il possible que la moitié d'une chose soit plus que la moitié d'une autre ? Explique-le-moi avec un exemple.",
+        "ar": "هل يمكن أن يكون نصف شيء أكثر من نصف شيء آخر؟ اشرحوا لي بمثال."
+      },
+      "pista": {
+        "es": "Si no se le ocurre nada, proponed comparar la mitad de 10 legumbres con la mitad de 24.",
+        "va": "Si no se li ocorre res, proposeu comparar la meitat de 10 llegums amb la meitat de 24.",
+        "en": "If nothing comes to mind, suggest comparing half of 10 pulses with half of 24.",
+        "fr": "Si aucune idée ne vient, proposez de comparer la moitié de 10 légumes secs avec la moitié de 24.",
+        "ar": "إذا لم تخطر فكرة، اقترحوا مقارنة نصف 10 حبات بنصف 24 حبة."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que depende del total: la mitad de 24 es 12 y la mitad de 10 es 5. Podéis preguntar: «¿Y puede {{1/4}} de algo ser más que {{1/2}} de otra cosa?».",
+          "va": "Val si conta que depén del total: la meitat de 24 és 12 i la meitat de 10 és 5. Podeu preguntar: «I pot {{1/4}} d'alguna cosa ser més que {{1/2}} d'una altra?».",
+          "en": "It works if they say it depends on the total: half of 24 is 12 and half of 10 is 5. You can ask: “And can {{1/4}} of something be more than {{1/2}} of something else?”.",
+          "fr": "L'idée y est si votre enfant dit que cela dépend du total : la moitié de 24 est 12 et celle de 10 est 5. Vous pouvez demander : « Et {{1/4}} d'une chose peut-il être plus que {{1/2}} d'une autre ? ».",
+          "ar": "يكفي أن يقال إن ذلك يتوقف على المجموع: نصف 24 هو 12 ونصف 10 هو 5. ويمكنكم أن تسألوا: «وهل يمكن أن يكون {{1/4}} شيء أكثر من {{1/2}} شيء آخر؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "3f1929fe9c0f"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "3f1929fe9c0f"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "3f1929fe9c0f"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "3f1929fe9c0f"
+      }
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s11",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 11,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Cálculo rápido en equipo",
+    "va": "Càlcul ràpid en equip",
+    "en": "Quick calculation as a team",
+    "fr": "Calcul rapide en équipe",
+    "ar": "حساب سريع ضمن فريق"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren que multiplicar por 0,5, por 0,25 o por 0,1 es hacer la mitad, la cuarta parte o la décima parte, y lo usan para calcular de cabeza.",
+    "va": "Aquesta setmana descobrixen que multiplicar per 0,5, per 0,25 o per 0,1 és fer la meitat (mitad), la quarta part o la dècima part, i ho usen per a calcular de cap.",
+    "en": "This week they discover that multiplying by 0,5, 0,25 or 0,1 means taking a half (mitad), a quarter or a tenth, and use this to calculate in their heads.",
+    "fr": "Cette semaine, on découvre que multiplier par 0,5, 0,25 ou 0,1, c'est prendre la moitié (mitad), le quart ou le dixième, et on s'en sert pour calculer de tête.",
+    "ar": "هذا الأسبوع يكتشفون أن الضرب في 0,5 أو 0,25 أو 0,1 يعني أخذ النصف (mitad) أو الربع أو العُشر، ويستعملون ذلك في الحساب الذهني."
+  },
+  "comoAyudar": {
+    "es": "Antes de cada cuenta, preguntad «¿saldrá más grande o más pequeño que el número de partida?».",
+    "va": "Abans de cada compte, pregunteu «eixirà més gran o més menut que el nombre de partida?».",
+    "en": "Before each calculation, ask “Will it come out bigger or smaller than the number we started with?”.",
+    "fr": "Avant chaque calcul, demandez « le résultat sera-t-il plus grand ou plus petit que le nombre de départ ? ».",
+    "ar": "قبل كل عملية، اسألوا: «هل سيكون الناتج أكبر من العدد الذي بدأنا به أم أصغر؟»."
+  },
+  "saberes": [
+    "matematicas.operaciones.calculo-mental",
+    "matematicas.fracciones.fraccion"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Mitades disfrazadas",
+      "va": "Meitats disfressades",
+      "en": "Halves in disguise",
+      "fr": "Des moitiés déguisées",
+      "ar": "أنصاف متنكّرة"
+    },
+    "material": [
+      {
+        "es": "Cartas del 1 al 9",
+        "va": "Cartes de l'1 al 9",
+        "en": "Cards from 1 to 9",
+        "fr": "Des cartes de 1 à 9",
+        "ar": "أوراق لعب من 1 إلى 9"
+      },
+      {
+        "es": "Tres papelitos con {{× 0,5}}, {{× 0,25}} y {{× 1,5}}",
+        "va": "Tres paperets amb {{× 0,5}}, {{× 0,25}} i {{× 1,5}}",
+        "en": "Three slips with {{× 0,5}}, {{× 0,25}} and {{× 1,5}}",
+        "fr": "Trois petits papiers avec {{× 0,5}}, {{× 0,25}} et {{× 1,5}}",
+        "ar": "ثلاث أوراق صغيرة عليها {{× 0,5}} و{{× 0,25}} و{{× 1,5}}"
+      },
+      {
+        "es": "Papel, lápiz y un cronómetro",
+        "va": "Paper, llapis i un cronòmetre",
+        "en": "Paper, a pencil and a stopwatch",
+        "fr": "Du papier, un crayon et un chronomètre",
+        "ar": "ورقة وقلم رصاص ومؤقّت"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Dibujad una tira de 8 cuadritos. Si coloreáis {{0,5}} de la tira, ¿cuántos son? ¿Y {{0,25}}? Buscad con qué fracción coincide cada número y qué hará {{× 1,5}}.",
+          "va": "Dibuixeu una tira de 8 quadrets. Si acoloriu {{0,5}} de la tira, quants són? I {{0,25}}? Busqueu amb quina fracció coincidix cada nombre i què farà {{× 1,5}}.",
+          "en": "Draw a strip of 8 squares. If you colour {{0,5}} of the strip, how many is that? And {{0,25}}? Find which fraction each number matches and what {{× 1,5}} will do.",
+          "fr": "Dessinez une bande de 8 carreaux. Si vous coloriez {{0,5}} de la bande, combien de carreaux ? Et {{0,25}} ? Cherchez la fraction qui correspond à chaque nombre et ce que fera {{× 1,5}}.",
+          "ar": "ارسموا شريطًا من 8 مربعات. إذا لوّنّا {{0,5}} من الشريط، فكم مربعًا؟ وماذا عن {{0,25}}؟ ابحثوا عن الكسر المطابق لكل عدد، وعمّا يفعله {{× 1,5}}."
+        }
+      },
+      {
+        "pictograma": "cartas",
+        "texto": {
+          "es": "Sacad dos cartas para formar un número y un papelito. Probad unos cuantos sin reloj, contando cómo lo hacéis: por ejemplo, {{36 × 0,25}} es la mitad de la mitad de 36.",
+          "va": "Traieu dos cartes per a formar un nombre i un paperet. Proveu-ne uns quants sense rellotge, contant com ho feu: per exemple, {{36 × 0,25}} és la meitat de la meitat de 36.",
+          "en": "Draw two cards to make a number, and a slip. Try a few without the clock, explaining how you do them: for example, {{36 × 0,25}} is half of half of 36.",
+          "fr": "Tirez deux cartes pour former un nombre, et un papier. Essayez-en quelques-uns sans chronomètre en expliquant : par exemple, {{36 × 0,25}}, c'est la moitié de la moitié de 36.",
+          "ar": "اسحبوا ورقتين لتكوين عدد، ثم ورقة صغيرة. جرّبوا بعضها دون مؤقّت مع شرح الطريقة: مثلًا {{36 × 0,25}} هو نصف نصف 36."
+        }
+      },
+      {
+        "pictograma": "cronometro",
+        "texto": {
+          "es": "Dos minutos en equipo: una persona saca, otra dice el resultado y otra comprueba con el doble o sumando; cambiad de papel. Si sois dos, quien saca también comprueba. Contad las acertadas entre todas las personas.",
+          "va": "Dos minuts en equip: una persona trau, una altra diu el resultat i una altra comprova amb el doble o sumant; canvieu de paper. Si sou dos, qui trau també comprova. Compteu les encertades entre totes les persones.",
+          "en": "Two minutes as a team: one person draws, another says the result and another checks by doubling or adding; swap roles. If there are two of you, whoever draws also checks. Count the right ones for the whole team.",
+          "fr": "Deux minutes en équipe : une personne tire, une autre dit le résultat, une autre vérifie avec le double ou en additionnant ; changez de rôle. À deux, qui tire vérifie aussi. Comptez les bonnes réponses de toute l'équipe.",
+          "ar": "دقيقتان ضمن فريق: شخص يسحب، وآخر يقول الناتج، وثالث يتحقق بالضعف أو بالجمع، مع تبديل الأدوار. وإذا كنتم اثنين، فمن يسحب يتحقق أيضًا. عدّوا الإجابات الصحيحة للفريق كله."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿Con qué papelito sale un número mayor que el de partida? ¿Y si hubiera uno de {{× 0,1}}, qué pasaría?",
+          "va": "Amb quin paperet ix un nombre major que el de partida? I si n'hi haguera un de {{× 0,1}}, què passaria?",
+          "en": "Which slip gives a number bigger than the one you started with? And if there were a {{× 0,1}} one, what would happen?",
+          "fr": "Avec quel papier obtient-on un nombre plus grand que celui de départ ? Et s'il y en avait un de {{× 0,1}}, que se passerait-il ?",
+          "ar": "مع أي ورقة يكون الناتج أكبر من العدد الأول؟ ولو كانت هناك ورقة {{× 0,1}}، فماذا يحدث؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad solo con {{× 0,5}} y añadid {{× 0,25}} cuando vaya saliendo.",
+      "va": "Jugueu només amb {{× 0,5}} i afegiu {{× 0,25}} quan vaja eixint.",
+      "en": "Play only with {{× 0,5}} and add {{× 0,25}} once it flows.",
+      "fr": "Jouez d'abord seulement avec {{× 0,5}} et ajoutez {{× 0,25}} quand cela vient bien.",
+      "ar": "العبوا بـ {{× 0,5}} فقط، ثم أضيفوا {{× 0,25}} عندما يصير الأمر سهلًا."
+    },
+    "masDificil": {
+      "es": "Añadid papelitos con {{× 0,1}} y {{× 2,5}} y formad números de tres cifras.",
+      "va": "Afegiu paperets amb {{× 0,1}} i {{× 2,5}} i formeu nombres de tres xifres.",
+      "en": "Add slips with {{× 0,1}} and {{× 2,5}} and make three-digit numbers.",
+      "fr": "Ajoutez des papiers avec {{× 0,1}} et {{× 2,5}} et formez des nombres à trois chiffres.",
+      "ar": "أضيفوا ورقتين عليهما {{× 0,1}} و{{× 2,5}} وكوّنوا أعدادًا من ثلاثة أرقام."
+    },
+    "paraQueSirve": {
+      "es": "Ver que {{× 0,25}} es una cuarta parte quita la idea de que multiplicar siempre agranda, y ayuda a calcular precios y medidas de cabeza.",
+      "va": "Vore que {{× 0,25}} és una quarta part lleva la idea que multiplicar sempre engrandix, i ajuda a calcular preus i mesures de cap.",
+      "en": "Seeing that {{× 0,25}} is a quarter removes the idea that multiplying always makes things bigger, and helps to work out prices and measures mentally.",
+      "fr": "Voir que {{× 0,25}} revient à prendre le quart corrige l'idée qu'une multiplication agrandit toujours, et aide à calculer de tête prix et mesures.",
+      "ar": "إدراك أن {{× 0,25}} هو الربع يزيل فكرة أن الضرب يكبّر دائمًا، ويساعد على حساب الأسعار والقياسات ذهنيًا."
+    },
+    "rapidez": {
+      "segundos": 120
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Para una excursión llevan 18 botellas de agua de {{0,5}} litros. ¿Cuántos litros son en total? Calcúlalo de cabeza.",
+        "va": "Per a una excursió porten 18 botelles d'aigua de {{0,5}} litres. Quants litres són en total? Calcula-ho de cap.",
+        "en": "For a trip they take 18 bottles of water holding {{0,5}} litres each. How many litres is that altogether? Work it out in your head.",
+        "fr": "Pour une sortie, on emporte 18 bouteilles d'eau de {{0,5}} litre. Combien de litres cela fait-il en tout ? Calcule de tête.",
+        "ar": "في رحلة يأخذون 18 قارورة ماء سعة الواحدة {{0,5}} لتر. كم لترًا في المجموع؟ لنحسب ذهنيًا."
+      },
+      "pista": {
+        "es": "Junta las botellas de dos en dos. ¿Cuánta agua hay en cada pareja?",
+        "va": "Ajunta les botelles de dos en dos. Quanta aigua hi ha en cada parella?",
+        "en": "Put the bottles in pairs. How much water is in each pair?",
+        "fr": "Mets les bouteilles par deux. Combien d'eau y a-t-il dans chaque paire ?",
+        "ar": "لنضم القوارير مثنى مثنى. كم ماءً في كل زوج؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "18 × 0,5",
+        "resultado": 9,
+        "unidad": "l",
+        "texto": {
+          "es": "Son 9 litros: la mitad de 18.",
+          "va": "Són 9 litres: la meitat de 18.",
+          "en": "It is 9 litres: half of 18.",
+          "fr": "Cela fait 9 litres : la moitié de 18.",
+          "ar": "المجموع 9 لترات: نصف 18."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con envases de medio litro o de medio kilo.",
+        "va": "Inventa'n tu una amb envasos de mig litre o de mig quilo.",
+        "en": "Make one up with half-litre or half-kilo containers.",
+        "fr": "Invente une question avec des emballages d'un demi-litre ou d'un demi-kilo.",
+        "ar": "لنخترع مسألة بعبوات سعتها نصف لتر أو وزنها نصف كيلو."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Un obrador prepara 14 panes y cada uno lleva {{0,25}} kg de harina integral. ¿Cuántos kilos de esa harina usa?",
+        "va": "Un obrador prepara 14 pans i cada un porta {{0,25}} kg de farina integral. Quants quilos d'eixa farina usa?",
+        "en": "A bakery makes 14 loaves and each one uses {{0,25}} kg of wholemeal flour. How many kilos of that flour does it use?",
+        "fr": "Un fournil prépare 14 pains, avec {{0,25}} kg de farine complète chacun. Combien de kilos de cette farine utilise-t-il ?",
+        "ar": "يحضّر مخبز 14 رغيفًا، في كل منها {{0,25}} كغ من الطحين الكامل. كم كيلوغرامًا من هذا الطحين يستعمل؟"
+      },
+      "pista": {
+        "es": "¿Cuántos panes hacen falta para gastar un kilo entero?",
+        "va": "Quants pans fan falta per a gastar un quilo sencer?",
+        "en": "How many loaves does it take to use up a whole kilo?",
+        "fr": "Combien de pains pour utiliser un kilo entier ?",
+        "ar": "كم رغيفًا يلزم لاستهلاك كيلوغرام كامل؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "14 × 0,25",
+        "resultado": "3,5",
+        "unidad": "kg",
+        "texto": {
+          "es": "Usa 3,5 kg de harina.",
+          "va": "Usa 3,5 kg de farina.",
+          "en": "It uses 3,5 kg of flour.",
+          "fr": "Il utilise 3,5 kg de farine.",
+          "ar": "يستعمل 3,5 كغ من الطحين."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con cuartos: algo de lo que cada persona recibe {{0,25}}.",
+        "va": "Inventa'n tu una amb quarts: alguna cosa de la qual cada persona rep {{0,25}}.",
+        "en": "Make one up with quarters: something where each person gets {{0,25}}.",
+        "fr": "Invente une question avec des quarts : quelque chose dont chaque personne reçoit {{0,25}}.",
+        "ar": "لنخترع مسألة بالأرباع: شيء ينال منه كل شخص {{0,25}}."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Ayer Nadia recorrió 24 km en bici. Hoy ha hecho {{1,5}} veces esa distancia. ¿Cuántos kilómetros ha recorrido hoy?",
+        "va": "Ahir Nadia va recórrer 24 km amb bici. Hui ha fet {{1,5}} vegades eixa distància. Quants quilòmetres ha recorregut hui?",
+        "en": "Yesterday Nadia cycled 24 km. Today she has done {{1,5}} times that distance. How many kilometres has she cycled today?",
+        "fr": "Hier, Nadia a parcouru 24 km à vélo. Aujourd'hui, elle a fait {{1,5}} fois cette distance. Combien de kilomètres a-t-elle parcourus aujourd'hui ?",
+        "ar": "قطعت نادية أمس 24 كم بالدراجة، وقطعت اليوم {{1,5}} مرة هذه المسافة. كم كيلومترًا قطعت اليوم؟"
+      },
+      "pista": {
+        "es": "{{1,5}} veces es una vez entera y media más.",
+        "va": "{{1,5}} vegades és una vegada sencera i mitja més.",
+        "en": "{{1,5}} times is once the whole thing and half as much again.",
+        "fr": "{{1,5}} fois, c'est une fois le tout et encore la moitié.",
+        "ar": "{{1,5}} مرة تعني المسافة كاملة مرةً ونصفها زيادة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "24 × 1,5",
+        "resultado": 36,
+        "unidad": "km",
+        "texto": {
+          "es": "Hoy ha recorrido 36 km: {{24 + 12 = 36}}.",
+          "va": "Hui ha recorregut 36 km: {{24 + 12 = 36}}.",
+          "en": "Today she has cycled 36 km: {{24 + 12 = 36}}.",
+          "fr": "Aujourd'hui, elle a parcouru 36 km : {{24 + 12 = 36}}.",
+          "ar": "قطعت اليوم 36 كم: {{24 + 12 = 36}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo que dure {{1,5}} veces lo que duró ayer.",
+        "va": "Inventa'n tu una amb alguna cosa que dure {{1,5}} vegades el d'ahir.",
+        "en": "Make one up with something that lasts {{1,5}} times as long as yesterday.",
+        "fr": "Invente une question avec quelque chose qui dure {{1,5}} fois sa durée d'hier.",
+        "ar": "لنخترع مسألة عن شيء يدوم {{1,5}} مرة ما دامه أمس."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 3,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar: 12 personas comparten a partes iguales los 90 € que cuesta alquilar una pista. ¿Cuánto pone cada una?",
+        "va": "Per a recordar: 12 persones compartixen a parts iguals els 90 € que costa llogar una pista. Quant posa cada una?",
+        "en": "Let's remember: 12 people share equally the 90 € it costs to hire a court. How much does each one pay?",
+        "fr": "Pour se souvenir : 12 personnes partagent en parts égales les 90 € de la location d'un terrain. Combien chacune paie-t-elle ?",
+        "ar": "لنتذكّر: يتقاسم 12 شخصًا بالتساوي 90 € ثمن استئجار ملعب. كم يدفع كل شخص؟"
+      },
+      "pista": {
+        "es": "Cuando ya no quede un número entero de euros para cada persona, sigue con décimas.",
+        "va": "Quan ja no quede un nombre enter d'euros per a cada persona, continua amb dècimes.",
+        "en": "When there is no longer a whole euro for each person, carry on with tenths.",
+        "fr": "Quand il ne reste plus un euro entier par personne, continue avec les dixièmes.",
+        "ar": "عندما لا يبقى يورو كامل لكل شخص، لنتابع بالأعشار."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "90 : 12",
+        "resultado": "7,5",
+        "unidad": "euros",
+        "texto": {
+          "es": "Cada persona pone 7,50 €.",
+          "va": "Cada persona posa 7,50 €.",
+          "en": "Each person pays 7,50 €.",
+          "fr": "Chaque personne paie 7,50 €.",
+          "ar": "يدفع كل شخص 7,50 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de repartir un gasto en la que no salga un número entero de euros.",
+        "va": "Inventa'n tu una de repartir una despesa en què no isca un nombre enter d'euros.",
+        "en": "Make one up about splitting a cost that doesn't come out in whole euros.",
+        "fr": "Invente une question de dépense à partager qui ne tombe pas sur un nombre entier d'euros.",
+        "ar": "لنخترع مسألة عن تقاسم مصروف لا يكون ناتجها عددًا صحيحًا من اليورو."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué multiplicar un número por {{0,5}} da lo mismo que dividirlo entre 2? Convénceme con un ejemplo.",
+        "va": "Per què multiplicar un nombre per {{0,5}} dona el mateix que dividir-lo entre 2? Convenç-me amb un exemple.",
+        "en": "Why does multiplying a number by {{0,5}} give the same as dividing it by 2? Convince me with an example.",
+        "fr": "Pourquoi multiplier un nombre par {{0,5}} revient-il à le diviser par 2 ? Convaincs-moi avec un exemple.",
+        "ar": "لماذا يعطي ضرب عدد في {{0,5}} الناتج نفسه لقسمته على 2؟ أقنعوني بمثال."
+      },
+      "pista": {
+        "es": "Si le cuesta, preguntad qué significa 3 veces 8, y después qué significará media vez 8.",
+        "va": "Si li costa, pregunteu què vol dir 3 vegades 8, i després què voldrà dir mitja vegada 8.",
+        "en": "If it's hard, ask what 3 times 8 means, and then what half a time 8 would mean.",
+        "fr": "Si c'est difficile, demandez ce que veut dire 3 fois 8, puis ce que voudrait dire une demi-fois 8.",
+        "ar": "إذا صعُب الأمر، اسألوا: ماذا يعني 3 مرات 8؟ ثم ماذا يعني نصف مرة 8؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que {{0,5}} es un medio, así que multiplicar por él es tomar media vez el número, es decir, su mitad. Podéis seguir: «¿Y qué será multiplicar por {{0,25}}?».",
+          "va": "Val si conta que {{0,5}} és un mig, així que multiplicar per ell és prendre mitja vegada el nombre, és a dir, la meitat. Podeu continuar: «I què serà multiplicar per {{0,25}}?».",
+          "en": "It works if they say that {{0,5}} is a half, so multiplying by it means taking the number half a time, that is, half of it. You can go on: “And what would multiplying by {{0,25}} be?”.",
+          "fr": "L'idée y est si votre enfant dit que {{0,5}} est un demi : multiplier par ce nombre, c'est prendre le nombre une demi-fois, donc sa moitié. Vous pouvez continuer : « Et multiplier par {{0,25}}, ce serait quoi ? ».",
+          "ar": "يكفي أن يقال إن {{0,5}} هو النصف، فالضرب فيه يعني أخذ العدد نصف مرة، أي نصفه. ويمكنكم المتابعة: «وماذا يعني الضرب في {{0,25}}؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "1899fd6cd65a"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "1899fd6cd65a"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "1899fd6cd65a"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "1899fd6cd65a"
+      }
+    }
+  }
+}

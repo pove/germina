@@ -1,0 +1,333 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s14",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 14,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Dos nombres para el mismo trozo",
+    "va": "Dos noms per al mateix tros",
+    "en": "Two names for the same piece",
+    "fr": "Deux noms pour le même morceau",
+    "ar": "اسمان للجزء نفسه"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren que un mismo trozo puede tener varios nombres, como {{1/2}} y {{4/8}}, las fracciones equivalentes, y lo comprueban doblando y dibujando.",
+    "va": "Aquesta setmana descobrixen que un mateix tros pot tindre diversos noms, com {{1/2}} i {{4/8}}, les fraccions equivalents (fracciones equivalentes), i ho comproven doblegant i dibuixant.",
+    "en": "This week they discover that the same piece can have several names, like {{1/2}} and {{4/8}}, known as equivalent fractions (fracciones equivalentes), and check it by folding and drawing.",
+    "fr": "Cette semaine, on découvre qu'un même morceau peut avoir plusieurs noms, comme {{1/2}} et {{4/8}}, des fractions équivalentes (fracciones equivalentes), et on le vérifie en pliant et en dessinant.",
+    "ar": "هذا الأسبوع يكتشفون أن للجزء نفسه عدة أسماء، مثل {{1/2}} و{{4/8}}، وهي الكسور المكافئة (fracciones equivalentes)، ويتحققون من ذلك بالطيّ والرسم."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿hay ahora más papel o solo más trozos?» y dejad que ponga una tira encima de la otra.",
+    "va": "Pregunteu «hi ha ara més paper o només més trossos?» i deixeu que pose una tira damunt de l'altra.",
+    "en": "Ask “Is there more paper now, or just more pieces?” and let them lay one strip on top of the other.",
+    "fr": "Demandez « y a-t-il plus de papier maintenant, ou seulement plus de morceaux ? » et laissez votre enfant superposer les bandes.",
+    "ar": "اسألوا: «هل صار الورق أكثر، أم زاد عدد القطع فقط؟» ودعوهم يضعون شريطًا فوق آخر."
+  },
+  "saberes": [
+    "matematicas.fracciones.equivalentes",
+    "matematicas.fracciones.fraccion"
+  ],
+  "criterios": [
+    "matematicas.c3.2.2",
+    "matematicas.c3.5.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Doblar y descubrir",
+      "va": "Doblegar i descobrir",
+      "en": "Fold and discover",
+      "fr": "Plier et découvrir",
+      "ar": "نطوي ونكتشف"
+    },
+    "material": [
+      {
+        "es": "Cinco tiras de papel iguales, de 24 cm de largo",
+        "va": "Cinc tires de paper iguals, de 24 cm de llarg",
+        "en": "Five identical paper strips, 24 cm long",
+        "fr": "Cinq bandes de papier identiques, de 24 cm de long",
+        "ar": "خمسة أشرطة ورقية متماثلة طول كل منها 24 سم"
+      },
+      {
+        "es": "Lápiz y regla",
+        "va": "Llapis i regle",
+        "en": "A pencil and a ruler",
+        "fr": "Un crayon et une règle",
+        "ar": "قلم رصاص ومسطرة"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tira",
+        "texto": {
+          "es": "Doblad una tira en 2 partes iguales, otra en 4 y otra en 8. Marcad los dobleces con lápiz y escribid en cada trozo su fracción.",
+          "va": "Doblegueu una tira en 2 parts iguals, una altra en 4 i una altra en 8. Marqueu els plecs amb llapis i escriviu en cada tros la seua fracció.",
+          "en": "Fold one strip into 2 equal parts, another into 4 and another into 8. Mark the folds in pencil and write each piece's fraction on it.",
+          "fr": "Pliez une bande en 2 parts égales, une autre en 4 et une autre en 8. Marquez les plis au crayon et écrivez sa fraction sur chaque part.",
+          "ar": "اطووا شريطًا إلى جزأين متساويين، وآخر إلى 4، وثالثًا إلى 8. ارسموا خطوط الطيّ بالقلم واكتبوا على كل قطعة كسرها."
+        }
+      },
+      {
+        "pictograma": "papel",
+        "texto": {
+          "es": "Doblad las otras dos en 3 y en 6 partes: medid 8 cm para cada tercio y doblad después cada tercio por la mitad.",
+          "va": "Doblegueu les altres dos en 3 i en 6 parts: mesureu 8 cm per a cada terç i doblegueu després cada terç per la meitat.",
+          "en": "Fold the other two into 3 and into 6 parts: measure 8 cm for each third, then fold each third in half.",
+          "fr": "Pliez les deux autres en 3 et en 6 parts : mesurez 8 cm par tiers, puis pliez chaque tiers en deux.",
+          "ar": "اطووا الشريطين الآخرين إلى 3 و6 أجزاء: قيسوا 8 سم لكل ثلث، ثم اطووا كل ثلث من النصف."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Antes de juntar las tiras, decid qué dobleces creéis que coincidirán. Ponedlas una debajo de otra, bien alineadas, y apuntad las parejas que caen en el mismo sitio: {{1/2 = 2/4}}, por ejemplo.",
+          "va": "Abans d'ajuntar les tires, digueu quins plecs creieu que coincidiran. Poseu-les una davall de l'altra, ben alineades, i apunteu les parelles que cauen al mateix lloc: {{1/2 = 2/4}}, per exemple.",
+          "en": "Before putting the strips together, say which folds you think will match. Lay them one under the other, neatly lined up, and write down the pairs that fall in the same place: {{1/2 = 2/4}}, for example.",
+          "fr": "Avant de rapprocher les bandes, dites quels plis coïncideront, à votre avis. Placez-les les unes sous les autres, bien alignées, et notez les paires qui tombent au même endroit : {{1/2 = 2/4}}, par exemple.",
+          "ar": "قبل جمع الأشرطة، قولوا أي خطوط طيّ تظنون أنها ستتطابق. ضعوها بعضها تحت بعض بمحاذاة دقيقة، وسجّلوا الأزواج التي تقع في المكان نفسه: مثلًا {{1/2 = 2/4}}."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Mirad vuestras parejas: ¿qué le pasa al numerador y al denominador cuando cada trozo se parte en dos?",
+          "va": "Mireu les vostres parelles: què li passa al numerador i al denominador quan cada tros es partix en dos?",
+          "en": "Look at your pairs: what happens to the numerator and the denominator when each piece is cut in two?",
+          "fr": "Regardez vos paires : qu'arrive-t-il au numérateur et au dénominateur quand chaque morceau est coupé en deux ?",
+          "ar": "انظروا إلى الأزواج: ماذا يحدث للبسط وللمقام عندما تُقسم كل قطعة إلى نصفين؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced solo las tiras de 2, 4 y 8 partes.",
+      "va": "Feu només les tires de 2, 4 i 8 parts.",
+      "en": "Make only the strips with 2, 4 and 8 parts.",
+      "fr": "Faites seulement les bandes de 2, 4 et 8 parts.",
+      "ar": "اكتفوا بأشرطة 2 و4 و8 أجزاء."
+    },
+    "masDificil": {
+      "es": "Preparad otra tira. Antes de partirla en 12, predecid qué fracciones de las otras caerán en sus marcas. Medid 2 cm por parte y comprobadlo.",
+      "va": "Prepareu una altra tira. Abans de partir-la en 12, predigueu quines fraccions de les altres cauran en les seues marques. Mesureu 2 cm per part i comproveu-ho.",
+      "en": "Get another strip ready. Before marking it into 12, predict which fractions from the others will fall on its marks. Measure 2 cm per part and check.",
+      "fr": "Préparez une autre bande. Avant de la partager en 12, prédisez quelles fractions des autres tomberont sur ses marques. Mesurez 2 cm par part et vérifiez.",
+      "ar": "حضّروا شريطًا آخر. قبل تقسيمه إلى 12 جزءًا، توقّعوا أي كسور من الأشرطة الأخرى ستقع على علاماته. قيسوا 2 سم لكل جزء وتحققوا."
+    },
+    "paraQueSirve": {
+      "es": "Ver dos fracciones ocupando lo mismo da sentido a las equivalencias antes de usar ninguna regla, y servirá para comparar fracciones.",
+      "va": "Vore dos fraccions ocupant el mateix dona sentit a les equivalències abans d'usar cap regla, i servirà per a comparar fraccions.",
+      "en": "Seeing two fractions take up the same space gives meaning to equivalence before any rule, and will help to compare fractions.",
+      "fr": "Voir deux fractions occuper la même place donne du sens à l'équivalence avant toute règle, et aidera à comparer des fractions.",
+      "ar": "رؤية كسرين يشغلان المساحة نفسها تعطي للتكافؤ معنى قبل أي قاعدة، وستفيد في مقارنة الكسور."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Una pizza está cortada en 8 trozos iguales y Lina quiere comerse la mitad. ¿Cuántos octavos son?",
+        "va": "Una pizza està tallada en 8 trossos iguals i Lina vol menjar-se'n la meitat. Quants huitens són?",
+        "en": "A pizza is cut into 8 equal slices and Lina wants to eat half of it. How many eighths is that?",
+        "fr": "Une pizza est coupée en 8 parts égales et Lina veut en manger la moitié. Combien de huitièmes cela fait-il ?",
+        "ar": "بيتزا مقسمة إلى 8 قطع متساوية، وتريد لينا أكل نصفها. كم ثُمنًا هذا؟"
+      },
+      "pista": {
+        "es": "Dibuja la pizza y marca su mitad. Cuenta los trozos que quedan a un lado.",
+        "va": "Dibuixa la pizza i marca la seua meitat. Compta els trossos que queden a un costat.",
+        "en": "Draw the pizza and mark its half. Count the slices on one side.",
+        "fr": "Dessine la pizza et marque sa moitié. Compte les parts d'un côté.",
+        "ar": "لنرسم البيتزا ونحدد نصفها. ثم نعدّ القطع في جهة واحدة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1/2",
+        "resultado": "4/8",
+        "texto": {
+          "es": "Son 4 octavos: {{1/2 = 4/8}}.",
+          "va": "Són 4 huitens: {{1/2 = 4/8}}.",
+          "en": "It is 4 eighths: {{1/2 = 4/8}}.",
+          "fr": "Cela fait 4 huitièmes : {{1/2 = 4/8}}.",
+          "ar": "هي 4 أثمان: {{1/2 = 4/8}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con la mitad de algo cortado en 6 o en 10 trozos.",
+        "va": "Inventa'n tu una amb la meitat d'alguna cosa tallada en 6 o en 10 trossos.",
+        "en": "Make one up with half of something cut into 6 or 10 pieces.",
+        "fr": "Invente une question avec la moitié d'un objet coupé en 6 ou 10 morceaux.",
+        "ar": "لنخترع مسألة عن نصف شيء مقسّم إلى 6 أو 10 قطع."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Kenji se ha comido {{2/3}} de una tableta de chocolate. La tableta tiene 6 onzas iguales. ¿Cuántos sextos se ha comido?",
+        "va": "Kenji s'ha menjat {{2/3}} d'una tauleta de xocolata. La tauleta té 6 preses iguals. Quants sisens s'ha menjat?",
+        "en": "Kenji has eaten {{2/3}} of a chocolate bar. The bar has 6 equal squares. How many sixths has he eaten?",
+        "fr": "Kenji a mangé {{2/3}} d'une tablette de chocolat. La tablette a 6 carrés égaux. Combien de sixièmes a-t-il mangés ?",
+        "ar": "أكل كينجي {{2/3}} من لوح شوكولاتة مكوّن من 6 قطع متساوية. كم سدسًا أكل؟"
+      },
+      "pista": {
+        "es": "Agrupa las onzas en 3 partes iguales. ¿Cuántas onzas tiene cada parte?",
+        "va": "Agrupa les preses en 3 parts iguals. Quantes preses té cada part?",
+        "en": "Group the squares into 3 equal parts. How many squares are in each part?",
+        "fr": "Regroupe les carrés en 3 parts égales. Combien de carrés par part ?",
+        "ar": "لنجمع القطع في 3 أجزاء متساوية. كم قطعة في كل جزء؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2/3",
+        "resultado": "4/6",
+        "texto": {
+          "es": "Se ha comido 4 sextos, 4 onzas de 6: {{2/3 = 4/6}}.",
+          "va": "S'ha menjat 4 sisens, 4 preses de 6: {{2/3 = 4/6}}.",
+          "en": "He has eaten 4 sixths, 4 squares out of 6: {{2/3 = 4/6}}.",
+          "fr": "Il a mangé 4 sixièmes, 4 carrés sur 6 : {{2/3 = 4/6}}.",
+          "ar": "أكل 4 أسداس، أي 4 قطع من 6: {{2/3 = 4/6}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tercios o cuartos de una tableta de 12 onzas.",
+        "va": "Inventa'n tu una amb terços o quarts d'una tauleta de 12 preses.",
+        "en": "Make one up with thirds or quarters of a 12-square bar.",
+        "fr": "Invente une question avec des tiers ou des quarts d'une tablette de 12 carrés.",
+        "ar": "لنخترع مسألة بأثلاث أو أرباع لوح من 12 قطعة."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "En una caminata, Pau lleva hechos {{3/4}} del recorrido y Fátima, {{6/8}}. ¿Quién va por delante? Compruébalo con un dibujo.",
+        "va": "En una caminada, Pau porta fets {{3/4}} del recorregut i Fàtima, {{6/8}}. Qui va davant? Comprova-ho amb un dibuix.",
+        "en": "On a hike, Pau has done {{3/4}} of the route and Fátima {{6/8}}. Who is ahead? Check it with a drawing.",
+        "fr": "En randonnée, Pau a fait {{3/4}} du parcours et Fátima {{6/8}}. Qui est devant ? Vérifie avec un dessin.",
+        "ar": "في نزهة على الأقدام، قطع باو {{3/4}} من المسار وقطعت فاطمة {{6/8}}. من في المقدمة؟ لنتحقق برسم."
+      },
+      "pista": {
+        "es": "Dibuja dos caminos igual de largos, uno partido en 4 y otro en 8.",
+        "va": "Dibuixa dos camins igual de llargs, un partit en 4 i l'altre en 8.",
+        "en": "Draw two paths of the same length, one split into 4 and the other into 8.",
+        "fr": "Dessine deux chemins de même longueur, l'un partagé en 4 et l'autre en 8.",
+        "ar": "لنرسم طريقين متساويي الطول، أحدهما مقسم إلى 4 والآخر إلى 8."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Van a la par: {{3/4 = 6/8}}. Son dos nombres para la misma parte del recorrido.",
+          "va": "Van igualats: {{3/4 = 6/8}}. Són dos noms per a la mateixa part del recorregut.",
+          "en": "They are level: {{3/4 = 6/8}}. Two names for the same part of the route.",
+          "fr": "Ils sont à la même hauteur : {{3/4 = 6/8}}. Deux noms pour la même partie du parcours.",
+          "ar": "هما متساويان: {{3/4 = 6/8}}. اسمان للجزء نفسه من المسار."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que parezca que alguien gana y al final vayan igual.",
+        "va": "Inventa'n tu una en què parega que algú guanya i al final vagen igual.",
+        "en": "Make one up where someone seems to be ahead but they are actually level.",
+        "fr": "Invente une question où quelqu'un semble en avance alors qu'ils sont à égalité.",
+        "ar": "لنخترع مسألة يبدو فيها أحدهما متقدمًا وهما في الحقيقة متساويان."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 10,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar: un sudoku es un cuadrado con 9 casillas en cada lado. ¿Cuántas casillas tiene?",
+        "va": "Per a recordar: un sudoku és un quadrat amb 9 caselles en cada costat. Quantes caselles té?",
+        "en": "Let's remember: a sudoku is a square with 9 boxes along each side. How many boxes does it have?",
+        "fr": "Pour se souvenir : un sudoku est un carré avec 9 cases sur chaque côté. Combien de cases a-t-il ?",
+        "ar": "لنتذكّر: السودوكو مربع في كل ضلع منه 9 خانات. كم خانة فيه؟"
+      },
+      "pista": {
+        "es": "¿Cuántas filas hay y cuántas casillas tiene cada una?",
+        "va": "Quantes files hi ha i quantes caselles té cada una?",
+        "en": "How many rows are there, and how many boxes in each?",
+        "fr": "Combien y a-t-il de rangées, et de cases dans chacune ?",
+        "ar": "كم صفًا هناك، وكم خانة في كل صف؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "9²",
+        "resultado": 81,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Tiene {{9² = 81}} casillas.",
+          "va": "Té {{9² = 81}} caselles.",
+          "en": "It has {{9² = 81}} boxes.",
+          "fr": "Il a {{9² = 81}} cases.",
+          "ar": "فيه {{9² = 81}} خانة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un cuadrado de baldosas de tu casa o de la calle.",
+        "va": "Inventa'n tu una amb un quadrat de rajoles de ta casa o del carrer.",
+        "en": "Make one up with a square of floor tiles at home or in the street.",
+        "fr": "Invente une question avec un carré de dalles de chez toi ou de la rue.",
+        "ar": "لنخترع مسألة عن مربع من البلاط في البيت أو الشارع."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Si partes cada trozo de {{1/3}} en dos, tienes más trozos. ¿Tienes más cantidad? Explícame por qué.",
+        "va": "Si partixes cada tros d'{{1/3}} en dos, tens més trossos. Tens més quantitat? Explica'm per què.",
+        "en": "If you cut each {{1/3}} piece in two, you have more pieces. Do you have more of it? Explain why.",
+        "fr": "Si tu coupes chaque morceau de {{1/3}} en deux, tu as plus de morceaux. As-tu une plus grande quantité ? Explique-moi pourquoi.",
+        "ar": "إذا قسمنا كل قطعة {{1/3}} إلى اثنتين يصير عدد القطع أكثر. فهل تصير الكمية أكثر؟ اشرحوا لي السبب."
+      },
+      "pista": {
+        "es": "Si hace falta, coged una tira doblada en tercios y dobladla una vez más para que lo vea con sus manos.",
+        "va": "Si fa falta, agafeu una tira doblegada en terços i doblegueu-la una vegada més perquè ho veja amb les mans.",
+        "en": "If it helps, take a strip folded into thirds and fold it once more so they can see it with their hands.",
+        "fr": "Au besoin, prenez une bande pliée en tiers et pliez-la encore une fois, pour que votre enfant le voie avec ses mains.",
+        "ar": "عند الحاجة، خذوا شريطًا مطويًا أثلاثًا واطووه مرة أخرى ليروا ذلك بأيديهم."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que hay el doble de trozos, pero cada uno mide la mitad, así que juntos ocupan lo mismo. Podéis preguntar: «¿Y si partes cada tercio en tres?».",
+          "va": "Val si conta que hi ha el doble de trossos, però cada un mesura la meitat, així que junts ocupen el mateix. Podeu preguntar: «I si partixes cada terç en tres?».",
+          "en": "It works if they say there are twice as many pieces but each is half the size, so together they take up the same. You can ask: “What if you cut each third into three?”.",
+          "fr": "L'idée y est si votre enfant dit qu'il y a deux fois plus de morceaux, mais chacun deux fois plus petit : ensemble, ils occupent la même place. Vous pouvez demander : « Et si tu coupes chaque tiers en trois ? ».",
+          "ar": "يكفي أن يقال إن عدد القطع تضاعف لكن حجم كل قطعة صار النصف، فهي معًا تشغل المساحة نفسها. ويمكنكم أن تسألوا: «وماذا لو قسمنا كل ثلث إلى ثلاثة؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "d5c200199448"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "d5c200199448"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "d5c200199448"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "d5c200199448"
+      }
+    }
+  }
+}

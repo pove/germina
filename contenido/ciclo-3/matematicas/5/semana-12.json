@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s12",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 12,
+  "tipo": "recordar",
+  "titulo": {
+    "es": "Semana de recordar: divisores, primos y potencias",
+    "va": "Setmana de recordar: divisors, primers i potències",
+    "en": "Remembering week: factors, primes and powers",
+    "fr": "Semaine de rappel : diviseurs, nombres premiers et puissances",
+    "ar": "أسبوع التذكّر: القواسم والأعداد الأولية والقوى"
+  },
+  "objetivo": {
+    "es": "Esta semana vuelven, jugando, a lo de las últimas semanas: qué hacer con lo que sobra, múltiplos y primos, cuadrados y atajos para calcular de cabeza.",
+    "va": "Aquesta setmana tornen, jugant, al de les últimes setmanes: què fer amb el que sobra, múltiples (múltiplos) i primers (primos), quadrats (cuadrados) i dreceres per a calcular de cap.",
+    "en": "This week they play their way back to recent weeks: what to do with what is left over, multiples (múltiplos) and primes (primos), squares (cuadrados) and mental shortcuts.",
+    "fr": "Cette semaine, on revient en jouant sur les dernières semaines : que faire de ce qui reste, les multiples (múltiplos) et les nombres premiers (primos), les carrés (cuadrados) et les raccourcis de calcul mental.",
+    "ar": "هذا الأسبوع يعودون باللعب إلى ما سبق: ماذا نفعل بالباقي، والمضاعفات (múltiplos) والأعداد الأولية (primos)، والمربعات (cuadrados)، وطرق الحساب الذهني المختصرة."
+  },
+  "comoAyudar": {
+    "es": "Si algo se ha olvidado, no pasa nada: preguntad «¿qué dibujo harías para verlo?» y dejad que lo reconstruya.",
+    "va": "Si s'ha oblidat alguna cosa, no passa res: pregunteu «quin dibuix faries per a vore-ho?» i deixeu que ho reconstruïsca.",
+    "en": "If something has been forgotten, that's fine: ask “What drawing would help you see it?” and let them rebuild it.",
+    "fr": "Si quelque chose est oublié, ce n'est rien : demandez « quel dessin ferais-tu pour le voir ? » et laissez votre enfant le reconstruire.",
+    "ar": "إذا نُسي شيء فلا بأس: اسألوا «ما الرسم الذي يساعدنا على رؤيته؟» ودعوهم يعيدون بناءه."
+  },
+  "saberes": [
+    "matematicas.numeros.multiplos-divisores",
+    "matematicas.operaciones.potencias",
+    "matematicas.operaciones.calculo-mental"
+  ],
+  "criterios": [
+    "matematicas.c3.2.3",
+    "matematicas.c3.8.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "¿Quién soy?",
+      "va": "Qui soc?",
+      "en": "Who am I?",
+      "fr": "Qui suis-je ?",
+      "ar": "من أنا؟"
+    },
+    "material": [
+      {
+        "es": "12 tarjetas o papelitos",
+        "va": "12 targetes o paperets",
+        "en": "12 cards or slips of paper",
+        "fr": "12 cartes ou petits papiers",
+        "ar": "12 بطاقة أو ورقة صغيرة"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "tarjetas",
+        "texto": {
+          "es": "Escribid un número en cada tarjeta: 5, 7, 9, 11, 12, 16, 18, 24, 25, 30, 36 y 49. Ponedlas boca arriba sobre la mesa.",
+          "va": "Escriviu un nombre en cada targeta: 5, 7, 9, 11, 12, 16, 18, 24, 25, 30, 36 i 49. Poseu-les cap per amunt damunt la taula.",
+          "en": "Write one number on each card: 5, 7, 9, 11, 12, 16, 18, 24, 25, 30, 36 and 49. Lay them face up on the table.",
+          "fr": "Écrivez un nombre sur chaque carte : 5, 7, 9, 11, 12, 16, 18, 24, 25, 30, 36 et 49. Posez-les face visible sur la table.",
+          "ar": "اكتبوا عددًا على كل بطاقة: 5 و7 و9 و11 و12 و16 و18 و24 و25 و30 و36 و49. ضعوها مكشوفة على الطاولة."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Una persona elige un número en secreto y da pistas de una en una: «soy múltiplo de 6», «soy primo», «soy un cuadrado». Las demás van apartando tarjetas.",
+          "va": "Una persona tria un nombre en secret i dona pistes d'una en una: «soc múltiple de 6», «soc primer», «soc un quadrat». Les altres van apartant targetes.",
+          "en": "One person secretly chooses a number and gives clues one at a time: “I am a multiple of 6”, “I am prime”, “I am a square”. The others set cards aside.",
+          "fr": "Une personne choisit un nombre en secret et donne des indices un par un : « je suis un multiple de 6 », « je suis premier », « je suis un carré ». Les autres écartent des cartes.",
+          "ar": "يختار شخص عددًا سرًا ويعطي تلميحات واحدًا تلو الآخر: «أنا من مضاعفات 6»، «أنا عدد أولي»، «أنا مربع». ويبعد الآخرون البطاقات."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Antes de apartar una tarjeta, decid por qué no puede ser. Cuando quede una sola, cambiad los papeles.",
+          "va": "Abans d'apartar una targeta, digueu per què no pot ser. Quan en quede només una, canvieu els papers.",
+          "en": "Before setting a card aside, say why it cannot be the one. When only one is left, swap roles.",
+          "fr": "Avant d'écarter une carte, dites pourquoi ce ne peut pas être elle. Quand il n'en reste qu'une, changez de rôle.",
+          "ar": "قبل إبعاد أي بطاقة، قولوا لماذا لا يمكن أن تكون هي. وعندما تبقى واحدة، تبادلوا الأدوار."
+        }
+      },
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Antes de otra ronda, predecid qué pista apartará más tarjetas y comprobadlo. Después, intentad encontrar un número con solo dos pistas.",
+          "va": "Abans d'una altra ronda, predigueu quina pista apartarà més targetes i comproveu-ho. Després, intenteu trobar un nombre amb només dos pistes.",
+          "en": "Before another round, predict which clue will set aside the most cards, and check. Then try to find a number with just two clues.",
+          "fr": "Avant une autre manche, prédisez quel indice écartera le plus de cartes et vérifiez. Essayez ensuite de trouver un nombre avec seulement deux indices.",
+          "ar": "قبل جولة أخرى، توقّعوا أي تلميح سيُبعد أكبر عدد من البطاقات وتحققوا. ثم حاولوا إيجاد عدد بتلميحين فقط."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad solo las tarjetas hasta el 18 y las pistas «par», «impar» y «de la tabla de…».",
+      "va": "Useu només les targetes fins al 18 i les pistes «parell», «imparell» i «de la taula del…».",
+      "en": "Use only the cards up to 18 and the clues “even”, “odd” and “in the … times table”.",
+      "fr": "Prenez seulement les cartes jusqu'à 18 et les indices « pair », « impair » et « dans la table de… ».",
+      "ar": "استعملوا البطاقات حتى 18 فقط، والتلميحات «زوجي» و«فردي» و«من جدول ضرب…»."
+    },
+    "masDificil": {
+      "es": "Cada persona inventa un número de fuera de las tarjetas, hasta 100, y prepara tres pistas que solo cumpla ese.",
+      "va": "Cada persona inventa un nombre de fora de les targetes, fins a 100, i prepara tres pistes que només complisca eixe.",
+      "en": "Each person picks a number that isn't on the cards, up to 100, and prepares three clues that only it fits.",
+      "fr": "Chaque personne choisit un nombre hors des cartes, jusqu'à 100, et prépare trois indices que seul ce nombre vérifie.",
+      "ar": "يختار كل شخص عددًا ليس على البطاقات، حتى 100، ويحضّر ثلاثة تلميحات لا تنطبق إلا عليه."
+    },
+    "paraQueSirve": {
+      "es": "Buscar un número por sus pistas junta múltiplos, primos y cuadrados, y pide explicar por qué uno encaja y otro no.",
+      "va": "Buscar un nombre per les pistes ajunta múltiples, primers i quadrats, i demana explicar per què un encaixa i un altre no.",
+      "en": "Finding a number from clues brings together multiples, primes and squares, and asks them to explain why one fits and another doesn't.",
+      "fr": "Retrouver un nombre par des indices réunit multiples, nombres premiers et carrés, et amène à expliquer pourquoi l'un convient et pas l'autre.",
+      "ar": "البحث عن عدد من خلال تلميحات يجمع المضاعفات والأعداد الأولية والمربعات، ويدعو إلى شرح سبب انطباقها على عدد دون آخر."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "En una parada, el autobús azul pasa cada 6 minutos y el verde cada 8. Ahora han pasado los dos. ¿Dentro de cuántos minutos volverán a coincidir por primera vez?",
+        "va": "En una parada, l'autobús blau passa cada 6 minuts i el verd cada 8. Ara han passat els dos. D'ací a quants minuts tornaran a coincidir per primera vegada?",
+        "en": "At a stop, the blue bus comes every 6 minutes and the green one every 8. Both have just arrived. In how many minutes will they first coincide again?",
+        "fr": "À un arrêt, le bus bleu passe toutes les 6 minutes et le vert toutes les 8. Les deux viennent de passer. Dans combien de minutes coïncideront-ils de nouveau pour la première fois ?",
+        "ar": "في موقف، تمرّ الحافلة الزرقاء كل 6 دقائق والخضراء كل 8. مرّت الاثنتان الآن. بعد كم دقيقة تلتقيان من جديد لأول مرة؟"
+      },
+      "pista": {
+        "es": "Escribe los primeros múltiplos de 8 y mira cuál está también en la tabla del 6.",
+        "va": "Escriu els primers múltiples de 8 i mira quin està també en la taula del 6.",
+        "en": "Write the first multiples of 8 and see which is also in the 6 times table.",
+        "fr": "Écris les premiers multiples de 8 et regarde lequel est aussi dans la table de 6.",
+        "ar": "لنكتب أول مضاعفات 8 وننظر أيها موجود أيضًا في جدول ضرب 6."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "8 × 3",
+        "resultado": 24,
+        "unidad": "min",
+        "texto": {
+          "es": "Dentro de 24 minutos.",
+          "va": "D'ací a 24 minuts.",
+          "en": "In 24 minutes.",
+          "fr": "Dans 24 minutes.",
+          "ar": "بعد 24 دقيقة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos cosas que se repitan cada cierto tiempo.",
+        "va": "Inventa'n tu una amb dos coses que es repetisquen cada cert temps.",
+        "en": "Make one up with two things that repeat every so often.",
+        "fr": "Invente une question avec deux choses qui se répètent à intervalles réguliers.",
+        "ar": "لنخترع مسألة عن شيئين يتكرران كل مدة معينة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Hugo tiene 49 retales cuadrados iguales y quiere coser una manta que también sea cuadrada, sin que sobre ninguno. ¿Cuántos retales pondrá en cada lado?",
+        "va": "Hugo té 49 retalls quadrats iguals i vol cosir una manta que també siga quadrada, sense que en sobre cap. Quants retalls posarà en cada costat?",
+        "en": "Hugo has 49 identical square pieces of fabric and wants to sew a blanket that is also square, with none left over. How many pieces go along each side?",
+        "fr": "Hugo a 49 carrés de tissu identiques et veut coudre une couverture carrée elle aussi, sans qu'il en reste. Combien de carrés de tissu mettra-t-il sur chaque côté ?",
+        "ar": "لدى هوغو 49 قطعة قماش مربعة متماثلة ويريد خياطة بطانية مربعة الشكل أيضًا دون أن تبقى أي قطعة. كم قطعة يضع في كل ضلع؟"
+      },
+      "pista": {
+        "es": "Busca un número que, multiplicado por sí mismo, dé el total.",
+        "va": "Busca un nombre que, multiplicat per si mateix, done el total.",
+        "en": "Look for a number that, multiplied by itself, gives the total.",
+        "fr": "Cherche un nombre qui, multiplié par lui-même, donne le total.",
+        "ar": "لنبحث عن عدد إذا ضربناه في نفسه أعطى المجموع."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "49 : 7",
+        "resultado": 7,
+        "unidad": "unidades",
+        "texto": {
+          "es": "7 en cada lado, porque {{7² = 49}}.",
+          "va": "7 en cada costat, perquè {{7² = 49}}.",
+          "en": "7 along each side, because {{7² = 49}}.",
+          "fr": "7 sur chaque côté, car {{7² = 49}}.",
+          "ar": "7 في كل ضلع، لأن {{7² = 49}}."
+        }
+      },
+      "inventala": {
+        "es": "¿Con cuántos retales, entre 50 y 100, se puede hacer otro cuadrado? Pregúntalo en casa.",
+        "va": "Amb quants retalls, entre 50 i 100, es pot fer un altre quadrat? Pregunta-ho a casa.",
+        "en": "With how many pieces, between 50 and 100, can another square be made? Ask someone at home.",
+        "fr": "Avec combien de carrés de tissu, entre 50 et 100, peut-on faire un autre grand carré ? Pose la question à la maison.",
+        "ar": "بكم قطعة بين 50 و100 يمكن صنع مربع آخر؟ لنسأل أحدًا في البيت."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "En un vivero hay 24 bandejas con 25 plantas cada una. Calcula de cabeza cuántas plantas hay.",
+        "va": "En un viver hi ha 24 safates amb 25 plantes cada una. Calcula de cap quantes plantes hi ha.",
+        "en": "A plant nursery has 24 trays with 25 plants in each. Work out in your head how many plants there are.",
+        "fr": "Dans une pépinière, il y a 24 plateaux de 25 plants. Calcule de tête le nombre de plants.",
+        "ar": "في مشتل 24 صينية في كل منها 25 نبتة. لنحسب ذهنيًا عدد النباتات."
+      },
+      "pista": {
+        "es": "¿Cuántas plantas juntan 4 bandejas?",
+        "va": "Quantes plantes ajunten 4 safates?",
+        "en": "How many plants are there in 4 trays?",
+        "fr": "Combien de plants dans 4 plateaux ?",
+        "ar": "كم نبتة في 4 صوانٍ؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "24 × 25",
+        "resultado": 600,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 600 plantas.",
+          "va": "Hi ha 600 plantes.",
+          "en": "There are 600 plants.",
+          "fr": "Il y a 600 plants.",
+          "ar": "فيه 600 نبتة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una que se resuelva de cabeza con el atajo del 5 o del 11.",
+        "va": "Inventa'n tu una que es resolga de cap amb la drecera del 5 o de l'11.",
+        "en": "Make one up that can be done in your head with the 5 or 11 shortcut.",
+        "fr": "Invente une question qui se calcule de tête avec le raccourci du 5 ou du 11.",
+        "ar": "لنخترع مسألة تُحلّ ذهنيًا بطريقة الضرب في 5 أو 11."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 7,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar: 38 personas van al museo en taxis grandes de 7 plazas para pasajeros. ¿Cuántos taxis hacen falta?",
+        "va": "Per a recordar: 38 persones van al museu en taxis grans de 7 places per a passatgers. Quants taxis fan falta?",
+        "en": "Let's remember: 38 people go to the museum in large taxis that carry 7 passengers. How many taxis does it take?",
+        "fr": "Pour se souvenir : 38 personnes vont au musée en grands taxis de 7 places passagers. Combien de taxis sont nécessaires ?",
+        "ar": "لنتذكّر: يذهب 38 شخصًا إلى المتحف في سيارات أجرة كبيرة تتسع كل منها لـ 7 ركاب. كم سيارة نحتاج؟"
+      },
+      "pista": {
+        "es": "Divide y piensa qué pasa con las personas que sobran.",
+        "va": "Dividix i pensa què passa amb les persones que sobren.",
+        "en": "Divide and think about what happens to the people left over.",
+        "fr": "Divise et pense à ce que deviennent les personnes qui restent.",
+        "ar": "لنقسم ونفكّر في مصير الأشخاص الباقين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(38 - 3) : 7 + 1",
+        "resultado": 6,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hacen falta 6 taxis: 5 van llenos y uno lleva a 3 personas.",
+          "va": "Fan falta 6 taxis: 5 van plens i un porta 3 persones.",
+          "en": "It takes 6 taxis: 5 are full and one carries 3 people.",
+          "fr": "Avec 6 taxis, tout le monde y va : 5 pleins et un avec 3 personnes.",
+          "ar": "نحتاج إلى 6 سيارات: 5 ممتلئة وواحدة فيها 3 أشخاص."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con ese mismo reparto en la que la respuesta sea 5.",
+        "va": "Inventa'n tu una amb eixe mateix repartiment en què la resposta siga 5.",
+        "en": "Make one up with the same numbers where the answer is 5.",
+        "fr": "Invente une question avec les mêmes nombres dont la réponse est 5.",
+        "ar": "لنخترع مسألة بالأعداد نفسها يكون جوابها 5."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Puede un número ser a la vez primo y un cuadrado? Explica por qué.",
+        "va": "Pot un nombre ser alhora primer i un quadrat? Explica per què.",
+        "en": "Can a number be both prime and a square? Explain why.",
+        "fr": "Un nombre peut-il être à la fois premier et un carré ? Explique pourquoi.",
+        "ar": "هل يمكن أن يكون العدد أوليًا ومربعًا في الوقت نفسه؟ اشرحوا السبب."
+      },
+      "pista": {
+        "es": "Si no arranca, dibujad como cuadrado 9 y 25 puntos y preguntad de cuántas maneras se pueden poner en filas.",
+        "va": "Si no arranca, dibuixeu en forma de quadrat 9 i 25 punts i pregunteu de quantes maneres es poden posar en files.",
+        "en": "If they get stuck, draw 9 and 25 dots as squares and ask in how many ways they can be set in rows.",
+        "fr": "Si cela bloque, dessinez 9 puis 25 points en carré et demandez de combien de façons on peut les mettre en rangées.",
+        "ar": "إذا صعُبت البداية، ارسموا 9 نقاط ثم 25 على شكل مربع، واسألوا بكم طريقة يمكن ترتيبها في صفوف."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que un cuadrado como 9 se puede hacer en filas de 3, así que tiene otro reparto y no es primo. El 1 es un cuadrado, pero no cuenta como primo. Podéis pedir más ejemplos.",
+          "va": "Val si conta que un quadrat com 9 es pot fer en files de 3, així que té un altre repartiment i no és primer. L'1 és un quadrat, però no compta com a primer. Podeu demanar més exemples.",
+          "en": "It works if they say that a square like 9 can be set in rows of 3, so it has another way of sharing and is not prime. 1 is a square, but does not count as prime. You can ask for more examples.",
+          "fr": "L'idée y est si votre enfant dit qu'un carré comme 9 se range en rangées de 3, il a donc un autre partage et n'est pas premier. 1 est un carré, mais ne compte pas comme premier. Demandez d'autres exemples.",
+          "ar": "يكفي أن يقال إن مربعًا مثل 9 يمكن ترتيبه في صفوف من 3، فله طريقة أخرى للتوزيع وليس أوليًا. أما 1 فهو مربع لكنه لا يُعدّ أوليًا. ويمكنكم طلب أمثلة أخرى."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "5a5d420c1680"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "5a5d420c1680"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "5a5d420c1680"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "5a5d420c1680"
+      }
+    }
+  }
+}

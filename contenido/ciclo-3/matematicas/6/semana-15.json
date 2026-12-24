@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s15",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 15,
+  "tipo": "tema",
+  "titulo": {
+    "es": "¿Tiene sentido?",
+    "va": "Té sentit?",
+    "en": "Does it make sense?",
+    "fr": "Est-ce que cela a du sens ?",
+    "ar": "هل هذا معقول؟"
+  },
+  "objetivo": {
+    "es": "Esta semana redondean y calculan a ojo para saber, antes y después de hacer una cuenta con decimales, si el resultado es razonable.",
+    "va": "Aquesta setmana arrodonixen (redondear) i calculen a ull per a saber, abans i després de fer un compte amb decimals (decimales), si el resultat és raonable.",
+    "en": "This week they round (redondear) and estimate to check, before and after working with decimals (decimales), whether a result is reasonable.",
+    "fr": "Cette semaine, on arrondit (redondear) et on estime pour savoir, avant et après un calcul avec des nombres décimaux (decimales), si le résultat est raisonnable.",
+    "ar": "هذا الأسبوع يقرّبون (redondear) ويقدّرون ليعرفوا، قبل إجراء عملية بأعداد عشرية (decimales) وبعدها، هل الناتج معقول."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿más o menos cuánto saldrá?» antes de mirar la cuenta, y dejad la estimación como la diga.",
+    "va": "Pregunteu «més o menys quant eixirà?» abans de mirar el compte, i deixeu l'estimació tal com la diga.",
+    "en": "Ask “Roughly what should come out?” before looking at the calculation, and leave their estimate just as they say it.",
+    "fr": "Demandez « à peu près combien cela fera-t-il ? » avant de regarder le calcul, et laissez l'estimation telle que votre enfant la donne.",
+    "ar": "اسألوا «كم سيكون الناتج تقريبًا؟» قبل النظر إلى العملية، واتركوا التقدير كما يقولونه."
+  },
+  "saberes": [
+    "matematicas.fracciones.redondeo",
+    "matematicas.operaciones.calculo-mental"
+  ],
+  "criterios": [
+    "matematicas.c3.1.3",
+    "matematicas.c3.3.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Detectives de comas",
+      "va": "Detectius de comes",
+      "en": "Comma detectives",
+      "fr": "Détectives de la virgule",
+      "ar": "محققو الفاصلة"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      },
+      {
+        "es": "Un pañuelo de papel o una moneda para tapar",
+        "va": "Un mocador de paper o una moneda per a tapar",
+        "en": "A tissue or a coin to cover things up",
+        "fr": "Un mouchoir en papier ou une pièce pour cacher",
+        "ar": "منديل ورقي أو قطعة نقدية للتغطية"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "La persona adulta escribe estas cuentas, con la coma del resultado perdida: {{4,8 × 2,1}} da 1008; {{19,5 × 4}} da 780; {{0,9 × 31}} da 279; {{12,6 : 3}} da 42.",
+          "va": "La persona adulta escriu estos comptes, amb la coma del resultat perduda: {{4,8 × 2,1}} dona 1008; {{19,5 × 4}} dona 780; {{0,9 × 31}} dona 279; {{12,6 : 3}} dona 42.",
+          "en": "The adult writes these calculations, with the comma missing from the result: {{4,8 × 2,1}} gives 1008; {{19,5 × 4}} gives 780; {{0,9 × 31}} gives 279; {{12,6 : 3}} gives 42.",
+          "fr": "La personne adulte écrit ces calculs, où la virgule du résultat est perdue : {{4,8 × 2,1}} donne 1008 ; {{19,5 × 4}} donne 780 ; {{0,9 × 31}} donne 279 ; {{12,6 : 3}} donne 42.",
+          "ar": "يكتب الشخص البالغ هذه العمليات وقد ضاعت الفاصلة من الناتج: {{4,8 × 2,1}} يعطي 1008؛ {{19,5 × 4}} يعطي 780؛ {{0,9 × 31}} يعطي 279؛ {{12,6 : 3}} يعطي 42."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Para cada una, redondead los números y decid más o menos cuánto saldrá. Después colocad la coma sin volver a hacer la cuenta.",
+          "va": "Per a cada un, arrodoniu els nombres i digueu més o menys quant eixirà. Després col·loqueu la coma sense tornar a fer el compte.",
+          "en": "For each one, round the numbers and say roughly what should come out. Then place the comma without redoing the calculation.",
+          "fr": "Pour chacun, arrondissez les nombres et dites à peu près le résultat. Puis placez la virgule sans refaire le calcul.",
+          "ar": "لكل عملية، قرّبوا الأعداد وقولوا كم سيكون الناتج تقريبًا. ثم ضعوا الفاصلة دون إعادة الحساب."
+        }
+      },
+      {
+        "pictograma": "manos",
+        "texto": {
+          "es": "Ahora cambiad: quien juega inventa dos cuentas con la coma perdida y las esconde bajo el pañuelo para retar a la persona adulta.",
+          "va": "Ara canvieu: qui juga inventa dos comptes amb la coma perduda i els amaga davall del mocador per a reptar la persona adulta.",
+          "en": "Now swap: the player invents two calculations with a lost comma and hides them under the tissue to challenge the adult.",
+          "fr": "Changez de rôle : la personne qui joue invente deux calculs à virgule perdue et les cache sous le mouchoir pour défier l'adulte.",
+          "ar": "والآن تبادلوا الأدوار: يبتكر من يلعب عمليتين بفاصلة ضائعة ويخفيهما تحت المنديل ليتحدّى الشخص البالغ."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "¿En cuál ha costado más decidir? ¿Qué pista os ha servido: el tamaño, la última cifra o las dos cosas?",
+          "va": "En quin ha costat més decidir? Quina pista vos ha servit: la grandària, l'última xifra o les dos coses?",
+          "en": "Which was hardest to decide? Which clue helped: the size, the last digit, or both?",
+          "fr": "Pour lequel a-t-il été le plus difficile de décider ? Quel indice a aidé : la taille, le dernier chiffre ou les deux ?",
+          "ar": "أي عملية كان القرار فيها أصعب؟ وما العلامة التي ساعدتكم: المقدار أم الرقم الأخير أم الاثنان؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Empezad solo con decimales multiplicados por un número natural.",
+      "va": "Comenceu només amb decimals multiplicats per un nombre natural.",
+      "en": "Start only with decimals multiplied by a whole number.",
+      "fr": "Commencez avec des nombres décimaux multipliés par un entier seulement.",
+      "ar": "ابدؤوا بضرب أعداد عشرية في أعداد طبيعية فقط."
+    },
+    "masDificil": {
+      "es": "Añadid una cuenta con los dos factores menores que 1, como {{0,4 × 0,8}}, que sin la coma da 32.",
+      "va": "Afegiu un compte en què els dos factors siguen menors que 1, com {{0,4 × 0,8}}, que sense la coma dona 32.",
+      "en": "Add one where both factors are less than 1, such as {{0,4 × 0,8}}, which gives 32 without the comma.",
+      "fr": "Ajoutez un calcul où les deux facteurs sont inférieurs à 1, comme {{0,4 × 0,8}}, qui donne 32 sans la virgule.",
+      "ar": "أضيفوا عملية يكون فيها العاملان أصغر من 1، مثل {{0,4 × 0,8}} التي تعطي 32 دون الفاصلة."
+    },
+    "paraQueSirve": {
+      "es": "Estimar antes de calcular ayuda a ver a tiempo una coma mal puesta, algo muy útil al pagar, medir o seguir una receta.",
+      "va": "Estimar abans de calcular ajuda a vore a temps una coma mal posada, molt útil en pagar, mesurar o seguir una recepta.",
+      "en": "Estimating before calculating helps them spot a misplaced comma in time, very useful when paying, measuring or following a recipe.",
+      "fr": "Estimer avant de calculer aide à repérer à temps une virgule mal placée, très utile pour payer, mesurer ou suivre une recette.",
+      "ar": "التقدير قبل الحساب يساعد على اكتشاف فاصلة في غير موضعها في الوقت المناسب، وهو مفيد عند الدفع والقياس واتباع وصفة."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Aitana quiere 3 camisetas de 9,95 € cada una. ¿Cuánto cuestan? Antes de calcular, di si le bastan 30 €.",
+        "va": "Aitana vol 3 samarretes de 9,95 € cada una. Quant costen? Abans de calcular, digues si en té prou amb 30 €.",
+        "en": "Aitana wants 3 T-shirts at 9,95 € each. How much do they cost? Before working it out, say whether 30 € is enough.",
+        "fr": "Aitana veut 3 tee-shirts à 9,95 € pièce. Combien coûtent-ils ? Avant de calculer, dis si 30 € suffisent.",
+        "ar": "تريد أيتانا 3 قمصان بسعر 9,95 € للواحد. كم ثمنها؟ قبل الحساب، لنقل هل تكفي 30 €."
+      },
+      "pista": {
+        "es": "9,95 € está muy cerca de 10 €. Calcula con 10 y quita lo que has puesto de más.",
+        "va": "9,95 € està molt prop de 10 €. Calcula amb 10 i lleva el que has posat de més.",
+        "en": "9,95 € is very close to 10 €. Work it out with 10 and take off the extra.",
+        "fr": "9,95 € est très proche de 10 €. Calcule avec 10 et enlève ce que tu as mis en trop.",
+        "ar": "9,95 € قريب جدًا من 10 €. لنحسب بـ 10 ثم ننزع الزيادة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 × 9,95",
+        "resultado": "29,85",
+        "unidad": "euros",
+        "texto": {
+          "es": "Cuestan 29,85 €: sí le bastan 30 €.",
+          "va": "Costen 29,85 €: sí que en té prou amb 30 €.",
+          "en": "They cost 29,85 €: 30 € is enough.",
+          "fr": "Ils coûtent 29,85 € : 30 € suffisent.",
+          "ar": "ثمنها 29,85 €، إذن تكفي 30 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con precios que acaben en 99 céntimos.",
+        "va": "Inventa'n tu una amb preus que acaben en 99 cèntims.",
+        "en": "Make one up with prices ending in 99 cents.",
+        "fr": "Invente une question avec des prix qui finissent par 99 centimes.",
+        "ar": "لنخترع مسألة بأسعار تنتهي بـ 99 سنتًا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Lucas dice que 4 tablas de 2,05 m, una tras otra, miden 82 m. ¿Cuánto miden en realidad?",
+        "va": "Lucas diu que 4 posts de 2,05 m, una darrere de l'altra, mesuren 82 m. Quant mesuren en realitat?",
+        "en": "Lucas says that 4 planks of 2,05 m, end to end, measure 82 m. How long are they really?",
+        "fr": "Lucas dit que 4 planches de 2,05 m, mises bout à bout, mesurent 82 m. Combien mesurent-elles en réalité ?",
+        "ar": "يقول لوكاس إن 4 ألواح طول كل منها 2,05 م موضوعة طرفًا لطرف يبلغ طولها 82 م. كم طولها في الحقيقة؟"
+      },
+      "pista": {
+        "es": "Redondea cada tabla a 2 m y piensa si 82 puede salir de ahí.",
+        "va": "Arrodonix cada post a 2 m i pensa si 82 pot eixir d'ahí.",
+        "en": "Round each plank to 2 m and think whether 82 could come from that.",
+        "fr": "Arrondis chaque planche à 2 m et demande-toi si 82 peut en sortir.",
+        "ar": "لنقرّب طول كل لوح إلى 2 م ونفكّر هل يمكن أن نحصل على 82."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 × 2,05",
+        "resultado": "8,2",
+        "unidad": "m",
+        "texto": {
+          "es": "Miden 8,2 m: la coma estaba mal puesta.",
+          "va": "Mesuren 8,2 m: la coma estava mal posada.",
+          "en": "They measure 8,2 m: the comma was in the wrong place.",
+          "fr": "Elles mesurent 8,2 m : la virgule était mal placée.",
+          "ar": "طولها 8,2 م: كانت الفاصلة في غير موضعها."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un resultado disparatado y que alguien descubra qué pasa.",
+        "va": "Inventa'n tu un resultat disparatat i que algú descobrisca què passa.",
+        "en": "Make up a wildly wrong result and let someone work out what happened.",
+        "fr": "Invente un résultat extravagant et laisse quelqu'un découvrir ce qui cloche.",
+        "ar": "لنبتكر ناتجًا غريبًا جدًا وندع أحدًا يكتشف ما الخلل."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "En la compra van a la cesta productos de 2,95 €, 4,10 € y 1,98 €. Redondea cada precio al euro y estima el total.",
+        "va": "En la compra van al cistell productes de 2,95 €, 4,10 € i 1,98 €. Arrodonix cada preu a l'euro i estima el total.",
+        "en": "In the shop, items costing 2,95 €, 4,10 € and 1,98 € go into the basket. Round each price to the nearest euro and estimate the total.",
+        "fr": "Aux courses, on met dans le panier des articles à 2,95 €, 4,10 € et 1,98 €. Arrondis chaque prix à l'euro et estime le total.",
+        "ar": "في التسوّق نضع في السلة مشتريات ثمنها 2,95 € و4,10 € و1,98 €. لنقرّب كل ثمن إلى أقرب يورو ونقدّر المجموع."
+      },
+      "pista": {
+        "es": "¿Qué euro entero está más cerca de cada precio?",
+        "va": "Quin euro sencer està més prop de cada preu?",
+        "en": "Which whole euro is nearest to each price?",
+        "fr": "Quel euro entier est le plus proche de chaque prix ?",
+        "ar": "ما أقرب يورو صحيح لكل ثمن؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 + 4 + 2",
+        "resultado": 9,
+        "unidad": "euros",
+        "texto": {
+          "es": "Unos 9 €. La cuenta exacta da 9,03 €.",
+          "va": "Uns 9 €. El compte exacte dona 9,03 €.",
+          "en": "About 9 €. The exact total is 9,03 €.",
+          "fr": "Environ 9 €. Le calcul exact donne 9,03 €.",
+          "ar": "نحو 9 €، والمجموع الدقيق 9,03 €."
+        }
+      },
+      "inventala": {
+        "es": "Con un tique viejo, tapa el total y estima cuánto era.",
+        "va": "Amb un tiquet vell, tapa el total i estima quant era.",
+        "en": "Take an old receipt, cover the total and estimate it.",
+        "fr": "Prends un vieux ticket, cache le total et estime-le.",
+        "ar": "لنأخذ إيصالًا قديمًا ونغطّي المجموع ونقدّره."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 4,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar: en cada caja hay {{10³}} clips. Si hay {{10²}} cajas, ¿cuántos clips son en total?",
+        "va": "Per a recordar: en cada caixa hi ha {{10³}} clips. Si hi ha {{10²}} caixes, quants clips són en total?",
+        "en": "Let's remember: each box holds {{10³}} paper clips. If there are {{10²}} boxes, how many clips is that altogether?",
+        "fr": "Pour se souvenir : chaque boîte contient {{10³}} trombones. S'il y a {{10²}} boîtes, combien de trombones cela fait-il en tout ?",
+        "ar": "لنتذكّر: في كل علبة {{10³}} مشبك ورق. إذا كان لدينا {{10²}} علبة، فكم مشبكًا في المجموع؟"
+      },
+      "pista": {
+        "es": "Escribe cada potencia como un número con ceros y piensa en los ceros del producto.",
+        "va": "Escriu cada potència com un nombre amb zeros i pensa en els zeros del producte.",
+        "en": "Write each power as a number with zeros and think about the zeros in the product.",
+        "fr": "Écris chaque puissance comme un nombre avec des zéros et pense aux zéros du produit.",
+        "ar": "لنكتب كل قوة على شكل عدد بأصفار ونفكّر في أصفار الناتج."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10³ × 10²",
+        "resultado": 100000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son {{100 000}} clips: {{10⁵}}.",
+          "va": "Són {{100 000}} clips: {{10⁵}}.",
+          "en": "It is {{100 000}} clips: {{10⁵}}.",
+          "fr": "Cela fait {{100 000}} trombones : {{10⁵}}.",
+          "ar": "المجموع {{100 000}} مشبك: {{10⁵}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con cajas de diez, cien o mil.",
+        "va": "Inventa'n tu una amb caixes de deu, cent o mil.",
+        "en": "Make one up with boxes of ten, a hundred or a thousand.",
+        "fr": "Invente une question avec des boîtes de dix, cent ou mille.",
+        "ar": "لنخترع مسألة بعلب فيها عشرة أو مئة أو ألف."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que {{0,8 × 45}} da 360. ¿Cómo sabes que no puede ser sin hacer la cuenta?",
+        "va": "Algú diu que {{0,8 × 45}} dona 360. Com saps que no pot ser sense fer el compte?",
+        "en": "Someone says that {{0,8 × 45}} is 360. How do you know it can't be, without working it out?",
+        "fr": "Quelqu'un dit que {{0,8 × 45}} donne 360. Comment sais-tu que c'est impossible sans faire le calcul ?",
+        "ar": "يقول أحدهم إن {{0,8 × 45}} يساوي 360. كيف نعرف أنه لا يمكن دون إجراء الحساب؟"
+      },
+      "pista": {
+        "es": "Si no arranca, preguntad si {{0,8}} es más o menos que 1 y qué pasaría al multiplicar 45 por 1.",
+        "va": "Si no arranca, pregunteu si {{0,8}} és més o menys que 1 i què passaria en multiplicar 45 per 1.",
+        "en": "If they get stuck, ask whether {{0,8}} is more or less than 1 and what 45 times 1 would be.",
+        "fr": "Si cela bloque, demandez si {{0,8}} est plus ou moins que 1 et ce que donnerait 45 fois 1.",
+        "ar": "إذا صعُبت البداية، اسألوا: هل {{0,8}} أكبر من 1 أم أصغر؟ وماذا يعطي ضرب 45 في 1؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que al multiplicar por menos de 1 el resultado queda por debajo de 45, así que sería 36. Podéis preguntar: «¿Y entre qué números esperas que salga?».",
+          "va": "Val si conta que en multiplicar per menys d'1 el resultat queda per davall de 45, així que seria 36. Podeu preguntar: «I entre quins nombres esperes que isca?».",
+          "en": "It works if they say that multiplying by less than 1 leaves the result below 45, so it would be 36. You can ask: “Between which numbers would you expect it?”.",
+          "fr": "L'idée y est si votre enfant dit qu'en multipliant par moins de 1, le résultat reste sous 45 : ce serait donc 36. Vous pouvez demander : « Entre quels nombres t'attends-tu à le trouver ? ».",
+          "ar": "يكفي أن يقال إن الضرب في أقل من 1 يجعل الناتج أصغر من 45، فيكون 36. ويمكنكم أن تسألوا: «بين أي عددين تتوقعون أن يكون؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "eaf32124faa2"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "eaf32124faa2"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "eaf32124faa2"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "eaf32124faa2"
+      }
+    }
+  }
+}
