@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s37",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 37,
+  "tipo": "tema",
+  "titulo": {
+    "es": "El plano de casa",
+    "va": "El plànol de casa",
+    "en": "The house plan",
+    "fr": "Le plan de la maison",
+    "ar": "مخطط البيت"
+  },
+  "objetivo": {
+    "es": "Esta semana usan dos números para decir dónde está un punto de un plano, se orientan con el norte, el sur, el este y el oeste, y reconocen líneas paralelas y perpendiculares.",
+    "va": "Aquesta setmana usen dos nombres per a dir on està un punt d'un plànol, s'orienten amb el nord, el sud, l'est i l'oest, i reconeixen línies paral·leles (paralelas) i perpendiculars (perpendiculares).",
+    "en": "This week they use two numbers to say where a point is on a plan, find their way with north, south, east and west, and spot parallel (paralelas) and perpendicular (perpendiculares) lines.",
+    "fr": "Cette semaine, on utilise deux nombres pour dire où se trouve un point sur un plan, on s'oriente avec le nord, le sud, l'est et l'ouest, et on reconnaît les droites parallèles (paralelas) et perpendiculaires (perpendiculares).",
+    "ar": "هذا الأسبوع يستعملون عددين لتحديد مكان نقطة على مخطط، ويتوجّهون بالشمال والجنوب والشرق والغرب، ويتعرّفون على الخطوط المتوازية (paralelas) والمتعامدة (perpendiculares)."
+  },
+  "comoAyudar": {
+    "es": "Haced de quien busca y dejad que os guíe. Si hay un lío, preguntad «¿qué número va primero y por qué?».",
+    "va": "Feu de qui busca i deixeu que vos guie. Si hi ha un embolic, pregunteu «quin nombre va primer i per què?».",
+    "en": "Be the seeker and let them guide you. If things get mixed up, ask “Which number comes first, and why?”.",
+    "fr": "Jouez la personne qui cherche et laissez-vous guider. En cas de confusion, demandez « quel nombre vient en premier, et pourquoi ? ».",
+    "ar": "كونوا أنتم الباحثين ودعوهم يوجّهونكم. وإذا اختلطت الأمور، اسألوا: «أي عدد يأتي أولًا ولماذا؟»."
+  },
+  "saberes": [
+    "matematicas.geometria.localizacion",
+    "matematicas.geometria.posiciones-rectas"
+  ],
+  "criterios": [
+    "matematicas.c3.5.1",
+    "matematicas.c3.6.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El tesoro del plano",
+      "va": "El tresor del plànol",
+      "en": "The treasure on the plan",
+      "fr": "Le trésor du plan",
+      "ar": "كنز المخطط"
+    },
+    "material": [
+      {
+        "es": "Papel cuadriculado",
+        "va": "Paper quadriculat",
+        "en": "Squared paper",
+        "fr": "Du papier quadrillé",
+        "ar": "ورق مربعات"
+      },
+      {
+        "es": "Lápiz y regla",
+        "va": "Llapis i regle",
+        "en": "A pencil and a ruler",
+        "fr": "Un crayon et une règle",
+        "ar": "قلم رصاص ومسطرة"
+      }
+    ],
+    "minutos": 14,
+    "pasos": [
+      {
+        "pictograma": "mapa",
+        "texto": {
+          "es": "Dibujad juntos, visto desde arriba, el plano de una habitación: la puerta, la cama, la mesa… Escribid N arriba: será el norte del plano.",
+          "va": "Dibuixeu junts, vist des de dalt, el plànol d'una habitació: la porta, el llit, la taula… Escriviu N a dalt: serà el nord del plànol.",
+          "en": "Together, draw the plan of a room seen from above: the door, the bed, the table… Write N at the top: that is north on the plan.",
+          "fr": "Dessinez ensemble le plan d'une pièce vue d'en haut : la porte, le lit, la table… Écrivez N en haut : ce sera le nord du plan.",
+          "ar": "ارسموا معًا مخطط غرفة كما تُرى من الأعلى: الباب والسرير والطاولة… اكتبوا N في الأعلى: سيكون شمال المخطط."
+        }
+      },
+      {
+        "pictograma": "ejes",
+        "texto": {
+          "es": "Desde la esquina de abajo a la izquierda, trazad dos ejes perpendiculares y numerad las líneas desde 0. Un punto se dice así: primero cuánto a la derecha y después cuánto arriba.",
+          "va": "Des del cantó de baix a l'esquerra, traceu dos eixos perpendiculars i numereu les línies des de 0. Un punt es diu així: primer quant a la dreta i després quant amunt.",
+          "en": "From the bottom left corner, draw two perpendicular axes and number the lines from 0. Name a point like this: first how far right, then how far up.",
+          "fr": "Depuis le coin en bas à gauche, tracez deux axes perpendiculaires et numérotez les lignes à partir de 0. On nomme un point ainsi : d'abord vers la droite, puis vers le haut.",
+          "ar": "من الزاوية السفلى على اليسار، ارسموا محورين متعامدين ورقّموا الخطوط ابتداءً من 0. تُسمّى النقطة هكذا: أولًا كم نحو اليمين، ثم كم نحو الأعلى."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Una persona piensa dónde está el tesoro y lo apunta en secreto. La otra dice dos números; la respuesta es «más al norte», «más al sur», «más al este» o «más al oeste», hasta acertar.",
+          "va": "Una persona pensa on està el tresor i ho apunta en secret. L'altra diu dos nombres; la resposta és «més al nord», «més al sud», «més a l'est» o «més a l'oest», fins a encertar.",
+          "en": "One person decides where the treasure is and writes it down secretly. The other says two numbers; the answer is “further north”, “further south”, “further east” or “further west”, until they find it.",
+          "fr": "Une personne choisit où est le trésor et l'écrit en secret. L'autre dit deux nombres ; on répond « plus au nord », « plus au sud », « plus à l'est » ou « plus à l'ouest », jusqu'à trouver.",
+          "ar": "يختار شخص مكان الكنز ويكتبه سرًّا. يقول الآخر عددين، فيكون الردّ: «أكثر شمالًا» أو «أكثر جنوبًا» أو «أكثر شرقًا» أو «أكثر غربًا»، حتى الوصول إليه."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Cambiad de papeles, y estimad antes en cuántos intentos lo encontraréis. Después buscad en el plano y en la habitación dos líneas paralelas y dos perpendiculares.",
+          "va": "Canvieu de paper, i estimeu abans en quants intents el trobareu. Després busqueu en el plànol i en l'habitació dues línies paral·leles i dues perpendiculars.",
+          "en": "Swap roles, first estimating how many tries it will take to find it. Then find two parallel lines and two perpendicular lines on the plan and in the room.",
+          "fr": "Échangez les rôles, en estimant d'abord en combien d'essais vous le trouverez. Puis cherchez sur le plan et dans la pièce deux droites parallèles et deux perpendiculaires.",
+          "ar": "تبادلوا الأدوار، وقدّروا قبل ذلك بكم محاولة ستجدونه. ثم ابحثوا في المخطط وفي الغرفة عن خطين متوازيين وخطين متعامدين."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad una cuadrícula de 5 × 5 y guiad con «más a la derecha» o «más arriba».",
+      "va": "Useu una quadrícula de 5 × 5 i guieu amb «més a la dreta» o «més amunt».",
+      "en": "Use a 5 × 5 grid and guide with “further right” or “further up”.",
+      "fr": "Prenez un quadrillage de 5 × 5 et guidez avec « plus à droite » ou « plus haut ».",
+      "ar": "استعملوا شبكة 5 × 5 ووجّهوا بعبارة «أكثر نحو اليمين» أو «أكثر نحو الأعلى»."
+    },
+    "masDificil": {
+      "es": "Dibujad un camino desde la puerta hasta el tesoro y dictad los puntos donde gira, sin enseñar el dibujo.",
+      "va": "Dibuixeu un camí des de la porta fins al tresor i dicteu els punts on gira, sense ensenyar el dibuix.",
+      "en": "Draw a path from the door to the treasure and dictate the points where it turns, without showing the drawing.",
+      "fr": "Tracez un chemin de la porte au trésor et dictez les points où il tourne, sans montrer le dessin.",
+      "ar": "ارسموا طريقًا من الباب إلى الكنز وأملوا النقاط التي ينعطف عندها دون إظهار الرسم."
+    },
+    "paraQueSirve": {
+      "es": "Los mapas y muchos juegos usan parejas de números: las coordenadas. Acordar qué va primero permite que otra persona encuentre el mismo sitio.",
+      "va": "Els mapes i molts jocs usen parelles de nombres: les coordenades (coordenadas). Acordar què va primer permet que una altra persona trobe el mateix lloc.",
+      "en": "Maps and many games use pairs of numbers: coordinates (coordenadas). Agreeing on which comes first lets someone else find the same place.",
+      "fr": "Les cartes et beaucoup de jeux utilisent des paires de nombres : les coordonnées (coordenadas). Se mettre d'accord sur l'ordre permet à une autre personne de trouver le même endroit.",
+      "ar": "تستعمل الخرائط وكثير من الألعاب أزواجًا من الأعداد: الإحداثيات (coordenadas). والاتفاق على أيهما يأتي أولًا يتيح لشخص آخر أن يجد المكان نفسه."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "En un plano, la cama está en el punto {{(2, 5)}} y la mesa en el punto {{(7, 5)}}. ¿Cuántos cuadritos hay de una a otra en línea recta?",
+        "va": "En un plànol, el llit està en el punt {{(2, 5)}} i la taula en el punt {{(7, 5)}}. Quants quadrets hi ha d'un a l'altra en línia recta?",
+        "en": "On a plan, the bed is at point {{(2, 5)}} and the table at point {{(7, 5)}}. How many squares apart are they in a straight line?",
+        "fr": "Sur un plan, le lit est au point {{(2, 5)}} et la table au point {{(7, 5)}}. Combien de carreaux les séparent en ligne droite ?",
+        "ar": "على مخطط، السرير عند النقطة {{(2, 5)}} والطاولة عند النقطة {{(7, 5)}}. كم مربعًا بينهما في خط مستقيم؟"
+      },
+      "pista": {
+        "es": "Mira qué número cambia y cuál se queda igual. ¿En qué dirección te moverías?",
+        "va": "Mira quin nombre canvia i quin es queda igual. Cap a on et mouries?",
+        "en": "Look at which number changes and which stays the same. Which way would you move?",
+        "fr": "Regarde quel nombre change et lequel reste le même. Dans quelle direction te déplacerais-tu ?",
+        "ar": "لننظر أي عدد يتغيّر وأي عدد يبقى كما هو. في أي اتجاه نتحرّك؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "7 - 2",
+        "resultado": 5,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 5 cuadritos.",
+          "va": "Hi ha 5 quadrets.",
+          "en": "They are 5 squares apart.",
+          "fr": "Il y a 5 carreaux.",
+          "ar": "بينهما 5 مربعات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú dos puntos que estén uno justo encima del otro y pregunta la distancia.",
+        "va": "Inventa tu dos punts que estiguen un just damunt de l'altre i pregunta la distància.",
+        "en": "Make up two points where one is right above the other and ask the distance.",
+        "fr": "Invente deux points placés l'un juste au-dessus de l'autre et demande la distance.",
+        "ar": "لنخترع نقطتين إحداهما فوق الأخرى مباشرة ونسأل عن المسافة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "En un plano con el norte arriba, Tariq está en {{(3, 1)}}. Avanza 4 cuadritos al este y 2 al norte. ¿En qué punto queda?",
+        "va": "En un plànol amb el nord a dalt, Tariq està en {{(3, 1)}}. Avança 4 quadrets a l'est i 2 al nord. En quin punt queda?",
+        "en": "On a plan with north at the top, Tariq is at {{(3, 1)}}. He moves 4 squares east and 2 north. Which point is he at now?",
+        "fr": "Sur un plan avec le nord en haut, Tariq est au point {{(3, 1)}}. Il avance de 4 carreaux vers l'est et de 2 vers le nord. Où arrive-t-il ?",
+        "ar": "على مخطط شماله في الأعلى، يقف طارق عند {{(3, 1)}}. يتقدّم 4 مربعات شرقًا ومربعين شمالًا. عند أي نقطة يصير؟"
+      },
+      "pista": {
+        "es": "El este es hacia la derecha. ¿Cuál de los dos números cambia al ir al este? ¿Y al ir al norte?",
+        "va": "L'est és cap a la dreta. Quin dels dos nombres canvia en anar a l'est? I en anar al nord?",
+        "en": "East is to the right. Which of the two numbers changes when you go east? And when you go north?",
+        "fr": "L'est est vers la droite. Lequel des deux nombres change quand on va vers l'est ? Et vers le nord ?",
+        "ar": "الشرق نحو اليمين. أي العددين يتغيّر عند الذهاب شرقًا؟ وعند الذهاب شمالًا؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Queda en {{(7, 3)}}: el primer número crece 4 y el segundo, 2. Si los cambia de orden, dibujad los dos puntos y comparad.",
+          "va": "Queda en {{(7, 3)}}: el primer nombre creix 4 i el segon, 2. Si els canvia d'orde, dibuixeu els dos punts i compareu.",
+          "en": "He is at {{(7, 3)}}: the first number goes up by 4 and the second by 2. If they swap the order, draw both points and compare.",
+          "fr": "Il arrive en {{(7, 3)}} : le premier nombre augmente de 4 et le second de 2. Si l'ordre est inversé, dessinez les deux points et comparez.",
+          "ar": "يصير عند {{(7, 3)}}: يزيد العدد الأول 4 والثاني 2. وإذا عُكس الترتيب، ارسموا النقطتين وقارنوا."
+        }
+      },
+      "inventala": {
+        "es": "Elige un punto de salida y dicta un recorrido con norte, sur, este y oeste.",
+        "va": "Tria un punt d'eixida i dicta un recorregut amb nord, sud, est i oest.",
+        "en": "Choose a starting point and dictate a route using north, south, east and west.",
+        "fr": "Choisis un point de départ et dicte un parcours avec nord, sud, est et ouest.",
+        "ar": "لنختر نقطة انطلاق ونملي مسارًا بالشمال والجنوب والشرق والغرب."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "En un plano, un lado de un parque va en línea recta de {{(1, 1)}} a {{(6, 1)}}. Cada cuadrito son 10 m. ¿Cuántos metros mide ese lado?",
+        "va": "En un plànol, un costat d'un parc va en línia recta de {{(1, 1)}} a {{(6, 1)}}. Cada quadret són 10 m. Quants metres fa eixe costat?",
+        "en": "On a plan, one side of a park goes in a straight line from {{(1, 1)}} to {{(6, 1)}}. Each square is 10 m. How many metres long is that side?",
+        "fr": "Sur un plan, un côté d'un parc va en ligne droite de {{(1, 1)}} à {{(6, 1)}}. Chaque carreau vaut 10 m. Combien de mètres mesure ce côté ?",
+        "ar": "على مخطط، يمتد ضلع حديقة في خط مستقيم من {{(1, 1)}} إلى {{(6, 1)}}. كل مربع يمثّل 10 أمتار. كم مترًا طول هذا الضلع؟"
+      },
+      "pista": {
+        "es": "Cuenta primero los cuadritos entre los dos puntos. Después piensa cuánto vale cada uno.",
+        "va": "Compta primer els quadrets entre els dos punts. Després pensa quant val cada un.",
+        "en": "First count the squares between the two points. Then think how much each one is worth.",
+        "fr": "Compte d'abord les carreaux entre les deux points. Pense ensuite à ce que vaut chacun.",
+        "ar": "لنعدّ أولًا المربعات بين النقطتين. ثم نفكّر كم يساوي كل واحد."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(6 - 1) × 10",
+        "resultado": 50,
+        "unidad": "m",
+        "texto": {
+          "es": "Mide 50 m.",
+          "va": "Fa 50 m.",
+          "en": "It is 50 m long.",
+          "fr": "Il mesure 50 m.",
+          "ar": "طوله 50 مترًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un campo en el plano y pregunta cuánto mide uno de sus lados.",
+        "va": "Inventa tu un camp en el plànol i pregunta quant fa un dels seus costats.",
+        "en": "Make up a field on the plan and ask how long one of its sides is.",
+        "fr": "Invente un terrain sur le plan et demande la longueur d'un de ses côtés.",
+        "ar": "لنخترع ملعبًا على المخطط ونسأل عن طول أحد أضلاعه."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 30,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: un rectángulo de papel mide 8 cm de largo y 6 cm de ancho. Lo cortas por la diagonal. ¿Qué área tiene cada triángulo?",
+        "va": "Per a recordar: un rectangle de paper fa 8 cm de llarg i 6 cm d'ample. El talles per la diagonal. Quina àrea té cada triangle?",
+        "en": "Let's remember: a paper rectangle is 8 cm long and 6 cm wide. You cut it along the diagonal. What is the area of each triangle?",
+        "fr": "Pour se souvenir : un rectangle de papier mesure 8 cm de long et 6 cm de large. Tu le coupes selon la diagonale. Quelle est l'aire de chaque triangle ?",
+        "ar": "لنتذكّر: مستطيل من ورق طوله 8 سم وعرضه 6 سم. نقصّه على طول قطره. ما مساحة كل مثلث؟"
+      },
+      "pista": {
+        "es": "¿Son iguales los dos triángulos? Piensa primero en el área del rectángulo entero.",
+        "va": "Són iguals els dos triangles? Pensa primer en l'àrea del rectangle sencer.",
+        "en": "Are the two triangles the same? Think about the area of the whole rectangle first.",
+        "fr": "Les deux triangles sont-ils pareils ? Pense d'abord à l'aire du rectangle entier.",
+        "ar": "هل المثلثان متطابقان؟ لنفكّر أولًا في مساحة المستطيل كاملًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "8 × 6 : 2",
+        "resultado": 24,
+        "unidad": "cm2",
+        "texto": {
+          "es": "Cada triángulo tiene 24 cm².",
+          "va": "Cada triangle té 24 cm².",
+          "en": "Each triangle has an area of 24 cm².",
+          "fr": "Chaque triangle a une aire de 24 cm².",
+          "ar": "مساحة كل مثلث 24 سم²."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otro rectángulo cortado por la mitad.",
+        "va": "Inventa'n tu una amb un altre rectangle tallat per la meitat.",
+        "en": "Make one up with another rectangle cut in half.",
+        "fr": "Invente une question avec un autre rectangle coupé en deux.",
+        "ar": "لنخترع مسألة بمستطيل آخر مقصوص إلى نصفين."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿En qué se diferencian dos líneas paralelas de dos perpendiculares? Busca un ejemplo de cada una en casa y convénceme.",
+        "va": "En què es diferencien dues línies paral·leles de dues perpendiculars? Busca un exemple de cada una a casa i convenç-me.",
+        "en": "What is the difference between two parallel lines and two perpendicular lines? Find an example of each at home and convince me.",
+        "fr": "Quelle différence y a-t-il entre deux droites parallèles et deux droites perpendiculaires ? Trouve un exemple de chacune à la maison et convaincs-moi.",
+        "ar": "ما الفرق بين خطين متوازيين وخطين متعامدين؟ ابحثوا عن مثال لكل منهما في البيت وأقنعوني."
+      },
+      "pista": {
+        "es": "Si duda, probad con dos lápices sobre la mesa: ¿se cruzarían si fueran larguísimos?, ¿cómo es el ángulo que forman?",
+        "va": "Si dubta, proveu amb dos llapis sobre la taula: es creuarien si foren llarguíssims?, com és l'angle que formen?",
+        "en": "If in doubt, try with two pencils on the table: would they cross if they were very long? What angle do they make?",
+        "fr": "En cas d'hésitation, essayez avec deux crayons sur la table : se croiseraient-ils s'ils étaient très longs ? Quel angle forment-ils ?",
+        "ar": "عند التردّد، جرّبوا بقلمين على الطاولة: هل يتقاطعان لو كانا طويلين جدًا؟ وما الزاوية التي يصنعانها؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Las paralelas van siempre a la misma distancia y no se cruzan; las perpendiculares se cruzan formando ángulos rectos. Podéis preguntar: «¿Cómo comprobarías que ese ángulo es recto?».",
+          "va": "Les paral·leles van sempre a la mateixa distància i no es creuen; les perpendiculars es creuen formant angles rectes. Podeu preguntar: «Com comprovaries que eixe angle és recte?».",
+          "en": "Parallel lines stay the same distance apart and never cross; perpendicular lines cross making right angles. You can ask: “How would you check that this angle is a right angle?”.",
+          "fr": "Les parallèles restent toujours à la même distance et ne se croisent pas ; les perpendiculaires se croisent en formant des angles droits. Vous pouvez demander : « Comment vérifierais-tu que cet angle est droit ? ».",
+          "ar": "الخطان المتوازيان يبقيان على المسافة نفسها ولا يتقاطعان، والمتعامدان يتقاطعان ويصنعان زوايا قائمة. ويمكنكم أن تسألوا: «كيف تتأكدون من أن هذه الزاوية قائمة؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "2f6bc54c8d39"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "2f6bc54c8d39"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "2f6bc54c8d39"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "2f6bc54c8d39"
+      }
+    }
+  }
+}

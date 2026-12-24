@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s41",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 41,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Juegos para pensar",
+    "va": "Jocs per a pensar",
+    "en": "Games to make you think",
+    "fr": "Des jeux pour réfléchir",
+    "ar": "ألعاب للتفكير"
+  },
+  "objetivo": {
+    "es": "Esta semana juegan a un juego de dos montones sin azar, prueban primero con casos pequeños y explican cómo se puede ganar: una estrategia.",
+    "va": "Aquesta setmana juguen a un joc de dos munts sense atzar, comencen per casos menuts i expliquen com es pot guanyar: una estratègia (estrategia).",
+    "en": "This week they play a two-pile game with no chance involved, start with small cases and explain how it can be won: a strategy (estrategia).",
+    "fr": "Cette semaine, on joue à un jeu à deux tas sans hasard, on commence par de petits cas et on explique comment gagner : une stratégie (estrategia).",
+    "ar": "هذا الأسبوع يلعبون لعبة كومتين لا صدفة فيها، ويبدؤون بالحالات الصغيرة، ويشرحون كيف يمكن الفوز: استراتيجية (estrategia)."
+  },
+  "comoAyudar": {
+    "es": "Perder es parte del descubrimiento. Si se enfada, proponed probar con montones muy pequeños y preguntad «¿qué has visto?».",
+    "va": "Perdre és part del descobriment. Si s'enfada, proposeu jugar amb munts molt menuts i pregunteu «què has vist?».",
+    "en": "Losing is part of finding out. If they get cross, suggest trying very small piles and ask “What did you notice?”.",
+    "fr": "Perdre fait partie de la découverte. En cas de colère, proposez de très petits tas et demandez « qu'as-tu remarqué ? ».",
+    "ar": "الخسارة جزء من الاكتشاف. وعند الانزعاج، اقترحوا التجربة بكومتين صغيرتين جدًا واسألوا: «ماذا لاحظتم؟»."
+  },
+  "saberes": [
+    "matematicas.computacional.juegos-estrategia",
+    "matematicas.probabilidad.emociones"
+  ],
+  "criterios": [
+    "matematicas.c3.4.4",
+    "matematicas.c3.6.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Los dos montones",
+      "va": "Els dos munts",
+      "en": "The two piles",
+      "fr": "Les deux tas",
+      "ar": "الكومتان"
+    },
+    "material": [
+      {
+        "es": "20 palillos o legumbres",
+        "va": "20 escuradents o llegums",
+        "en": "20 toothpicks or dried beans",
+        "fr": "20 cure-dents ou légumes secs",
+        "ar": "20 عود أسنان أو حبة بقول"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "palillos",
+        "texto": {
+          "es": "Haced un montón de 5 y otro de 8. Por turnos, quitad los que queráis, al menos uno, de un solo montón. Gana quien coge el último. Jugad tres partidas.",
+          "va": "Feu un munt de 5 i un altre de 8. Per torns, lleveu-ne els que vulgueu, almenys un, d'un sol munt. Guanya qui agafa l'últim. Feu tres partides.",
+          "en": "Make one pile of 5 and another of 8. Take turns removing as many as you like, at least one, from just one pile. Whoever takes the last one wins. Play three games.",
+          "fr": "Faites un tas de 5 et un de 8. Chacun son tour, retirez-en autant que vous voulez, au moins un, d'un seul tas. La personne qui prend le dernier gagne. Jouez trois parties.",
+          "ar": "اعملوا كومة من 5 وأخرى من 8. بالتناوب، انزعوا ما شئتم، واحدًا على الأقل، من كومة واحدة فقط. يفوز من يأخذ الأخير. العبوا ثلاث جولات."
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Jugad con montones muy pequeños: 1 y 1, 2 y 1, 2 y 2. Apuntad en cada caso si gana quien empieza o la otra persona.",
+          "va": "Jugueu amb munts molt menuts: 1 i 1, 2 i 1, 2 i 2. Apunteu en cada cas si guanya qui comença o l'altra persona.",
+          "en": "Play with very small piles: 1 and 1, 2 and 1, 2 and 2. For each, note whether the starter or the other person wins.",
+          "fr": "Jouez avec de très petits tas : 1 et 1, 2 et 1, 2 et 2. Notez à chaque fois qui gagne, la personne qui commence ou l'autre.",
+          "ar": "العبوا بكومتين صغيرتين جدًا: 1 و1، ثم 2 و1، ثم 2 و2. سجّلوا في كل حالة من يفوز: من يبدأ أم الآخر."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Buscad el patrón: ¿en qué situación conviene dejar los montones? Explicad la estrategia. Antes de jugar con 6 y 9, decid quién puede ganar y después comprobadlo.",
+          "va": "Busqueu el patró (patrón): en quina situació convé deixar els munts? Expliqueu l'estratègia. Abans de jugar amb 6 i 9, digueu qui pot guanyar i després comproveu-ho.",
+          "en": "Look for the pattern (patrón): how is it best to leave the piles? Explain the strategy. Before playing with 6 and 9, say who can win, then check it.",
+          "fr": "Cherchez le motif (patrón) : dans quel état vaut-il mieux laisser les tas ? Expliquez la stratégie. Avant de jouer avec 6 et 9, dites qui peut gagner, puis vérifiez.",
+          "ar": "ابحثوا عن النمط (patrón): على أي حال يحسُن أن نترك الكومتين؟ اشرحوا الاستراتيجية. وقبل اللعب بـ 6 و9، قولوا من يستطيع الفوز ثم تحقّقوا."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad con montones de 2 y 3.",
+      "va": "Jugueu amb munts de 2 i 3.",
+      "en": "Play with piles of 2 and 3.",
+      "fr": "Jouez avec des tas de 2 et 3.",
+      "ar": "العبوا بكومتين من 2 و3."
+    },
+    "masDificil": {
+      "es": "Jugad con tres montones de 1, 2 y 3. ¿Quién puede ganar siempre, quien empieza o la otra persona?",
+      "va": "Jugueu amb tres munts de 1, 2 i 3. Qui pot guanyar sempre, qui comença o l'altra persona?",
+      "en": "Play with three piles of 1, 2 and 3. Who can always win, the starter or the other person?",
+      "fr": "Jouez avec trois tas de 1, 2 et 3. Qui peut toujours gagner, la personne qui commence ou l'autre ?",
+      "ar": "العبوا بثلاث أكوام من 1 و2 و3. من يستطيع الفوز دائمًا: من يبدأ أم الآخر؟"
+    },
+    "paraQueSirve": {
+      "es": "Probar casos pequeños para encontrar una regla es una forma muy potente de pensar. Aquí se puede explicar por qué funciona.",
+      "va": "Estudiar casos menuts per a trobar una regla és una manera molt potent de pensar. Ací es pot explicar per què funciona.",
+      "en": "Trying small cases to find a rule is a very powerful way of thinking. Here you can explain why it works.",
+      "fr": "Essayer de petits cas pour trouver une règle est une façon très puissante de réfléchir. Ici, on peut expliquer pourquoi elle marche.",
+      "ar": "تجربة الحالات الصغيرة للعثور على قاعدة طريقة قوية في التفكير. وهنا يمكن شرح سبب نجاحها."
+    },
+    "aviso": {
+      "es": "Los palillos pinchan y las legumbres son pequeñas: guardadlos lejos de hermanos o hermanas pequeños.",
+      "va": "Els escuradents punxen i els llegums són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "Toothpicks are sharp and beans are small: keep them away from younger brothers and sisters.",
+      "fr": "Les cure-dents piquent et les légumes secs sont petits : gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "أعواد الأسنان حادّة وحبات البقول صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Hay un montón de 7 palillos y otro de 4, y te toca. ¿Cuántos quitarías del montón grande para ir ganando?",
+        "va": "Hi ha un munt de 7 escuradents i un altre de 4, i et toca. Quants en llevaries del munt gran per a anar guanyant?",
+        "en": "There is a pile of 7 toothpicks and one of 4, and it is your turn. How many would you take from the big pile to get ahead?",
+        "fr": "Il y a un tas de 7 cure-dents et un de 4, et c'est à toi. Combien en retirerais-tu du grand tas pour prendre l'avantage ?",
+        "ar": "هناك كومة من 7 أعواد وأخرى من 4، والدور دوركم. كم عودًا تنزعون من الكومة الكبيرة لتكونوا في موقع الفوز؟"
+      },
+      "pista": {
+        "es": "Acuérdate de lo que pasaba con 2 y 2. ¿Cómo quieres dejar los montones?",
+        "va": "Recorda què passava amb 2 i 2. Com vols deixar els munts?",
+        "en": "Remember what happened with 2 and 2. How do you want to leave the piles?",
+        "fr": "Rappelle-toi ce qui se passait avec 2 et 2. Comment veux-tu laisser les tas ?",
+        "ar": "لنتذكّر ما حدث مع 2 و2. على أي حال تريدون ترك الكومتين؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "7 - 4",
+        "resultado": 3,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Quitas 3 y quedan 4 y 4.",
+          "va": "En lleves 3 i queden 4 i 4.",
+          "en": "Take 3, leaving 4 and 4.",
+          "fr": "Tu en retires 3 : il reste 4 et 4.",
+          "ar": "ننزع 3 فتبقى 4 و4."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú otra situación con montones distintos y pregunta qué hacer.",
+        "va": "Inventa tu una altra situació amb munts diferents i pregunta què fer.",
+        "en": "Make up another position with unequal piles and ask what to do.",
+        "fr": "Invente une autre situation avec des tas différents et demande quoi faire.",
+        "ar": "لنخترع وضعًا آخر بكومتين مختلفتين ونسأل ماذا نفعل."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Los dos montones tienen 5. La otra persona quita 2 de uno. Tú quieres volver a igualarlos: ¿cuántos quedarán en cada uno?",
+        "va": "Els dos munts tenen 5. L'altra persona en lleva 2 d'un. Tu vols tornar a igualar-los: quants en quedaran en cada un?",
+        "en": "Both piles have 5. The other person takes 2 from one. You want to make them equal again: how many will be left in each?",
+        "fr": "Il y en a 5 dans chaque tas. L'autre personne en retire 2 d'un tas. Tu veux les égaliser à nouveau : combien en restera-t-il dans chacun ?",
+        "ar": "في كل من الكومتين 5. ينزع الشخص الآخر 2 من إحداهما. تريدون جعلهما متساويتين من جديد: كم سيبقى في كل منهما؟"
+      },
+      "pista": {
+        "es": "Mira cuántos le quedan al montón que ha tocado. ¿Qué haces con el otro?",
+        "va": "Mira quants en queden en el munt que ha tocat. Què fas amb l'altre?",
+        "en": "Look at how many are left in the pile they touched. What do you do with the other one?",
+        "fr": "Regarde combien il en reste dans le tas touché. Que fais-tu avec l'autre ?",
+        "ar": "لننظر كم بقي في الكومة التي أُخذ منها. ماذا نفعل بالأخرى؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 - 2",
+        "resultado": 3,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Quedan 3 y 3: quitas 2 del otro.",
+          "va": "Queden 3 i 3: en lleves 2 de l'altre.",
+          "en": "3 and 3 are left: you take 2 from the other pile.",
+          "fr": "Il reste 3 et 3 : tu en retires 2 de l'autre tas.",
+          "ar": "يبقى 3 و3: تنزعون 2 من الأخرى."
+        }
+      },
+      "inventala": {
+        "es": "Sigue la partida imaginaria desde ahí y explica cada turno.",
+        "va": "Continua la partida imaginària des d'ahí i explica cada torn.",
+        "en": "Carry on the imaginary game from there and explain each turn.",
+        "fr": "Continue la partie imaginaire à partir de là et explique chaque tour.",
+        "ar": "لنتابع الجولة في الخيال من هنا ونشرح كل دور."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Quedan dos montones de 1 palillo cada uno y te toca. ¿Puedes ganar? ¿Por qué?",
+        "va": "Queden dos munts d'1 escuradents cada un i et toca. Pots guanyar? Per què?",
+        "en": "There are two piles with 1 toothpick each and it is your turn. Can you win? Why?",
+        "fr": "Il reste deux tas d'1 cure-dent chacun et c'est à toi. Peux-tu gagner ? Pourquoi ?",
+        "ar": "بقيت كومتان في كل منهما عود واحد والدور دوركم. هل يمكنكم الفوز؟ ولماذا؟"
+      },
+      "pista": {
+        "es": "¿Qué puedes hacer en tu turno? Mira lo que le queda después a la otra persona.",
+        "va": "Què pots fer en el teu torn? Mira el que li queda després a l'altra persona.",
+        "en": "What can you do on your turn? Look at what is left for the other person afterwards.",
+        "fr": "Que peux-tu faire à ton tour ? Regarde ce qui reste ensuite à l'autre personne.",
+        "ar": "ماذا يمكنكم أن تفعلوا في دوركم؟ انظروا ماذا يبقى بعده للشخص الآخر."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No: solo puedes coger uno y la otra persona coge el último. Si duda, representadlo con dos palillos.",
+          "va": "No: només pots agafar-ne un i l'altra persona agafa l'últim. Si dubta, representeu-ho amb dos escuradents.",
+          "en": "No: you can only take one, and the other person takes the last. If in doubt, act it out with two toothpicks.",
+          "fr": "Non : tu ne peux en prendre qu'un et l'autre personne prend le dernier. En cas d'hésitation, mimez avec deux cure-dents.",
+          "ar": "لا: لا يمكنكم إلا أخذ واحد، فيأخذ الشخص الآخر الأخير. وعند التردّد، مثّلوا ذلك بعودين."
+        }
+      },
+      "inventala": {
+        "es": "Busca otra posición en la que quien tiene el turno no pueda ganar.",
+        "va": "Busca una altra posició en què qui té el torn no puga guanyar.",
+        "en": "Find another position where the player whose turn it is cannot win.",
+        "fr": "Cherche une autre position où la personne qui doit jouer ne peut pas gagner.",
+        "ar": "لنبحث عن وضع آخر لا يستطيع فيه صاحب الدور الفوز."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 28,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: en un triángulo, dos ángulos miden 50 y 60 grados. ¿Cuánto mide el tercero?",
+        "va": "Per a recordar: en un triangle, dos angles fan 50 i 60 graus. Quant fa el tercer?",
+        "en": "Let's remember: in a triangle, two angles measure 50 and 60 degrees. How big is the third one?",
+        "fr": "Pour se souvenir : dans un triangle, deux angles mesurent 50 et 60 degrés. Combien mesure le troisième ?",
+        "ar": "لنتذكّر: في مثلث، قياس زاويتين 50 و60 درجة. ما قياس الثالثة؟"
+      },
+      "pista": {
+        "es": "¿Qué forman las tres esquinas de un triángulo cuando las juntas?",
+        "va": "Què formen els tres cantons (esquinas) d'un triangle quan els ajuntes?",
+        "en": "What do the three corners (esquinas) of a triangle make when you put them together?",
+        "fr": "Que forment les trois coins (esquinas) d'un triangle quand on les réunit ?",
+        "ar": "ماذا تشكّل زوايا (esquinas) المثلث الثلاث عندما نضمّها معًا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "180 - 50 - 60",
+        "resultado": 70,
+        "unidad": "grados",
+        "texto": {
+          "es": "Mide 70 grados.",
+          "va": "Fa 70 graus.",
+          "en": "It is 70 degrees.",
+          "fr": "Il mesure 70 degrés.",
+          "ar": "قياسها 70 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Dibuja un triángulo y di dos ángulos para que alguien averigüe el otro.",
+        "va": "Dibuixa un triangle i digues dos angles perquè algú esbrine l'altre.",
+        "en": "Draw a triangle and give two angles so someone can find the other.",
+        "fr": "Dessine un triangle et donne deux angles pour que quelqu'un trouve l'autre.",
+        "ar": "لنرسم مثلثًا ونذكر زاويتين ليكتشف شخص الثالثة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Explica a alguien que no ha jugado cómo ganar cuando los dos montones son distintos. ¿Por qué funciona hasta el final?",
+        "va": "Explica a algú que no ha jugat com guanyar quan els dos munts són diferents. Per què funciona fins al final?",
+        "en": "Explain to someone who has not played how to win when the two piles are different. Why does it work right to the end?",
+        "fr": "Explique à quelqu'un qui n'a jamais joué comment gagner quand les deux tas sont différents. Pourquoi cela marche-t-il jusqu'au bout ?",
+        "ar": "اشرحوا لشخص لم يلعب من قبل كيف يفوز حين تكون الكومتان مختلفتين. لماذا تنجح الطريقة حتى النهاية؟"
+      },
+      "pista": {
+        "es": "Si le cuesta, pedid que juegue contra vosotros diciendo en voz alta por qué quita cada vez.",
+        "va": "Si li costa, demaneu que jugue contra vosaltres dient en veu alta per què lleva cada vegada.",
+        "en": "If they find it hard, ask them to play you, saying aloud why they remove what they remove each time.",
+        "fr": "Si votre enfant a du mal, demandez-lui de jouer contre vous en disant à voix haute la raison de chaque coup.",
+        "ar": "إذا صعُب الشرح، اطلبوا اللعب معكم مع قول سبب كل سحبة بصوت عالٍ."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "La idea: igualar los montones y, después, copiar en un montón lo que la otra persona haga en el otro. Así siempre os queda respuesta. Vale con otras palabras.",
+          "va": "La idea: igualar els munts i, després, copiar en un munt el que l'altra persona faça en l'altre. Així sempre queda resposta. Val amb altres paraules.",
+          "en": "The idea: make the piles equal, then copy on one pile whatever the other person does on the other. That way there is always a reply. Other wording is fine.",
+          "fr": "L'idée : égaliser les tas, puis recopier sur un tas ce que l'autre fait sur l'autre. Il reste ainsi toujours une réponse. D'autres mots conviennent aussi.",
+          "ar": "الفكرة: نساوي الكومتين، ثم ننسخ في كومة ما يفعله الآخر في الأخرى. بذلك يبقى لدينا دائمًا رد. وتُقبل أي صياغة أخرى."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "d3290788dc92"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "d3290788dc92"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "d3290788dc92"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "d3290788dc92"
+      }
+    }
+  }
+}

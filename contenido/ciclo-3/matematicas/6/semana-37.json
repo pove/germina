@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s37",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 37,
+  "tipo": "tema",
+  "titulo": {
+    "es": "El número que falta",
+    "va": "El nombre que falta",
+    "en": "The missing number",
+    "fr": "Le nombre qui manque",
+    "ar": "العدد الناقص"
+  },
+  "objetivo": {
+    "es": "Esta semana averiguan un número escondido en una igualdad, pensando en una balanza, y le ponen una letra.",
+    "va": "Aquesta setmana esbrinen un nombre amagat en una igualtat, pensant en una balança (balanza), i li posen una lletra.",
+    "en": "This week they work out a hidden number in an equality by thinking of balance scales (balanza), and give it a letter.",
+    "fr": "Cette semaine, on trouve un nombre caché dans une égalité en pensant à une balance (balanza), et on lui donne une lettre.",
+    "ar": "هذا الأسبوع يكتشفون عددًا مخفيًّا في مساواة بالتفكير في ميزان (balanza)، ويسمّونه بحرف."
+  },
+  "comoAyudar": {
+    "es": "Dejad que pruebe sus ideas. Preguntad «¿sigue habiendo lo mismo a los dos lados?» antes de decir nada más.",
+    "va": "Deixeu que experimente les seues idees. Pregunteu «continua havent-hi el mateix als dos costats?» abans de dir res més.",
+    "en": "Let them try out their ideas. Ask “Is there still the same on both sides?” before saying anything else.",
+    "fr": "Laissez votre enfant essayer ses idées. Demandez « y a-t-il toujours la même chose des deux côtés ? » avant de dire autre chose.",
+    "ar": "دعوهم يجرّبون أفكارهم. واسألوا: «هل ما زال في الجانبين المقدار نفسه؟» قبل أن تقولوا شيئًا آخر."
+  },
+  "saberes": [
+    "matematicas.computacional.igualdades",
+    "matematicas.operaciones.igualdad"
+  ],
+  "criterios": [
+    "matematicas.c3.5.3",
+    "matematicas.c3.1.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La balanza de los sobres",
+      "va": "La balança dels sobres",
+      "en": "The envelope balance",
+      "fr": "La balance aux enveloppes",
+      "ar": "ميزان الأظرف"
+    },
+    "material": [
+      {
+        "es": "3 sobres o 3 papeles doblados",
+        "va": "3 sobres o 3 papers doblegats",
+        "en": "3 envelopes or 3 folded sheets",
+        "fr": "3 enveloppes ou 3 feuilles pliées",
+        "ar": "3 أظرف أو 3 أوراق مطوية"
+      },
+      {
+        "es": "50 legumbres",
+        "va": "50 llegums",
+        "en": "50 dried beans",
+        "fr": "50 légumes secs",
+        "ar": "50 حبة بقول"
+      },
+      {
+        "es": "Una hoja con una balanza dibujada",
+        "va": "Un full amb una balança dibuixada",
+        "en": "A sheet with balance scales drawn on it",
+        "fr": "Une feuille avec une balance dessinée",
+        "ar": "ورقة مرسوم عليها ميزان"
+      },
+      {
+        "es": "Lápiz",
+        "va": "Llapis",
+        "en": "A pencil",
+        "fr": "Un crayon",
+        "ar": "قلم رصاص"
+      }
+    ],
+    "minutos": 13,
+    "pasos": [
+      {
+        "pictograma": "sobre",
+        "texto": {
+          "es": "Una persona mete en secreto en cada sobre el mismo número de legumbres, entre 2 y 6. En un plato dibujado van los 3 sobres y hasta 5 sueltas; en el otro, solo sueltas, las mismas en total.",
+          "va": "Una persona fica en secret en cada sobre el mateix nombre de llegums, entre 2 i 6. En un plat dibuixat van els 3 sobres i fins a 5 solts; en l'altre, només solts, els mateixos en total.",
+          "en": "One person secretly puts the same number of beans, from 2 to 6, in each envelope. One drawn pan gets the 3 envelopes and up to 5 loose beans; the other, only loose ones, the same total.",
+          "fr": "Une personne met en secret le même nombre de légumes secs, de 2 à 6, dans chaque enveloppe. Sur un plateau dessiné, les 3 enveloppes et jusqu'à 5 grains ; sur l'autre, seulement des grains, autant en tout.",
+          "ar": "يضع شخص سرًّا في كل ظرف العدد نفسه من الحبات، بين 2 و6. في كفة مرسومة نضع الأظرف الثلاثة وما لا يزيد على 5 حبات منفردة، وفي الأخرى حبات منفردة فقط، بالمجموع نفسه."
+        }
+      },
+      {
+        "pictograma": "balanza",
+        "texto": {
+          "es": "La otra persona averigua cuántas hay en un sobre sin abrirlo. Se puede quitar lo mismo de los dos platos. ¿Qué queda? ¿Cómo se reparte?",
+          "va": "L'altra persona esbrina quants n'hi ha en un sobre sense obrir-lo. Es pot llevar el mateix dels dos plats. Què queda? Com es repartix?",
+          "en": "The other person works out how many are in one envelope without opening it. You may take the same from both pans. What is left? How do you share it out?",
+          "fr": "L'autre personne trouve combien il y en a dans une enveloppe sans l'ouvrir. On peut enlever la même chose des deux plateaux. Que reste-t-il ? Comment le partager ?",
+          "ar": "يكتشف الشخص الآخر كم حبة في الظرف دون فتحه. يمكن أن ننزع المقدار نفسه من الكفتين. ماذا يبقى؟ وكيف نوزّعه؟"
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Poned nombre a lo que no se ve: n es lo que hay en un sobre. Con 3 sobres y 2 sueltas, por ejemplo, ese plato se escribe {{3 × n + 2}}. Abrid un sobre: ¿cuánto vale n? ¿Hay lo mismo en los dos platos? Cambiad de papeles.",
+          "va": "Poseu nom al que no es veu: n és el que hi ha en un sobre. Amb 3 sobres i 2 solts, per exemple, eixe plat s'escriu {{3 × n + 2}}. Obriu un sobre: quant val n? Hi ha el mateix en els dos plats? Canvieu de paper.",
+          "en": "Give a name to what you cannot see: n is what is in one envelope. With 3 envelopes and 2 loose beans, for example, that pan is written {{3 × n + 2}}. Open an envelope: how much is n? Do both pans hold the same? Swap roles.",
+          "fr": "Donnez un nom à ce qu'on ne voit pas : n, c'est ce qu'il y a dans une enveloppe. Avec 3 enveloppes et 2 grains à part, par exemple, ce plateau s'écrit {{3 × n + 2}}. Ouvrez une enveloppe : combien vaut n ? Y a-t-il autant sur les deux plateaux ? Échangez les rôles.",
+          "ar": "سمّوا ما لا يُرى: n هو ما في ظرف واحد. مع 3 أظرف وحبتين منفردتين مثلًا، نكتب ما في هذه الكفة هكذا: {{3 × n + 2}}. افتحوا ظرفًا: كم يساوي n؟ وهل في الكفتين المقدار نفسه؟ ثم تبادلوا الأدوار."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad 2 sobres y ninguna legumbre suelta junto a ellos.",
+      "va": "Useu 2 sobres i cap llegum solt al seu costat.",
+      "en": "Use 2 envelopes with no loose beans beside them.",
+      "fr": "Prenez 2 enveloppes sans aucun grain à côté.",
+      "ar": "استعملوا ظرفين دون أي حبة منفردة بجانبهما."
+    },
+    "masDificil": {
+      "es": "Poned sobres en los dos platos, por ejemplo 2 a un lado y 1 al otro, y contad cómo lo habéis averiguado.",
+      "va": "Poseu sobres en els dos plats, per exemple 2 a un costat i 1 a l'altre, i conteu com ho heu esbrinat.",
+      "en": "Put envelopes on both pans, for example 2 on one side and 1 on the other, and tell how you worked it out.",
+      "fr": "Mettez des enveloppes sur les deux plateaux, par exemple 2 d'un côté et 1 de l'autre, et racontez comment vous avez trouvé.",
+      "ar": "ضعوا أظرفًا في الكفتين، مثلًا 2 في جانب و1 في الآخر، واشرحوا كيف اكتشفتم العدد."
+    },
+    "paraQueSirve": {
+      "es": "Ver el signo igual como una balanza y poner una letra a lo que no se sabe prepara para el álgebra del instituto.",
+      "va": "Veure el signe igual com una balança i posar una lletra al que no se sap prepara per a l'àlgebra de l'institut.",
+      "en": "Seeing the equals sign as balance scales and naming the unknown with a letter gets them ready for algebra at secondary school.",
+      "fr": "Voir le signe égal comme une balance et donner une lettre à l'inconnu prépare à l'algèbre du collège.",
+      "ar": "رؤية علامة المساواة كميزان وتسمية المجهول بحرف تمهّدان للجبر في المرحلة التالية."
+    },
+    "aviso": {
+      "es": "Las legumbres son pequeñas: guardadlas lejos de hermanos o hermanas pequeños.",
+      "va": "Els llegums són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "Dried beans are small: keep them away from younger brothers and sisters.",
+      "fr": "Les légumes secs sont petits : gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "حبات البقول صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "En un plato hay 4 sobres iguales y 3 legumbres; en el otro, 23 legumbres. Los dos tienen la misma cantidad. ¿Cuántas hay en cada sobre?",
+        "va": "En un plat hi ha 4 sobres iguals i 3 llegums; en l'altre, 23 llegums. Els dos tenen la mateixa quantitat. Quants n'hi ha en cada sobre?",
+        "en": "One pan holds 4 identical envelopes and 3 beans; the other holds 23 beans. Both sides have the same amount. How many beans are in each envelope?",
+        "fr": "Sur un plateau, 4 enveloppes identiques et 3 grains ; sur l'autre, 23 grains. Il y a autant des deux côtés. Combien de grains dans chaque enveloppe ?",
+        "ar": "في كفة 4 أظرف متماثلة و3 حبات، وفي الأخرى 23 حبة. في الكفتين المقدار نفسه. كم حبة في كل ظرف؟"
+      },
+      "pista": {
+        "es": "Quita primero las sueltas de los dos lados. ¿Qué queda para los sobres?",
+        "va": "Lleva primer els solts dels dos costats. Què queda per als sobres?",
+        "en": "First take the loose beans away from both sides. What is left for the envelopes?",
+        "fr": "Enlève d'abord les grains à part des deux côtés. Que reste-t-il pour les enveloppes ?",
+        "ar": "لننزع أولًا الحبات المنفردة من الجانبين. ماذا يبقى للأظرف؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(23 - 3) : 4",
+        "resultado": 5,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 5 legumbres en cada sobre.",
+          "va": "Hi ha 5 llegums en cada sobre.",
+          "en": "There are 5 beans in each envelope.",
+          "fr": "Il y a 5 grains dans chaque enveloppe.",
+          "ar": "في كل ظرف 5 حبات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una balanza con sobres y pide a alguien que la resuelva.",
+        "va": "Inventa tu una balança amb sobres i demana a algú que la resolga.",
+        "en": "Make up a balance with envelopes and ask someone to work it out.",
+        "fr": "Invente une balance avec des enveloppes et demande à quelqu'un de trouver.",
+        "ar": "لنخترع ميزانًا بأظرف ونطلب من شخص أن يحلّه."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Pienso un número, lo multiplico por 2 y sumo 7. Me da 31. ¿Qué número he pensado?",
+        "va": "Pense un nombre, el multiplique per 2 i sume 7. Em dona 31. Quin nombre he pensat?",
+        "en": "I think of a number, multiply it by 2 and add 7. I get 31. What number did I think of?",
+        "fr": "Je pense à un nombre, je le multiplie par 2 et j'ajoute 7. J'obtiens 31. À quel nombre ai-je pensé ?",
+        "ar": "فكّرت في عدد، ضربته في 2 وأضفت 7، فحصلت على 31. ما العدد الذي فكّرت فيه؟"
+      },
+      "pista": {
+        "es": "Recorre el camino al revés, empezando por 31. ¿Qué deshace una suma?",
+        "va": "Recorre el camí al revés, començant per 31. Què desfà una suma?",
+        "en": "Go back the other way, starting at 31. What undoes an addition?",
+        "fr": "Fais le chemin à l'envers en partant de 31. Qu'est-ce qui défait une addition ?",
+        "ar": "لنمشِ الطريق بالعكس بدءًا من 31. ما الذي يلغي الجمع؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(31 - 7) : 2",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "El 12: {{2 × 12 + 7 = 31}}.",
+          "va": "El 12: {{2 × 12 + 7 = 31}}.",
+          "en": "It is 12: {{2 × 12 + 7 = 31}}.",
+          "fr": "C'est 12 : {{2 × 12 + 7 = 31}}.",
+          "ar": "العدد 12: {{2 × 12 + 7 = 31}}."
+        }
+      },
+      "inventala": {
+        "es": "Piensa un número, haz dos operaciones y di solo el resultado.",
+        "va": "Pensa un nombre, fes dos operacions i digues només el resultat.",
+        "en": "Think of a number, do two operations and say only the result.",
+        "fr": "Pense à un nombre, fais deux opérations et dis seulement le résultat.",
+        "ar": "لنفكّر في عدد ونجري عليه عمليتين ونقول الناتج فقط."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "{{45 + 38}} es lo mismo que 44 más otro número. ¿Cuál? Intenta saberlo sin hacer la suma entera.",
+        "va": "{{45 + 38}} és el mateix que 44 més un altre nombre. Quin? Intenta saber-ho sense fer la suma sencera.",
+        "en": "{{45 + 38}} is the same as 44 plus another number. Which one? Try to find it without doing the whole addition.",
+        "fr": "{{45 + 38}}, c'est la même chose que 44 plus un autre nombre. Lequel ? Essaie de le trouver sans calculer toute la somme.",
+        "ar": "{{45 + 38}} يساوي 44 زائد عدد آخر. ما هو؟ حاولوا معرفته دون إجراء الجمع كله."
+      },
+      "pista": {
+        "es": "Compara 45 con 44. Si un lado empieza con uno menos, ¿qué le pasa al otro número?",
+        "va": "Compara 45 amb 44. Si un costat comença amb un menys, què li passa a l'altre nombre?",
+        "en": "Compare 45 with 44. If one side starts with one less, what happens to the other number?",
+        "fr": "Compare 45 et 44. Si un côté commence avec un de moins, que devient l'autre nombre ?",
+        "ar": "لنقارن 45 بالعدد 44. إذا بدأ أحد الجانبين بعدد أقل بواحد، فماذا يحدث للعدد الآخر؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "45 + 38 - 44",
+        "resultado": 39,
+        "unidad": "unidades",
+        "texto": {
+          "es": "El 39: uno menos delante, uno más detrás.",
+          "va": "El 39: un menys davant, un més darrere.",
+          "en": "It is 39: one less in front, one more behind.",
+          "fr": "C'est 39 : un de moins devant, un de plus derrière.",
+          "ar": "العدد 39: واحد أقل في الأول وواحد أكثر في الثاني."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una igualdad parecida con números más grandes.",
+        "va": "Inventa tu una igualtat pareguda amb nombres més grans.",
+        "en": "Make up a similar equality with bigger numbers.",
+        "fr": "Invente une égalité du même genre avec de plus grands nombres.",
+        "ar": "لنخترع مساواة مشابهة بأعداد أكبر."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 24,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: una tapa redonda mide 10 cm de diámetro. Más o menos, ¿cuántos centímetros mide su borde?",
+        "va": "Per a recordar: una tapadora redona fa 10 cm de diàmetre (diámetro). Més o menys, quants centímetres fa la seua vora?",
+        "en": "Let's remember: a round lid is 10 cm across, its diameter (diámetro). Roughly how many centimetres long is its edge?",
+        "fr": "Pour se souvenir : un couvercle rond a un diamètre (diámetro) de 10 cm. À peu près, combien de centimètres mesure son bord ?",
+        "ar": "لنتذكّر: غطاء دائري قطره (diámetro) 10 سم. كم سنتيمترًا يبلغ طول محيطه تقريبًا؟"
+      },
+      "pista": {
+        "es": "¿Cuántas veces cabía el diámetro en el borde de un círculo?",
+        "va": "Quantes vegades cabia el diàmetre en la vora d'un cercle?",
+        "en": "How many times did the diameter fit around the edge of a circle?",
+        "fr": "Combien de fois le diamètre tenait-il dans le tour d'un cercle ?",
+        "ar": "كم مرة كان القطر يدخل في محيط الدائرة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 × 3,14",
+        "resultado": "31,4",
+        "unidad": "cm",
+        "texto": {
+          "es": "Unos 31,4 cm, porque {{π ≈ 3,14}}.",
+          "va": "Uns 31,4 cm, perquè {{π ≈ 3,14}}.",
+          "en": "About 31,4 cm, because {{π ≈ 3,14}}.",
+          "fr": "Environ 31,4 cm, car {{π ≈ 3,14}}.",
+          "ar": "نحو 31,4 سم، لأن {{π ≈ 3,14}}."
+        }
+      },
+      "inventala": {
+        "es": "Mide el diámetro de un plato y di cuánto crees que mide su borde.",
+        "va": "Mesura el diàmetre d'un plat i digues quant creus que fa la seua vora.",
+        "en": "Measure across a plate and say how long you think its edge is.",
+        "fr": "Mesure le diamètre d'une assiette et dis combien mesure son bord, à ton avis.",
+        "ar": "لنقِس قطر صحن ونقول كم نظن أن طول محيطه."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien cree que el signo igual quiere decir «aquí va el resultado». ¿Cómo le explicas {{7 + 5 = 9 + 3}}?",
+        "va": "Algú creu que el signe igual vol dir «ací va el resultat». Com li expliques {{7 + 5 = 9 + 3}}?",
+        "en": "Someone thinks the equals sign means “the answer goes here”. How would you explain {{7 + 5 = 9 + 3}} to them?",
+        "fr": "Quelqu'un croit que le signe égal veut dire « ici, on écrit le résultat ». Comment lui expliques-tu {{7 + 5 = 9 + 3}} ?",
+        "ar": "يظن شخص أن علامة المساواة تعني «هنا يُكتب الناتج». كيف تشرحون له {{7 + 5 = 9 + 3}}؟"
+      },
+      "pista": {
+        "es": "Si le cuesta, haced dos montones de legumbres por cada lado y comparad.",
+        "va": "Si li costa, feu dos munts de llegums per cada costat i compareu.",
+        "en": "If they find it hard, make two piles of beans for each side and compare.",
+        "fr": "Si votre enfant a du mal, faites deux tas de grains pour chaque côté et comparez.",
+        "ar": "إذا صعُب الأمر، اعملوا كومتين من الحبات لكل جانب وقارنوا."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que a los dos lados hay lo mismo, 12, como en una balanza. Podéis preguntar: «¿Y se puede escribir {{12 = 7 + 5}}?».",
+          "va": "Val si conta que als dos costats hi ha el mateix, 12, com en una balança. Podeu preguntar: «I es pot escriure {{12 = 7 + 5}}?».",
+          "en": "It works if they say both sides hold the same, 12, as on balance scales. You can ask: “Can you write {{12 = 7 + 5}} too?”.",
+          "fr": "L'idée y est si votre enfant dit qu'il y a la même chose des deux côtés, 12, comme sur une balance. Vous pouvez demander : « Peut-on aussi écrire {{12 = 7 + 5}} ? ».",
+          "ar": "يكفي أن يقال إن في الجانبين المقدار نفسه، 12، كما في الميزان. ويمكنكم أن تسألوا: «وهل يمكن أن نكتب {{12 = 7 + 5}}؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "c5aaf2e6ff32"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "c5aaf2e6ff32"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "c5aaf2e6ff32"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "c5aaf2e6ff32"
+      }
+    }
+  }
+}

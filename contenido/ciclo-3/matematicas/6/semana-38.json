@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s38",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 38,
+  "tipo": "tema",
+  "titulo": {
+    "es": "¿Y la figura número cien?",
+    "va": "I la figura número cent?",
+    "en": "And what about shape number one hundred?",
+    "fr": "Et la figure numéro cent ?",
+    "ar": "وماذا عن الشكل رقم مئة؟"
+  },
+  "objetivo": {
+    "es": "Esta semana miran cómo crece una figura, hacen una tabla y buscan una regla para saltar hasta la número 100, como en una hoja de cálculo.",
+    "va": "Aquesta setmana miren com creix una figura, fan una taula i busquen una regla per a botar fins a la número 100, com en un full de càlcul (hoja de cálculo).",
+    "en": "This week they watch how a shape grows, make a table and look for a rule to jump to number 100, as in a spreadsheet (hoja de cálculo).",
+    "fr": "Cette semaine, on observe comment une figure grandit, on fait un tableau et on cherche une règle pour passer directement à la figure numéro 100, comme dans un tableur (hoja de cálculo).",
+    "ar": "هذا الأسبوع يلاحظون كيف يكبر شكل، ويعملون جدولًا، ويبحثون عن قاعدة للقفز إلى الشكل رقم 100، كما في ورقة الحساب (hoja de cálculo)."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿qué cambia de una figura a la siguiente y qué se queda igual?» y dejad que lo señale con el dedo.",
+    "va": "Pregunteu «què canvia d'una figura a la següent i què es queda igual?» i deixeu que ho assenyale amb el dit.",
+    "en": "Ask “What changes from one shape to the next, and what stays the same?” and let them point to it.",
+    "fr": "Demandez « qu'est-ce qui change d'une figure à la suivante et qu'est-ce qui reste pareil ? » et laissez votre enfant le montrer du doigt.",
+    "ar": "اسألوا: «ما الذي يتغيّر من شكل إلى الذي يليه وما الذي يبقى؟» ودعوهم يشيرون إليه بالإصبع."
+  },
+  "saberes": [
+    "matematicas.computacional.secuencias-numericas",
+    "matematicas.computacional.hojas-calculo"
+  ],
+  "criterios": [
+    "matematicas.c3.2.3",
+    "matematicas.c3.4.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Escaleras de palillos",
+      "va": "Escales d'escuradents",
+      "en": "Toothpick ladders",
+      "fr": "Des échelles de cure-dents",
+      "ar": "سلالم من أعواد الأسنان"
+    },
+    "material": [
+      {
+        "es": "30 palillos",
+        "va": "30 escuradents",
+        "en": "30 toothpicks",
+        "fr": "30 cure-dents",
+        "ar": "30 عود أسنان"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 13,
+    "pasos": [
+      {
+        "pictograma": "palillos",
+        "texto": {
+          "es": "Formad un cuadrado con 4 palillos. Pegad otro a su lado, compartiendo un palillo, y seguid en fila. Apuntad en una tabla cuántos palillos tienen 1, 2, 3 y 4 cuadrados.",
+          "va": "Formeu un quadrat amb 4 escuradents. Apegueu-ne un altre al costat, compartint un escuradents, i continueu en fila. Apunteu en una taula quants n'hi ha amb 1, 2, 3 i 4 quadrats.",
+          "en": "Make a square with 4 toothpicks. Add another beside it, sharing one toothpick, and carry on in a row. Note in a table how many toothpicks 1, 2, 3 and 4 squares use.",
+          "fr": "Formez un carré avec 4 cure-dents. Accolez-en un autre en partageant un cure-dent, puis continuez en ligne. Notez dans un tableau le nombre de cure-dents pour 1, 2, 3 et 4 carrés.",
+          "ar": "كوّنوا مربعًا بأربعة أعواد. ألصقوا بجانبه مربعًا آخر يشترك معه في عود، وتابعوا في صف. سجّلوا في جدول عدد الأعواد في 1 و2 و3 و4 مربعات."
+        }
+      },
+      {
+        "pictograma": "tablero",
+        "texto": {
+          "es": "Antes de construirlos, decid cuántos palillos tendrán 5 y 6 cuadrados. Construidlos y mirad si coincide. ¿Cómo lo habéis sabido?",
+          "va": "Abans de construir-los, digueu quants escuradents tindran 5 i 6 quadrats. Construïu-los i mireu si coincidix. Com ho heu sabut?",
+          "en": "Before building them, say how many toothpicks 5 and 6 squares will use. Build them and see if it matches. How did you know?",
+          "fr": "Avant de les construire, dites combien de cure-dents auront 5 et 6 carrés. Construisez-les et vérifiez. Comment l'avez-vous su ?",
+          "ar": "قبل بنائها، قولوا كم عودًا سيكون في 5 مربعات وفي 6. ابنوها وانظروا هل يتطابق ذلك. كيف عرفتم؟"
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Buscad una regla para saber los palillos de 100 cuadrados sin hacer las 99 filas anteriores. Probadla primero con 4 y con 6.",
+          "va": "Busqueu una regla per a saber els escuradents de 100 quadrats sense fer les 99 files anteriors. Comproveu-la primer amb 4 i amb 6.",
+          "en": "Look for a rule that gives the toothpicks for 100 squares without writing the 99 rows before. Try it first with 4 and 6.",
+          "fr": "Cherchez une règle pour connaître les cure-dents de 100 carrés sans écrire les 99 lignes précédentes. Essayez-la d'abord avec 4 et 6.",
+          "ar": "ابحثوا عن قاعدة تعطي عدد أعواد 100 مربع دون كتابة الأسطر الـ99 السابقة. جرّبوها أولًا مع 4 و6."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced la tabla solo hasta 8 cuadrados y describid con palabras cómo crece.",
+      "va": "Feu la taula només fins a 8 quadrats i descriviu amb paraules com creix.",
+      "en": "Make the table only up to 8 squares and describe in words how it grows.",
+      "fr": "Faites le tableau seulement jusqu'à 8 carrés et décrivez avec des mots comment il grandit.",
+      "ar": "اعملوا الجدول حتى 8 مربعات فقط، وصِفوا بالكلام كيف يزداد."
+    },
+    "masDificil": {
+      "es": "Cambiad a triángulos en fila. ¿Cuál es ahora la regla? Con 201 palillos, ¿cuántos triángulos salen?",
+      "va": "Canvieu a triangles en fila. Quina és ara la regla? Amb 201 escuradents, quants triangles ixen?",
+      "en": "Switch to triangles in a row. What is the rule now? With 201 toothpicks, how many triangles can you make?",
+      "fr": "Passez à des triangles en ligne. Quelle est la règle maintenant ? Avec 201 cure-dents, combien de triangles obtient-on ?",
+      "ar": "انتقلوا إلى مثلثات في صف. ما القاعدة الآن؟ وكم مثلثًا يمكن صنعه بـ 201 عود؟"
+    },
+    "paraQueSirve": {
+      "es": "Una hoja de cálculo repite una regla fila tras fila. Encontrar otra que salte directamente a la fila 100 ahorra mucho trabajo.",
+      "va": "Un full de càlcul repetix una regla fila rere fila. Trobar-ne una altra que bote directament a la fila 100 estalvia molta faena.",
+      "en": "A spreadsheet repeats a rule row after row. Finding another one that jumps straight to row 100 saves a lot of work.",
+      "fr": "Un tableur répète une règle ligne après ligne. En trouver une autre qui saute directement à la ligne 100 évite beaucoup de travail.",
+      "ar": "تكرّر ورقة الحساب قاعدة سطرًا بعد سطر. وإيجاد قاعدة أخرى تقفز مباشرة إلى السطر 100 يوفّر كثيرًا من العمل."
+    },
+    "aviso": {
+      "es": "Los palillos pinchan: usadlos con cuidado y guardadlos lejos de hermanos o hermanas pequeños.",
+      "va": "Els escuradents punxen: useu-los amb compte i guardeu-los lluny de germans o germanes menuts.",
+      "en": "Toothpicks are sharp: use them carefully and keep them away from younger brothers and sisters.",
+      "fr": "Les cure-dents piquent : utilisez-les avec précaution et gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "أعواد الأسنان حادّة: استعملوها بحذر وأبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Con palillos, un cuadrado gasta 4 y cada cuadrado pegado en fila añade 3. ¿Cuántos palillos gastan 10 cuadrados?",
+        "va": "Amb escuradents, un quadrat en gasta 4 i cada quadrat apegat en fila n'afig 3. Quants escuradents gasten 10 quadrats?",
+        "en": "With toothpicks, one square uses 4 and each square added in the row uses 3 more. How many toothpicks do 10 squares use?",
+        "fr": "Avec des cure-dents, un carré en prend 4 et chaque carré ajouté en ligne en prend 3 de plus. Combien de cure-dents faut-il pour 10 carrés ?",
+        "ar": "المربع الواحد يحتاج إلى 4 أعواد، وكل مربع يُلصق به في الصف يضيف 3. كم عودًا تحتاج 10 مربعات؟"
+      },
+      "pista": {
+        "es": "Separa el primer cuadrado de los demás. ¿Cuántos cuadrados quedan por añadir?",
+        "va": "Separa el primer quadrat dels altres. Quants quadrats queden per afegir?",
+        "en": "Separate the first square from the rest. How many squares are still to be added?",
+        "fr": "Sépare le premier carré des autres. Combien de carrés reste-t-il à ajouter ?",
+        "ar": "لنفصل المربع الأول عن الباقي. كم مربعًا بقي لنضيفه؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 + 9 × 3",
+        "resultado": 31,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Gastan 31 palillos.",
+          "va": "Gasten 31 escuradents.",
+          "en": "They use 31 toothpicks.",
+          "fr": "On en utilise 31.",
+          "ar": "تحتاج إلى 31 عودًا."
+        }
+      },
+      "inventala": {
+        "es": "Elige tú un número de cuadrados y pregunta cuántos palillos gastan.",
+        "va": "Tria tu un nombre de quadrats i pregunta quants escuradents gasten.",
+        "en": "Choose a number of squares and ask how many toothpicks they use.",
+        "fr": "Choisis un nombre de carrés et demande combien de cure-dents sont nécessaires.",
+        "ar": "لنختر عددًا من المربعات ونسأل كم عودًا تحتاج."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Se juntan 20 mesas cuadradas en una sola fila. Cabe una silla por cada lado que queda libre. ¿Cuántas sillas caben?",
+        "va": "S'ajunten 20 taules quadrades en una sola fila. Cap una cadira per cada costat que queda lliure. Quantes cadires caben?",
+        "en": "Put 20 square tables together in one row. One chair fits on each side that is left free. How many chairs fit?",
+        "fr": "On aligne 20 tables carrées en une seule rangée. Une chaise tient sur chaque côté resté libre. Combien de chaises peut-on mettre ?",
+        "ar": "نضمّ 20 طاولة مربعة في صف واحد. يتسع كل ضلع حرّ لكرسي واحد. كم كرسيًا يمكن وضعه؟"
+      },
+      "pista": {
+        "es": "Dibuja 3 mesas juntas y cuenta. ¿Qué sillas tiene cada mesa y cuáles solo las de las puntas?",
+        "va": "Dibuixa 3 taules juntes i compta. Quines cadires té cada taula i quines només les de les puntes?",
+        "en": "Draw 3 tables together and count. Which chairs does every table have, and which only the end ones?",
+        "fr": "Dessine 3 tables accolées et compte. Quelles chaises a chaque table, et lesquelles seulement celles des bouts ?",
+        "ar": "لنرسم 3 طاولات متلاصقة ونعدّ. أيّ الكراسي لكل طاولة، وأيّها لطاولتي الطرفين فقط؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "20 × 2 + 2",
+        "resultado": 42,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Caben 42 sillas.",
+          "va": "Caben 42 cadires.",
+          "en": "42 chairs fit.",
+          "fr": "On peut mettre 42 chaises.",
+          "ar": "يمكن وضع 42 كرسيًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú otra fila, con otra forma de mesa, y busca su regla.",
+        "va": "Inventa tu una altra fila, amb una altra forma de taula, i busca la seua regla.",
+        "en": "Make up another row with a different table shape and find its rule.",
+        "fr": "Invente une autre rangée avec une autre forme de table et cherche sa règle.",
+        "ar": "لنخترع صفًا آخر بطاولات من شكل مختلف ونبحث عن قاعدته."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "En una hoja de cálculo, la columna B hace {{A × 5 + 2}} con el número de la columna A. Si en A hay un 12, ¿qué sale en B?",
+        "va": "En un full de càlcul, la columna B fa {{A × 5 + 2}} amb el nombre de la columna A. Si en A hi ha un 12, què ix en B?",
+        "en": "In a spreadsheet, column B does {{A × 5 + 2}} with the number in column A. If A holds 12, what appears in B?",
+        "fr": "Dans un tableur, la colonne B calcule {{A × 5 + 2}} avec le nombre de la colonne A. S'il y a 12 en A, qu'obtient-on en B ?",
+        "ar": "في ورقة حساب، يحسب العمود B العبارة {{A × 5 + 2}} بالعدد الموجود في العمود A. إذا كان في A العدد 12، فماذا يظهر في B؟"
+      },
+      "pista": {
+        "es": "Cambia la letra A por el número. ¿Qué operación se hace primero?",
+        "va": "Canvia la lletra A pel nombre. Quina operació es fa primer?",
+        "en": "Swap the letter A for the number. Which operation is done first?",
+        "fr": "Remplace la lettre A par le nombre. Quelle opération fait-on en premier ?",
+        "ar": "لنعوّض الحرف A بالعدد. أيّ عملية نجريها أولًا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12 × 5 + 2",
+        "resultado": 62,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Sale 62.",
+          "va": "Ix 62.",
+          "en": "It shows 62.",
+          "fr": "On obtient 62.",
+          "ar": "يظهر العدد 62."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una regla para la columna B y haz que alguien la descubra.",
+        "va": "Inventa tu una regla per a la columna B i fes que algú la descobrisca.",
+        "en": "Make up a rule for column B and have someone discover it.",
+        "fr": "Invente une règle pour la colonne B et fais-la découvrir.",
+        "ar": "لنخترع قاعدة للعمود B وندع شخصًا يكتشفها."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 27,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: una caja mide 5 cm de largo, 4 cm de ancho y 3 cm de alto. ¿Cuántos cubos de 1 cm caben dentro?",
+        "va": "Per a recordar: una caixa fa 5 cm de llarg, 4 cm d'ample i 3 cm d'alt. Quants cubs d'1 cm caben dins?",
+        "en": "Let's remember: a box is 5 cm long, 4 cm wide and 3 cm high. How many 1 cm cubes fit inside?",
+        "fr": "Pour se souvenir : une boîte mesure 5 cm de long, 4 cm de large et 3 cm de haut. Combien de cubes de 1 cm y tiennent ?",
+        "ar": "لنتذكّر: علبة طولها 5 سم وعرضها 4 سم وارتفاعها 3 سم. كم مكعبًا ضلعه 1 سم يتسع داخلها؟"
+      },
+      "pista": {
+        "es": "Piensa en una capa del fondo. ¿Cuántas capas iguales entran?",
+        "va": "Pensa en una capa del fons. Quantes capes iguals hi entren?",
+        "en": "Picture one layer at the bottom. How many equal layers go in?",
+        "fr": "Imagine une couche au fond. Combien de couches pareilles peut-on empiler ?",
+        "ar": "لنتخيّل طبقة في القاع. كم طبقة مماثلة تتسع؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 × 4 × 3",
+        "resultado": 60,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Caben 60 cubos: su volumen es de 60 cm³.",
+          "va": "Caben 60 cubs: el seu volum és de 60 cm³.",
+          "en": "60 cubes fit: its volume is 60 cm³.",
+          "fr": "Il y tient 60 cubes : son volume est de 60 cm³.",
+          "ar": "يتسع لها 60 مكعبًا: حجمها 60 سم³."
+        }
+      },
+      "inventala": {
+        "es": "Mide una caja de casa y pregunta cuántos cubos de 1 cm caben.",
+        "va": "Mesura una caixa de casa i pregunta quants cubs d'1 cm caben.",
+        "en": "Measure a box at home and ask how many 1 cm cubes fit.",
+        "fr": "Mesure une boîte de la maison et demande combien de cubes de 1 cm y tiennent.",
+        "ar": "لنقِس علبة في البيت ونسأل كم مكعبًا ضلعه 1 سم يتسع فيها."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "En la fila de cuadrados, ¿por qué cada cuadrado nuevo pide 3 palillos y no 4? Enséñamelo con los palillos.",
+        "va": "En la fila de quadrats, per què cada quadrat nou demana 3 escuradents i no 4? Ensenya-m'ho amb els escuradents.",
+        "en": "In the row of squares, why does each new square take 3 toothpicks and not 4? Show me with the toothpicks.",
+        "fr": "Dans la rangée de carrés, pourquoi chaque nouveau carré demande-t-il 3 cure-dents et non 4 ? Montre-le-moi avec les cure-dents.",
+        "ar": "في صف المربعات، لماذا يحتاج كل مربع جديد إلى 3 أعواد لا 4؟ أرونا ذلك بالأعواد."
+      },
+      "pista": {
+        "es": "Si le cuesta, poned un solo cuadrado y pedid que añada otro, mirando qué lado ya estaba puesto.",
+        "va": "Si li costa, poseu un sol quadrat i demaneu que n'afija un altre, mirant quin costat ja estava posat.",
+        "en": "If they find it hard, lay down one square and ask them to add another, noticing which side is already there.",
+        "fr": "Si votre enfant a du mal, posez un seul carré et demandez-lui d'en ajouter un autre, en regardant quel côté est déjà là.",
+        "ar": "إذا صعُب الأمر، ضعوا مربعًا واحدًا واطلبوا إضافة آخر مع ملاحظة الضلع الموجود سلفًا."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si señala que un lado se comparte con el cuadrado anterior. Podéis preguntar: «¿Y por qué el primero sí necesita 4?».",
+          "va": "Val si assenyala que un costat es compartix amb el quadrat anterior. Podeu preguntar: «I per què el primer sí que en necessita 4?».",
+          "en": "It works if they point out that one side is shared with the square before. You can ask: “So why does the first one need 4?”.",
+          "fr": "L'idée y est si votre enfant montre qu'un côté est partagé avec le carré d'avant. Vous pouvez demander : « Et pourquoi le premier en demande-t-il 4 ? ».",
+          "ar": "يكفي أن يُشار إلى أن أحد الأضلاع مشترك مع المربع السابق. ويمكنكم أن تسألوا: «ولماذا يحتاج المربع الأول إلى 4؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "a620e3462c83"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "a620e3462c83"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "a620e3462c83"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "a620e3462c83"
+      }
+    }
+  }
+}

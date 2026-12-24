@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s36",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 36,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Bajo cero",
+    "va": "Sota zero",
+    "en": "Below zero",
+    "fr": "En dessous de zéro",
+    "ar": "تحت الصفر"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren los números que están por debajo de cero, en el termómetro y en los sótanos, y aprenden a compararlos y ordenarlos sobre una recta.",
+    "va": "Aquesta setmana descobrixen els nombres que estan sota zero (bajo cero), en el termòmetre i en els soterranis, i aprenen a comparar-los i ordenar-los sobre una recta.",
+    "en": "This week they discover the numbers below zero (bajo cero), on the thermometer and in basements, and learn to compare and order them on a line.",
+    "fr": "Cette semaine, on découvre les nombres en dessous de zéro (bajo cero), sur le thermomètre et dans les sous-sols, et on apprend à les comparer et à les ranger sur une droite.",
+    "ar": "هذا الأسبوع يكتشفون الأعداد التي تحت الصفر (bajo cero)، في ميزان الحرارة وفي الطوابق السفلية، ويتعلّمون مقارنتها وترتيبها على خط."
+  },
+  "comoAyudar": {
+    "es": "Cuando compare dos números, preguntad «¿cuál queda más abajo?» y dejad que lo señale con el dedo en la recta.",
+    "va": "Quan compare dos nombres, pregunteu «quin queda més avall?» i deixeu que l'assenyale amb el dit en la recta.",
+    "en": "When they compare two numbers, ask “Which one is lower down?” and let them point to it on the line.",
+    "fr": "Quand votre enfant compare deux nombres, demandez « lequel est le plus bas ? » et laissez-le montrer du doigt sur la droite.",
+    "ar": "عند مقارنة عددين، اسألوا: «أيهما أسفل؟» ودعوهم يشيرون إليه بالإصبع على الخط."
+  },
+  "saberes": [
+    "matematicas.numeros.negativos",
+    "matematicas.numeros.usos-sociales"
+  ],
+  "criterios": [
+    "matematicas.c3.5.1",
+    "matematicas.c3.7.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El ascensor de papel",
+      "va": "L'ascensor de paper",
+      "en": "The paper lift",
+      "fr": "L'ascenseur en papier",
+      "ar": "المصعد الورقي"
+    },
+    "material": [
+      {
+        "es": "Una tira de papel larga",
+        "va": "Una tira de paper llarga",
+        "en": "A long strip of paper",
+        "fr": "Une longue bande de papier",
+        "ar": "شريط ورق طويل"
+      },
+      {
+        "es": "Lápiz",
+        "va": "Llapis",
+        "en": "A pencil",
+        "fr": "Un crayon",
+        "ar": "قلم رصاص"
+      },
+      {
+        "es": "Un dado y una moneda",
+        "va": "Un dau i una moneda",
+        "en": "A die and a coin",
+        "fr": "Un dé et une pièce",
+        "ar": "حجر نرد وقطعة نقدية"
+      },
+      {
+        "es": "Un tapón por persona",
+        "va": "Un tap per persona",
+        "en": "A bottle cap for each person",
+        "fr": "Un bouchon par personne",
+        "ar": "غطاء قنينة لكل شخص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "tira",
+        "texto": {
+          "es": "Dibujad en la tira, de abajo arriba, las plantas desde {{−5}} hasta {{5}}. El 0 es la planta baja. Poned todos los tapones en el 0.",
+          "va": "Dibuixeu en la tira, de baix a dalt, les plantes des de {{−5}} fins a {{5}}. El 0 és la planta baixa. Poseu tots els taps en el 0.",
+          "en": "On the strip, draw the floors from {{−5}} to {{5}}, from bottom to top. 0 is the ground floor. Put all the caps on 0.",
+          "fr": "Sur la bande, dessinez les étages de {{−5}} à {{5}}, de bas en haut. Le 0 est le rez-de-chaussée. Posez tous les bouchons sur le 0.",
+          "ar": "ارسموا على الشريط الطوابق من {{−5}} إلى {{5}}، من الأسفل إلى الأعلى. الصفر 0 هو الطابق الأرضي. ضعوا كل الأغطية على 0."
+        }
+      },
+      {
+        "pictograma": "ascensor",
+        "texto": {
+          "es": "Por turnos, tirad la moneda (cara, subís; cruz, bajáis) y el dado. Decid a qué planta creéis que llegaréis y después moved el tapón. Si se acaba la tira, os quedáis en el extremo.",
+          "va": "Per torns, tireu la moneda (cara, pugeu; creu, baixeu) i el dau. Digueu a quina planta creieu que arribareu i després moveu el tap. Si s'acaba la tira, vos quedeu en l'extrem.",
+          "en": "Take turns tossing the coin (heads, go up; tails, go down) and rolling the die. Say which floor you think you will reach, then move your cap. If the strip runs out, stay at the end.",
+          "fr": "Chacun son tour, lancez la pièce (face, on monte ; pile, on descend) et le dé. Dites à quel étage vous pensez arriver, puis déplacez le bouchon. Si la bande s'arrête, restez à l'extrémité.",
+          "ar": "بالتناوب، ارموا القطعة النقدية (وجه: نصعد، كتابة: ننزل) وحجر النرد. قولوا إلى أي طابق تظنون أنكم ستصلون، ثم حرّكوا الغطاء. وإذا انتهى الشريط، ابقوا عند طرفه."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Después de cada vuelta, decid quién está más abajo y quién más arriba. Entre dos plantas bajo cero, ¿cómo sabéis cuál está más abajo?",
+          "va": "Després de cada volta, digueu qui està més avall i qui més amunt. Entre dues plantes sota zero, com sabeu quina està més avall?",
+          "en": "After each round, say who is lowest and who is highest. With two floors below zero, how do you know which is lower?",
+          "fr": "Après chaque tour, dites qui est le plus bas et qui est le plus haut. Entre deux étages en dessous de zéro, comment savez-vous lequel est le plus bas ?",
+          "ar": "بعد كل دورة، قولوا من هو في أسفل طابق ومن هو في أعلى طابق. وبين طابقين تحت الصفر، كيف تعرفون أيهما أسفل؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad una tira desde {{−3}} hasta {{3}} y moved el tapón contando cada planta en voz alta.",
+      "va": "Useu una tira des de {{−3}} fins a {{3}} i moveu el tap comptant cada planta en veu alta.",
+      "en": "Use a strip from {{−3}} to {{3}} and move the cap counting each floor out loud.",
+      "fr": "Prenez une bande de {{−3}} à {{3}} et déplacez le bouchon en comptant chaque étage à voix haute.",
+      "ar": "استعملوا شريطًا من {{−3}} إلى {{3}} وحرّكوا الغطاء مع عدّ كل طابق بصوت عالٍ."
+    },
+    "masDificil": {
+      "es": "Antes de empezar, elegid una planta bajo cero. Tras cinco turnos gana quien esté más cerca de ella.",
+      "va": "Abans de començar, trieu una planta sota zero. Després de cinc torns guanya qui estiga més a prop d'ella.",
+      "en": "Before starting, choose a floor below zero. After five turns, whoever is closest to it wins.",
+      "fr": "Avant de commencer, choisissez un étage en dessous de zéro. Après cinq tours, la personne la plus proche gagne.",
+      "ar": "قبل البدء، اختاروا طابقًا تحت الصفر. بعد خمسة أدوار يفوز الأقرب إليه."
+    },
+    "paraQueSirve": {
+      "es": "Ver los números en una recta ayuda a entender que {{−4}} está por debajo de {{−1}}, aunque 4 sea mayor que 1.",
+      "va": "Veure els nombres en una recta ajuda a entendre que {{−4}} està per davall de {{−1}}, encara que 4 siga major que 1.",
+      "en": "Seeing the numbers on a line helps to understand that {{−4}} is below {{−1}}, even though 4 is greater than 1.",
+      "fr": "Voir les nombres sur une droite aide à comprendre que {{−4}} est en dessous de {{−1}}, même si 4 est plus grand que 1.",
+      "ar": "رؤية الأعداد على خط تساعد على فهم أن {{−4}} يقع تحت {{−1}}، مع أن 4 أكبر من 1."
+    },
+    "aviso": {
+      "es": "Los tapones son pequeños: guardadlos lejos de hermanos o hermanas pequeños.",
+      "va": "Els taps són menuts: guardeu-los lluny de germans o germanes menuts.",
+      "en": "Bottle caps are small: keep them away from younger brothers and sisters.",
+      "fr": "Les bouchons sont petits : gardez-les loin des petits frères et des petites sœurs.",
+      "ar": "الأغطية صغيرة: أبعدوها عن الإخوة والأخوات الصغار."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Una mañana de invierno hacía {{−4}} grados en un pueblo. En otro hacía más frío, pero sin llegar a {{−7}} grados. ¿Qué temperaturas podía hacer allí, sin usar decimales?",
+        "va": "Un matí d'hivern feia {{−4}} graus en un poble. En un altre feia més fred, però sense arribar a {{−7}} graus. Quines temperatures podia fer allí, sense usar decimals?",
+        "en": "One winter morning it was {{−4}} degrees in one village. In another it was colder, but it did not get down to {{−7}} degrees. What could the temperature there be, without using decimals?",
+        "fr": "Un matin d'hiver, il faisait {{−4}} degrés dans un village. Dans un autre, il faisait plus froid, mais sans descendre jusqu'à {{−7}} degrés. Quelles températures pouvait-il y faire, sans utiliser de décimaux ?",
+        "ar": "في صباح شتوي كانت الحرارة {{−4}} درجات في قرية. وفي قرية أخرى كان البرد أشد، لكن الحرارة لم تنزل حتى {{−7}} درجات. كم يمكن أن تكون الحرارة هناك، دون أعداد عشرية؟"
+      },
+      "pista": {
+        "es": "Dibuja un termómetro con el 0 arriba y marca las dos temperaturas. ¿Hacia dónde hace más frío?",
+        "va": "Dibuixa un termòmetre amb el 0 a dalt i marca les dues temperatures. Cap a on fa més fred?",
+        "en": "Draw a thermometer with 0 at the top and mark both temperatures. Which way does it get colder?",
+        "fr": "Dessine un thermomètre avec le 0 en haut et marque les deux températures. De quel côté fait-il plus froid ?",
+        "ar": "لنرسم ميزان حرارة والصفر 0 في أعلاه ونضع علامة على الدرجتين. في أي اتجاه يشتد البرد؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Podía hacer {{−5}} o {{−6}} grados, que están entre {{−7}} y {{−4}}. Si dice {{−3}}, preguntad si eso es más frío o menos frío que {{−4}}.",
+          "va": "Podia fer {{−5}} o {{−6}} graus, que estan entre {{−7}} i {{−4}}. Si diu {{−3}}, pregunteu si això és més fred o menys fred que {{−4}}.",
+          "en": "It could be {{−5}} or {{−6}} degrees, which are between {{−7}} and {{−4}}. If they say {{−3}}, ask whether that is colder or less cold than {{−4}}.",
+          "fr": "Il pouvait faire {{−5}} ou {{−6}} degrés, qui sont entre {{−7}} et {{−4}}. Si votre enfant dit {{−3}}, demandez si c'est plus froid ou moins froid que {{−4}}.",
+          "ar": "يمكن أن تكون {{−5}} أو {{−6}} درجات، فهما بين {{−7}} و{{−4}}. وإذا كان الجواب {{−3}}، اسألوا: هل هذا أبرد من {{−4}} أم أقل بردًا؟"
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otras dos temperaturas bajo cero y pregunta qué puede haber entre ellas.",
+        "va": "Inventa'n tu una amb unes altres dues temperatures sota zero i pregunta què pot haver-hi entre elles.",
+        "en": "Make one up with two other temperatures below zero and ask what can come between them.",
+        "fr": "Invente une question avec deux autres températures en dessous de zéro et demande ce qu'il peut y avoir entre elles.",
+        "ar": "لنخترع مسألة بدرجتي حرارة أخريين تحت الصفر ونسأل ماذا يمكن أن يكون بينهما."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Youssef deja el coche con su abuela en la planta {{−2}} de un aparcamiento y suben 5 plantas en ascensor. ¿A qué planta llegan?",
+        "va": "Youssef deixa el cotxe amb la seua iaia en la planta {{−2}} d'un aparcament i pugen 5 plantes en ascensor. A quina planta arriben?",
+        "en": "Youssef and his grandma leave the car on floor {{−2}} of a car park and go up 5 floors in the lift. Which floor do they reach?",
+        "fr": "Youssef et sa grand-mère laissent la voiture à l'étage {{−2}} d'un parking et montent de 5 étages en ascenseur. À quel étage arrivent-ils ?",
+        "ar": "يترك يوسف وجدته السيارة في الطابق {{−2}} من موقف السيارات ويصعدان 5 طوابق بالمصعد. إلى أي طابق يصلان؟"
+      },
+      "pista": {
+        "es": "Dibuja las plantas en vertical y sube de una en una. Fíjate en cuándo pasas por el 0.",
+        "va": "Dibuixa les plantes en vertical i puja d'una en una. Fixa't quan passes pel 0.",
+        "en": "Draw the floors one above another and go up one at a time. Notice when you pass 0.",
+        "fr": "Dessine les étages les uns au-dessus des autres et monte un par un. Repère quand tu passes par le 0.",
+        "ar": "لنرسم الطوابق بعضها فوق بعض ونصعد طابقًا طابقًا. لننتبه متى نمرّ بالصفر 0."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 - 2",
+        "resultado": 3,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Llegan a la planta 3.",
+          "va": "Arriben a la planta 3.",
+          "en": "They reach floor 3.",
+          "fr": "Ils arrivent à l'étage 3.",
+          "ar": "يصلان إلى الطابق 3."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un viaje en ascensor que empiece arriba y acabe en un sótano.",
+        "va": "Inventa'n tu un viatge en ascensor que comence a dalt i acabe en un soterrani.",
+        "en": "Make up a lift ride that starts upstairs and ends in a basement.",
+        "fr": "Invente un trajet en ascenseur qui commence en haut et finit au sous-sol.",
+        "ar": "لنخترع رحلة بالمصعد تبدأ من الأعلى وتنتهي في طابق سفلي."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Ordena de la más fría a la más cálida estas temperaturas: {{3}}, {{−7}}, {{0}} y {{−1}} grados.",
+        "va": "Ordena de la més freda a la més càlida aquestes temperatures: {{3}}, {{−7}}, {{0}} i {{−1}} graus.",
+        "en": "Order these temperatures from coldest to warmest: {{3}}, {{−7}}, {{0}} and {{−1}} degrees.",
+        "fr": "Range ces températures de la plus froide à la plus chaude : {{3}}, {{−7}}, {{0}} et {{−1}} degrés.",
+        "ar": "لنرتّب درجات الحرارة هذه من الأبرد إلى الأدفأ: {{3}} و{{−7}} و{{0}} و{{−1}}."
+      },
+      "pista": {
+        "es": "Colócalas en una recta. La que está más lejos del 0 por debajo, ¿es la más fría o la más cálida?",
+        "va": "Col·loca-les en una recta. La que està més lluny del 0 per davall, és la més freda o la més càlida?",
+        "en": "Place them on a line. Is the one furthest below 0 the coldest or the warmest?",
+        "fr": "Place-les sur une droite. Celle qui est la plus loin en dessous de 0 est-elle la plus froide ou la plus chaude ?",
+        "ar": "لنضعها على خط. التي هي أبعد تحت الصفر، هل هي الأبرد أم الأدفأ؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "De la más fría a la más cálida: {{−7}}, {{−1}}, {{0}} y {{3}}. Si duda con {{−7}} y {{−1}}, preguntad cuál está más abajo en el termómetro.",
+          "va": "De la més freda a la més càlida: {{−7}}, {{−1}}, {{0}} i {{3}}. Si dubta amb {{−7}} i {{−1}}, pregunteu quin està més avall en el termòmetre.",
+          "en": "From coldest to warmest: {{−7}}, {{−1}}, {{0}} and {{3}}. If {{−7}} and {{−1}} cause doubts, ask which is lower on the thermometer.",
+          "fr": "De la plus froide à la plus chaude : {{−7}}, {{−1}}, {{0}} et {{3}}. En cas d'hésitation entre {{−7}} et {{−1}}, demandez lequel est le plus bas sur le thermomètre.",
+          "ar": "من الأبرد إلى الأدفأ: {{−7}} و{{−1}} و{{0}} و{{3}}. وعند التردّد بين {{−7}} و{{−1}}، اسألوا أيهما أسفل في ميزان الحرارة."
+        }
+      },
+      "inventala": {
+        "es": "Elige cuatro temperaturas, con dos bajo cero, y pide a alguien que las ordene.",
+        "va": "Tria quatre temperatures, amb dues sota zero, i demana a algú que les ordene.",
+        "en": "Choose four temperatures, two of them below zero, and ask someone to order them.",
+        "fr": "Choisis quatre températures, dont deux en dessous de zéro, et demande à quelqu'un de les ranger.",
+        "ar": "لنختر أربع درجات حرارة، اثنتان منها تحت الصفر، ونطلب من شخص أن يرتّبها."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 25,
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para recordar: de casa a la biblioteca Iria camina 1 km y 250 m. ¿Cuántos metros camina entre la ida y la vuelta?",
+        "va": "Per a recordar: de casa a la biblioteca Iria camina 1 km i 250 m. Quants metres camina entre l'anada i la tornada?",
+        "en": "Let's remember: Iria walks 1 km and 250 m from home to the library. How many metres does she walk there and back?",
+        "fr": "Pour se souvenir : de la maison à la bibliothèque, Iria marche 1 km et 250 m. Combien de mètres marche-t-elle à l'aller et au retour ?",
+        "ar": "لنتذكّر: تمشي إيريا من البيت إلى المكتبة 1 كيلومتر و250 مترًا. كم مترًا تمشي في الذهاب والإياب معًا؟"
+      },
+      "pista": {
+        "es": "¿Cuántos metros tiene 1 km? Pasa primero la ida entera a metros.",
+        "va": "Quants metres té 1 km? Passa primer l'anada sencera a metres.",
+        "en": "How many metres are there in 1 km? First turn the whole way there into metres.",
+        "fr": "Combien de mètres y a-t-il dans 1 km ? Convertis d'abord tout l'aller en mètres.",
+        "ar": "كم مترًا في الكيلومتر الواحد؟ لنحوّل أولًا طريق الذهاب كله إلى أمتار."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(1000 + 250) × 2",
+        "resultado": 2500,
+        "unidad": "m",
+        "texto": {
+          "es": "Camina 2500 m, es decir, 2,5 km.",
+          "va": "Camina 2500 m, és a dir, 2,5 km.",
+          "en": "She walks 2500 m, that is, 2,5 km.",
+          "fr": "Elle marche 2500 m, soit 2,5 km.",
+          "ar": "تمشي 2500 متر، أي 2,5 كيلومتر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un camino que hagáis en casa: ida y vuelta.",
+        "va": "Inventa'n tu una amb un camí que feu vosaltres: anada i tornada.",
+        "en": "Make one up about a walk you do: there and back.",
+        "fr": "Invente une question avec un trajet que vous faites : aller et retour.",
+        "ar": "لنخترع مسألة عن طريق نمشيه: ذهابًا وإيابًا."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué {{−8}} grados es más frío que {{−2}} grados, si 8 es mayor que 2? Explícamelo.",
+        "va": "Per què {{−8}} graus és més fred que {{−2}} graus, si 8 és major que 2? Explica-m'ho.",
+        "en": "Why is {{−8}} degrees colder than {{−2}} degrees, if 8 is greater than 2? Explain it to me.",
+        "fr": "Pourquoi {{−8}} degrés est-il plus froid que {{−2}} degrés, alors que 8 est plus grand que 2 ? Explique-le-moi.",
+        "ar": "لماذا الحرارة {{−8}} أبرد من الحرارة {{−2}}، مع أن 8 أكبر من 2؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si le cuesta arrancar, dibujad juntos un termómetro y preguntad qué significa estar cada vez más abajo.",
+        "va": "Si li costa arrancar, dibuixeu junts un termòmetre i pregunteu què significa estar cada vegada més avall.",
+        "en": "If they find it hard to start, draw a thermometer together and ask what it means to be lower and lower.",
+        "fr": "Si votre enfant a du mal à démarrer, dessinez ensemble un thermomètre et demandez ce que veut dire être de plus en plus bas.",
+        "ar": "إذا صعُبت البداية، ارسموا معًا ميزان حرارة واسألوا ماذا يعني أن ننزل أكثر فأكثر."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale cualquier idea que diga que {{−8}} está más abajo, a 8 grados bajo cero, y {{−2}} solo a 2. Podéis preguntar: «¿Cuál está más cerca del calor?».",
+          "va": "Val qualsevol idea que diga que {{−8}} està més avall, a 8 graus sota zero, i {{−2}} només a 2. Podeu preguntar: «Quin està més prop de la calor?».",
+          "en": "Any idea that says {{−8}} is lower, 8 degrees below zero, and {{−2}} only 2 degrees, works. You can ask: “Which one is closer to warm weather?”.",
+          "fr": "Toute idée qui dit que {{−8}} est plus bas, à 8 degrés en dessous de zéro, et {{−2}} à 2 seulement, convient. Vous pouvez demander : « Lequel est plus près de la chaleur ? ».",
+          "ar": "تكفي أي فكرة تقول إن {{−8}} أسفل، أي 8 درجات تحت الصفر، أما {{−2}} فدرجتان فقط. ويمكنكم أن تسألوا: «أيهما أقرب إلى الدفء؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "3c8c69af0040"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "3c8c69af0040"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "3c8c69af0040"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "3c8c69af0040"
+      }
+    }
+  }
+}
