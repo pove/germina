@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s25",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 25,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Del kilómetro al milímetro",
+    "va": "Del quilòmetre al mil·límetre",
+    "en": "From kilometres to millimetres",
+    "fr": "Du kilomètre au millimètre",
+    "ar": "من الكيلومتر إلى المليمتر"
+  },
+  "objetivo": {
+    "es": "Esta semana eligen la unidad que conviene para cada longitud, la estiman antes de medir y pasan de kilómetros a metros, centímetros y milímetros.",
+    "va": "Aquesta setmana trien la unitat que convé per a cada longitud, l'estimen abans de mesurar i passen de quilòmetres a metres, centímetres i mil·límetres.",
+    "en": "This week they choose the right unit for each length (longitud), estimate it before measuring and change between kilometres (kilómetro), metres, centimetres and millimetres (milímetro).",
+    "fr": "Cette semaine, on choisit l'unité qui convient à chaque longueur (longitud), on l'estime avant de mesurer et on passe des kilomètres (kilómetro) aux mètres, centimètres et millimètres (milímetro).",
+    "ar": "هذا الأسبوع يختارون الوحدة المناسبة لكل طول (longitud)، ويقدّرونه قبل قياسه، وينتقلون بين الكيلومتر (kilómetro) والمتر والسنتيمتر والمليمتر (milímetro)."
+  },
+  "comoAyudar": {
+    "es": "Cuando diga una medida, preguntad «¿metros, centímetros o kilómetros?, ¿tiene sentido?» y buscad algo de casa o de la calle para compararla.",
+    "va": "Quan diga una mesura, pregunteu «metres, centímetres o quilòmetres?, té sentit?» i busqueu alguna cosa de casa o del carrer per a comparar-la.",
+    "en": "When they give a measurement, ask “Metres, centimetres or kilometres? Does that make sense?” and find something at home or in the street to compare it with.",
+    "fr": "Quand votre enfant donne une mesure, demandez « des mètres, des centimètres ou des kilomètres ? Est-ce que c'est logique ? » et trouvez à la maison ou dans la rue quelque chose pour comparer.",
+    "ar": "حين يذكرون قياسًا، اسألوا: «أمتار أم سنتيمترات أم كيلومترات؟ وهل هذا معقول؟» وابحثوا في البيت أو في الشارع عن شيء للمقارنة."
+  },
+  "saberes": [
+    "matematicas.medida.unidades",
+    "matematicas.medida.instrumentos",
+    "matematicas.medida.magnitudes"
+  ],
+  "criterios": [
+    "matematicas.c3.5.2",
+    "matematicas.c3.2.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Un kilómetro a pasos",
+      "va": "Un quilòmetre a passos",
+      "en": "A kilometre in steps",
+      "fr": "Un kilomètre en pas",
+      "ar": "كيلومتر بالخطوات"
+    },
+    "material": [
+      {
+        "es": "Una cinta métrica",
+        "va": "Una cinta mètrica",
+        "en": "A measuring tape",
+        "fr": "Un mètre ruban",
+        "ar": "شريط قياس"
+      },
+      {
+        "es": "Dos objetos para marcar la salida y la llegada",
+        "va": "Dos objectes per a marcar l'eixida i l'arribada",
+        "en": "Two objects to mark the start and the finish",
+        "fr": "Deux objets pour marquer le départ et l'arrivée",
+        "ar": "غرضان لتحديد نقطة البداية ونقطة الوصول"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "huellas",
+        "texto": {
+          "es": "Marcad una salida, dad diez pasos normales y marcad dónde llegáis. Antes de medir, cada persona dice cuántos metros cree que hay.",
+          "va": "Marqueu una eixida, feu deu passos normals i marqueu on arribeu. Abans de mesurar, cada persona diu quants metres creu que hi ha.",
+          "en": "Mark a starting point, take ten normal steps and mark where you end up. Before measuring, each person says how many metres they think it is.",
+          "fr": "Marquez un départ, faites dix pas normaux et marquez l'arrivée. Avant de mesurer, chaque personne dit combien de mètres il y a, à son avis.",
+          "ar": "حدّدوا نقطة بداية، وامشوا عشر خطوات عادية، وحدّدوا أين وصلتم. قبل القياس، يقول كل شخص كم مترًا يظن أنها."
+        }
+      },
+      {
+        "pictograma": "cinta",
+        "texto": {
+          "es": "Medid la distancia con la cinta métrica y redondeadla a metros enteros. Por ejemplo, 5 m.",
+          "va": "Mesureu la distància amb la cinta mètrica i arrodoniu-la a metres sencers. Per exemple, 5 m.",
+          "en": "Measure the distance with the tape and round it to whole metres. For example, 5 m.",
+          "fr": "Mesurez la distance avec le mètre ruban et arrondissez-la au mètre. Par exemple, 5 m.",
+          "ar": "قيسوا المسافة بشريط القياس وقرّبوها إلى أقرب متر كامل. مثلًا: 5 م."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "¿Cuántos pasos hacen falta para 1 km, que son 1000 m? Con 5 m cada diez pasos: {{1000 : 5 = 200}} veces diez pasos, o sea, 2000 pasos.",
+          "va": "Quants passos fan falta per a 1 km, que són 1000 m? Amb 5 m cada deu passos: {{1000 : 5 = 200}} vegades deu passos, és a dir, 2000 passos.",
+          "en": "How many steps make 1 km, which is 1000 m? With 5 m for every ten steps: {{1000 : 5 = 200}} lots of ten steps, which is 2000 steps.",
+          "fr": "Combien de pas faut-il pour faire 1 km, soit 1000 m ? Avec 5 m tous les dix pas : {{1000 : 5 = 200}} fois dix pas, c'est-à-dire 2000 pas.",
+          "ar": "كم خطوة نحتاج لقطع 1 كم، أي 1000 م؟ إذا كانت كل عشر خطوات 5 م: {{1000 : 5 = 200}} مرة عشر خطوات، أي 2000 خطوة."
+        }
+      },
+      {
+        "pictograma": "mapa",
+        "texto": {
+          "es": "En el próximo paseo en familia, contad la décima parte de vuestros pasos para 1 km. ¿Hasta dónde llegáis? ¿Os parecen unos 100 m?",
+          "va": "En el pròxim passeig en família, compteu la dècima part dels vostres passos per a 1 km. Fins on arribeu? Vos pareixen uns 100 m?",
+          "en": "On your next walk together, count a tenth of your steps for 1 km. How far do you get? Does it look like about 100 m?",
+          "fr": "Lors de votre prochaine promenade ensemble, comptez le dixième de vos pas pour 1 km. Jusqu'où arrivez-vous ? À votre avis, cela fait-il environ 100 m ?",
+          "ar": "في نزهتكم القادمة معًا، عدّوا عُشر خطواتكم اللازمة للكيلومتر. إلى أين تصلون؟ وهل تبدو المسافة نحو 100 م؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Calculad solo cuántos pasos hacen falta para 100 m, sumando de diez en diez pasos en una tabla.",
+      "va": "Calculeu només quants passos fan falta per a 100 m, sumant de deu en deu passos en una taula.",
+      "en": "Just work out how many steps make 100 m, adding ten steps at a time in a table.",
+      "fr": "Calculez seulement combien de pas font 100 m, en avançant de dix pas en dix pas dans un tableau.",
+      "ar": "احسبوا فقط كم خطوة تلزم لقطع 100 م، بالجمع عشر خطوات عشر خطوات في جدول."
+    },
+    "masDificil": {
+      "es": "¿Cuántos centímetros mide uno de vuestros pasos? ¿Y cuántos milímetros? Comparad el paso de dos personas en 1 km.",
+      "va": "Quants centímetres fa un dels vostres passos? I quants mil·límetres? Compareu el pas de dos persones en 1 km.",
+      "en": "How many centimetres long is one of your steps? And how many millimetres? Compare two people's steps over 1 km.",
+      "fr": "Combien de centimètres mesure un de vos pas ? Et combien de millimètres ? Comparez les pas de deux personnes sur 1 km.",
+      "ar": "كم سنتيمترًا طول خطوة واحدة من خطواتكم؟ وكم مليمترًا؟ قارنوا بين خطوات شخصين على مسافة 1 كم."
+    },
+    "paraQueSirve": {
+      "es": "Un kilómetro deja de ser solo un número cuando se sabe cuántos pasos son. Así se puede pensar si una medida tiene sentido.",
+      "va": "Un quilòmetre deixa de ser només un número quan se sap quants passos són. Així es pot pensar si una mesura té sentit.",
+      "en": "A kilometre stops being just a number once you know how many steps it is. That way you can judge whether a measurement makes sense.",
+      "fr": "Un kilomètre n'est plus seulement un nombre quand on sait combien de pas il représente. On peut alors juger si une mesure est logique.",
+      "ar": "لا يعود الكيلومتر مجرد عدد حين نعرف كم خطوة يساوي. وهكذا نستطيع أن نحكم هل القياس معقول."
+    },
+    "aviso": {
+      "es": "En casa, medid en un sitio despejado; en la calle, siempre en compañía y por la acera.",
+      "va": "A casa, mesureu en un lloc ample i sense obstacles; al carrer, sempre en companyia i per la vorera.",
+      "en": "At home, measure where there is nothing to trip over; outside, always go together and stay on the pavement.",
+      "fr": "À la maison, mesurez dans un endroit dégagé ; dehors, restez ensemble et marchez sur le trottoir.",
+      "ar": "في البيت، قيسوا في مكان خالٍ من العوائق؛ وفي الشارع، كونوا دائمًا برفقة أحد وعلى الرصيف."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "El polideportivo está a 1,4 km de la casa de Yara. Ya ha andado 850 m. ¿Cuántos metros le quedan?",
+        "va": "El poliesportiu està a 1,4 km de la casa de Yara. Ja ha caminat 850 m. Quants metres li queden?",
+        "en": "The sports centre is 1,4 km from Yara's home. Yara has already walked 850 m. How many metres are left?",
+        "fr": "Le gymnase est à 1,4 km de chez Yara. Yara a déjà marché 850 m. Combien de mètres reste-t-il ?",
+        "ar": "يبعد المركز الرياضي 1,4 كم عن بيت يارا. قطعت يارا حتى الآن 850 م. كم مترًا بقي؟"
+      },
+      "pista": {
+        "es": "Antes de restar, pon las dos distancias en la misma unidad. ¿Cuántos metros son 1,4 km?",
+        "va": "Abans de restar, posa les dos distàncies en la mateixa unitat. Quants metres són 1,4 km?",
+        "en": "Before subtracting, put both distances in the same unit. How many metres is 1,4 km?",
+        "fr": "Avant de soustraire, mets les deux distances dans la même unité. Combien de mètres font 1,4 km ?",
+        "ar": "قبل الطرح، لنكتب المسافتين بالوحدة نفسها. كم مترًا في 1,4 كم؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1,4 × 1000 - 850",
+        "resultado": 550,
+        "unidad": "m",
+        "texto": {
+          "es": "Le quedan 550 m.",
+          "va": "Li queden 550 m.",
+          "en": "There are 550 m left.",
+          "fr": "Il reste 550 m.",
+          "ar": "بقي 550 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un camino que conozcas, en kilómetros y metros.",
+        "va": "Inventa'n tu una amb un camí que conegues, en quilòmetres i metres.",
+        "en": "Make one up about a route you know, using kilometres and metres.",
+        "fr": "Invente une question sur un trajet que tu connais, en kilomètres et en mètres.",
+        "ar": "لنخترع مسألة عن طريق نعرفه، بالكيلومترات والأمتار."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una hormiga mide unos 4 mm. Si se pusieran en fila, una tocando a la siguiente, ¿cuántas harían falta para llegar a 1 m?",
+        "va": "Una formiga fa uns 4 mm. Si es posaren en fila, una tocant la següent, quantes en farien falta per a arribar a 1 m?",
+        "en": "An ant is about 4 mm long. If they lined up, each touching the next, how many would it take to reach 1 m?",
+        "fr": "Une fourmi mesure environ 4 mm. Si elles se mettaient en file, l'une touchant l'autre, combien en faudrait-il pour atteindre 1 m ?",
+        "ar": "طول النملة نحو 4 مم. لو وقفت النملات في صف متلاصقة، كم نملة نحتاج لنصل إلى 1 م؟"
+      },
+      "pista": {
+        "es": "¿Cuántos milímetros tiene un centímetro? ¿Y un metro entero?",
+        "va": "Quants mil·límetres té un centímetre? I un metre sencer?",
+        "en": "How many millimetres are in a centimetre? And in a whole metre?",
+        "fr": "Combien de millimètres dans un centimètre ? Et dans un mètre entier ?",
+        "ar": "كم مليمترًا في السنتيمتر؟ وكم في المتر كله؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1000 : 4",
+        "resultado": 250,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Harían falta 250 hormigas.",
+          "va": "En farien falta 250 formigues.",
+          "en": "It would take 250 ants.",
+          "fr": "Il faudrait 250 fourmis.",
+          "ar": "نحتاج إلى 250 نملة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo muy pequeño puesto en fila.",
+        "va": "Inventa'n tu una amb alguna cosa molt menuda posada en fila.",
+        "en": "Make one up about something tiny placed in a line.",
+        "fr": "Invente une question avec de tout petits objets mis en file.",
+        "ar": "لنخترع مسألة عن أشياء صغيرة جدًا مصفوفة."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "De una cuerda de 3 m cortas trozos de 25 cm. ¿Cuántos trozos salen?",
+        "va": "D'una corda de 3 m talles trossos de 25 cm. Quants trossos n'ixen?",
+        "en": "You cut pieces of 25 cm from a 3 m rope. How many pieces do you get?",
+        "fr": "Dans une corde de 3 m, tu coupes des morceaux de 25 cm. Combien de morceaux obtiens-tu ?",
+        "ar": "نقص من حبل طوله 3 م قطعًا طول كل منها 25 سم. كم قطعة نحصل عليها؟"
+      },
+      "pista": {
+        "es": "¿Cuántos trozos de 25 cm caben en 1 metro? Empieza por ahí.",
+        "va": "Quants trossos de 25 cm caben en 1 metre? Comença per ahí.",
+        "en": "How many 25 cm pieces fit into 1 metre? Start there.",
+        "fr": "Combien de morceaux de 25 cm tiennent dans 1 mètre ? Commence par là.",
+        "ar": "كم قطعة طولها 25 سم في المتر الواحد؟ لنبدأ من هنا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 × 100 : 25",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Salen 12 trozos.",
+          "va": "N'ixen 12 trossos.",
+          "en": "You get 12 pieces.",
+          "fr": "Tu obtiens 12 morceaux.",
+          "ar": "نحصل على 12 قطعة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una cortando una cinta o un listón en trozos iguales.",
+        "va": "Inventa'n tu una tallant una cinta o un llistó en trossos iguals.",
+        "en": "Make one up about cutting a ribbon or a strip of wood into equal pieces.",
+        "fr": "Invente une question où l'on coupe un ruban ou une baguette en morceaux égaux.",
+        "ar": "لنخترع مسألة عن قص شريط أو عود إلى قطع متساوية."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 19,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para recordar: un listón mide 1,09 m y otro, 1,2 m. ¿Cuántos centímetros más mide el más largo?",
+        "va": "Per a recordar: un llistó fa 1,09 m i un altre, 1,2 m. Quants centímetres més fa el més llarg?",
+        "en": "Let's remember: one strip of wood is 1,09 m long and another is 1,2 m. How many centimetres longer is the longer one?",
+        "fr": "Pour se souvenir : une baguette mesure 1,09 m et une autre 1,2 m. De combien de centimètres la plus longue dépasse-t-elle l'autre ?",
+        "ar": "لنتذكّر: طول عود 1,09 م وطول آخر 1,2 م. بكم سنتيمترًا يزيد الأطول؟"
+      },
+      "pista": {
+        "es": "Compara primero las décimas. Escribir 1,2 como 1,20 puede ayudar.",
+        "va": "Compara primer les dècimes. Escriure 1,2 com a 1,20 pot ajudar.",
+        "en": "Compare the tenths first. Writing 1,2 as 1,20 may help.",
+        "fr": "Compare d'abord les dixièmes. Écrire 1,20 à la place de 1,2 peut aider.",
+        "ar": "لنقارن الأعشار أولًا. وقد يساعد أن نكتب 1,2 على شكل 1,20."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(1,2 - 1,09) × 100",
+        "resultado": 11,
+        "unidad": "cm",
+        "texto": {
+          "es": "El de 1,2 m mide 11 cm más.",
+          "va": "El d'1,2 m fa 11 cm més.",
+          "en": "The 1,2 m one is 11 cm longer.",
+          "fr": "Celle de 1,2 m mesure 11 cm de plus.",
+          "ar": "العود الذي طوله 1,2 م أطول بمقدار 11 سم."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una comparando dos medidas en la que la de menos cifras sea la mayor.",
+        "va": "Inventa'n tu una comparant dos mesures en què la de menys xifres siga la major.",
+        "en": "Make one up comparing two measurements where the one with fewer digits is the longer.",
+        "fr": "Invente une question où la mesure qui a le moins de chiffres est la plus grande.",
+        "ar": "لنخترع مسألة نقارن فيها بين قياسين يكون فيها صاحب الأرقام الأقل هو الأكبر."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice: «Mi mesa mide 120». ¿Qué falta? Explícame por qué así puede ser muchísimo o muy poco.",
+        "va": "Algú diu: «La meua taula fa 120». Què falta? Explica'm per què així pot ser moltíssim o molt poc.",
+        "en": "Someone says: “My table measures 120.” What is missing? Explain why, as it stands, it could be huge or tiny.",
+        "fr": "Quelqu'un dit : « Ma table mesure 120. » Qu'est-ce qui manque ? Explique-moi pourquoi, dit ainsi, cela peut être énorme ou minuscule.",
+        "ar": "يقول أحدهم: «طول طاولتي 120». ما الناقص؟ اشرحوا لي لماذا قد يكون ذلك كبيرًا جدًا أو صغيرًا جدًا."
+      },
+      "pista": {
+        "es": "Imaginad 120 mm, 120 cm y 120 m. Señalad con las manos o buscad algo parecido.",
+        "va": "Imagineu 120 mm, 120 cm i 120 m. Assenyaleu amb les mans o busqueu alguna cosa semblant.",
+        "en": "Picture 120 mm, 120 cm and 120 m. Show them with your hands or find something similar.",
+        "fr": "Imaginez 120 mm, 120 cm et 120 m. Montrez avec les mains ou cherchez quelque chose de comparable.",
+        "ar": "لنتخيّل 120 مم و120 سم و120 م. أشيروا بأيديكم أو ابحثوا عن شيء مشابه."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "La idea es que un número sin unidad no dice cuánto mide: 120 mm es como un lápiz corto y 120 m, más que un campo de fútbol. Podéis preguntar: «¿Cuál es la de la mesa?».",
+          "va": "La idea és que un número sense unitat no diu quant fa: 120 mm és com un llapis curt i 120 m, més que un camp de futbol. Podeu preguntar: «Quina és la de la taula?».",
+          "en": "The idea is that a number without a unit does not say how long something is: 120 mm is like a short pencil and 120 m is longer than a football pitch. You can ask: “Which one is the table?”.",
+          "fr": "L'idée : un nombre sans unité ne dit pas la longueur : 120 mm, c'est comme un petit crayon, et 120 m, plus qu'un terrain de football. Vous pouvez demander : « Laquelle est celle de la table ? ».",
+          "ar": "الفكرة أن العدد بلا وحدة لا يدلّ على الطول: 120 مم تشبه قلمًا قصيرًا، و120 م أطول من ملعب كرة قدم. ويمكنكم أن تسألوا: «أيها طول الطاولة؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "054637872a76"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "054637872a76"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "054637872a76"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "054637872a76"
+      }
+    }
+  }
+}

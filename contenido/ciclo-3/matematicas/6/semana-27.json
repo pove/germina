@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s27",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 27,
+  "tipo": "tema",
+  "titulo": {
+    "es": "¿Cuánto cabe?",
+    "va": "Quant hi cap?",
+    "en": "How much does it hold?",
+    "fr": "Quelle contenance ?",
+    "ar": "كم يتّسع؟"
+  },
+  "objetivo": {
+    "es": "Esta semana miden volúmenes en centímetros y decímetros cúbicos y comprueban que en un cubo de 10 cm de lado cabe justo un litro.",
+    "va": "Aquesta setmana mesuren volums en centímetres i decímetres cúbics i comproven que en un cub de 10 cm de costat cap just un litre.",
+    "en": "This week they measure volume (volumen) in cubic centimetres and cubic decimetres (decímetro cúbico) and check that a cube with 10 cm sides holds exactly one litre (litro).",
+    "fr": "Cette semaine, on mesure des volumes (volumen) en centimètres et en décimètres cubes (decímetro cúbico) et on vérifie qu'un cube de 10 cm de côté contient juste un litre (litro).",
+    "ar": "هذا الأسبوع يقيسون الحجم (volumen) بالسنتيمتر المكعّب والديسيمتر المكعّب (decímetro cúbico)، ويتحققون من أن مكعّبًا ضلعه 10 سم يتّسع للتر (litro) واحد بالضبط."
+  },
+  "comoAyudar": {
+    "es": "Ante un envase, preguntad «¿más o menos de un litro?, ¿en qué te fijas?» y mirad después la etiqueta.",
+    "va": "Davant d'un envàs, pregunteu «més o menys d'un litre?, en què et fixes?» i mireu després l'etiqueta.",
+    "en": "With any container, ask “More or less than a litre? What makes you think so?” and then check the label.",
+    "fr": "Devant un emballage, demandez « plus ou moins d'un litre ? Qu'est-ce qui te le fait penser ? », puis regardez l'étiquette.",
+    "ar": "أمام أي عبوة، اسألوا: «أكثر من لتر أم أقل؟ على ماذا تعتمدون؟» ثم انظروا إلى الملصق."
+  },
+  "saberes": [
+    "matematicas.medida.unidades",
+    "matematicas.medida.magnitudes"
+  ],
+  "criterios": [
+    "matematicas.c3.3.1",
+    "matematicas.c3.5.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El litro con forma de cubo",
+      "va": "El litre en forma de cub",
+      "en": "A cube-shaped litre",
+      "fr": "Le litre en forme de cube",
+      "ar": "اللتر على شكل مكعّب"
+    },
+    "material": [
+      {
+        "es": "Cartón de una caja grande",
+        "va": "Cartó d'una caixa gran",
+        "en": "Cardboard from a large box",
+        "fr": "Du carton d'une grande boîte",
+        "ar": "كرتون من علبة كبيرة"
+      },
+      {
+        "es": "Regla, lápiz, tijeras y cinta adhesiva",
+        "va": "Regle, llapis, tisores i cinta adhesiva",
+        "en": "Ruler, pencil, scissors and sticky tape",
+        "fr": "Règle, crayon, ciseaux et ruban adhésif",
+        "ar": "مسطرة وقلم رصاص ومقص وشريط لاصق"
+      },
+      {
+        "es": "1 kg de arroz",
+        "va": "1 kg d'arròs",
+        "en": "1 kg of rice",
+        "fr": "1 kg de riz",
+        "ar": "1 كغ من الأرز"
+      },
+      {
+        "es": "Una jarra medidora o una botella de 1 litro vacía y seca",
+        "va": "Una gerra mesuradora o una botella d'1 litre buida i seca",
+        "en": "A measuring jug or an empty, dry 1 litre bottle",
+        "fr": "Un verre doseur ou une bouteille de 1 litre vide et sèche",
+        "ar": "إبريق مدرّج أو قارورة سعتها لتر فارغة وجافة"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "regla",
+        "texto": {
+          "es": "Dibujad en el cartón cinco cuadrados de 10 cm de lado formando una cruz y recortad la cruz entera.",
+          "va": "Dibuixeu en el cartó cinc quadrats de 10 cm de costat formant una creu i retalleu la creu sencera.",
+          "en": "Draw five squares with 10 cm sides on the cardboard, in the shape of a cross, and cut out the whole cross.",
+          "fr": "Dessinez sur le carton cinq carrés de 10 cm de côté formant une croix, et découpez la croix entière.",
+          "ar": "ارسموا على الكرتون خمسة مربعات ضلع كل منها 10 سم على شكل علامة (+)، وقصّوا الشكل كله."
+        }
+      },
+      {
+        "pictograma": "cubo",
+        "texto": {
+          "es": "Levantad los cuatro lados y unidlos con cinta adhesiva, sin dejar rendijas. Antes de llenar la caja, estimad cuántos vasos caben.",
+          "va": "Alceu els quatre costats i uniu-los amb cinta adhesiva, sense deixar escletxes. Abans d'omplir la caixa, estimeu quants gots hi caben.",
+          "en": "Fold up the four sides and join them with sticky tape, leaving no gaps. Before filling the box, estimate how many glasses it holds.",
+          "fr": "Relevez les quatre côtés et assemblez-les avec du ruban adhésif, sans laisser de fente. Avant de remplir la boîte, estimez combien de verres elle contient.",
+          "ar": "ارفعوا الجوانب الأربعة وألصقوها بالشريط دون ترك فتحات. قبل ملء العلبة، قدّروا كم كأسًا تتّسع."
+        }
+      },
+      {
+        "pictograma": "vaso",
+        "texto": {
+          "es": "Medid 1 litro de arroz con la jarra o la botella y vertedlo en el cubo. ¿Lo llena justo?",
+          "va": "Mesureu 1 litre d'arròs amb la gerra o la botella i aboqueu-lo en el cub. L'ompli just?",
+          "en": "Measure out 1 litre of rice with the jug or bottle and pour it into the cube. Does it fill it exactly?",
+          "fr": "Mesurez 1 litre de riz avec le verre doseur ou la bouteille et versez-le dans le cube. Le remplit-il juste ?",
+          "ar": "قيسوا 1 لتر من الأرز بالإبريق أو القارورة وصبّوه في المكعّب. هل يملؤه تمامًا؟"
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "¿Cuántos cubitos de 1 cm de lado cabrían? En una capa hay {{10 × 10 = 100}}. ¿Cuántas capas caben? ¿Cuántos son en total?",
+          "va": "Quants cubets d'1 cm de costat hi cabrien? En una capa n'hi ha {{10 × 10 = 100}}. Quantes capes caben? Quants són en total?",
+          "en": "How many little cubes with 1 cm sides would fit? One layer has {{10 × 10 = 100}}. How many layers fit? How many is that altogether?",
+          "fr": "Combien de petits cubes de 1 cm de côté y entreraient ? Une couche en a {{10 × 10 = 100}}. Combien de couches ? Combien en tout ?",
+          "ar": "كم مكعّبًا صغيرًا ضلعه 1 سم يتّسع فيه؟ في الطبقة الواحدة {{10 × 10 = 100}}. كم طبقة تتّسع؟ وكم المجموع؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Con una jarra medidora, mirad hasta dónde llega 1 litro y comparad su forma con la del cubo.",
+      "va": "Amb una gerra mesuradora, mireu fins on arriba 1 litre i compareu la seua forma amb la del cub.",
+      "en": "With a measuring jug, see how high 1 litre comes and compare its shape with the cube.",
+      "fr": "Avec un verre doseur, regardez jusqu'où monte 1 litre et comparez sa forme avec celle du cube.",
+      "ar": "بإبريق مدرّج، انظروا إلى أي حد يصل اللتر وقارنوا شكله بشكل المكعّب."
+    },
+    "masDificil": {
+      "es": "¿Cuántos cubos como este llenarían 1 m³? Imaginad en el suelo un cuadrado de 1 m de lado y explicadlo.",
+      "va": "Quants cubs com este omplirien 1 m³? Imagineu en terra un quadrat d'1 m de costat i expliqueu-ho.",
+      "en": "How many cubes like this would fill 1 m³? Picture a square with 1 m sides on the floor and explain.",
+      "fr": "Combien de cubes comme celui-ci rempliraient 1 m³ ? Imaginez au sol un carré de 1 m de côté et expliquez.",
+      "ar": "كم مكعّبًا مثل هذا يملأ 1 m³؟ تخيّلوا على الأرض مربعًا ضلعه 1 م واشرحوا."
+    },
+    "paraQueSirve": {
+      "es": "Tener en las manos un decímetro cúbico une el litro de la compra con las medidas de una caja: son la misma cantidad de espacio.",
+      "va": "Tindre a les mans un decímetre cúbic unix el litre de la compra amb les mesures d'una caixa: són la mateixa quantitat d'espai.",
+      "en": "Holding a cubic decimetre links the litre from the shop with the measurements of a box: it is the same amount of space.",
+      "fr": "Tenir en main un décimètre cube relie le litre des courses aux mesures d'une boîte : c'est la même quantité d'espace.",
+      "ar": "الإمساك بديسيمتر مكعّب يربط اللتر الذي نشتريه بأبعاد العلبة: إنهما المقدار نفسه من الحيّز."
+    },
+    "aviso": {
+      "es": "El cartón grueso cuesta de cortar: tijeras con cuidado y, si hace falta, ayuda de una persona adulta.",
+      "va": "El cartó gros costa de tallar: les tisores amb atenció i, si fa falta, ajuda d'una persona adulta.",
+      "en": "Thick cardboard is tough to cut: take care with the scissors and, if needed, get an adult to help.",
+      "fr": "Le carton épais est dur à couper : prudence avec les ciseaux et, au besoin, l'aide d'une personne adulte.",
+      "ar": "الكرتون السميك صعب القص: استعملوا المقص بحذر، واستعينوا بشخص بالغ عند الحاجة."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Una cajita mide 5 cm de largo, 4 cm de ancho y 3 cm de alto. ¿Cuántos cubitos de 1 cm³ caben dentro?",
+        "va": "Una capseta fa 5 cm de llarg, 4 cm d'ample i 3 cm d'alt. Quants cubets d'1 cm³ hi caben?",
+        "en": "A little box is 5 cm long, 4 cm wide and 3 cm high. How many 1 cm³ cubes fit inside?",
+        "fr": "Une petite boîte mesure 5 cm de long, 4 cm de large et 3 cm de haut. Combien de cubes de 1 cm³ peut-elle contenir ?",
+        "ar": "علبة صغيرة طولها 5 سم وعرضها 4 سم وارتفاعها 3 سم. كم مكعّبًا حجمه 1 cm³ يتّسع داخلها؟"
+      },
+      "pista": {
+        "es": "Piensa primero cuántos cubitos cubren el fondo. Después, cuántas capas hay.",
+        "va": "Pensa primer quants cubets cobrixen el fons. Després, quantes capes hi ha.",
+        "en": "First think how many cubes cover the bottom. Then how many layers there are.",
+        "fr": "Cherche d'abord combien de cubes couvrent le fond, puis combien il y a de couches.",
+        "ar": "لنفكّر أولًا كم مكعّبًا يغطي القاع، ثم كم طبقة توجد."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 × 4 × 3",
+        "resultado": 60,
+        "unidad": "cm3",
+        "texto": {
+          "es": "Caben 60 cubitos: 60 cm³.",
+          "va": "Hi caben 60 cubets: 60 cm³.",
+          "en": "60 cubes fit: 60 cm³.",
+          "fr": "Elle contient 60 cubes : 60 cm³.",
+          "ar": "يتّسع لـ 60 مكعّبًا: 60 cm³."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con las tres medidas de una caja que tengas cerca.",
+        "va": "Inventa'n tu una amb les tres mesures d'una caixa que tingues prop.",
+        "en": "Make one up with the three measurements of a box near you.",
+        "fr": "Invente une question avec les trois dimensions d'une boîte près de toi.",
+        "ar": "لنخترع مسألة بالأبعاد الثلاثة لعلبة قريبة منا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un acuario mide 40 cm de largo, 25 cm de ancho y 30 cm de alto. Lleno hasta arriba, ¿cuántos litros de agua caben?",
+        "va": "Un aquari fa 40 cm de llarg, 25 cm d'ample i 30 cm d'alt. Ple fins dalt, quants litres d'aigua hi caben?",
+        "en": "A fish tank is 40 cm long, 25 cm wide and 30 cm high. Filled to the top, how many litres of water does it hold?",
+        "fr": "Un aquarium mesure 40 cm de long, 25 cm de large et 30 cm de haut. Rempli à ras bord, combien de litres d'eau contient-il ?",
+        "ar": "حوض أسماك طوله 40 سم وعرضه 25 سم وارتفاعه 30 سم. إذا امتلأ إلى الأعلى، كم لترًا من الماء يتّسع؟"
+      },
+      "pista": {
+        "es": "Un litro es 1 dm³. Puedes pasar primero las tres medidas a decímetros y después multiplicar.",
+        "va": "Un litre és 1 dm³. Pots passar primer les tres mesures a decímetres i després multiplicar.",
+        "en": "A litre is 1 dm³. Try changing the three measurements into decimetres before multiplying.",
+        "fr": "Un litre, c'est 1 dm³. Essaie de convertir les trois mesures en décimètres avant de multiplier.",
+        "ar": "اللتر هو 1 dm³. لنحاول تحويل الأبعاد الثلاثة إلى ديسيمترات قبل الضرب."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 × 2,5 × 3",
+        "resultado": 30,
+        "unidad": "l",
+        "texto": {
+          "es": "Caben 30 l.",
+          "va": "Hi caben 30 l.",
+          "en": "It holds 30 l.",
+          "fr": "Il contient 30 l.",
+          "ar": "يتّسع لـ 30 ل."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un recipiente en el que quepan menos de 10 litros.",
+        "va": "Inventa'n tu una amb un recipient en què càpien menys de 10 litres.",
+        "en": "Make one up with a container that holds less than 10 litres.",
+        "fr": "Invente une question avec un récipient qui contient moins de 10 litres.",
+        "ar": "لنخترع مسألة بوعاء يتّسع لأقل من 10 لترات."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un depósito de agua tiene 2 m³. ¿Cuántas garrafas de 8 litros se pueden llenar con él?",
+        "va": "Un depòsit d'aigua té 2 m³. Quantes garrafes de 8 litres es poden omplir amb eixa aigua?",
+        "en": "A water tank holds 2 m³. How many 8 litre containers can you fill from it?",
+        "fr": "Une cuve d'eau contient 2 m³. Combien de bidons de 8 litres peut-on remplir ?",
+        "ar": "خزان ماء حجمه 2 m³. كم عبوة سعتها 8 لترات يمكن ملؤها منه؟"
+      },
+      "pista": {
+        "es": "¿Cuántos litros son 1 m³? Piensa en cuántos decímetros cúbicos caben en él.",
+        "va": "Quants litres són 1 m³? Pensa quants decímetres cúbics hi caben.",
+        "en": "How many litres is 1 m³? Think how many cubic decimetres fit inside it.",
+        "fr": "Combien de litres font 1 m³ ? Pense au nombre de décimètres cubes qu'il contient.",
+        "ar": "كم لترًا في 1 m³؟ لنفكّر كم ديسيمترًا مكعّبًا يتّسع فيه."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2 × 1000 : 8",
+        "resultado": 250,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Se pueden llenar 250 garrafas.",
+          "va": "Es poden omplir 250 garrafes.",
+          "en": "You can fill 250 containers.",
+          "fr": "On peut remplir 250 bidons.",
+          "ar": "يمكن ملء 250 عبوة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una pasando de metros cúbicos a litros.",
+        "va": "Inventa'n tu una passant de metres cúbics a litres.",
+        "en": "Make one up changing cubic metres into litres.",
+        "fr": "Invente une question où l'on passe des mètres cubes aux litres.",
+        "ar": "لنخترع مسألة نحوّل فيها من الأمتار المكعّبة إلى اللترات."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 13,
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Para recordar: 1 kg de cerezas cuesta 4,80 €. Antes de calcular, di si 0,5 kg costarán más o menos que eso. ¿Cuánto cuestan?",
+        "va": "Per a recordar: 1 kg de cireres costa 4,80 €. Abans de calcular, digues si 0,5 kg costaran més o menys que això. Quant costen?",
+        "en": "Let's remember: 1 kg of cherries costs 4,80 €. Before working it out, say whether 0,5 kg will cost more or less than that. How much is it?",
+        "fr": "Pour se souvenir : 1 kg de cerises coûte 4,80 €. Avant de calculer, dis si 0,5 kg coûtera plus ou moins. Combien cela coûte-t-il ?",
+        "ar": "لنتذكّر: ثمن 1 كغ من الكرز 4,80 €. قبل الحساب، هل ثمن 0,5 كغ أكثر من ذلك أم أقل؟ وكم هو؟"
+      },
+      "pista": {
+        "es": "¿Qué parte de un kilo es 0,5 kg?",
+        "va": "Quina part d'un quilo és 0,5 kg?",
+        "en": "What part of a kilo is 0,5 kg?",
+        "fr": "Quelle partie d'un kilo représente 0,5 kg ?",
+        "ar": "أي جزء من الكيلوغرام هو 0,5 كغ؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "0,5 × 4,80",
+        "resultado": "2,40",
+        "unidad": "euros",
+        "texto": {
+          "es": "Cuestan 2,40 €: menos que un kilo.",
+          "va": "Costen 2,40 €: menys que un quilo.",
+          "en": "They cost 2,40 €: less than a kilo.",
+          "fr": "Elles coûtent 2,40 € : moins qu'un kilo.",
+          "ar": "ثمنها 2,40 €: أقل من ثمن الكيلوغرام."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una comprando menos de un kilo de algo.",
+        "va": "Inventa'n tu una comprant menys d'un quilo d'alguna cosa.",
+        "en": "Make one up about buying less than a kilo of something.",
+        "fr": "Invente une question où l'on achète moins d'un kilo de quelque chose.",
+        "ar": "لنخترع مسألة نشتري فيها أقل من كيلوغرام من شيء."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Hay dos cajas: una alta y estrecha y otra baja y ancha. ¿Cabe siempre más en la más alta? Convénceme con medidas.",
+        "va": "Hi ha dos caixes: una alta i estreta i una altra baixa i ampla. Cap sempre més en la més alta? Convenç-me amb mesures.",
+        "en": "There are two boxes: one tall and narrow, the other low and wide. Does the taller one always hold more? Convince me with measurements.",
+        "fr": "Il y a deux boîtes : l'une haute et étroite, l'autre basse et large. La plus haute contient-elle toujours plus ? Convaincs-moi avec des mesures.",
+        "ar": "هناك علبتان: إحداهما عالية وضيّقة والأخرى منخفضة وعريضة. هل تتّسع العالية دائمًا لأكثر؟ أقنعوني بالقياسات."
+      },
+      "pista": {
+        "es": "Inventad las tres medidas de cada caja y calculad cuántos cubitos caben en cada una.",
+        "va": "Inventeu les tres mesures de cada caixa i calculeu quants cubets caben en cada una.",
+        "en": "Make up three measurements for each box and work out how many little cubes fit in each.",
+        "fr": "Inventez les trois dimensions de chaque boîte et calculez combien de petits cubes elles contiennent.",
+        "ar": "اختاروا ثلاثة أبعاد لكل علبة واحسبوا كم مكعّبًا صغيرًا يتّسع في كل منهما."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No siempre: importan las tres medidas a la vez. Por ejemplo, una de 10 cm de alto con fondo de 2 por 2 tiene {{10 × 2 × 2 = 40}} cm³, y una de 3 cm de alto con fondo de 6 por 6, {{3 × 6 × 6 = 108}} cm³. Podéis preguntar: «¿Y con dos cajas en las que quepa lo mismo?».",
+          "va": "No sempre: importen les tres mesures alhora. Per exemple, una de 10 cm d'alt amb fons de 2 per 2 té {{10 × 2 × 2 = 40}} cm³, i una de 3 cm d'alt amb fons de 6 per 6, {{3 × 6 × 6 = 108}} cm³. Podeu preguntar: «I amb dos caixes en què càpia el mateix?».",
+          "en": "Not always: all three measurements matter together. For example, one 10 cm high with a 2 by 2 base holds {{10 × 2 × 2 = 40}} cm³, and one 3 cm high with a 6 by 6 base holds {{3 × 6 × 6 = 108}} cm³. You can ask: “What about two boxes that hold the same?”.",
+          "fr": "Pas toujours : les trois dimensions comptent ensemble. Par exemple, une boîte de 10 cm de haut à fond de 2 sur 2 fait {{10 × 2 × 2 = 40}} cm³, et une de 3 cm de haut à fond de 6 sur 6, {{3 × 6 × 6 = 108}} cm³. Vous pouvez demander : « Et deux boîtes de même contenance ? ».",
+          "ar": "ليس دائمًا: الأبعاد الثلاثة مهمة معًا. مثلًا علبة ارتفاعها 10 سم وقاعدتها 2 في 2 حجمها {{10 × 2 × 2 = 40}} cm³، وأخرى ارتفاعها 3 سم وقاعدتها 6 في 6 حجمها {{3 × 6 × 6 = 108}} cm³. ويمكنكم أن تسألوا: «وماذا عن علبتين تتّسعان للمقدار نفسه؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "97268c5462ed"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "97268c5462ed"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "97268c5462ed"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "97268c5462ed"
+      }
+    }
+  }
+}

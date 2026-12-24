@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s26",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 26,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Cajas desplegadas",
+    "va": "Caixes desplegades",
+    "en": "Unfolded boxes",
+    "fr": "Des boîtes dépliées",
+    "ar": "علب مفتوحة"
+  },
+  "objetivo": {
+    "es": "Esta semana abren cajas, cuentan caras, aristas y vértices de prismas y pirámides, y descubren qué desarrollos planos vuelven a cerrar.",
+    "va": "Aquesta setmana obrin caixes, compten cares, arestes i vèrtexs de prismes i piràmides, i descobrixen quins desenvolupaments plans tornen a tancar.",
+    "en": "This week they open up boxes, count the faces (cara), edges (arista) and vertices (vértice) of prisms and pyramids, and find out which nets (desarrollo plano) fold back up.",
+    "fr": "Cette semaine, on ouvre des boîtes, on compte les faces (cara), les arêtes (arista) et les sommets (vértice) de prismes et de pyramides, et on découvre quels patrons (desarrollo plano) se referment.",
+    "ar": "هذا الأسبوع يفتحون العلب، ويعدّون أوجه (cara) وأحرف (arista) ورؤوس (vértice) المواشير والأهرامات، ويكتشفون أي نشر (desarrollo plano) يمكن أن ينغلق من جديد."
+  },
+  "comoAyudar": {
+    "es": "Con la caja cerrada en la mano, preguntad «¿qué cara quedará al lado de cuál cuando la abras?» y dejad que lo compruebe.",
+    "va": "Amb la caixa tancada a la mà, pregunteu «quina cara quedarà al costat de quina quan l'òbrigues?» i deixeu que ho comprove.",
+    "en": "With the closed box in hand, ask “Which face will end up next to which when you open it?” and let them check.",
+    "fr": "La boîte fermée en main, demandez « quelle face sera à côté de laquelle quand tu l'ouvriras ? » et laissez votre enfant vérifier.",
+    "ar": "والعلبة مغلقة في أيديهم، اسألوا: «أي وجه سيكون بجانب أي وجه حين تفتحونها؟» ودعوهم يتحققون."
+  },
+  "saberes": [
+    "matematicas.geometria.prismas-piramides",
+    "matematicas.geometria.poliedros"
+  ],
+  "criterios": [
+    "matematicas.c3.5.2",
+    "matematicas.c3.6.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Abrir una caja",
+      "va": "Obrir una caixa",
+      "en": "Opening up a box",
+      "fr": "Ouvrir une boîte",
+      "ar": "نفتح علبة"
+    },
+    "material": [
+      {
+        "es": "Una caja de cartón pequeña, vacía y limpia",
+        "va": "Una caixa de cartó menuda, buida i neta",
+        "en": "A small, empty, clean cardboard box",
+        "fr": "Une petite boîte en carton, vide et propre",
+        "ar": "علبة كرتون صغيرة فارغة ونظيفة"
+      },
+      {
+        "es": "Tijeras",
+        "va": "Tisores",
+        "en": "Scissors",
+        "fr": "Des ciseaux",
+        "ar": "مقص"
+      },
+      {
+        "es": "Papel, lápiz y colores",
+        "va": "Paper, llapis i colors",
+        "en": "Paper, a pencil and coloured pencils",
+        "fr": "Du papier, un crayon et des couleurs",
+        "ar": "ورقة وقلم رصاص وألوان"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "caja",
+        "texto": {
+          "es": "Antes de abrirla, contad caras, aristas y vértices. Cada persona dibuja cómo cree que quedará la caja abierta y en una sola pieza.",
+          "va": "Abans d'obrir-la, compteu cares, arestes i vèrtexs. Cada persona dibuixa com creu que quedarà la caixa oberta i en una sola peça.",
+          "en": "Before opening it, count faces, edges and vertices. Each person draws what they think the box will look like opened out in one piece.",
+          "fr": "Avant de l'ouvrir, comptez les faces, les arêtes et les sommets. Chaque personne dessine la boîte ouverte, en un seul morceau, telle qu'elle l'imagine.",
+          "ar": "قبل فتحها، عدّوا الأوجه والأحرف والرؤوس. يرسم كل شخص كيف يظن أن العلبة ستبدو مفتوحة وقطعة واحدة."
+        }
+      },
+      {
+        "pictograma": "tijeras",
+        "texto": {
+          "es": "Abridla cortando por algunas aristas, sin separar ninguna cara del todo, hasta que quede plana. Quitad las pestañas.",
+          "va": "Obriu-la tallant per algunes arestes, sense separar del tot cap cara, fins que quede plana. Lleveu les pestanyes.",
+          "en": "Open it by cutting along some edges, without cutting any face right off, until it lies flat. Remove the flaps.",
+          "fr": "Ouvrez-la en coupant certaines arêtes, sans détacher complètement aucune face, jusqu'à la mettre à plat. Enlevez les languettes.",
+          "ar": "افتحوها بقصّ بعض الأحرف، دون فصل أي وجه تمامًا، حتى تصير مسطحة. أزيلوا الألسنة الزائدة."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Poned la caja abierta sobre un papel y seguid el borde. Marcad los pliegues y pintad del mismo color las caras iguales.",
+          "va": "Poseu la caixa oberta damunt un paper i seguiu la vora. Marqueu els plecs i pinteu del mateix color les cares iguals.",
+          "en": "Lay the opened box on paper and draw round it. Mark the folds and colour matching faces the same.",
+          "fr": "Posez la boîte ouverte sur une feuille et tracez son contour. Marquez les plis et coloriez de la même couleur les faces identiques.",
+          "ar": "ضعوا العلبة المفتوحة على ورقة وارسموا حول حافتها. حدّدوا خطوط الطيّ ولوّنوا الأوجه المتماثلة باللون نفسه."
+        }
+      },
+      {
+        "pictograma": "papel",
+        "texto": {
+          "es": "Recortad vuestro dibujo y plegadlo. ¿Cierra bien? Comparad el resultado con el dibujo que hicisteis al principio.",
+          "va": "Retalleu el vostre dibuix i doblegueu-lo. Tanca bé? Compareu el resultat amb el dibuix que heu fet al principi.",
+          "en": "Cut out your drawing and fold it up. Does it close properly? Compare the result with the drawing you made at the start.",
+          "fr": "Découpez votre dessin et pliez-le. Se referme-t-il bien ? Comparez avec le dessin fait au début.",
+          "ar": "قصّوا رسمكم واطووه. هل ينغلق جيدًا؟ قارنوا النتيجة بالرسم الذي رسمتموه في البداية."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad una caja pequeña y, antes de cortar, numerad las caras para seguirlas al abrirla.",
+      "va": "Feu servir una caixa menuda i, abans de tallar, numereu les cares per a seguir-les en obrir-la.",
+      "en": "Use a small box and number the faces before cutting, so you can follow them as it opens.",
+      "fr": "Prenez une petite boîte et numérotez les faces avant de couper, pour les suivre à l'ouverture.",
+      "ar": "استعملوا علبة صغيرة، ورقّموا أوجهها قبل القص لتتبّعوها عند الفتح."
+    },
+    "masDificil": {
+      "es": "Dibujad otro desarrollo distinto de la misma caja, moviendo una cara de sitio. Comprobad que también cierra.",
+      "va": "Dibuixeu un altre desenvolupament diferent de la mateixa caixa, movent una cara de lloc. Comproveu que també tanca.",
+      "en": "Draw a different net for the same box by moving one face. Check that it closes too.",
+      "fr": "Dessinez un autre patron de la même boîte en déplaçant une face. Vérifiez qu'il se referme aussi.",
+      "ar": "ارسموا نشرًا آخر مختلفًا للعلبة نفسها بنقل وجه من مكانه، وتأكدوا أنه ينغلق أيضًا."
+    },
+    "paraQueSirve": {
+      "es": "Pasar de la caja al plano y del plano a la caja entrena a imaginar formas en el espacio, algo que se usa al montar un mueble o leer un plano.",
+      "va": "Passar de la caixa al pla i del pla a la caixa entrena a imaginar formes en l'espai, cosa que s'usa en muntar un moble o llegir un plànol.",
+      "en": "Going from box to flat shape and back trains them to picture shapes in space, which helps with assembling furniture or reading a plan.",
+      "fr": "Passer de la boîte au plat et du plat à la boîte entraîne à imaginer des formes dans l'espace, utile pour monter un meuble ou lire un plan.",
+      "ar": "الانتقال من العلبة إلى الشكل المسطح ثم العودة يدرّب على تخيّل الأشكال في الفراغ، وهذا يفيد عند تركيب الأثاث أو قراءة المخططات."
+    },
+    "aviso": {
+      "es": "El cartón cuesta de cortar: cuidado con las tijeras y pedid ayuda si está muy duro.",
+      "va": "El cartó costa de tallar: atenció amb les tisores i demaneu ajuda si està molt dur.",
+      "en": "Cardboard is tough to cut: take care with the scissors and ask for help if it is very hard.",
+      "fr": "Le carton est dur à couper : attention aux ciseaux et demandez de l'aide s'il résiste.",
+      "ar": "الكرتون صعب القص: انتبهوا للمقص واطلبوا المساعدة إذا كان قاسيًا جدًا."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Una caja de zapatos tiene forma de prisma de base rectangular. Si sumas sus caras, sus vértices y sus aristas, ¿cuánto sale?",
+        "va": "Una caixa de sabates té forma de prisma de base rectangular. Si sumes les cares, els vèrtexs i les arestes, quant ix?",
+        "en": "A shoe box is a prism with a rectangular base. If you add up its faces, vertices and edges, what do you get?",
+        "fr": "Une boîte à chaussures est un prisme à base rectangulaire. En additionnant ses faces, ses sommets et ses arêtes, qu'obtiens-tu ?",
+        "ar": "علبة أحذية على شكل موشور قاعدته مستطيلة. إذا جمعنا عدد أوجهها ورؤوسها وأحرفها، فما الناتج؟"
+      },
+      "pista": {
+        "es": "Coge una caja o dibújala. Cuenta por partes: arriba, abajo y lo que une las dos.",
+        "va": "Agafa una caixa o dibuixa-la. Compta per parts: dalt, baix i el que unix les dos.",
+        "en": "Pick up a box or draw one. Count in parts: top, bottom and what joins them.",
+        "fr": "Prends une boîte ou dessine-la. Compte par parties : le haut, le bas et ce qui les relie.",
+        "ar": "لنمسك علبة أو نرسمها. نعدّ على أجزاء: الأعلى والأسفل وما يصل بينهما."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 + 8 + 12",
+        "resultado": 26,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Sale 26: 6 caras, 8 vértices y 12 aristas.",
+          "va": "Ix 26: 6 cares, 8 vèrtexs i 12 arestes.",
+          "en": "You get 26: 6 faces, 8 vertices and 12 edges.",
+          "fr": "On obtient 26 : 6 faces, 8 sommets et 12 arêtes.",
+          "ar": "الناتج 26: 6 أوجه و8 رؤوس و12 حرفًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una contando las partes de un prisma de base triangular.",
+        "va": "Inventa'n tu una comptant les parts d'un prisma de base triangular.",
+        "en": "Make one up counting the parts of a prism with a triangular base.",
+        "fr": "Invente une question où l'on compte les éléments d'un prisme à base triangulaire.",
+        "ar": "لنخترع مسألة نعدّ فيها أجزاء موشور قاعدته مثلثة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Con palillos y bolitas de plastilina montas el esqueleto de una pirámide de base pentagonal. Cada arista es un palillo y cada vértice, una bolita. ¿Cuántas piezas usas?",
+        "va": "Amb escuradents i boletes de plastilina muntes l'esquelet d'una piràmide de base pentagonal. Cada aresta és un escuradents i cada vèrtex, una boleta. Quantes peces uses?",
+        "en": "You build the frame of a pentagon-based pyramid with cocktail sticks and balls of modelling clay. Each edge is a stick and each vertex a ball. How many pieces do you use?",
+        "fr": "Avec des cure-dents et des boulettes de pâte à modeler, tu montes le squelette d'une pyramide à base pentagonale. Chaque arête est un cure-dent et chaque sommet une boulette. Combien de pièces utilises-tu ?",
+        "ar": "نصنع هيكل هرم قاعدته خماسية بعيدان أسنان وكرات من المعجون. كل حرف عود وكل رأس كرة. كم قطعة نستعمل؟"
+      },
+      "pista": {
+        "es": "Dibuja la base de cinco lados y después la punta. ¿Cuántas aristas suben hasta ella?",
+        "va": "Dibuixa la base de cinc costats i després la punta. Quantes arestes pugen fins ahí?",
+        "en": "Draw the five-sided base and then the tip. How many edges go up to it?",
+        "fr": "Dessine la base à cinq côtés, puis la pointe. Combien d'arêtes y montent ?",
+        "ar": "لنرسم القاعدة ذات الأضلاع الخمسة ثم القمة. كم حرفًا يصعد إليها؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 + 6",
+        "resultado": 16,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Usas 16 piezas: 10 palillos y 6 bolitas.",
+          "va": "Uses 16 peces: 10 escuradents i 6 boletes.",
+          "en": "You use 16 pieces: 10 sticks and 6 balls.",
+          "fr": "Tu utilises 16 pièces : 10 cure-dents et 6 boulettes.",
+          "ar": "نستعمل 16 قطعة: 10 عيدان و6 كرات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con el esqueleto de otra pirámide o de un prisma.",
+        "va": "Inventa'n tu una amb l'esquelet d'una altra piràmide o d'un prisma.",
+        "en": "Make one up with the frame of another pyramid or a prism.",
+        "fr": "Invente une question avec le squelette d'une autre pyramide ou d'un prisme.",
+        "ar": "لنخترع مسألة بهيكل هرم آخر أو موشور."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Un dado de cartón es un cubo de 5 cm de arista. ¿Cuántos centímetros cuadrados de cartón suman sus caras, sin contar pestañas?",
+        "va": "Un dau de cartó és un cub de 5 cm d'aresta. Quants centímetres quadrats de cartó sumen les seues cares, sense comptar pestanyes?",
+        "en": "A cardboard dice is a cube with 5 cm edges. How many square centimetres of card do its faces add up to, not counting flaps?",
+        "fr": "Un dé en carton est un cube de 5 cm d'arête. Combien de centimètres carrés de carton font ses faces, sans les languettes ?",
+        "ar": "نرد من الكرتون على شكل مكعّب طول حرفه 5 سم. كم سنتيمترًا مربعًا من الكرتون مجموع أوجهه، دون الألسنة؟"
+      },
+      "pista": {
+        "es": "¿Qué forma tiene cada cara y cuántas hay? Imagina el desarrollo.",
+        "va": "Quina forma té cada cara i quantes n'hi ha? Imagina el desenvolupament.",
+        "en": "What shape is each face and how many are there? Picture the net.",
+        "fr": "Quelle forme a chaque face et combien y en a-t-il ? Imagine le patron.",
+        "ar": "ما شكل كل وجه وكم عدد الأوجه؟ لنتخيّل النشر."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 × 5 × 5",
+        "resultado": 150,
+        "unidad": "cm2",
+        "texto": {
+          "es": "Suman 150 cm².",
+          "va": "Sumen 150 cm².",
+          "en": "They add up to 150 cm².",
+          "fr": "Elles font 150 cm².",
+          "ar": "مجموعها 150 cm²."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con el cartón que hace falta para un cubo más grande.",
+        "va": "Inventa'n tu una amb el cartó que fa falta per a un cub més gran.",
+        "en": "Make one up about the card needed for a bigger cube.",
+        "fr": "Invente une question sur le carton nécessaire pour un cube plus grand.",
+        "ar": "لنخترع مسألة عن الكرتون اللازم لمكعّب أكبر."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 21,
+      "tipoProblema": "escala-ascendente",
+      "texto": {
+        "es": "Para recordar: en un plano a escala 1:50, una mesa mide 3 cm de largo. ¿Cuántos centímetros mide de verdad?",
+        "va": "Per a recordar: en un plànol a escala 1:50, una taula fa 3 cm de llarg. Quants centímetres fa de veres?",
+        "en": "Let's remember: on a plan drawn to a scale of 1:50, a table is 3 cm long. How many centimetres long is it really?",
+        "fr": "Pour se souvenir : sur un plan à l'échelle 1:50, une table mesure 3 cm de long. Combien de centimètres mesure-t-elle en vrai ?",
+        "ar": "لنتذكّر: على مخطط بمقياس رسم 1:50، طول طاولة 3 سم. كم سنتيمترًا طولها الحقيقي؟"
+      },
+      "pista": {
+        "es": "¿Cuántos centímetros de verdad representa 1 cm del plano?",
+        "va": "Quants centímetres de veres representa 1 cm del plànol?",
+        "en": "How many real centimetres does 1 cm on the plan stand for?",
+        "fr": "Combien de centimètres réels représente 1 cm du plan ?",
+        "ar": "كم سنتيمترًا حقيقيًا يمثّل 1 سم على المخطط؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 × 50",
+        "resultado": 150,
+        "unidad": "cm",
+        "texto": {
+          "es": "Mide 150 cm, es decir, 1,5 m.",
+          "va": "Fa 150 cm, és a dir, 1,5 m.",
+          "en": "It is 150 cm long, which is 1,5 m.",
+          "fr": "Elle mesure 150 cm, soit 1,5 m.",
+          "ar": "طولها 150 سم، أي 1,5 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con otro mueble en el mismo plano.",
+        "va": "Inventa'n tu una amb un altre moble en el mateix plànol.",
+        "en": "Make one up with another piece of furniture on the same plan.",
+        "fr": "Invente une question avec un autre meuble sur le même plan.",
+        "ar": "لنخترع مسألة عن قطعة أثاث أخرى في المخطط نفسه."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Dibujas seis cuadrados iguales en una sola fila. ¿Se puede plegar para formar un cubo? Convénceme.",
+        "va": "Dibuixes sis quadrats iguals en una sola fila. Es pot doblegar per a formar un cub? Convenç-me.",
+        "en": "You draw six equal squares in a single row. Can it be folded into a cube? Convince me.",
+        "fr": "Tu dessines six carrés égaux en une seule rangée. Peut-on la plier pour former un cube ? Convaincs-moi.",
+        "ar": "نرسم ستة مربعات متساوية في صف واحد. هل يمكن طيّها لتكوّن مكعّبًا؟ أقنعوني."
+      },
+      "pista": {
+        "es": "Recortad una tira de seis cuadrados y plegadla. ¿Qué caras chocan y cuáles quedan abiertas?",
+        "va": "Retalleu una tira de sis quadrats i doblegueu-la. Quines cares xoquen i quines queden obertes?",
+        "en": "Cut out a strip of six squares and fold it. Which faces overlap and which stay open?",
+        "fr": "Découpez une bande de six carrés et pliez-la. Quelles faces se superposent et lesquelles restent ouvertes ?",
+        "ar": "قصّوا شريطًا من ستة مربعات واطووه. أي الأوجه تتراكب وأيها يبقى مفتوحًا؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "No se puede: cuatro cuadrados rodean el cubo y los otros dos caen encima, así que faltan la tapa y la base. Podéis preguntar: «¿Cuáles moverías?».",
+          "va": "No es pot: quatre quadrats envolten el cub i els altres dos cauen damunt, així que falten la tapa i la base. Podeu preguntar: «Quins mouries?».",
+          "en": "It can't: four squares go round the cube and the other two land on top of them, so the lid and the base are missing. You can ask: “Which ones would you move?”.",
+          "fr": "Ce n'est pas possible : quatre carrés font le tour du cube et les deux autres se superposent, il manque donc le dessus et le dessous. Vous pouvez demander : « Lesquels déplacerais-tu ? ».",
+          "ar": "لا يمكن: أربعة مربعات تحيط بالمكعّب والمربعان الآخران يقعان فوقها، فيبقى بلا غطاء ولا قاعدة. ويمكنكم أن تسألوا: «أي مربعين تنقلون؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "b936a5718a3e"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "b936a5718a3e"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "b936a5718a3e"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "b936a5718a3e"
+      }
+    }
+  }
+}

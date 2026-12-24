@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s23",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 23,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Multiplicar con coma",
+    "va": "Multiplicar amb coma",
+    "en": "Multiplying with a decimal point",
+    "fr": "Multiplier avec une virgule",
+    "ar": "الضرب مع الفاصلة"
+  },
+  "objetivo": {
+    "es": "Esta semana multiplican precios y medidas con coma por 4, por 10 o por 100, y explican por qué al multiplicar por 10 cada cifra pasa a valer diez veces más.",
+    "va": "Aquesta setmana multipliquen preus i mesures amb coma per 4, per 10 o per 100, i expliquen per què en multiplicar per 10 cada xifra (cifra) passa a valdre deu vegades més.",
+    "en": "This week they multiply prices and measurements with a decimal point (coma decimal) by 4, by 10 or by 100, and explain why multiplying by 10 makes each digit (cifra) worth ten times more.",
+    "fr": "Cette semaine, on multiplie des prix et des mesures à virgule (coma decimal) par 4, par 10 ou par 100, et on explique pourquoi, en multipliant par 10, chaque chiffre (cifra) vaut dix fois plus.",
+    "ar": "هذا الأسبوع يضربون أسعارًا وقياسات فيها فاصلة (coma decimal) في 4 أو في 10 أو في 100، ويشرحون لماذا تصبح قيمة كل رقم (cifra) عشرة أمثالها عند الضرب في 10."
+  },
+  "comoAyudar": {
+    "es": "Antes de cada cuenta, preguntad «¿más o menos cuánto saldrá?». Después, comparadlo con el resultado: así la coma no acaba en cualquier sitio.",
+    "va": "Abans de cada compte, pregunteu «més o menys quant eixirà?». Després, compareu-ho amb el resultat: així la coma no acaba en qualsevol lloc.",
+    "en": "Before each calculation, ask “Roughly how much will it be?”. Then compare that with the result: that way the decimal point does not end up just anywhere.",
+    "fr": "Avant chaque calcul, demandez « ça fera à peu près combien ? ». Comparez ensuite avec le résultat : ainsi la virgule ne finit pas n'importe où.",
+    "ar": "قبل كل عملية حسابية، اسألوا: «كم سيكون الناتج تقريبًا؟». ثم قارنوه بالنتيجة، حتى لا توضع الفاصلة في مكان عشوائي."
+  },
+  "saberes": [
+    "matematicas.fracciones.decimales",
+    "matematicas.fracciones.por-10-100-1000"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.1.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La merienda de la clase",
+      "va": "El berenar de la classe",
+      "en": "The class snack",
+      "fr": "Le goûter de la classe",
+      "ar": "وجبة الصف الخفيفة"
+    },
+    "material": [
+      {
+        "es": "Un folleto de supermercado (o precios inventados)",
+        "va": "Un fullet de supermercat (o preus inventats)",
+        "en": "A supermarket leaflet (or made-up prices)",
+        "fr": "Un prospectus de supermarché (ou des prix inventés)",
+        "ar": "منشور أسعار من متجر (أو أسعار متخيَّلة)"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "folleto",
+        "texto": {
+          "es": "Elegid tres cosas para la merienda de una persona y apuntad sus precios. Por ejemplo: un plátano 0,35 €, un yogur 0,25 € y un panecillo 0,45 €.",
+          "va": "Trieu tres coses per al berenar d'una persona i apunteu-ne els preus. Per exemple: un plàtan 0,35 €, un iogurt 0,25 € i un panet 0,45 €.",
+          "en": "Choose three things for one person's snack and write down their prices. For example: a banana 0,35 €, a yoghurt 0,25 € and a bread roll 0,45 €.",
+          "fr": "Choisissez trois choses pour le goûter d'une personne et notez leurs prix. Par exemple : une banane 0,35 €, un yaourt 0,25 € et un petit pain 0,45 €.",
+          "ar": "اختاروا ثلاثة أشياء لوجبة شخص واحد واكتبوا أسعارها. مثلًا: موزة بسعر 0,35 €، وزبادي بسعر 0,25 €، ورغيف صغير بسعر 0,45 €."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Sumad lo de una persona. Antes de calcular para 4, decid más o menos cuánto saldrá y después comprobadlo. Con el ejemplo: {{1,05 × 4 = 4,20}}.",
+          "va": "Sumeu el d'una persona. Abans de calcular per a 4, digueu més o menys quant eixirà i després comproveu-ho. Amb l'exemple: {{1,05 × 4 = 4,20}}.",
+          "en": "Add up one person's snack. Before working it out for 4, say roughly how much it will be, then check. With the example: {{1,05 × 4 = 4,20}}.",
+          "fr": "Additionnez le goûter d'une personne. Avant de calculer pour 4, dites à peu près combien cela fera, puis vérifiez. Avec l'exemple : {{1,05 × 4 = 4,20}}.",
+          "ar": "اجمعوا ثمن وجبة شخص واحد. قبل الحساب لـ 4 أشخاص، قولوا كم سيكون تقريبًا ثم تحققوا. في المثال: {{1,05 × 4 = 4,20}}."
+        }
+      },
+      {
+        "pictograma": "monedas",
+        "texto": {
+          "es": "Calculad para 10 personas: ¿qué le pasa a cada cifra? Después, para 25, sin sumar 25 veces: buscad un atajo con lo que ya sabéis.",
+          "va": "Calculeu per a 10 persones: què li passa a cada xifra? Després, per a 25, sense sumar 25 vegades: busqueu una drecera amb el que ja sabeu.",
+          "en": "Work it out for 10 people: what happens to each digit? Then for 25, without adding 25 times: find a shortcut using what you already know.",
+          "fr": "Calculez pour 10 personnes : qu'arrive-t-il à chaque chiffre ? Puis pour 25, sans additionner 25 fois : trouvez un raccourci avec ce que vous savez déjà.",
+          "ar": "احسبوا لـ 10 أشخاص: ماذا يحدث لكل رقم؟ ثم لـ 25 شخصًا دون أن تجمعوا 25 مرة: ابحثوا عن طريق مختصر مما تعرفونه."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Contad cómo habéis calculado lo de 25. ¿Hay otra manera? ¿Sale lo mismo por los dos caminos?",
+          "va": "Conteu com heu calculat el de 25. Hi ha una altra manera? Ix el mateix pels dos camins?",
+          "en": "Explain how you worked out the snack for 25. Is there another way? Do both routes give the same result?",
+          "fr": "Racontez comment vous avez calculé pour 25. Y a-t-il une autre manière ? Trouve-t-on la même chose par les deux chemins ?",
+          "ar": "احكوا كيف حسبتم ثمن 25 وجبة. هل توجد طريقة أخرى؟ وهل نصل إلى النتيجة نفسها بالطريقتين؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad precios como 0,20 € o 0,50 € y calculad solo para 4 y para 10. Si ayuda, hacedlo con monedas.",
+      "va": "Feu servir preus com 0,20 € o 0,50 € i calculeu només per a 4 i per a 10. Si ajuda, feu-ho amb monedes.",
+      "en": "Use prices like 0,20 € or 0,50 € and work it out only for 4 and for 10. If it helps, use coins.",
+      "fr": "Prenez des prix comme 0,20 € ou 0,50 € et calculez seulement pour 4 et pour 10. Si cela aide, faites-le avec des pièces.",
+      "ar": "استعملوا أسعارًا مثل 0,20 € أو 0,50 € واحسبوا لـ 4 ولـ 10 فقط. وإذا كان ذلك يساعد، استعملوا القطع النقدية."
+    },
+    "masDificil": {
+      "es": "Tenéis 30 €. Sin dividir, id probando con multiplicaciones: ¿para 20 personas llega?, ¿y para 30? Acercaos todo lo que podáis a los 30 €.",
+      "va": "Teniu 30 €. Sense dividir, aneu provant amb multiplicacions: n'hi ha prou per a 20 persones?, i per a 30? Acosteu-vos tant com pugueu als 30 €.",
+      "en": "You have 30 €. Without dividing, try out some multiplications: is it enough for 20 people? And for 30? Get as close to 30 € as you can.",
+      "fr": "Vous avez 30 €. Sans diviser, essayez des multiplications : est-ce suffisant pour 20 personnes ? Et pour 30 ? Approchez-vous le plus possible de 30 €.",
+      "ar": "لديكم 30 €. دون قسمة، جرّبوا عمليات ضرب: هل يكفي المبلغ لـ 20 شخصًا؟ ولـ 30؟ اقتربوا من 30 € قدر ما تستطيعون."
+    },
+    "paraQueSirve": {
+      "es": "Comprar para muchas personas es multiplicar con coma de verdad. Estimar antes ayuda a ver enseguida si la coma está en su sitio.",
+      "va": "Comprar per a moltes persones és multiplicar amb coma de veres. Estimar abans ajuda a veure de seguida si la coma està al seu lloc.",
+      "en": "Shopping for lots of people is real multiplying with decimals. Estimating first helps to see at once whether the decimal point is in the right place.",
+      "fr": "Acheter pour beaucoup de personnes, c'est vraiment multiplier des nombres à virgule. Estimer d'abord aide à voir tout de suite si la virgule est à sa place.",
+      "ar": "الشراء لعدد كبير من الناس هو ضرب حقيقي لأعداد فيها فاصلة. والتقدير أولًا يساعد على أن نرى بسرعة هل الفاصلة في مكانها."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Nadia compra 6 cartulinas a 0,35 € cada una. Antes de calcular, di si pagará más o menos de 3 €. ¿Cuánto paga?",
+        "va": "Nadia compra 6 cartolines a 0,35 € cada una. Abans de calcular, digues si pagarà més o menys de 3 €. Quant paga?",
+        "en": "Nadia buys 6 sheets of coloured card at 0,35 € each. Before working it out, say whether it will be more or less than 3 €. How much does Nadia pay?",
+        "fr": "Nadia achète 6 feuilles de carton coloré à 0,35 € pièce. Avant de calculer, dis si cela fera plus ou moins de 3 €. Combien paie Nadia ?",
+        "ar": "تشتري نادية 6 أوراق كرتون ملوّن، ثمن الواحدة 0,35 €. قبل الحساب، لنقل: هل ستدفع أكثر من 3 € أم أقل؟ كم تدفع؟"
+      },
+      "pista": {
+        "es": "Piensa en céntimos: 6 veces 30 y, después, 6 veces 5.",
+        "va": "Pensa en cèntims: 6 vegades 30 i, després, 6 vegades 5.",
+        "en": "Think in cents (céntimos): 6 times 30 and then 6 times 5.",
+        "fr": "Pense en centimes (céntimos) : 6 fois 30, puis 6 fois 5.",
+        "ar": "لنفكّر بالسنتات (céntimos): 6 مرات 30 ثم 6 مرات 5."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "0,35 × 6",
+        "resultado": "2,10",
+        "unidad": "euros",
+        "texto": {
+          "es": "Paga 2,10 €: menos de 3 €.",
+          "va": "Paga 2,10 €: menys de 3 €.",
+          "en": "Nadia pays 2,10 €: less than 3 €.",
+          "fr": "Nadia paie 2,10 € : moins de 3 €.",
+          "ar": "تدفع 2,10 €، أي أقل من 3 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una comprando varias cosas iguales con precio con coma.",
+        "va": "Inventa'n tu una comprant diverses coses iguals amb preu amb coma.",
+        "en": "Make one up about buying several identical things with a decimal price.",
+        "fr": "Invente une question où l'on achète plusieurs choses identiques à un prix à virgule.",
+        "ar": "لنخترع مسألة عن شراء عدة أشياء متماثلة سعرها فيه فاصلة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Para unos disfraces, Hugo corta 10 cintas de 0,85 m cada una. ¿Cuántos metros de cinta usa?",
+        "va": "Per a unes disfresses, Hugo talla 10 cintes de 0,85 m cada una. Quants metres de cinta gasta?",
+        "en": "To make some costumes, Hugo cuts 10 ribbons, each 0,85 m long. How many metres of ribbon does Hugo use?",
+        "fr": "Pour des déguisements, Hugo coupe 10 rubans de 0,85 m chacun. Combien de mètres de ruban utilise Hugo ?",
+        "ar": "لصنع أزياء تنكرية، يقص هوغو 10 أشرطة طول الواحد 0,85 م. كم مترًا من الشريط يستعمل؟"
+      },
+      "pista": {
+        "es": "Diez décimas hacen una unidad. ¿Cuánto vale ahora el 8? ¿Y el 5?",
+        "va": "Deu dècimes fan una unitat. Quant val ara el 8? I el 5?",
+        "en": "Ten tenths (décimas) make one whole. What is the 8 worth now? And the 5?",
+        "fr": "Dix dixièmes (décimas) font une unité. Que vaut le 8 maintenant ? Et le 5 ?",
+        "ar": "عشرة أعشار (décimas) تساوي واحدًا. كم أصبحت قيمة الرقم 8؟ وقيمة الرقم 5؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "0,85 × 10",
+        "resultado": "8,5",
+        "unidad": "m",
+        "texto": {
+          "es": "Usa 8,5 m de cinta.",
+          "va": "Gasta 8,5 m de cinta.",
+          "en": "Hugo uses 8,5 m of ribbon.",
+          "fr": "Hugo utilise 8,5 m de ruban.",
+          "ar": "يستعمل 8,5 م من الشريط."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con 100 trozos iguales que midan menos de 1 metro.",
+        "va": "Inventa'n tu una amb 100 trossos iguals que facen menys d'1 metre.",
+        "en": "Make one up with 100 equal pieces, each shorter than 1 metre.",
+        "fr": "Invente une question avec 100 morceaux égaux de moins de 1 mètre chacun.",
+        "ar": "لنخترع مسألة عن 100 قطعة متساوية طول كل منها أقل من متر."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Un club compra 100 pegatinas a 0,07 € cada una y paga con un billete de 10 €. ¿Cuánto le devuelven?",
+        "va": "Un club compra 100 adhesius a 0,07 € cada un i paga amb un bitllet de 10 €. Quant li tornen?",
+        "en": "A club buys 100 stickers at 0,07 € each and pays with a 10 € note. How much change does it get?",
+        "fr": "Un club achète 100 autocollants à 0,07 € pièce et paie avec un billet de 10 €. Combien lui rend-on ?",
+        "ar": "يشتري نادٍ 100 ملصق، ثمن الواحد 0,07 €، ويدفع بورقة من فئة 10 €. كم يبقى له من المال؟"
+      },
+      "pista": {
+        "es": "Calcula primero lo que cuestan las 100 pegatinas. Son 100 veces 7 céntimos.",
+        "va": "Calcula primer el que costen els 100 adhesius. Són 100 vegades 7 cèntims.",
+        "en": "First work out what the 100 stickers cost. That is 100 times 7 cents.",
+        "fr": "Calcule d'abord le prix des 100 autocollants. Cela fait 100 fois 7 centimes.",
+        "ar": "لنحسب أولًا ثمن الملصقات المئة: إنها 100 مرة 7 سنتات."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 - 0,07 × 100",
+        "resultado": 3,
+        "unidad": "euros",
+        "texto": {
+          "es": "Le devuelven 3 €.",
+          "va": "Li tornen 3 €.",
+          "en": "It gets 3 € back.",
+          "fr": "On lui rend 3 €.",
+          "ar": "يبقى له 3 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que se compren 100 cosas y sobre dinero.",
+        "va": "Inventa'n tu una en què es compren 100 coses i sobren diners.",
+        "en": "Make one up where 100 things are bought and there is money left over.",
+        "fr": "Invente une question où l'on achète 100 objets et où il reste de l'argent.",
+        "ar": "لنخترع مسألة نشتري فيها 100 شيء ويبقى معنا بعض المال."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 15,
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Para recordar: una caja tiene 40 cuentas y {{3/8}} son azules. ¿Cuántas cuentas azules hay?",
+        "va": "Per a recordar: una caixa té 40 comptes i {{3/8}} són blaus. Quants comptes blaus hi ha?",
+        "en": "Let's remember: a box has 40 beads and {{3/8}} of them are blue. How many blue beads are there?",
+        "fr": "Pour se souvenir : une boîte contient 40 perles et {{3/8}} sont bleues. Combien y a-t-il de perles bleues ?",
+        "ar": "لنتذكّر: في علبة 40 خرزة، منها {{3/8}} زرقاء. كم خرزة زرقاء في العلبة؟"
+      },
+      "pista": {
+        "es": "Haz 8 grupos iguales. ¿Cuántas cuentas tiene cada grupo? ¿Cuántos grupos coges?",
+        "va": "Fes 8 grups iguals. Quants comptes té cada grup? Quants grups agafes?",
+        "en": "Make 8 equal groups. How many beads are in each group? How many groups do you take?",
+        "fr": "Fais 8 groupes égaux. Combien de perles dans chaque groupe ? Combien de groupes prends-tu ?",
+        "ar": "لنصنع 8 مجموعات متساوية. كم خرزة في كل مجموعة؟ وكم مجموعة نأخذ؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "40 : 8 × 3",
+        "resultado": 15,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 15 cuentas azules.",
+          "va": "Hi ha 15 comptes blaus.",
+          "en": "There are 15 blue beads.",
+          "fr": "Il y a 15 perles bleues.",
+          "ar": "فيها 15 خرزة زرقاء."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con una fracción de una bolsa de cosas pequeñas.",
+        "va": "Inventa'n tu una amb una fracció d'una bossa de coses menudes.",
+        "en": "Make one up with a fraction of a bag of small things.",
+        "fr": "Invente une question avec une fraction d'un sac de petits objets.",
+        "ar": "لنخترع مسألة عن كسر من كيس أشياء صغيرة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice: «Para multiplicar por 10 se añade un cero». ¿Funciona con 0,4? Convénceme con un dibujo o con monedas.",
+        "va": "Algú diu: «Per a multiplicar per 10 s'afig un zero». Funciona amb 0,4? Convenç-me amb un dibuix o amb monedes.",
+        "en": "Someone says: “To multiply by 10 you add a zero.” Does it work with 0,4? Convince me with a drawing or with coins.",
+        "fr": "Quelqu'un dit : « Pour multiplier par 10, on ajoute un zéro. » Est-ce que ça marche avec 0,4 ? Convaincs-moi avec un dessin ou des pièces.",
+        "ar": "يقول أحدهم: «للضرب في 10 نضيف صفرًا». هل ينجح ذلك مع 0,4؟ أقنعوني برسم أو بقطع نقدية."
+      },
+      "pista": {
+        "es": "Escribid 0,4 y 0,40. ¿Son distintos? Comparadlos con monedas de 10 céntimos.",
+        "va": "Escriviu 0,4 i 0,40. Són diferents? Compareu-los amb monedes de 10 cèntims.",
+        "en": "Write 0,4 and 0,40. Are they different? Compare them using 10 cent coins.",
+        "fr": "Écrivez 0,4 et 0,40. Sont-ils différents ? Comparez-les avec des pièces de 10 centimes.",
+        "ar": "اكتبوا 0,4 و0,40. هل هما مختلفان؟ قارنوا بينهما بقطع من فئة 10 سنتات."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "La idea es que añadir un cero a 0,4 no cambia nada, y que 10 veces 0,4 son 4: cada cifra vale diez veces más. Podéis seguir con: «¿Y por 100?, ¿y por 1000?».",
+          "va": "La idea és que afegir un zero a 0,4 no canvia res, i que 10 vegades 0,4 són 4: cada xifra val deu vegades més. Podeu continuar amb: «I per 100?, i per 1000?».",
+          "en": "The idea is that adding a zero to 0,4 changes nothing, and that 10 times 0,4 is 4: each digit is worth ten times more. You can carry on with: “And by 100? And by 1000?”.",
+          "fr": "L'idée : ajouter un zéro à 0,4 ne change rien, et 10 fois 0,4 font 4 : chaque chiffre vaut dix fois plus. Vous pouvez continuer avec : « Et par 100 ? Et par 1000 ? ».",
+          "ar": "الفكرة أن إضافة صفر إلى 0,4 لا تغيّر شيئًا، وأن 10 مرات 0,4 تساوي 4: كل رقم تصبح قيمته عشرة أمثالها. ويمكنكم المتابعة بسؤال: «وماذا عن الضرب في 100؟ وفي 1000؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "62aef55afee7"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "62aef55afee7"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "62aef55afee7"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "62aef55afee7"
+      }
+    }
+  }
+}

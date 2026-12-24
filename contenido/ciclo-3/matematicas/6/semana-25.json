@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s25",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 25,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Un círculo que se vuelve rectángulo",
+    "va": "Un cercle que es torna rectangle",
+    "en": "A circle that turns into a rectangle",
+    "fr": "Un disque qui devient rectangle",
+    "ar": "دائرة تتحول إلى مستطيل"
+  },
+  "objetivo": {
+    "es": "Esta semana cortan un círculo en porciones, las recolocan casi como un rectángulo y descubren de dónde sale el área del círculo.",
+    "va": "Aquesta setmana tallen un cercle en porcions, les recol·loquen quasi com un rectangle i descobrixen d'on ix l'àrea del cercle.",
+    "en": "This week they cut a circle (círculo) into slices, rearrange them into something close to a rectangle and discover where the area (área) of a circle comes from.",
+    "fr": "Cette semaine, on découpe un disque (círculo) en parts, on les replace presque en rectangle et on découvre d'où vient l'aire (área) du disque.",
+    "ar": "هذا الأسبوع يقصّون دائرة (círculo) إلى قطاعات، ويعيدون ترتيبها على شكل قريب من المستطيل، ويكتشفون من أين تأتي مساحة (área) الدائرة."
+  },
+  "comoAyudar": {
+    "es": "Cuando tenga las porciones colocadas, preguntad «¿qué trozo del círculo ha acabado arriba?» y dejad que lo siga con el dedo.",
+    "va": "Quan tinga les porcions col·locades, pregunteu «quin tros del cercle ha acabat dalt?» i deixeu que el seguisca amb el dit.",
+    "en": "Once the slices are in place, ask “Which part of the circle ended up along the top?” and let them trace it with a finger.",
+    "fr": "Quand les parts sont placées, demandez « quelle partie du cercle s'est retrouvée en haut ? » et laissez votre enfant la suivre du doigt.",
+    "ar": "بعد ترتيب القطاعات، اسألوا: «أي جزء من الدائرة صار في الأعلى؟» ودعوهم يتتبّعونه بإصبعهم."
+  },
+  "saberes": [
+    "matematicas.geometria.pi",
+    "matematicas.geometria.perimetros-areas"
+  ],
+  "criterios": [
+    "matematicas.c3.2.2",
+    "matematicas.c3.5.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Dieciséis porciones",
+      "va": "Setze porcions",
+      "en": "Sixteen slices",
+      "fr": "Seize parts",
+      "ar": "ستة عشر قطاعًا"
+    },
+    "material": [
+      {
+        "es": "Un folio o cartulina fina",
+        "va": "Un foli o una cartolina fina",
+        "en": "A sheet of paper or thin card",
+        "fr": "Une feuille ou du carton fin",
+        "ar": "ورقة أو كرتون رقيق"
+      },
+      {
+        "es": "Un compás o un plato para dibujar",
+        "va": "Un compàs o un plat per a dibuixar",
+        "en": "A pair of compasses or a plate to draw round",
+        "fr": "Un compas ou une assiette pour tracer le contour",
+        "ar": "فرجار أو صحن للرسم حوله"
+      },
+      {
+        "es": "Tijeras",
+        "va": "Tisores",
+        "en": "Scissors",
+        "fr": "Des ciseaux",
+        "ar": "مقص"
+      },
+      {
+        "es": "Regla, papel y lápiz",
+        "va": "Regle, paper i llapis",
+        "en": "Ruler, paper and pencil",
+        "fr": "Règle, papier et crayon",
+        "ar": "مسطرة وورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "compas",
+        "texto": {
+          "es": "Dibujad un círculo grande con el compás, o siguiendo el borde de un plato, y recortadlo.",
+          "va": "Dibuixeu un cercle gran amb el compàs, o seguint la vora d'un plat, i retalleu-lo.",
+          "en": "Draw a large circle with compasses, or round the edge of a plate, and cut it out.",
+          "fr": "Dessinez un grand cercle au compas, ou en suivant le bord d'une assiette, et découpez-le.",
+          "ar": "ارسموا دائرة كبيرة بالفرجار، أو حول حافة صحن، وقصّوها."
+        }
+      },
+      {
+        "pictograma": "tijeras",
+        "texto": {
+          "es": "Doblad el círculo por la mitad cuatro veces seguidas y abridlo: veréis 16 porciones. Pintad el borde curvo de 8 porciones seguidas, que es medio círculo, y recortadlas todas por los pliegues.",
+          "va": "Doblegueu el cercle per la meitat quatre vegades seguides i obriu-lo: veureu 16 porcions. Pinteu la vora corba de 8 porcions seguides, que és mig cercle, i retalleu-les totes pels plecs.",
+          "en": "Fold the circle in half four times in a row and open it: you will see 16 slices. Colour the curved edge of 8 slices in a row, which is half the circle, then cut them all out along the folds.",
+          "fr": "Pliez le disque en deux quatre fois de suite et ouvrez-le : vous verrez 16 parts. Coloriez le bord courbe de 8 parts qui se suivent, soit un demi-disque, puis découpez toutes les parts le long des plis.",
+          "ar": "اطووا الدائرة من منتصفها أربع مرات متتالية ثم افتحوها: سترون 16 قطاعًا. لوّنوا الحافة المنحنية لـ 8 قطاعات متتالية، أي نصف الدائرة، ثم قصّوا القطاعات كلها على خطوط الطيّ."
+        }
+      },
+      {
+        "pictograma": "pizza",
+        "texto": {
+          "es": "Colocad en fila las porciones, encajadas: las pintadas con la punta hacia abajo y las otras, entre ellas, con la punta hacia arriba. ¿A qué figura se parece?",
+          "va": "Col·loqueu en fila les porcions, encaixades: les pintades amb la punta cap avall i les altres, entre elles, amb la punta cap amunt. A quina figura s'assembla?",
+          "en": "Line up the slices so they fit together: the coloured ones pointing down and the others, in between, pointing up. What shape does it look like?",
+          "fr": "Alignez les parts en les emboîtant : les coloriées pointe vers le bas et les autres, entre elles, pointe vers le haut. À quelle figure cela ressemble-t-il ?",
+          "ar": "رتّبوا القطاعات في صف متداخلة: الملوّنة رأسها إلى أسفل، والأخرى بينها رأسها إلى أعلى. ما الشكل الذي تشبهه؟"
+        }
+      },
+      {
+        "pictograma": "regla",
+        "texto": {
+          "es": "Medid el alto y el largo de esa figura. ¿Qué es cada medida en el círculo? ¿Cómo calcularíais su área?",
+          "va": "Mesureu l'alt i el llarg d'eixa figura. Què és cada mesura en el cercle? Com en calcularíeu l'àrea?",
+          "en": "Measure the height and length of that shape. What is each measurement in the circle? How would you work out its area?",
+          "fr": "Mesurez la hauteur et la longueur de cette figure. À quoi correspond chaque mesure dans le disque ? Comment calculeriez-vous son aire ?",
+          "ar": "قيسوا ارتفاع ذلك الشكل وطوله. ماذا يمثّل كل قياس في الدائرة؟ وكيف تحسبون مساحتها؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced solo 8 porciones y fijaos en qué parte del borde queda arriba y cuál abajo.",
+      "va": "Feu només 8 porcions i fixeu-vos en quina part de la vora queda dalt i quina baix.",
+      "en": "Make just 8 slices and notice which part of the edge ends up on top and which at the bottom.",
+      "fr": "Faites seulement 8 parts et observez quelle partie du bord se retrouve en haut et laquelle en bas.",
+      "ar": "اصنعوا 8 قطاعات فقط ولاحظوا أي جزء من الحافة صار في الأعلى وأيه في الأسفل."
+    },
+    "masDificil": {
+      "es": "Calculad el área con el radio y {{π ≈ 3,14}}. Después, dibujad el mismo círculo en papel cuadriculado y contad cuadros. ¿Cuántos hacen 1 cm²? ¿Se parecen los dos resultados?",
+      "va": "Calculeu l'àrea amb el radi i {{π ≈ 3,14}}. Després, dibuixeu el mateix cercle en paper quadriculat i compteu quadres. Quants en fan 1 cm²? S'assemblen els dos resultats?",
+      "en": "Work out the area using the radius and {{π ≈ 3,14}}. Then draw the same circle on squared paper and count squares. How many make 1 cm²? Are the two results close?",
+      "fr": "Calculez l'aire avec le rayon et {{π ≈ 3,14}}. Puis dessinez le même disque sur du papier quadrillé et comptez les carreaux. Combien en faut-il pour 1 cm² ? Les deux résultats sont-ils proches ?",
+      "ar": "احسبوا المساحة بنصف القطر و{{π ≈ 3,14}}. ثم ارسموا الدائرة نفسها على ورق المربعات وعدّوا المربعات. كم مربعًا يساوي 1 cm²؟ هل النتيجتان متقاربتان؟"
+    },
+    "paraQueSirve": {
+      "es": "Ver el círculo convertido en algo parecido a un rectángulo da sentido a la forma de calcular su área: medio contorno por el radio.",
+      "va": "Veure el cercle convertit en una cosa pareguda a un rectangle dona sentit a la manera de calcular-ne l'àrea: mig contorn pel radi.",
+      "en": "Seeing the circle turned into something like a rectangle makes sense of how its area is worked out: half the edge times the radius.",
+      "fr": "Voir le disque transformé en une sorte de rectangle donne du sens au calcul de son aire : la moitié du tour multipliée par le rayon.",
+      "ar": "رؤية الدائرة وقد صارت شبيهة بالمستطيل تجعل لحساب مساحتها معنى: نصف المحيط مضروبًا في نصف القطر."
+    },
+    "aviso": {
+      "es": "Cuidado con la punta del compás y con las tijeras.",
+      "va": "Atenció amb la punta del compàs i amb les tisores.",
+      "en": "Take care with the point of the compasses and with the scissors.",
+      "fr": "Attention à la pointe du compas et aux ciseaux.",
+      "ar": "انتبهوا إلى رأس الفرجار وإلى المقص."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Las porciones de un círculo de 10 cm de radio forman casi un rectángulo de 31,4 cm de largo y 10 cm de alto. ¿Qué área tiene el círculo, aproximadamente?",
+        "va": "Les porcions d'un cercle de 10 cm de radi formen quasi un rectangle de 31,4 cm de llarg i 10 cm d'alt. Quina àrea té el cercle, aproximadament?",
+        "en": "The slices of a circle with a 10 cm radius make almost a rectangle 31,4 cm long and 10 cm high. Roughly what is the area of the circle?",
+        "fr": "Les parts d'un disque de 10 cm de rayon forment presque un rectangle de 31,4 cm de long et 10 cm de haut. Quelle est à peu près l'aire du disque ?",
+        "ar": "قطاعات دائرة نصف قطرها 10 سم تكوّن ما يشبه مستطيلًا طوله 31,4 سم وارتفاعه 10 سم. كم مساحة الدائرة تقريبًا؟"
+      },
+      "pista": {
+        "es": "Las porciones son las mismas, solo cambiadas de sitio. ¿Cómo se mide el área de un rectángulo?",
+        "va": "Les porcions són les mateixes, només canviades de lloc. Com es mesura l'àrea d'un rectangle?",
+        "en": "The slices are the same, just moved. How do you find the area of a rectangle?",
+        "fr": "Les parts sont les mêmes, seulement déplacées. Comment calcule-t-on l'aire d'un rectangle ?",
+        "ar": "القطاعات نفسها، لكن تغيّر مكانها. كيف نحسب مساحة المستطيل؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "31,4 × 10",
+        "resultado": 314,
+        "unidad": "cm2",
+        "texto": {
+          "es": "Tiene unos 314 cm².",
+          "va": "Té uns 314 cm².",
+          "en": "It is about 314 cm².",
+          "fr": "Environ 314 cm².",
+          "ar": "نحو 314 cm²."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con las porciones de un círculo de otro tamaño.",
+        "va": "Inventa'n tu una amb les porcions d'un cercle d'una altra grandària.",
+        "en": "Make one up with the slices of a circle of a different size.",
+        "fr": "Invente une question avec les parts d'un disque d'une autre taille.",
+        "ar": "لنخترع مسألة بقطاعات دائرة قياسها مختلف."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un mantel redondo mide 2 m de diámetro. Con {{π ≈ 3,14}}, ¿cuántos metros cuadrados de tela tiene?",
+        "va": "Unes estovalles redones fan 2 m de diàmetre. Amb {{π ≈ 3,14}}, quants metres quadrats de tela tenen?",
+        "en": "A round tablecloth is 2 m across. Using {{π ≈ 3,14}}, how many square metres of fabric is it?",
+        "fr": "Une nappe ronde mesure 2 m de diamètre. Avec {{π ≈ 3,14}}, combien de mètres carrés de tissu fait-elle ?",
+        "ar": "مفرش طاولة دائري قُطره 2 م. باستعمال {{π ≈ 3,14}}، كم مترًا مربعًا من القماش فيه؟"
+      },
+      "pista": {
+        "es": "Fíjate en qué dato te dan. Para el área se usa el radio.",
+        "va": "Fixa't en quina dada et donen. Per a l'àrea s'usa el radi.",
+        "en": "Look at which measurement you are given. The area uses the radius.",
+        "fr": "Regarde bien quelle mesure on te donne. Pour l'aire, on utilise le rayon.",
+        "ar": "لننتبه إلى المعطى. لحساب المساحة نستعمل نصف القطر."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3,14 × 1²",
+        "resultado": "3,14",
+        "unidad": "m2",
+        "texto": {
+          "es": "Tiene unos 3,14 m² de tela.",
+          "va": "Té uns 3,14 m² de tela.",
+          "en": "It is about 3,14 m² of fabric.",
+          "fr": "Environ 3,14 m² de tissu.",
+          "ar": "فيه نحو 3,14 m² من القماش."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con algo redondo del que sepas el diámetro.",
+        "va": "Inventa'n tu una amb alguna cosa redona de què sàpies el diàmetre.",
+        "en": "Make one up about something round whose width you know.",
+        "fr": "Invente une question sur un objet rond dont tu connais le diamètre.",
+        "ar": "لنخترع مسألة عن شيء دائري نعرف قُطره."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "medida",
+      "texto": {
+        "es": "Un parterre redondo tiene 3 m de radio. Antes de calcular, di si ocupa más o menos que un cuadrado de 6 m de lado. ¿Qué área tiene, con {{π ≈ 3,14}}?",
+        "va": "Un parterre redó té 3 m de radi. Abans de calcular, digues si ocupa més o menys que un quadrat de 6 m de costat. Quina àrea té, amb {{π ≈ 3,14}}?",
+        "en": "A round flower bed has a 3 m radius. Before working it out, say whether it covers more or less than a square with 6 m sides. What is its area, using {{π ≈ 3,14}}?",
+        "fr": "Un parterre rond a un rayon de 3 m. Avant de calculer, dis s'il occupe plus ou moins qu'un carré de 6 m de côté. Quelle est son aire, avec {{π ≈ 3,14}} ?",
+        "ar": "حوض زهور دائري نصف قطره 3 م. قبل الحساب، هل يشغل أكثر أم أقل من مربع طول ضلعه 6 م؟ وما مساحته باستعمال {{π ≈ 3,14}}؟"
+      },
+      "pista": {
+        "es": "Dibuja el círculo dentro del cuadrado. Después calcula el radio por el radio y por pi.",
+        "va": "Dibuixa el cercle dins del quadrat. Després calcula radi per radi i per pi.",
+        "en": "Draw the circle inside the square. Then work out radius times radius times pi.",
+        "fr": "Dessine le disque dans le carré. Puis calcule rayon fois rayon fois pi.",
+        "ar": "لنرسم الدائرة داخل المربع. ثم نحسب نصف القطر في نصف القطر في π."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3,14 × 3²",
+        "resultado": "28,26",
+        "unidad": "m2",
+        "texto": {
+          "es": "Unos 28,26 m²: menos que el cuadrado, que tiene 36 m².",
+          "va": "Uns 28,26 m²: menys que el quadrat, que en té 36 m².",
+          "en": "About 28,26 m²: less than the square, which is 36 m².",
+          "fr": "Environ 28,26 m² : moins que le carré, qui fait 36 m².",
+          "ar": "نحو 28,26 m²: أقل من المربع الذي مساحته 36 m²."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una comparando un círculo con un cuadrado.",
+        "va": "Inventa'n tu una comparant un cercle amb un quadrat.",
+        "en": "Make one up comparing a circle with a square.",
+        "fr": "Invente une question qui compare un disque et un carré.",
+        "ar": "لنخترع مسألة نقارن فيها بين دائرة ومربع."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 20,
+      "tipoProblema": "proporcionalidad",
+      "texto": {
+        "es": "Para recordar: 3 cuadernos iguales cuestan 4,50 €. Al mismo precio, ¿cuánto cuestan 7?",
+        "va": "Per a recordar: 3 quaderns iguals costen 4,50 €. Al mateix preu, quant en costen 7?",
+        "en": "Let's remember: 3 identical notebooks cost 4,50 €. At the same price, how much do 7 cost?",
+        "fr": "Pour se souvenir : 3 cahiers identiques coûtent 4,50 €. Au même prix, combien coûtent 7 cahiers ?",
+        "ar": "لنتذكّر: ثمن 3 دفاتر متماثلة 4,50 €. بالسعر نفسه، كم ثمن 7 دفاتر؟"
+      },
+      "pista": {
+        "es": "¿Cuánto cuesta uno solo?",
+        "va": "Quant costa només un?",
+        "en": "How much does just one cost?",
+        "fr": "Combien coûte un seul cahier ?",
+        "ar": "كم ثمن دفتر واحد؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4,50 : 3 × 7",
+        "resultado": "10,50",
+        "unidad": "euros",
+        "texto": {
+          "es": "Cuestan 10,50 €.",
+          "va": "Costen 10,50 €.",
+          "en": "They cost 10,50 €.",
+          "fr": "Ils coûtent 10,50 €.",
+          "ar": "ثمنها 10,50 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una en la que convenga calcular primero cuánto cuesta uno.",
+        "va": "Inventa'n tu una en què convinga calcular primer quant costa un.",
+        "en": "Make one up where it helps to find the price of one first.",
+        "fr": "Invente une question où il vaut mieux chercher d'abord le prix d'un objet.",
+        "ar": "لنخترع مسألة يفيد فيها أن نحسب ثمن القطعة الواحدة أولًا."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que un círculo de 5 cm de radio mide 100 cm², como un cuadrado de 10 cm de lado. Explícame con un dibujo por qué no puede ser.",
+        "va": "Algú diu que un cercle de 5 cm de radi fa 100 cm², com un quadrat de 10 cm de costat. Explica'm amb un dibuix per què no pot ser.",
+        "en": "Someone says a circle with a 5 cm radius has an area of 100 cm², like a square with 10 cm sides. Explain with a drawing why that can't be.",
+        "fr": "Quelqu'un dit qu'un disque de 5 cm de rayon mesure 100 cm², comme un carré de 10 cm de côté. Explique-moi avec un dessin pourquoi c'est impossible.",
+        "ar": "يقول أحدهم إن دائرة نصف قطرها 5 سم مساحتها 100 cm²، مثل مربع طول ضلعه 10 سم. اشرحوا لي بالرسم لماذا لا يمكن ذلك."
+      },
+      "pista": {
+        "es": "Dibujad el cuadrado y, dentro, el círculo más grande que quepa. ¿Cuánto mide su radio?",
+        "va": "Dibuixeu el quadrat i, dins, el cercle més gran que hi càpia. Quant fa el radi?",
+        "en": "Draw the square and, inside it, the biggest circle that fits. What is its radius?",
+        "fr": "Dessinez le carré et, à l'intérieur, le plus grand disque possible. Quel est son rayon ?",
+        "ar": "ارسموا المربع وداخله أكبر دائرة تتسع فيه. كم نصف قطرها؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "El círculo cabe dentro del cuadrado y deja libres las cuatro esquinas, así que ocupa menos de 100 cm². Podéis seguir con: «¿Más o menos de la mitad del cuadrado?».",
+          "va": "El cercle cap dins del quadrat i deixa lliures els quatre cantons, així que ocupa menys de 100 cm². Podeu continuar amb: «Més o menys de la meitat del quadrat?».",
+          "en": "The circle fits inside the square and leaves the four corners free, so it covers less than 100 cm². You can carry on with: “More or less than half the square?”.",
+          "fr": "Le disque tient dans le carré et laisse les quatre coins libres : il occupe donc moins de 100 cm². Vous pouvez continuer avec : « Plus ou moins que la moitié du carré ? ».",
+          "ar": "الدائرة تتسع داخل المربع وتترك أركانه الأربعة فارغة، فهي تشغل أقل من 100 cm². ويمكنكم المتابعة بسؤال: «أكثر من نصف المربع أم أقل؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "291599ff60e0"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "291599ff60e0"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "291599ff60e0"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "291599ff60e0"
+      }
+    }
+  }
+}

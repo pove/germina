@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s28",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 28,
+  "tipo": "tema",
+  "titulo": {
+    "es": "¿Qué es lo normal?",
+    "va": "Què és el normal?",
+    "en": "What is typical?",
+    "fr": "Qu'est-ce qui est habituel ?",
+    "ar": "ما هو المعتاد؟"
+  },
+  "objetivo": {
+    "es": "Esta semana resumen unos pocos datos con un número: la media (igualar), la mediana (el del centro) y la moda (el que más se repite).",
+    "va": "Aquesta setmana resumixen unes poques dades amb un nombre: la mitjana (media), que és igualar; la mediana, el del mig; i la moda, el que més es repetix.",
+    "en": "This week they sum up a small set of figures with one number: the mean (media), which means evening out; the median (mediana), the middle one; and the mode (moda), the most frequent.",
+    "fr": "Cette semaine, on résume quelques données par un nombre : la moyenne (media), qui consiste à égaliser ; la médiane (mediana), la valeur du milieu ; et le mode (moda), la plus fréquente.",
+    "ar": "هذا الأسبوع يلخّصون بيانات قليلة بعدد واحد: المتوسّط (media) أي التسوية، والوسيط (mediana) أي القيمة التي في الوسط، والمنوال (moda) أي الأكثر تكرارًا."
+  },
+  "comoAyudar": {
+    "es": "Cuando oigáis «de media», preguntad «¿quiere decir que todos los días pasa eso?, ¿cómo lo enseñarías con monedas?».",
+    "va": "Quan sentiu «de mitjana», pregunteu «vol dir que tots els dies passa això?, com ho ensenyaries amb monedes?».",
+    "en": "When you hear “on average”, ask “Does that mean it happens every day? How would you show it with coins?”.",
+    "fr": "Quand vous entendez « en moyenne », demandez « cela veut-il dire que c'est pareil tous les jours ? Comment le montrerais-tu avec des pièces ? ».",
+    "ar": "حين تسمعون «في المتوسّط»، اسألوا: «هل يعني ذلك أنه يحدث كل يوم؟ وكيف نوضّحه بالقطع النقدية؟»."
+  },
+  "saberes": [
+    "matematicas.datos.medidas-centrales",
+    "matematicas.datos.frecuencias",
+    "matematicas.datos.encuestas"
+  ],
+  "criterios": [
+    "matematicas.c3.3.2",
+    "matematicas.c3.6.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Torres iguales",
+      "va": "Torres iguals",
+      "en": "Level towers",
+      "fr": "Des tours égales",
+      "ar": "أبراج متساوية"
+    },
+    "material": [
+      {
+        "es": "Unas 40 monedas o tapones",
+        "va": "Unes 40 monedes o taps",
+        "en": "About 40 coins or bottle tops",
+        "fr": "Une quarantaine de pièces ou de bouchons",
+        "ar": "نحو 40 قطعة نقدية أو غطاء قارورة"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "monedas",
+        "texto": {
+          "es": "Elegid un dato de cada día de una semana, como los libros que hay en la mesa, o inventadlo. Levantad una torre por día. Por ejemplo: 3, 5, 2, 4, 4, 6 y 4.",
+          "va": "Trieu una dada de cada dia d'una setmana, com els llibres que hi ha damunt la taula, o inventeu-la. Alceu una torre per dia. Per exemple: 3, 5, 2, 4, 4, 6 i 4.",
+          "en": "Choose one figure for each day of a week, such as the number of books on the table, or make it up. Build a tower for each day. For example: 3, 5, 2, 4, 4, 6 and 4.",
+          "fr": "Choisissez une donnée pour chaque jour d'une semaine, comme le nombre de livres sur la table, ou inventez-la. Montez une tour par jour. Par exemple : 3, 5, 2, 4, 4, 6 et 4.",
+          "ar": "اختاروا معطى لكل يوم من أيام أسبوع، مثل عدد الكتب على الطاولة، أو تخيّلوه. ابنوا برجًا لكل يوم. مثلًا: 3 و5 و2 و4 و4 و6 و4."
+        }
+      },
+      {
+        "pictograma": "manos",
+        "texto": {
+          "es": "Antes de mover nada, decid qué altura tendrían si fueran iguales. Después pasad piezas de las torres altas a las bajas. Esa altura es la media. Si sobran piezas, está entre dos alturas.",
+          "va": "Abans de moure res, digueu quina alçària tindrien si foren iguals. Després passeu peces de les torres altes a les baixes. Eixa alçària és la mitjana. Si sobren peces, està entre dos alçàries.",
+          "en": "Before moving anything, say how tall they would be if they were all the same. Then move pieces from the tall towers to the short ones. That height is the mean. If some pieces are left over, it is between two heights.",
+          "fr": "Avant de rien déplacer, dites quelle hauteur elles auraient si elles étaient égales. Puis passez des pièces des tours hautes aux basses. Cette hauteur est la moyenne. S'il reste des pièces, elle se situe entre deux hauteurs.",
+          "ar": "قبل تحريك أي شيء، قولوا كم سيكون ارتفاعها لو كانت متساوية. ثم انقلوا قطعًا من الأبراج العالية إلى القصيرة. ذلك الارتفاع هو المتوسّط. وإذا بقيت قطع، فهو بين ارتفاعين."
+        }
+      },
+      {
+        "pictograma": "recta",
+        "texto": {
+          "es": "Volved a montar las torres y ordenadlas de menor a mayor. La altura de la del centro es la mediana, y la que más se repite, la moda.",
+          "va": "Torneu a muntar les torres i ordeneu-les de menor a major. L'alçària de la del mig és la mediana, i la que més es repetix, la moda.",
+          "en": "Build the towers again and line them up from shortest to tallest. The height of the middle one is the median, and the height that appears most often is the mode.",
+          "fr": "Remontez les tours et rangez-les de la plus petite à la plus grande. La hauteur de celle du milieu est la médiane, et la hauteur la plus fréquente est le mode.",
+          "ar": "أعيدوا بناء الأبراج ورتّبوها من الأقصر إلى الأطول. ارتفاع البرج الأوسط هو الوسيط، والارتفاع الأكثر تكرارًا هو المنوال."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Cambiad la torre más alta por una mucho más alta. ¿Qué cambia: la media, la mediana o la moda? ¿Por qué?",
+          "va": "Canvieu la torre més alta per una molt més alta. Què canvia: la mitjana, la mediana o la moda? Per què?",
+          "en": "Swap the tallest tower for a much taller one. What changes: the mean, the median or the mode? Why?",
+          "fr": "Remplacez la tour la plus haute par une tour bien plus haute. Qu'est-ce qui change : la moyenne, la médiane ou le mode ? Pourquoi ?",
+          "ar": "استبدلوا بالبرج الأعلى برجًا أعلى منه بكثير. ما الذي يتغيّر: المتوسّط أم الوسيط أم المنوال؟ ولماذا؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Haced solo cinco torres con datos que se puedan igualar sin que sobre nada, como 2, 4, 3, 5 y 1.",
+      "va": "Feu només cinc torres amb dades que es puguen igualar sense que sobre res, com 2, 4, 3, 5 i 1.",
+      "en": "Build just five towers with figures that even out with nothing left over, such as 2, 4, 3, 5 and 1.",
+      "fr": "Faites seulement cinq tours avec des données qui s'égalisent sans reste, comme 2, 4, 3, 5 et 1.",
+      "ar": "ابنوا خمسة أبراج فقط ببيانات يمكن تسويتها دون أن يبقى شيء، مثل 2 و4 و3 و5 و1."
+    },
+    "masDificil": {
+      "es": "Inventad siete torres con media 5 y mediana 3. ¿Cómo lo habéis conseguido?",
+      "va": "Inventeu set torres amb mitjana 5 i mediana 3. Com ho heu aconseguit?",
+      "en": "Make up seven towers with a mean of 5 and a median of 3. How did you manage it?",
+      "fr": "Inventez sept tours dont la moyenne est 5 et la médiane 3. Comment avez-vous fait ?",
+      "ar": "كوّنوا سبعة أبراج متوسّطها 5 ووسيطها 3. كيف توصّلتم إلى ذلك؟"
+    },
+    "paraQueSirve": {
+      "es": "Ver las torres igualarse explica qué es una media antes de hacer ninguna cuenta, y ayuda a entender lo que se oye en las noticias.",
+      "va": "Veure les torres igualar-se explica què és una mitjana abans de fer cap compte, i ajuda a entendre el que se sent en les notícies.",
+      "en": "Watching the towers level out shows what a mean is before any calculation, and helps make sense of what is said on the news.",
+      "fr": "Voir les tours s'égaliser explique ce qu'est une moyenne avant tout calcul et aide à comprendre ce qu'on entend aux informations.",
+      "ar": "رؤية الأبراج تتساوى تشرح معنى المتوسّط قبل أي حساب، وتساعد على فهم ما نسمعه في الأخبار."
+    },
+    "aviso": {
+      "es": "Si hay niñas o niños pequeños en casa, cuidado: las monedas y los tapones pueden acabar en la boca.",
+      "va": "Si hi ha xiquetes o xiquets menuts a casa, atenció: les monedes i els taps poden acabar en la boca.",
+      "en": "If there are young children at home, take care: coins and bottle tops can end up in their mouths.",
+      "fr": "S'il y a de jeunes enfants à la maison, attention : les pièces et les bouchons peuvent finir dans la bouche.",
+      "ar": "إذا كان في البيت أطفال صغار، فانتبهوا: قد يضعون القطع النقدية والأغطية في أفواههم."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Un equipo de baloncesto mete 32, 41 y 38 puntos en tres partidos. ¿Cuántos puntos mete de media en cada partido?",
+        "va": "Un equip de bàsquet fa 32, 41 i 38 punts en tres partits. Quants punts fa de mitjana en cada partit?",
+        "en": "A basketball team scores 32, 41 and 38 points in three games. What is its mean score per game?",
+        "fr": "Une équipe de basket marque 32, 41 et 38 points en trois matchs. Combien de points marque-t-elle en moyenne par match ?",
+        "ar": "سجّل فريق كرة سلة 32 و41 و38 نقطة في ثلاث مباريات. كم متوسّط نقاطه في المباراة؟"
+      },
+      "pista": {
+        "es": "Estima primero entre qué dos puntuaciones estará. Después iguala: junta todo y repártelo en tres.",
+        "va": "Estima primer entre quines dos puntuacions estarà. Després iguala: ajunta-ho tot i repartix-ho en tres.",
+        "en": "First estimate which two scores it will fall between. Then even them out: put everything together and share it into three.",
+        "fr": "Estime d'abord entre quels scores elle se trouvera. Puis égalise : réunis tout et partage en trois.",
+        "ar": "لنقدّر أولًا بين أي نتيجتين سيكون. ثم نسوّي: نجمع الكل ونوزّعه على ثلاثة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "(32 + 41 + 38) : 3",
+        "resultado": 37,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Mete 37 puntos de media.",
+          "va": "Fa 37 punts de mitjana.",
+          "en": "Its mean score is 37 points.",
+          "fr": "Elle marque 37 points en moyenne.",
+          "ar": "متوسّط نقاطه 37 نقطة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con tres o cuatro resultados de un juego.",
+        "va": "Inventa'n tu una amb tres o quatre resultats d'un joc.",
+        "en": "Make one up with three or four scores from a game.",
+        "fr": "Invente une question avec trois ou quatre scores d'un jeu.",
+        "ar": "لنخترع مسألة بثلاث أو أربع نتائج من لعبة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "El autobús tarda estos minutos en cinco días: 12, 8, 15, 8 y 10. ¿Cuántos minutos más es la mediana que la moda?",
+        "va": "L'autobús tarda estos minuts en cinc dies: 12, 8, 15, 8 i 10. Quants minuts més és la mediana que la moda?",
+        "en": "The bus takes these numbers of minutes on five days: 12, 8, 15, 8 and 10. How many minutes greater is the median than the mode?",
+        "fr": "Voici la durée du trajet en bus, en minutes, sur cinq jours : 12, 8, 15, 8 et 10. De combien de minutes la médiane dépasse-t-elle le mode ?",
+        "ar": "استغرقت الحافلة في خمسة أيام هذه الدقائق: 12 و8 و15 و8 و10. بكم دقيقة يزيد الوسيط على المنوال؟"
+      },
+      "pista": {
+        "es": "Escribe los cinco datos de menor a mayor. ¿Cuál queda en el centro? ¿Cuál se repite?",
+        "va": "Escriu les cinc dades de menor a major. Quina queda al mig? Quina es repetix?",
+        "en": "Write the five figures from smallest to greatest. Which is in the middle? Which is repeated?",
+        "fr": "Écris les cinq données de la plus petite à la plus grande. Laquelle est au milieu ? Laquelle se répète ?",
+        "ar": "لنكتب البيانات الخمسة من الأصغر إلى الأكبر. أيها في الوسط؟ وأيها يتكرر؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 - 8",
+        "resultado": 2,
+        "unidad": "min",
+        "texto": {
+          "es": "La mediana es 10 y la moda, 8: hay 2 minutos más.",
+          "va": "La mediana és 10 i la moda, 8: hi ha 2 minuts més.",
+          "en": "The median is 10 and the mode is 8: 2 minutes more.",
+          "fr": "La médiane est 10 et le mode 8 : 2 minutes de plus.",
+          "ar": "الوسيط 10 والمنوال 8: الفرق دقيقتان."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú cinco tiempos en los que la moda y la mediana sean iguales.",
+        "va": "Inventa'n tu cinc temps en què la moda i la mediana siguen iguals.",
+        "en": "Make up five times where the mode and the median are the same.",
+        "fr": "Invente cinq durées dont le mode et la médiane sont égaux.",
+        "ar": "لنخترع خمس مدد يكون فيها المنوال والوسيط متساويين."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Amal hace una encuesta: pregunta a 10 personas cuántas veces han ido al parque esta semana. Contestan 1, 2, 0, 1, 2, 1, 2, 1, 0 y 1. ¿Cuál es la moda? ¿En cuántas respuestas supera al 0?",
+        "va": "Amal fa una enquesta: pregunta a 10 persones quantes vegades han anat al parc esta setmana. Contesten 1, 2, 0, 1, 2, 1, 2, 1, 0 i 1. Quina és la moda? En quantes respostes supera el 0?",
+        "en": "Amal does a survey (encuesta), asking 10 people how many times they have been to the park this week. They answer 1, 2, 0, 1, 2, 1, 2, 1, 0 and 1. What is the mode? How many more answers does it have than 0?",
+        "fr": "Amal fait une enquête (encuesta) : combien de fois 10 personnes sont-elles allées au parc cette semaine ? Réponses : 1, 2, 0, 1, 2, 1, 2, 1, 0 et 1. Quel est le mode ? Combien de réponses a-t-il de plus que le 0 ?",
+        "ar": "تُجري أمل استطلاعًا (encuesta): تسأل 10 أشخاص كم مرة ذهبوا إلى الحديقة هذا الأسبوع. الإجابات: 1 و2 و0 و1 و2 و1 و2 و1 و0 و1. ما المنوال؟ وبكم إجابة يزيد على العدد 0؟"
+      },
+      "pista": {
+        "es": "Apunta 0, 1 y 2 y haz una raya por cada persona que lo dice. Así ves la frecuencia: cuántas veces sale cada respuesta.",
+        "va": "Apunta 0, 1 i 2 i fes una ratlla per cada persona que ho diu. Així veus la freqüència: quantes vegades ix cada resposta.",
+        "en": "Write down 0, 1 and 2 and make a mark for each person who says it. That shows the frequency (frecuencia): how many times each answer comes up.",
+        "fr": "Note 0, 1 et 2 et fais un trait pour chaque personne qui le dit. Tu vois ainsi la fréquence (frecuencia) : combien de fois chaque réponse apparaît.",
+        "ar": "لنكتب 0 و1 و2 ونضع خطًا صغيرًا لكل شخص أجاب بها. هكذا نرى التكرار (frecuencia): كم مرة تظهر كل إجابة."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 - 2",
+        "resultado": 3,
+        "unidad": "unidades",
+        "texto": {
+          "es": "La moda es 1 vez, con 5 respuestas: son 3 más que las 2 del 0.",
+          "va": "La moda és 1 vegada, amb 5 respostes: són 3 més que les 2 del 0.",
+          "en": "The mode is 1 time, with 5 answers: 3 more than the 2 answers for 0.",
+          "fr": "Le mode est 1 fois, avec 5 réponses : 3 de plus que les 2 réponses du 0.",
+          "ar": "المنوال هو مرة واحدة (1)، وله 5 إجابات: أكثر بـ 3 من إجابتَي العدد 0."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una encuesta corta, pregunta a quien tengas cerca y busca la moda.",
+        "va": "Inventa't una enquesta curta, pregunta a qui tingues prop i busca la moda.",
+        "en": "Make up a short survey, ask the people around you and find the mode.",
+        "fr": "Invente une petite enquête, interroge les personnes autour de toi et cherche le mode.",
+        "ar": "لنخترع استطلاعًا قصيرًا، ونسأل من حولنا، ونبحث عن المنوال."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 18,
+      "tipoProblema": "fraccion",
+      "texto": {
+        "es": "Para recordar: un bizcocho tiene 10 porciones iguales. Ayer merendasteis {{3/10}} y hoy {{4/10}}. ¿Qué fracción queda?",
+        "va": "Per a recordar: un bescuit té 10 porcions iguals. Ahir vau berenar {{3/10}} i hui {{4/10}}. Quina fracció queda?",
+        "en": "Let's remember: a sponge cake has 10 equal slices. Yesterday you ate {{3/10}} and today {{4/10}}. What fraction is left?",
+        "fr": "Pour se souvenir : un gâteau a 10 parts égales. Hier, vous en avez mangé {{3/10}} et aujourd'hui {{4/10}}. Quelle fraction reste-t-il ?",
+        "ar": "لنتذكّر: في كعكة 10 حصص متساوية. أكلتم أمس {{3/10}} واليوم {{4/10}}. ما الكسر الباقي؟"
+      },
+      "pista": {
+        "es": "Dibuja las 10 porciones y tacha las de cada día. El entero son {{10/10}}.",
+        "va": "Dibuixa les 10 porcions i ratlla les de cada dia. L'enter són {{10/10}}.",
+        "en": "Draw the 10 slices and cross off each day's. The whole cake is {{10/10}}.",
+        "fr": "Dessine les 10 parts et barre celles de chaque jour. Le gâteau entier, c'est {{10/10}}.",
+        "ar": "لنرسم الحصص العشر ونشطب حصص كل يوم. الكعكة كلها {{10/10}}."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "1 - 3/10 - 4/10",
+        "resultado": "3/10",
+        "unidad": "unidades",
+        "texto": {
+          "es": "Quedan {{3/10}} del bizcocho.",
+          "va": "Queden {{3/10}} del bescuit.",
+          "en": "{{3/10}} of the cake is left.",
+          "fr": "Il reste {{3/10}} du gâteau.",
+          "ar": "يبقى {{3/10}} من الكعكة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de sumar partes de algo que se corte en trozos iguales.",
+        "va": "Inventa'n tu una de sumar parts d'alguna cosa que es talle en trossos iguals.",
+        "en": "Make one up about adding parts of something cut into equal pieces.",
+        "fr": "Invente une question où l'on additionne des parts d'un objet coupé en morceaux égaux.",
+        "ar": "لنخترع مسألة جمع أجزاء من شيء مقسّم إلى قطع متساوية."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien lee: «En este barrio viven de media 2,5 personas por casa» y dice que es imposible porque no hay medias personas. ¿Qué le explicarías?",
+        "va": "Algú llig: «En este barri viuen de mitjana 2,5 persones per casa» i diu que és impossible perquè no hi ha mitges persones. Què li explicaries?",
+        "en": "Someone reads: “In this neighbourhood there are 2,5 people per home on average” and says that's impossible because there are no half people. What would you explain?",
+        "fr": "Quelqu'un lit : « Dans ce quartier, il y a en moyenne 2,5 personnes par logement » et dit que c'est impossible, car les demi-personnes n'existent pas. Qu'est-ce que tu lui expliquerais ?",
+        "ar": "يقرأ أحدهم: «في هذا الحي يعيش في المتوسّط 2,5 شخص في كل بيت» ويقول إن هذا مستحيل لأنه لا يوجد نصف شخص. ماذا تشرحون له؟"
+      },
+      "pista": {
+        "es": "Pensad en dos casas, una con 2 personas y otra con 3. Igualadlas con dibujos.",
+        "va": "Penseu en dos cases, una amb 2 persones i una altra amb 3. Igualeu-les amb dibuixos.",
+        "en": "Think of two homes, one with 2 people and one with 3. Even them out with drawings.",
+        "fr": "Pensez à deux logements, l'un avec 2 personnes et l'autre avec 3. Égalisez-les avec des dessins.",
+        "ar": "لنفكّر في بيتين: في أحدهما شخصان وفي الآخر 3. سوّوا بينهما بالرسم."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "La idea es que la media es lo que tocaría si se repartiera por igual, y no hace falta que ninguna casa tenga justo ese número. Podéis preguntar: «¿Qué casas darían 2,5?».",
+          "va": "La idea és que la mitjana és el que tocaria si es repartira per igual, i no cal que cap casa tinga just eixe nombre. Podeu preguntar: «Quines cases donarien 2,5?».",
+          "en": "The idea is that the mean is what each would get if shared out equally, and there may be no home with exactly that number. You can ask: “Which homes would give 2,5?”.",
+          "fr": "L'idée : la moyenne est ce qu'on aurait en répartissant à parts égales, et aucun logement n'a besoin d'avoir exactement ce nombre. Vous pouvez demander : « Quels logements donneraient 2,5 ? ».",
+          "ar": "الفكرة أن المتوسّط هو نصيب كل واحد لو وُزّع الكل بالتساوي، ولا يلزم أن يكون في أي بيت هذا العدد بالضبط. ويمكنكم أن تسألوا: «أي بيوت تعطي 2,5؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "c3ccb75dcc44"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "c3ccb75dcc44"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "c3ccb75dcc44"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "c3ccb75dcc44"
+      }
+    }
+  }
+}
