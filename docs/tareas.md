@@ -125,7 +125,7 @@ Abre Germina a 5.º y 6.º, con lo que quedan cubiertos los seis cursos de Prima
 - [x] **Aplicación:** `matematicas` activa en el ciclo 3, bienvenida, Ajustes y banda hasta 6.º, cambio de 4.º a 5.º, final de la Primaria después de 6.º y enlace del jardín con cursos del ciclo 3.
 - [x] **Pictogramas:** `cubo`, `cuadricula`, `sectores`, `compas` y `ejes`.
 - [x] **Semillas modelo:** la semana 1 de 5.º y la de 6.º, que fijan el tono del ciclo. El español lo ha revisado Claude; la revisión docente y la de las traducciones siguen pendientes.
-- [ ] **Contenido, por tandas**, con las mismas condiciones que en la etapa 9: semanas 2-8, 9-15, 16-22, 23-28, 29-35 y 36-41 de 5.º y 6.º, y retos de verano 1-10.
+- [x] **Contenido, por tandas**, con las mismas condiciones que en la etapa 9: semanas 2-8, 9-15, 16-22, 23-28, 29-35 y 36-41 de 5.º y 6.º, y retos de verano 1-10.
 
 **Comprobación:** `npm run check` pasa. Los tests de extremo a extremo cubren, en `es` y `ar`, la bienvenida con 5.º → semana actual; y, en `es`, el cambio de 4.º a 5.º, el final de 6.º y el enlace del jardín con 5.º.
 

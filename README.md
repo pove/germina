@@ -20,7 +20,7 @@ Bienvenida, esta semana, pregunta del día, reto (con cronómetro), jardín, qu�
 
 ## Estado
 
-El trabajo va por etapas, en [docs/tareas.md](docs/tareas.md): esqueleto, validador de contenido, núcleo lógico, idiomas, pantallas, llevar el jardín a otro móvil, funcionamiento sin conexión y páginas legales están hechos. Las semillas de 1.º a 4.º están completas; las de 5.º y 6.º se escriben por tandas (etapa 12).
+El trabajo va por etapas, en [docs/tareas.md](docs/tareas.md): esqueleto, validador de contenido, núcleo lógico, idiomas, pantallas, llevar el jardín a otro móvil, funcionamiento sin conexión y páginas legales están hechos. Las semillas de 1.º a 6.º están escritas; queda la revisión de las traducciones y la revisión docente.
 
 ## Documentación
 
