@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s04",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 4,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Ceros que vuelan",
+    "va": "Zeros que volen",
+    "en": "Flying zeros",
+    "fr": "Des zéros qui s'envolent",
+    "ar": "أصفار تتطاير"
+  },
+  "objetivo": {
+    "es": "Esta semana descubren cómo crecen los números al multiplicar una y otra vez por lo mismo, y conocen las potencias: cuadrados, cubos y potencias de 10.",
+    "va": "Aquesta setmana descobrixen com creixen els nombres en multiplicar una vegada i una altra pel mateix, i coneixen les potències (potencias): quadrats, cubs i potències de 10.",
+    "en": "This week they discover how numbers grow when you multiply by the same one again and again, and meet powers (potencias): squares, cubes and powers of 10.",
+    "fr": "Cette semaine, on découvre comment les nombres grandissent quand on multiplie encore et encore par le même, et on rencontre les puissances (potencias) : carrés, cubes et puissances de 10.",
+    "ar": "هذا الأسبوع يكتشفون كيف تكبر الأعداد عند الضرب في العدد نفسه مرة بعد مرة، ويتعرّفون على القوى (potencias): المربّعات والمكعّبات وقوى العدد 10."
+  },
+  "comoAyudar": {
+    "es": "Antes de cada doblez, preguntad «¿cuántas capas habrá?». Equivocarse al principio es normal: esto crece más deprisa de lo que parece.",
+    "va": "Abans de cada doblec, pregunteu «quantes capes hi haurà?». Equivocar-se al principi és normal: açò creix més de pressa del que pareix.",
+    "en": "Before each fold, ask “How many layers will there be?”. Being wrong at first is normal: this grows faster than it seems.",
+    "fr": "Avant chaque pli, demandez « combien d'épaisseurs y aura-t-il ? ». Se tromper au début est normal : cela grandit plus vite qu'on ne croit.",
+    "ar": "قبل كل طيّة اسألوا: «كم طبقة ستكون؟». الخطأ في البداية طبيعي: فالعدد يكبر أسرع مما يبدو."
+  },
+  "saberes": [
+    "matematicas.operaciones.potencias",
+    "matematicas.numeros.usos-sociales"
+  ],
+  "criterios": [
+    "matematicas.c3.5.2",
+    "matematicas.c3.2.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Doblar y doblar",
+      "va": "Doblegar i doblegar",
+      "en": "Fold and fold again",
+      "fr": "Plier et replier",
+      "ar": "طيّ بعد طيّ"
+    },
+    "material": [
+      {
+        "es": "Un folio o una hoja de periódico",
+        "va": "Un full o una fulla de periòdic",
+        "en": "A sheet of paper or a newspaper page",
+        "fr": "Une feuille de papier ou une page de journal",
+        "ar": "ورقة عادية أو صفحة جريدة"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 10,
+    "pasos": [
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Antes de doblar, cada persona dice cuántas capas cree que habrá después de 6 dobleces, y lo apunta.",
+          "va": "Abans de doblegar, cada persona diu quantes capes creu que hi haurà després de 6 doblecs, i ho apunta.",
+          "en": "Before folding, each person says how many layers they think there will be after 6 folds, and writes it down.",
+          "fr": "Avant de plier, chaque personne dit combien d'épaisseurs il y aura, à son avis, après 6 plis, et le note.",
+          "ar": "قبل الطي، يقول كل شخص كم طبقة يظن أنها ستكون بعد 6 طيّات، ويكتب ذلك."
+        }
+      },
+      {
+        "pictograma": "papel",
+        "texto": {
+          "es": "Doblad la hoja por la mitad, una y otra vez, hasta donde se pueda. Contad las capas después de cada doblez.",
+          "va": "Doblegueu la fulla per la meitat, una vegada i una altra, fins on es puga. Compteu les capes després de cada doblec.",
+          "en": "Fold the sheet in half again and again, as far as it will go. Count the layers after each fold.",
+          "fr": "Pliez la feuille en deux, encore et encore, tant que c'est possible. Comptez les épaisseurs après chaque pli.",
+          "ar": "اطووا الورقة من نصفها مرة بعد مرة قدر المستطاع، وعدّوا الطبقات بعد كل طيّة."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced una tabla con los dobleces y las capas. ¿Qué pasa de una fila a la siguiente? Seguidla en el papel hasta 10 dobleces.",
+          "va": "Feu una taula amb els doblecs i les capes. Què passa d'una fila a la següent? Continueu-la en el paper fins a 10 doblecs.",
+          "en": "Make a table of folds and layers. What happens from one row to the next? Carry it on, on paper, up to 10 folds.",
+          "fr": "Faites un tableau des plis et des épaisseurs. Que se passe-t-il d'une ligne à la suivante ? Continuez-le sur papier jusqu'à 10 plis.",
+          "ar": "اعملوا جدولًا للطيّات والطبقات. ماذا يحدث من سطر إلى الذي يليه؟ أكملوه على الورق حتى 10 طيّات."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Con 3 dobleces hay {{2 × 2 × 2 = 8}} capas, y se escribe {{2³ = 8}}: es una potencia. ¿Cómo escribiríais las de 6 y las de 10?",
+          "va": "Amb 3 doblecs hi ha {{2 × 2 × 2 = 8}} capes, i s'escriu {{2³ = 8}}: és una potència. Com escriuríeu les de 6 i les de 10?",
+          "en": "With 3 folds there are {{2 × 2 × 2 = 8}} layers, written {{2³ = 8}}: it is a power. How would you write the ones for 6 and 10 folds?",
+          "fr": "Avec 3 plis, il y a {{2 × 2 × 2 = 8}} épaisseurs, et on écrit {{2³ = 8}} : c'est une puissance. Comment écririez-vous celles de 6 et de 10 plis ?",
+          "ar": "بعد 3 طيّات تكون الطبقات {{2 × 2 × 2 = 8}}، وتُكتب {{2³ = 8}}: هذه قوّة. كيف تكتبون طبقات 6 طيّات و10 طيّات؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Llegad solo hasta 4 dobleces y dibujad las capas.",
+      "va": "Arribeu només fins a 4 doblecs i dibuixeu les capes.",
+      "en": "Go only up to 4 folds and draw the layers.",
+      "fr": "Allez seulement jusqu'à 4 plis et dessinez les épaisseurs.",
+      "ar": "اكتفوا بـ 4 طيّات وارسموا الطبقات."
+    },
+    "masDificil": {
+      "es": "100 folios apilados miden más o menos 1 cm. Si se pudiera doblar 10 veces, ¿qué altura tendría? ¿Y con 20 dobleces, más que una persona?",
+      "va": "100 fulls apilats mesuren més o menys 1 cm. Si es poguera doblegar 10 vegades, quina altura tindria? I amb 20 doblecs, més que una persona?",
+      "en": "100 stacked sheets are about 1 cm high. If you could fold one 10 times, how tall would it be? And with 20 folds, taller than a person?",
+      "fr": "100 feuilles empilées font environ 1 cm. Si on pouvait plier 10 fois, quelle serait la hauteur ? Et avec 20 plis, plus qu'une personne ?",
+      "ar": "ارتفاع 100 ورقة مكدّسة نحو 1 سم. لو أمكن الطي 10 مرات، كم يكون الارتفاع؟ ومع 20 طيّة، هل يتجاوز طول إنسان؟"
+    },
+    "paraQueSirve": {
+      "es": "Doblar enseña que multiplicar siempre por 2 no es lo mismo que sumar siempre 2. Las potencias sirven para escribir en poco espacio números que crecen mucho.",
+      "va": "Doblegar ensenya que multiplicar sempre per 2 no és el mateix que sumar sempre 2. Les potències servixen per a escriure en poc d'espai nombres que creixen molt.",
+      "en": "Folding shows that multiplying by 2 each time is not the same as adding 2 each time. Powers write fast-growing numbers in little space.",
+      "fr": "Plier montre que multiplier à chaque fois par 2 n'est pas ajouter à chaque fois 2. Les puissances écrivent en peu de place des nombres qui grandissent vite.",
+      "ar": "الطي يبيّن أن الضرب في 2 كل مرة ليس كإضافة 2 كل مرة. والقوى تكتب في حيّز صغير أعدادًا تكبر بسرعة."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "En una caja hay 10 paquetes, en cada paquete 10 sobres y en cada sobre 10 cromos. ¿Cuántos cromos hay? Escríbelo como potencia de 10.",
+        "va": "En una caixa hi ha 10 paquets, en cada paquet 10 sobres i en cada sobre 10 cromos. Quants cromos hi ha? Escriu-ho com a potència (potencia) de 10.",
+        "en": "A box holds 10 packs, each pack 10 envelopes and each envelope 10 stickers. How many stickers? Write it as a power (potencia) of 10.",
+        "fr": "Une boîte contient 10 paquets, chaque paquet 10 pochettes et chaque pochette 10 images. Combien d'images ? Écris-le comme puissance (potencia) de 10.",
+        "ar": "في علبة 10 رزم، وفي كل رزمة 10 أظرف، وفي كل ظرف 10 ملصقات. كم ملصقًا فيها؟ لنكتب ذلك على صورة قوّة (potencia) للعدد 10."
+      },
+      "pista": {
+        "es": "¿Cuántos cromos hay en un paquete? ¿Y en toda la caja? Cuenta cuántos dieces multiplicas.",
+        "va": "Quants cromos hi ha en un paquet? I en tota la caixa? Compta quants deus multipliques.",
+        "en": "How many stickers in one pack? And in the whole box? Count how many tens you multiply.",
+        "fr": "Combien d'images dans un paquet ? Et dans toute la boîte ? Compte combien de fois tu multiplies par 10.",
+        "ar": "كم ملصقًا في الرزمة الواحدة؟ وفي العلبة كلها؟ لنعدّ كم عشرة نضرب."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10³",
+        "resultado": 1000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Hay 1000 cromos: {{10³ = 1000}}.",
+          "va": "Hi ha 1000 cromos: {{10³ = 1000}}.",
+          "en": "There are 1000 stickers: {{10³ = 1000}}.",
+          "fr": "Il y a 1000 images : {{10³ = 1000}}.",
+          "ar": "فيها 1000 ملصق: {{10³ = 1000}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de cajas dentro de cajas, de 10 en 10.",
+        "va": "Inventa'n tu una de caixes dins de caixes, de 10 en 10.",
+        "en": "Make one up about boxes inside boxes, in tens.",
+        "fr": "Invente une question de boîtes dans des boîtes, de 10 en 10.",
+        "ar": "لنخترع مسألة عن علب داخل علب، عشرة عشرة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "El suelo de un patio es un cuadrado con 12 baldosas en cada lado. ¿Cuántas baldosas tiene en total?",
+        "va": "El sòl d'un pati és un quadrat amb 12 taulells en cada costat. Quants taulells té en total?",
+        "en": "A courtyard floor is a square with 12 tiles along each side. How many tiles does it have altogether?",
+        "fr": "Le sol d'une cour est un carré de 12 carreaux de côté. Combien de carreaux a-t-il en tout ?",
+        "ar": "أرضية فناء مربّعة، في كل ضلع منها 12 بلاطة. كم بلاطة فيها كلها؟"
+      },
+      "pista": {
+        "es": "Dibuja el cuadrado: ¿cuántas filas tiene y cuántas baldosas hay en cada fila?",
+        "va": "Dibuixa el quadrat: quantes files té i quants taulells hi ha en cada fila?",
+        "en": "Draw the square: how many rows does it have and how many tiles are in each row?",
+        "fr": "Dessine le carré : combien de rangées a-t-il et combien de carreaux par rangée ?",
+        "ar": "لنرسم المربّع: كم صفًا فيه، وكم بلاطة في كل صف؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "12²",
+        "resultado": 144,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Tiene 144 baldosas: {{12² = 144}}.",
+          "va": "Té 144 taulells: {{12² = 144}}.",
+          "en": "It has 144 tiles: {{12² = 144}}.",
+          "fr": "Il a 144 carreaux : {{12² = 144}}.",
+          "ar": "فيها 144 بلاطة: {{12² = 144}}."
+        }
+      },
+      "inventala": {
+        "es": "Busca en casa algo en forma de cuadrícula cuadrada y pregunta cuántas piezas tiene.",
+        "va": "Busca a casa alguna cosa en forma de quadrícula quadrada i pregunta quantes peces té.",
+        "en": "Find something at home laid out in a square grid and ask how many pieces it has.",
+        "fr": "Cherche chez toi un quadrillage carré et demande combien de pièces il contient.",
+        "ar": "لنبحث في البيت عن شيء مقسّم إلى شبكة مربّعة ونسأل كم قطعة فيه."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Con cubitos se monta un cubo grande de 4 cubitos de largo, 4 de ancho y 4 de alto. ¿Cuántos cubitos se necesitan?",
+        "va": "Amb cubets es munta un cub gran de 4 cubets de llarg, 4 d'ample i 4 d'alt. Quants cubets fan falta?",
+        "en": "Small cubes are used to build a big cube 4 long, 4 wide and 4 high. How many small cubes does it take?",
+        "fr": "Avec des petits cubes, on construit un grand cube de 4 de long, 4 de large et 4 de haut. Combien de petits cubes utilise-t-on ?",
+        "ar": "نبني بمكعّبات صغيرة مكعّبًا كبيرًا طوله 4 مكعّبات وعرضه 4 وارتفاعه 4. كم مكعّبًا صغيرًا نحتاج؟"
+      },
+      "pista": {
+        "es": "Empieza por el piso de abajo. ¿Cuántos pisos iguales hay?",
+        "va": "Comença pel pis de baix. Quants pisos iguals hi ha?",
+        "en": "Start with the bottom layer. How many layers like it are there?",
+        "fr": "Commence par l'étage du bas. Combien d'étages identiques y a-t-il ?",
+        "ar": "لنبدأ بالطبقة السفلى. كم طبقة مثلها توجد؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4³",
+        "resultado": 64,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Se necesitan 64 cubitos: {{4³ = 64}}.",
+          "va": "Fan falta 64 cubets: {{4³ = 64}}.",
+          "en": "It takes 64 small cubes: {{4³ = 64}}.",
+          "fr": "On utilise 64 petits cubes : {{4³ = 64}}.",
+          "ar": "نحتاج 64 مكعّبًا: {{4³ = 64}}."
+        }
+      },
+      "inventala": {
+        "es": "Dibuja tú otro cubo de cubitos y pregunta cuántos lleva.",
+        "va": "Dibuixa un altre cub de cubets i pregunta quants en porta.",
+        "en": "Draw another cube made of small cubes and ask how many it has.",
+        "fr": "Dessine un autre cube fait de petits cubes et demande combien il en contient.",
+        "ar": "لنرسم مكعّبًا آخر من مكعّبات صغيرة ونسأل كم فيه."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 3,
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Para recordar la división con decimales: alquilar una barca cuesta 90 € y la pagan 12 personas a partes iguales. ¿Cuánto pone cada una?",
+        "va": "Per a recordar la divisió amb decimals (decimales): llogar una barca costa 90 € i la paguen 12 persones a parts iguals. Quant posa cada una?",
+        "en": "Let's remember dividing into decimals (decimales): hiring a boat costs 90 € and 12 people share it equally. How much does each one pay?",
+        "fr": "Pour se souvenir de la division avec des décimales (decimales) : louer une barque coûte 90 € et 12 personnes paient à parts égales. Combien chacune met-elle ?",
+        "ar": "لنتذكّر القسمة بالأعداد العشرية (decimales): استئجار قارب يكلّف 90 € ويدفعها 12 شخصًا بالتساوي. كم يدفع كل شخص؟"
+      },
+      "pista": {
+        "es": "Reparte primero euros enteros y mira cuántos sobran. ¿En qué los puedes cambiar?",
+        "va": "Repartix primer euros sencers i mira quants en sobren. En què els pots canviar?",
+        "en": "Share out whole euros first and see how many are left. What can you change them into?",
+        "fr": "Partage d'abord des euros entiers et regarde combien il en reste. En quoi peux-tu les changer ?",
+        "ar": "لنوزّع أولًا اليوروهات الكاملة وننظر كم يبقى. بماذا يمكننا صرفها؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "90 : 12",
+        "resultado": "7,5",
+        "unidad": "euros",
+        "texto": {
+          "es": "Cada persona pone 7,50 €.",
+          "va": "Cada persona posa 7,50 €.",
+          "en": "Each person pays 7,50 €.",
+          "fr": "Chaque personne met 7,50 €.",
+          "ar": "يدفع كل شخص 7,50 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un gasto de grupo que no salga en euros justos.",
+        "va": "Inventa una despesa de grup que no isca en euros justos.",
+        "en": "Make up a group cost that does not come out in whole euros.",
+        "fr": "Invente une dépense de groupe qui ne tombe pas sur un nombre entier d'euros.",
+        "ar": "لنخترع مصروفًا جماعيًا لا يعطي يوروهات كاملة."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Noa dice que {{2⁵}} es lo mismo que {{2 × 5}}. ¿Cómo convencerías a Noa de que no? Explícamelo.",
+        "va": "Noa diu que {{2⁵}} és el mateix que {{2 × 5}}. Com convenceries Noa que no? Explica-m'ho.",
+        "en": "Noa says {{2⁵}} is the same as {{2 × 5}}. How would you convince Noa it isn't? Explain it to me.",
+        "fr": "Noa dit que {{2⁵}} est la même chose que {{2 × 5}}. Comment convaincrais-tu Noa du contraire ? Explique-le-moi.",
+        "ar": "تقول نوا إن {{2⁵}} هو نفسه {{2 × 5}}. كيف تقنعون نوا بأنه ليس كذلك؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si no sabe cómo, volved al papel: contad las capas con 5 dobleces y comparadlas con 5 montones de 2.",
+        "va": "Si no sap com, torneu al paper: compteu les capes amb 5 doblecs i compareu-les amb 5 munts de 2.",
+        "en": "If they don't know how, go back to the paper: count the layers after 5 folds and compare with 5 piles of 2.",
+        "fr": "Si votre enfant ne sait pas comment, revenez au papier : comptez les épaisseurs après 5 plis et comparez avec 5 tas de 2.",
+        "ar": "إذا لم تتضح الطريقة، ارجعوا إلى الورقة: عدّوا الطبقات بعد 5 طيّات وقارنوها بـ 5 أكوام من 2."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que en {{2⁵}} se multiplican cinco doses y en {{2 × 5}} se suman cinco doses. Podéis preguntar: «¿Cuánto da cada una?».",
+          "va": "Val si conta que en {{2⁵}} es multipliquen cinc dosos i en {{2 × 5}} se sumen cinc dosos. Podeu preguntar: «Quant dona cada una?».",
+          "en": "It works if they say that {{2⁵}} multiplies five 2s and {{2 × 5}} adds five 2s. You can ask: “What does each one make?”.",
+          "fr": "L'idée y est si votre enfant dit que {{2⁵}} multiplie cinq 2 entre eux et que {{2 × 5}} additionne cinq 2. Vous pouvez demander : « Combien fait chacun ? ».",
+          "ar": "يكفي أن يقال إن {{2⁵}} ضرب خمس اثنينات بعضها في بعض، و{{2 × 5}} جمع خمس اثنينات. ويمكنكم أن تسألوا: «كم ناتج كل منهما؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "f15ad1e402a3"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "f15ad1e402a3"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "f15ad1e402a3"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "f15ad1e402a3"
+      }
+    }
+  }
+}

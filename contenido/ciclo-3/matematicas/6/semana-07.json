@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s07",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 7,
+  "tipo": "tema",
+  "titulo": {
+    "es": "A los dos lados del cero",
+    "va": "Als dos costats del zero",
+    "en": "On both sides of zero",
+    "fr": "Des deux côtés du zéro",
+    "ar": "على جانبي الصفر"
+  },
+  "objetivo": {
+    "es": "Esta semana conocen los números que van por debajo del cero: los leen, los comparan y los colocan en una línea, como en los termómetros, las plantas de un aparcamiento o los años antes de nuestra era.",
+    "va": "Aquesta setmana coneixen els nombres que van per davall del zero: els lligen, els comparen i els col·loquen en una línia, com en els termòmetres, les plantes d'un aparcament o els anys abans de la nostra era.",
+    "en": "This week they meet the numbers below zero: they read them, compare them and place them on a line, as on thermometers, the floors of a car park or the years before our era (BCE).",
+    "fr": "Cette semaine, on découvre les nombres en dessous de zéro : on les lit, on les compare et on les place sur une ligne, comme sur un thermomètre, pour les niveaux d'un parking ou les années avant notre ère.",
+    "ar": "هذا الأسبوع يتعرّفون على الأعداد التي تحت الصفر: يقرؤونها ويقارنونها ويضعونها على خط، كما في ميزان الحرارة أو طوابق موقف السيارات أو السنوات قبل الميلاد."
+  },
+  "comoAyudar": {
+    "es": "Usad el dedo sobre la línea y contad los saltos juntos. Preguntad «¿hacia qué lado vas?» y «¿cuál está más a la izquierda?».",
+    "va": "Useu el dit sobre la línia i compteu els bots junts. Pregunteu «cap a quin costat vas?» i «quin està més a l'esquerra?».",
+    "en": "Use a finger on the line and count the jumps together. Ask “Which way are you going?” and “Which one is further left?”.",
+    "fr": "Suivez la ligne du doigt et comptez les sauts ensemble. Demandez « de quel côté vas-tu ? » et « lequel est le plus à gauche ? ».",
+    "ar": "استعملوا الإصبع على الخط وعدّوا القفزات معًا. اسألوا: «إلى أي جهة تتجهون؟» و«أيهما أبعد إلى اليسار؟»."
+  },
+  "saberes": [
+    "matematicas.numeros.negativos",
+    "matematicas.numeros.usos-sociales"
+  ],
+  "criterios": [
+    "matematicas.c3.5.1",
+    "matematicas.c3.7.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La línea del tiempo de casa",
+      "va": "La línia del temps de casa",
+      "en": "Our family time line",
+      "fr": "La ligne du temps de la maison",
+      "ar": "خط الزمن في بيتنا"
+    },
+    "material": [
+      {
+        "es": "Una tira larga de papel o varios folios unidos",
+        "va": "Una tira llarga de paper o diversos fulls units",
+        "en": "A long strip of paper or several sheets joined",
+        "fr": "Une longue bande de papier ou plusieurs feuilles assemblées",
+        "ar": "شريط ورق طويل أو عدة أوراق ملصقة"
+      },
+      {
+        "es": "Una regla",
+        "va": "Un regle",
+        "en": "A ruler",
+        "fr": "Une règle",
+        "ar": "مسطرة"
+      },
+      {
+        "es": "Lápices",
+        "va": "Llapis",
+        "en": "Pencils",
+        "fr": "Des crayons",
+        "ar": "أقلام رصاص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "tira",
+        "texto": {
+          "es": "Dibujad una línea larga con el 0 en el centro: es este año. A cada lado, marcad 10 años, todos separados igual.",
+          "va": "Dibuixeu una línia llarga amb el 0 en el centre: és enguany. A cada costat, marqueu 10 anys, tots separats igual.",
+          "en": "Draw a long line with 0 in the middle: this is the current year. On each side, mark 10 years, all equally spaced.",
+          "fr": "Tracez une longue ligne avec le 0 au milieu : c'est cette année. De chaque côté, marquez 10 ans, tous espacés de la même façon.",
+          "ar": "ارسموا خطًا طويلًا في وسطه 0: هو السنة الحالية. على كل جانب، ضعوا علامات لـ 10 سنوات متساوية البعد."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "A la izquierda van cosas que ya pasaron: {{−5}} es hace 5 años. A la derecha, cosas que imagináis que vendrán. Poned tres a cada lado.",
+          "va": "A l'esquerra van coses que ja han passat: {{−5}} és fa 5 anys. A la dreta, coses que imagineu que vindran. Poseu-ne tres a cada costat.",
+          "en": "On the left go things that have happened: {{−5}} means 5 years ago. On the right, things you imagine will come. Put three on each side.",
+          "fr": "À gauche, ce qui s'est déjà passé : {{−5}}, c'est il y a 5 ans. À droite, ce que vous imaginez pour plus tard. Mettez-en trois de chaque côté.",
+          "ar": "على اليسار أشياء حدثت: {{−5}} تعني قبل 5 سنوات. وعلى اليمين أشياء تتخيّلون أنها ستأتي. ضعوا ثلاثة على كل جانب."
+        }
+      },
+      {
+        "pictograma": "recta",
+        "texto": {
+          "es": "Elegid un momento de cada lado y decid a ojo cuántos años los separan. Después, contad los saltos de uno a otro, pasando por el 0.",
+          "va": "Trieu un moment de cada costat i digueu a ull quants anys els separen. Després, compteu els bots d'un a l'altre, passant pel 0.",
+          "en": "Pick one moment from each side and guess how many years apart they are. Then count the jumps from one to the other, passing through 0.",
+          "fr": "Choisissez un moment de chaque côté et dites à vue de nez combien d'années les séparent. Puis comptez les sauts de l'un à l'autre, en passant par le 0.",
+          "ar": "اختاروا حدثًا من كل جانب وقدّروا كم سنة تفصل بينهما. ثم عدّوا القفزات من أحدهما إلى الآخر مرورًا بالصفر."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Leed la línea de izquierda a derecha. ¿Qué pasó antes, lo que está en {{−8}} o lo que está en {{−3}}? ¿Cómo lo sabéis?",
+          "va": "Llegiu la línia d'esquerra a dreta. Què va passar abans, el que està en {{−8}} o el que està en {{−3}}? Com ho sabeu?",
+          "en": "Read the line from left to right. Which happened first, what is at {{−8}} or what is at {{−3}}? How do you know?",
+          "fr": "Lisez la ligne de gauche à droite. Qu'est-ce qui s'est passé en premier, ce qui est à {{−8}} ou à {{−3}} ? Comment le savez-vous ?",
+          "ar": "اقرؤوا الخط من اليسار إلى اليمين. أيهما حدث أولًا، ما عند {{−8}} أم ما عند {{−3}}؟ وكيف عرفتم؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Poned solo cosas que ya han pasado y contad hacia atrás desde el 0.",
+      "va": "Poseu només coses que ja han passat i compteu cap arrere des del 0.",
+      "en": "Put only things that have already happened and count back from 0.",
+      "fr": "Placez seulement ce qui s'est déjà passé et comptez à rebours à partir de 0.",
+      "ar": "ضعوا الأشياء التي حدثت فقط وعدّوا إلى الوراء بدءًا من 0."
+    },
+    "masDificil": {
+      "es": "¿Cómo meteríais algo de hace 60 años sin alargar el papel? Haced otra línea en la que cada marca valga 10 años.",
+      "va": "Com ficaríeu alguna cosa de fa 60 anys sense allargar el paper? Feu una altra línia en què cada marca valga 10 anys.",
+      "en": "How could you fit something from 60 years ago without a longer paper? Draw another line where each mark is worth 10 years.",
+      "fr": "Comment placer un événement d'il y a 60 ans sans rallonger le papier ? Faites une autre ligne où chaque marque vaut 10 ans.",
+      "ar": "كيف نضع حدثًا من قبل 60 سنة دون تطويل الورق؟ ارسموا خطًا آخر تساوي فيه كل علامة 10 سنوات."
+    },
+    "paraQueSirve": {
+      "es": "En una línea se ve que los números siguen a la izquierda del cero: son los números negativos. Así se entienden las temperaturas bajo cero, los sótanos o los años pasados.",
+      "va": "En una línia es veu que els nombres continuen a l'esquerra del zero: són els nombres negatius (números negativos). Així s'entenen les temperatures sota zero (bajo cero), els soterranis o els anys passats.",
+      "en": "On a line you can see that numbers carry on to the left of zero: these are negative numbers (números negativos). They explain temperatures below zero (bajo cero), basements or years gone by.",
+      "fr": "Sur une ligne, on voit que les nombres continuent à gauche du zéro : ce sont les nombres négatifs (números negativos). On comprend ainsi les températures en dessous de zéro (bajo cero), les sous-sols ou les années passées.",
+      "ar": "على الخط نرى أن الأعداد تستمر على يسار الصفر: إنها الأعداد السالبة (números negativos). وهكذا نفهم الحرارة تحت الصفر (bajo cero) والطوابق السفلية والسنوات الماضية."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "En un pueblo de montaña amanece a {{−4}} grados y a mediodía hay 9 grados. ¿Cuántos grados ha subido la temperatura?",
+        "va": "En un poble de muntanya hi ha {{−4}} graus a l'alba i 9 graus al migdia. Quants graus ha pujat la temperatura?",
+        "en": "In a mountain village it is {{−4}} degrees at dawn and 9 degrees at midday. By how many degrees has the temperature risen?",
+        "fr": "Dans un village de montagne, il fait {{−4}} degrés à l'aube et 9 degrés à midi. De combien de degrés la température a-t-elle monté ?",
+        "ar": "في قرية جبلية تكون الحرارة {{−4}} درجات فجرًا و9 درجات ظهرًا. كم درجة ارتفعت الحرارة؟"
+      },
+      "pista": {
+        "es": "Dibuja un termómetro. Cuenta primero hasta el 0 y después de 0 a 9.",
+        "va": "Dibuixa un termòmetre. Compta primer fins al 0 i després de 0 a 9.",
+        "en": "Draw a thermometer. Count up to 0 first and then from 0 to 9.",
+        "fr": "Dessine un thermomètre. Compte d'abord jusqu'à 0, puis de 0 à 9.",
+        "ar": "لنرسم ميزان حرارة. نعدّ أولًا حتى 0 ثم من 0 إلى 9."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "4 + 9",
+        "resultado": 13,
+        "unidad": "grados",
+        "texto": {
+          "es": "Ha subido 13 grados.",
+          "va": "Ha pujat 13 graus.",
+          "en": "It has risen 13 degrees.",
+          "fr": "Elle a monté de 13 degrés.",
+          "ar": "ارتفعت 13 درجة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con la temperatura de una noche y de un día de invierno.",
+        "va": "Inventa'n tu una amb la temperatura d'una nit i d'un dia d'hivern.",
+        "en": "Make one up with the temperatures on a winter night and day.",
+        "fr": "Invente une question avec la température d'une nuit et d'un jour d'hiver.",
+        "ar": "لنخترع مسألة عن حرارة ليلة ونهار في الشتاء."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Un ascensor está en la planta {{−3}} del aparcamiento y sube hasta la planta 5. ¿Cuántas plantas sube?",
+        "va": "Un ascensor està en la planta {{−3}} de l'aparcament i puja fins a la planta 5. Quantes plantes puja?",
+        "en": "A lift is on floor {{−3}} of the car park and goes up to floor 5. How many floors does it go up?",
+        "fr": "Un ascenseur est au niveau {{−3}} du parking et monte jusqu'à l'étage 5. De combien d'étages monte-t-il ?",
+        "ar": "مصعد في الطابق {{−3}} من موقف السيارات ويصعد إلى الطابق 5. كم طابقًا يصعد؟"
+      },
+      "pista": {
+        "es": "La planta baja es el 0. Cuenta los saltos con el dedo, sin saltarte el 0.",
+        "va": "La planta baixa és el 0. Compta els bots amb el dit, sense botar-te el 0.",
+        "en": "The ground floor is 0. Count the jumps with your finger and don't miss 0 out.",
+        "fr": "Le rez-de-chaussée est le 0. Compte les sauts avec le doigt sans oublier le 0.",
+        "ar": "الطابق الأرضي هو 0. لنعدّ القفزات بالإصبع دون إغفال 0."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "3 + 5",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Sube 8 plantas.",
+          "va": "Puja 8 plantes.",
+          "en": "It goes up 8 floors.",
+          "fr": "Il monte de 8 étages.",
+          "ar": "يصعد 8 طوابق."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un viaje en ascensor que empiece bajo tierra.",
+        "va": "Inventa un viatge en ascensor que comence davall terra.",
+        "en": "Make up a lift journey that starts below ground.",
+        "fr": "Invente un trajet en ascenseur qui commence sous terre.",
+        "ar": "لنخترع رحلة بالمصعد تبدأ تحت الأرض."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Una ciudad se fundó en el año 300 antes de nuestra era y otra, en el 120 antes de nuestra era. ¿Cuál es más antigua? ¿Cuántos años más?",
+        "va": "Una ciutat es va fundar l'any 300 abans de la nostra era i una altra, l'any 120 abans de la nostra era. Quina és més antiga? Quants anys més?",
+        "en": "One city was founded in the year 300 BCE (before our era) and another in 120 BCE. Which is older? By how many years?",
+        "fr": "Une ville a été fondée en l'an 300 avant notre ère et une autre en l'an 120 avant notre ère. Laquelle est la plus ancienne ? De combien d'années ?",
+        "ar": "تأسّست مدينة سنة 300 قبل الميلاد وأخرى سنة 120 قبل الميلاد. أيهما أقدم؟ وبكم سنة؟"
+      },
+      "pista": {
+        "es": "En una línea del tiempo, esos años se colocan como los números bajo cero. ¿Cuál queda más a la izquierda?",
+        "va": "En una línia del temps, eixos anys es col·loquen com els nombres sota zero. Quin queda més a l'esquerra?",
+        "en": "On a time line, those years are placed like the numbers below zero. Which one is further left?",
+        "fr": "Sur une ligne du temps, ces années se placent comme les nombres en dessous de zéro. Laquelle est le plus à gauche ?",
+        "ar": "على خط الزمن توضع هذه السنوات مثل الأعداد التي تحت الصفر. أيهما أبعد إلى اليسار؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "300 - 120",
+        "resultado": 180,
+        "unidad": "unidades",
+        "texto": {
+          "es": "La del año 300 antes de nuestra era: 180 años más.",
+          "va": "La de l'any 300 abans de la nostra era: 180 anys més.",
+          "en": "The one from 300 BCE: 180 years older.",
+          "fr": "Celle de l'an 300 avant notre ère : 180 ans de plus.",
+          "ar": "مدينة سنة 300 قبل الميلاد: أقدم بـ 180 سنة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú dos hechos antiguos, los dos antes de nuestra era, y pregunta cuál pasó primero.",
+        "va": "Inventa dos fets antics, els dos abans de la nostra era, i pregunta quin va passar primer.",
+        "en": "Make up two ancient events, both before our era, and ask which happened first.",
+        "fr": "Invente deux événements anciens, tous deux avant notre ère, et demande lequel s'est passé en premier.",
+        "ar": "لنخترع حدثين قديمين، كلاهما قبل الميلاد، ونسأل أيهما وقع أولًا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 4,
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para recordar las potencias: una hoja cuadriculada tiene 100 filas de 100 cuadritos. ¿Cuántos cuadritos son? Escríbelo como potencia de 10.",
+        "va": "Per a recordar les potències (potencias): una fulla quadriculada té 100 files de 100 quadrets. Quants quadrets són? Escriu-ho com a potència de 10.",
+        "en": "Let's remember powers (potencias): a sheet of squared paper has 100 rows of 100 squares. How many squares is that? Write it as a power of 10.",
+        "fr": "Pour se souvenir des puissances (potencias) : une feuille quadrillée a 100 rangées de 100 carreaux. Combien de carreaux ? Écris-le comme puissance de 10.",
+        "ar": "لنتذكّر القوى (potencias): في ورقة مربّعات 100 صف في كل صف 100 مربّع. كم مربّعًا فيها؟ لنكتب ذلك على صورة قوّة للعدد 10."
+      },
+      "pista": {
+        "es": "100 es {{10 × 10}}. ¿Cuántos dieces multiplicas en total?",
+        "va": "100 és {{10 × 10}}. Quants deus multipliques en total?",
+        "en": "100 is {{10 × 10}}. How many tens are you multiplying altogether?",
+        "fr": "100, c'est {{10 × 10}}. Combien de fois multiplies-tu par 10 en tout ?",
+        "ar": "100 هي {{10 × 10}}. كم عشرة نضرب في المجموع؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10⁴",
+        "resultado": 10000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son 10 000 cuadritos: {{10⁴ = 10 000}}.",
+          "va": "Són 10 000 quadrets: {{10⁴ = 10 000}}.",
+          "en": "There are 10 000 squares: {{10⁴ = 10 000}}.",
+          "fr": "Il y a 10 000 carreaux : {{10⁴ = 10 000}}.",
+          "ar": "فيها 10 000 مربّع: {{10⁴ = 10 000}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una que dé un millón usando filas y cuadritos.",
+        "va": "Inventa'n tu una que done un milió usant files i quadrets.",
+        "en": "Make up one that gives a million using rows and squares.",
+        "fr": "Invente une question qui donne un million avec des rangées et des carreaux.",
+        "ar": "لنخترع مسألة تعطي مليونًا باستعمال الصفوف والمربّعات."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué {{−2}} es mayor que {{−10}} si 10 es mayor que 2? Explícamelo con un termómetro o con la línea.",
+        "va": "Per què {{−2}} és major que {{−10}} si 10 és major que 2? Explica-m'ho amb un termòmetre o amb la línia.",
+        "en": "Why is {{−2}} greater than {{−10}} when 10 is greater than 2? Explain it to me with a thermometer or the line.",
+        "fr": "Pourquoi {{−2}} est-il plus grand que {{−10}} alors que 10 est plus grand que 2 ? Explique-le-moi avec un thermomètre ou la ligne.",
+        "ar": "لماذا {{−2}} أكبر من {{−10}} مع أن 10 أكبر من 2؟ اشرحوا لي بميزان حرارة أو بالخط."
+      },
+      "pista": {
+        "es": "Si cuesta, preguntad: ¿con cuál de las dos temperaturas os abrigaríais más?",
+        "va": "Si costa, pregunteu: amb quina de les dos temperatures vos abrigaríeu més?",
+        "en": "If it is hard, ask: at which of the two temperatures would you wrap up more?",
+        "fr": "Si c'est difficile, demandez : avec laquelle des deux températures vous couvririez-vous le plus ?",
+        "ar": "إذا صعُب الأمر، اسألوا: في أي الدرجتين نلبس ملابس أثقل؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que {{−2}} está más a la derecha, o más arriba: más cerca del cero y con menos frío. Podéis seguir: «¿Y {{−2}} comparado con 1?».",
+          "va": "Val si conta que {{−2}} està més a la dreta, o més amunt: més prop del zero i amb menys fred. Podeu continuar: «I {{−2}} comparat amb 1?».",
+          "en": "It works if they say {{−2}} is further right, or higher up: closer to zero and less cold. You can go on: “And {{−2}} compared with 1?”.",
+          "fr": "L'idée y est si votre enfant dit que {{−2}} est plus à droite, ou plus haut : plus près de zéro et moins froid. Vous pouvez continuer : « Et {{−2}} comparé à 1 ? ».",
+          "ar": "يكفي أن يقال إن {{−2}} أبعد إلى اليمين أو أعلى: أقرب إلى الصفر وأقل برودة. ويمكنكم المتابعة: «وماذا عن {{−2}} مقارنةً بـ 1؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "296b150674f4"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "296b150674f4"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "296b150674f4"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "296b150674f4"
+      }
+    }
+  }
+}

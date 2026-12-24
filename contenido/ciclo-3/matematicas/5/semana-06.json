@@ -1,0 +1,331 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s06",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 6,
+  "tipo": "recordar",
+  "titulo": {
+    "es": "Semana de recordar: números grandes y operaciones",
+    "va": "Setmana de recordar: nombres grans i operacions",
+    "en": "Remembering week: big numbers and operations",
+    "fr": "Semaine de rappel : grands nombres et opérations",
+    "ar": "أسبوع التذكّر: الأعداد الكبيرة والعمليات"
+  },
+  "objetivo": {
+    "es": "Esta semana vuelven a lo de las semanas pasadas: leer y comparar números grandes, el orden de las operaciones, multiplicar y dividir.",
+    "va": "Aquesta setmana tornen al que han vist les setmanes passades: llegir i comparar nombres grans, l'orde de les operacions (operaciones), multiplicar i dividir.",
+    "en": "This week they go back over the past weeks: reading and comparing large numbers, the order of operations (operaciones), multiplying and dividing.",
+    "fr": "Cette semaine, on revient sur les semaines passées : lire et comparer de grands nombres, l'ordre des opérations (operaciones), multiplier et diviser.",
+    "ar": "هذا الأسبوع يعودون إلى ما سبق: قراءة الأعداد الكبيرة ومقارنتها، وترتيب العمليات (operaciones)، والضرب والقسمة."
+  },
+  "comoAyudar": {
+    "es": "Si algo se ha olvidado un poco, es lo normal. Preguntad «¿qué recuerdas de esto?» y dejad que empiece por ahí, con un dibujo si le ayuda.",
+    "va": "Si alguna cosa s'ha oblidat un poc, és normal. Pregunteu «què recordes d'això?» i deixeu que comence per ahí, amb un dibuix si l'ajuda.",
+    "en": "It is normal to have forgotten a bit. Ask “What do you remember about this?” and let them start from there, with a drawing if it helps.",
+    "fr": "Il est normal d'avoir un peu oublié. Demandez « de quoi te souviens-tu à ce sujet ? » et laissez votre enfant partir de là, avec un dessin si cela aide.",
+    "ar": "من الطبيعي نسيان بعض الأمور. اسألوا: «ماذا تتذكّرون عن هذا؟» ودعوهم يبدؤون من هناك، مع رسم إن كان يساعدهم."
+  },
+  "saberes": [
+    "matematicas.numeros.millar",
+    "matematicas.operaciones.producto-cociente"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "El número escondido",
+      "va": "El nombre amagat",
+      "en": "The hidden number",
+      "fr": "Le nombre caché",
+      "ar": "العدد المخبّأ"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Una persona piensa un número de cinco o seis cifras y lo escribe sin que nadie lo vea. Las demás dicen cuántas preguntas creen que necesitarán.",
+          "va": "Una persona pensa un nombre de cinc o sis xifres i l'escriu sense que ningú el veja. Les altres diuen quantes preguntes creuen que necessitaran.",
+          "en": "One person thinks of a five- or six-digit number and writes it down without anyone seeing. The others say how many questions they think they will need.",
+          "fr": "Une personne pense à un nombre de cinq ou six chiffres et l'écrit sans que personne le voie. Les autres disent combien de questions il leur faudra, à leur avis.",
+          "ar": "يفكّر شخص في عدد من خمسة أو ستة أرقام ويكتبه دون أن يراه أحد. ويقول الآخرون كم سؤالًا يظنون أنهم سيحتاجون."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Las demás preguntan cosas de sí o no: «¿Es mayor que 50 000?», «¿Tiene un 3 en las centenas?». Solo se contesta sí o no.",
+          "va": "Les altres pregunten coses de sí o no: «És major que 50 000?», «Té un 3 en les centenes?». Només es respon sí o no.",
+          "en": "The others ask yes-or-no questions: “Is it greater than 50 000?”, “Is there a 3 in the hundreds?”. The only answers are yes and no.",
+          "fr": "Les autres posent des questions à réponse oui ou non : « Est-il plus grand que 50 000 ? », « Y a-t-il un 3 aux centaines ? ». On répond seulement oui ou non.",
+          "ar": "يطرح الآخرون أسئلة جوابها نعم أو لا: «هل هو أكبر من 50 000؟»، «هل في خانة المئات 3؟». الجواب نعم أو لا فقط."
+        }
+      },
+      {
+        "pictograma": "recta",
+        "texto": {
+          "es": "Dibujad una línea y apuntad entre qué dos números puede estar el escondido. Id estrechando el trozo con cada respuesta.",
+          "va": "Dibuixeu una línia i apunteu entre quins dos nombres pot estar l'amagat. Aneu estrenyent el tros amb cada resposta.",
+          "en": "Draw a line and mark the two numbers the hidden one could be between. Narrow the stretch with each answer.",
+          "fr": "Tracez une ligne et notez entre quels nombres peut se trouver le nombre caché. Resserrez l'intervalle à chaque réponse.",
+          "ar": "ارسموا خطًا وسجّلوا بين أي عددين يمكن أن يكون العدد المخبّأ. ضيّقوا المسافة مع كل جواب."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Al descubrirlo, contad las preguntas y cambiad de papel. ¿Qué pregunta ha ayudado más? ¿Cuál no ha servido de mucho?",
+          "va": "En descobrir-lo, compteu les preguntes i canvieu de paper. Quina pregunta ha ajudat més? Quina no ha servit de molt?",
+          "en": "When you find it, count the questions and swap roles. Which question helped most? Which one was not much use?",
+          "fr": "Une fois trouvé, comptez les questions et échangez les rôles. Quelle question a le plus aidé ? Laquelle n'a pas servi à grand-chose ?",
+          "ar": "عند اكتشافه، عدّوا الأسئلة وتبادلوا الأدوار. أي سؤال ساعد أكثر؟ وأي سؤال لم ينفع كثيرًا؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Jugad con números de cuatro cifras.",
+      "va": "Jugueu amb nombres de quatre xifres.",
+      "en": "Play with four-digit numbers.",
+      "fr": "Jouez avec des nombres de quatre chiffres.",
+      "ar": "العبوا بأعداد من أربعة أرقام."
+    },
+    "masDificil": {
+      "es": "Intentad descubrirlo con 20 preguntas como mucho. ¿Qué preguntas descartan más números de una vez?",
+      "va": "Intenteu descobrir-lo amb 20 preguntes com a màxim. Quines preguntes descarten més nombres d'una vegada?",
+      "en": "Try to find it in no more than 20 questions. Which questions rule out the most numbers at once?",
+      "fr": "Essayez de le trouver en 20 questions au maximum. Quelles questions éliminent le plus de nombres d'un coup ?",
+      "ar": "حاولوا اكتشافه بـ 20 سؤالًا على الأكثر. أي الأسئلة تستبعد أكبر عدد من الأعداد دفعة واحدة؟"
+    },
+    "paraQueSirve": {
+      "es": "Preguntar bien pide saber dónde está cada número y cuánto vale cada cifra. Además, se practica a pensar antes de lanzar una pregunta.",
+      "va": "Preguntar bé demana saber on està cada nombre i quant val cada xifra. A més, es practica pensar abans de llançar una pregunta.",
+      "en": "Asking good questions takes knowing where each number sits and what each digit is worth. It also means thinking before asking.",
+      "fr": "Bien questionner demande de savoir où se place chaque nombre et ce que vaut chaque chiffre. On apprend aussi à réfléchir avant de demander.",
+      "ar": "طرح سؤال جيد يتطلّب معرفة موقع كل عدد وقيمة كل رقم. ويتعوّدون أيضًا على التفكير قبل السؤال."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Chen ha pensado un número con 4 decenas de millar, 6 centenas y 2 unidades. ¿Qué número es?",
+        "va": "Chen ha pensat un nombre amb 4 desenes de miler (decenas de millar), 6 centenes i 2 unitats. Quin nombre és?",
+        "en": "Chen has thought of a number with 4 ten thousands (decenas de millar), 6 hundreds and 2 ones. What number is it?",
+        "fr": "Chen a pensé à un nombre avec 4 dizaines de mille (decenas de millar), 6 centaines et 2 unités. Quel est ce nombre ?",
+        "ar": "فكّر تشن في عدد فيه 4 عشرات ألوف (decenas de millar) و6 مئات ووحدتان. ما هو العدد؟"
+      },
+      "pista": {
+        "es": "Dibuja cinco casillas. ¿Cuáles se quedan sin ninguna cifra de la frase?",
+        "va": "Dibuixa cinc caselles. Quines es queden sense cap xifra de la frase?",
+        "en": "Draw five boxes. Which ones get no digit from the sentence?",
+        "fr": "Dessine cinq cases. Lesquelles ne reçoivent aucun chiffre de la phrase ?",
+        "ar": "لنرسم خمس خانات. أي خانات لا يأتيها رقم من الجملة؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "40000 + 600 + 2",
+        "resultado": 40602,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Es el 40 602.",
+          "va": "És el 40 602.",
+          "en": "It is 40 602.",
+          "fr": "C'est 40 602.",
+          "ar": "هو العدد 40 602."
+        }
+      },
+      "inventala": {
+        "es": "Describe tú un número por sus cifras, dejando alguna casilla vacía.",
+        "va": "Descriu un nombre per les seues xifres, deixant alguna casella buida.",
+        "en": "Describe a number by its places, leaving at least one box empty.",
+        "fr": "Décris un nombre par ses chiffres, en laissant une case vide.",
+        "ar": "لنصف عددًا بخاناته مع ترك خانة فارغة."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "En un juego de mesa se reparten 192 cartas entre 16 personas, las mismas a cada una. ¿Cuántas recibe cada persona?",
+        "va": "En un joc de taula es repartixen 192 cartes entre 16 persones, les mateixes a cada una. Quantes en rep cada persona?",
+        "en": "In a card game 192 cards are dealt to 16 people, the same number each. How many does each person get?",
+        "fr": "Dans un jeu, on distribue 192 cartes à 16 personnes, autant à chacune. Combien chaque personne en reçoit-elle ?",
+        "ar": "في لعبة تُوزَّع 192 ورقة على 16 شخصًا بالتساوي. كم ورقة لكل شخص؟"
+      },
+      "pista": {
+        "es": "Si cada persona recibe 10, ¿cuántas cartas se gastan? Sigue repartiendo las otras.",
+        "va": "Si cada persona en rep 10, quantes cartes es gasten? Continua repartint les altres.",
+        "en": "If each person gets 10, how many cards are used? Go on dealing the rest.",
+        "fr": "Si chaque personne en reçoit 10, combien de cartes sont distribuées ? Continue avec les autres.",
+        "ar": "إذا أخذ كل شخص 10، كم ورقة نكون قد وزّعنا؟ لنكمل توزيع الباقي."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "192 : 16",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Cada persona recibe 12 cartas.",
+          "va": "Cada persona rep 12 cartes.",
+          "en": "Each person gets 12 cards.",
+          "fr": "Chaque personne reçoit 12 cartes.",
+          "ar": "لكل شخص 12 ورقة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de repartir cartas o piezas de dominó.",
+        "va": "Inventa'n tu una de repartir cartes o peces de dòmino.",
+        "en": "Make one up about dealing cards or dominoes.",
+        "fr": "Invente une question où l'on distribue des cartes ou des dominos.",
+        "ar": "لنخترع مسألة توزيع أوراق لعب أو قطع دومينو."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Elena y su abuelo preparan 5 bolsas, cada una con 12 nueces y 8 almendras. Luego se comen 10 frutos secos. ¿Cuántos quedan?",
+        "va": "Elena i el seu iaio preparen 5 bosses, cada una amb 12 anous i 8 ametles. Després es mengen 10 fruits secs. Quants en queden?",
+        "en": "Elena and her grandad fill 5 bags, each with 12 walnuts and 8 almonds. Then they eat 10 of the nuts. How many are left?",
+        "fr": "Elena et son grand-père préparent 5 sachets, chacun avec 12 noix et 8 amandes. Puis ils mangent 10 de ces fruits secs. Combien en reste-t-il ?",
+        "ar": "تحضّر إيلينا وجدّها 5 أكياس في كل منها 12 جوزة و8 لوزات. ثم يأكلان 10 حبات. كم حبة تبقى؟"
+      },
+      "pista": {
+        "es": "¿Cuántos frutos secos hay en una bolsa? ¿Y en las cinco, antes de comer?",
+        "va": "Quants fruits secs hi ha en una bossa? I en les cinc, abans de menjar?",
+        "en": "How many nuts are in one bag? And in all five, before any are eaten?",
+        "fr": "Combien de fruits secs y a-t-il dans un sachet ? Et dans les cinq, avant de manger ?",
+        "ar": "كم حبة في الكيس الواحد؟ وكم في الأكياس الخمسة قبل الأكل؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5 × (12 + 8) - 10",
+        "resultado": 90,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Quedan 90: {{5 × (12 + 8) − 10 = 90}}.",
+          "va": "En queden 90: {{5 × (12 + 8) − 10 = 90}}.",
+          "en": "90 are left: {{5 × (12 + 8) − 10 = 90}}.",
+          "fr": "Il en reste 90 : {{5 × (12 + 8) − 10 = 90}}.",
+          "ar": "يبقى 90: {{5 × (12 + 8) − 10 = 90}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con bolsas o cajas que necesite un paréntesis.",
+        "va": "Inventa'n tu una amb bosses o caixes que necessite un parèntesi.",
+        "en": "Make one up with bags or boxes that uses brackets.",
+        "fr": "Invente une question avec des sachets ou des boîtes qui demande des parenthèses.",
+        "ar": "لنخترع مسألة عن أكياس أو علب تحتاج إلى أقواس."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 2,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para recordar cómo redondear: un museo tuvo 46 480 visitas un año y 52 700 el siguiente. Redondeando al millar, ¿cuántas más tuvo?",
+        "va": "Per a recordar com arrodonir: un museu va tindre 46 480 visites un any i 52 700 el següent. Arrodonint al miler (millar), quantes més en va tindre?",
+        "en": "Let's remember rounding: a museum had 46 480 visits one year and 52 700 the next. Rounding to the nearest thousand (millar), how many more did it have?",
+        "fr": "Pour se souvenir des arrondis : un musée a eu 46 480 visites une année et 52 700 la suivante. En arrondissant au millier (millar), combien de plus ?",
+        "ar": "لنتذكّر التقريب: زار متحفًا 46 480 شخصًا في سنة و52 700 في السنة التالية. بالتقريب إلى أقرب ألف (millar)، كم زاد العدد؟"
+      },
+      "pista": {
+        "es": "Fíjate en las centenas de cada número para saber a qué millar va.",
+        "va": "Fixa't en les centenes de cada nombre per a saber a quin miler va.",
+        "en": "Look at the hundreds in each number to see which thousand it goes to.",
+        "fr": "Regarde les centaines de chaque nombre pour savoir vers quel millier il va.",
+        "ar": "لننظر إلى المئات في كل عدد لنعرف إلى أي ألف يُقرَّب."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "53000 - 46000",
+        "resultado": 7000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unas 7000 visitas más.",
+          "va": "Unes 7000 visites més.",
+          "en": "About 7000 more visits.",
+          "fr": "Environ 7000 visites de plus.",
+          "ar": "نحو 7000 زيارة أكثر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una comparando dos años de algo que te guste.",
+        "va": "Inventa'n tu una comparant dos anys d'alguna cosa que t'agrade.",
+        "en": "Make one up comparing two years of something you like.",
+        "fr": "Invente une question qui compare deux années de quelque chose que tu aimes.",
+        "ar": "لنخترع مسألة نقارن فيها بين سنتين في شيء نحبه."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Para descubrir un número entre 1 y 100 000, ¿por qué es buena primera pregunta «¿Es mayor que 50 000?»? Explícamelo.",
+        "va": "Per a descobrir un nombre entre 1 i 100 000, per què és bona primera pregunta «És major que 50 000?»? Explica-m'ho.",
+        "en": "To find a number between 1 and 100 000, why is “Is it greater than 50 000?” a good first question? Explain it to me.",
+        "fr": "Pour trouver un nombre entre 1 et 100 000, pourquoi « Est-il plus grand que 50 000 ? » est-elle une bonne première question ? Explique-le-moi.",
+        "ar": "لاكتشاف عدد بين 1 و100 000، لماذا يُعدّ «هل هو أكبر من 50 000؟» سؤالًا أول جيدًا؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Comparad con la pregunta «¿Es el 7?». ¿Cuántos números quita cada una si la respuesta es no?",
+        "va": "Compareu amb la pregunta «És el 7?». Quants nombres lleva cada una si la resposta és no?",
+        "en": "Compare it with “Is it 7?”. How many numbers does each one rule out if the answer is no?",
+        "fr": "Comparez avec la question « Est-ce 7 ? ». Combien de nombres chacune élimine-t-elle si la réponse est non ?",
+        "ar": "قارنوا بسؤال «هل هو 7؟». كم عددًا يستبعد كل سؤال إذا كان الجواب لا؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que, se conteste lo que se conteste, se descarta la mitad. Podéis seguir: «¿Y cuál sería la segunda pregunta?».",
+          "va": "Val si conta que, es responga el que es responga, es descarta la meitat. Podeu continuar: «I quina seria la segona pregunta?».",
+          "en": "It works if they say that whatever the answer, half the numbers are ruled out. You can go on: “And what would the second question be?”.",
+          "fr": "L'idée y est si votre enfant dit que, quelle que soit la réponse, on élimine la moitié. Vous pouvez continuer : « Et quelle serait la deuxième question ? ».",
+          "ar": "يكفي أن يقال إن النصف يُستبعد مهما كان الجواب. ويمكنكم المتابعة: «وما السؤال الثاني إذن؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "34f12b0079a1"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "34f12b0079a1"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "34f12b0079a1"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "34f12b0079a1"
+      }
+    }
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s02",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 2,
+  "tipo": "tema",
+  "titulo": {
+    "es": "¿Más o menos cuánto?",
+    "va": "Més o menys quant?",
+    "en": "About how many?",
+    "fr": "C'est à peu près combien ?",
+    "ar": "كم تقريبًا؟"
+  },
+  "objetivo": {
+    "es": "Esta semana comparan, ordenan y redondean números grandes, y estiman a ojo antes de calcular para saber por dónde andará el resultado.",
+    "va": "Aquesta setmana comparen, ordenen i arrodonixen (redondear) nombres grans, i estimen (estimar) a ull abans de calcular per a saber per on anirà el resultat.",
+    "en": "This week they compare, order and round (redondear) large numbers, and estimate (estimar) before calculating so they know roughly where the answer will be.",
+    "fr": "Cette semaine, on compare, on ordonne et on arrondit (redondear) de grands nombres, et on estime (estimar) avant de calculer pour savoir à peu près où sera le résultat.",
+    "ar": "هذا الأسبوع يقارنون الأعداد الكبيرة ويرتّبونها ويقرّبونها (redondear)، ويقدّرون (estimar) قبل الحساب ليعرفوا أين سيكون الناتج تقريبًا."
+  },
+  "comoAyudar": {
+    "es": "Cuando oigáis un número grande, preguntad «¿más o menos cuánto es?» y después «¿por qué lo has redondeado así?». Las dos cosas valen más que acertar.",
+    "va": "Quan sentiu un nombre gran, pregunteu «més o menys quant és?» i després «per què l'has arrodonit així?». Les dos coses valen més que encertar.",
+    "en": "When you hear a large number, ask “About how much is that?” and then “Why did you round it that way?”. Both matter more than getting it exactly.",
+    "fr": "Quand vous entendez un grand nombre, demandez « ça fait à peu près combien ? » puis « pourquoi l'as-tu arrondi comme ça ? ». Cela compte plus que de tomber juste.",
+    "ar": "عندما تسمعون عددًا كبيرًا، اسألوا: «كم هو تقريبًا؟» ثم: «لماذا قرّبتموه هكذا؟». هذان السؤالان أهم من الإصابة."
+  },
+  "saberes": [
+    "matematicas.numeros.millar",
+    "matematicas.fracciones.comparar",
+    "matematicas.operaciones.calculo-mental"
+  ],
+  "criterios": [
+    "matematicas.c3.5.3",
+    "matematicas.c3.7.1"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Los números de las noticias",
+      "va": "Els nombres de les notícies",
+      "en": "Numbers in the news",
+      "fr": "Les nombres de l'actualité",
+      "ar": "أعداد من الأخبار"
+    },
+    "material": [
+      {
+        "es": "Un periódico, un folleto o la radio",
+        "va": "Un periòdic, un fullet o la ràdio",
+        "en": "A newspaper, a leaflet or the radio",
+        "fr": "Un journal, un prospectus ou la radio",
+        "ar": "جريدة أو منشور إعلاني أو المذياع"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Buscad tres números mayores que 1000 en un periódico, un folleto o la radio, y apuntadlos. Si no aparecen, inventadlos.",
+          "va": "Busqueu tres nombres majors que 1000 en un periòdic, un fullet o la ràdio, i apunteu-los. Si no n'apareixen, inventeu-los.",
+          "en": "Find three numbers greater than 1000 in a newspaper, a leaflet or on the radio, and write them down. If none turn up, make them up.",
+          "fr": "Cherchez trois nombres plus grands que 1000 dans un journal, un prospectus ou à la radio, et notez-les. Si vous n'en trouvez pas, inventez-les.",
+          "ar": "ابحثوا عن ثلاثة أعداد أكبر من 1000 في جريدة أو منشور أو في المذياع، واكتبوها. وإذا لم تجدوا، فاخترعوها."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Por turnos, contad cada número redondeado, como a una amiga: «unos 4000», «casi 20 000». Decid si habéis redondeado a la centena o al millar.",
+          "va": "Per torns, conteu cada nombre arrodonit, com a una amiga: «uns 4000», «quasi 20 000». Digueu si heu arrodonit a la centena o al miler (millar).",
+          "en": "Take turns telling each number rounded, as you would to a friend: “about 4000”, “nearly 20 000”. Say whether you rounded to the nearest hundred or thousand (millar).",
+          "fr": "À tour de rôle, annoncez chaque nombre arrondi, comme à une amie : « environ 4000 », « presque 20 000 ». Dites si vous avez arrondi à la centaine ou au millier (millar).",
+          "ar": "بالتناوب، قولوا كل عدد مقرّبًا كأنكم تخبرون صديقة: «نحو 4000»، «قرابة 20 000». وقولوا هل قرّبتم إلى المئات أم إلى الآلاف (millar)."
+        }
+      },
+      {
+        "pictograma": "recta",
+        "texto": {
+          "es": "Para cada número, dibujad una línea con los dos millares entre los que está y colocadlo. ¿De cuál queda más cerca?",
+          "va": "Per a cada nombre, dibuixeu una línia amb els dos milers entre els quals està i col·loqueu-lo. De quin queda més prop?",
+          "en": "For each number, draw a line with the two thousands it lies between and place it. Which one is it closer to?",
+          "fr": "Pour chaque nombre, tracez une ligne avec les deux milliers qui l'entourent et placez-le. Duquel est-il le plus près ?",
+          "ar": "لكل عدد، ارسموا خطًا عليه الألفان اللذان يقع بينهما وضعوه في مكانه. إلى أيهما هو أقرب؟"
+        }
+      },
+      {
+        "pictograma": "barras",
+        "texto": {
+          "es": "Ordenad los tres de menor a mayor. ¿Cambia el orden si usáis los redondeados? ¿Pueden quedar iguales dos números que no lo son?",
+          "va": "Ordeneu els tres de menor a major. Canvia l'orde si useu els arrodonits? Poden quedar iguals dos nombres que no ho són?",
+          "en": "Put the three in order from smallest to greatest. Does the order change with the rounded numbers? Can two different numbers end up looking the same?",
+          "fr": "Rangez les trois du plus petit au plus grand. L'ordre change-t-il avec les nombres arrondis ? Deux nombres différents peuvent-ils devenir égaux ?",
+          "ar": "رتّبوا الأعداد الثلاثة من الأصغر إلى الأكبر. هل يتغيّر الترتيب إذا استعملتم الأعداد المقرّبة؟ وهل يمكن أن يتساوى عددان مختلفان بعد التقريب؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad números de cuatro cifras y redondead solo al millar.",
+      "va": "Useu nombres de quatre xifres i arrodoniu només al miler.",
+      "en": "Use four-digit numbers and round only to the nearest thousand.",
+      "fr": "Prenez des nombres de quatre chiffres et arrondissez seulement au millier.",
+      "ar": "استعملوا أعدادًا من أربعة أرقام وقرّبوا إلى الآلاف فقط."
+    },
+    "masDificil": {
+      "es": "Redondead un número de cinco o seis cifras de tres maneras. ¿Cuál pondríais en una noticia? ¿Queda cerca de medio millón o de un cuarto de millón?",
+      "va": "Arrodoniu un nombre de cinc o sis xifres de tres maneres. Quin posaríeu en una notícia? Queda prop de mig milió o d'un quart de milió?",
+      "en": "Round a five- or six-digit number in three ways. Which would you put in a news story? Is it near half a million or a quarter of a million?",
+      "fr": "Arrondissez un nombre de cinq ou six chiffres de trois façons. Lequel mettriez-vous dans un article ? Est-il près d'un demi-million ou d'un quart de million ?",
+      "ar": "قرّبوا عددًا من خمسة أو ستة أرقام بثلاث طرق. أيها تكتبون في خبر؟ وهل هو قريب من نصف مليون أو من ربع مليون؟"
+    },
+    "paraQueSirve": {
+      "es": "Redondear es elegir cuánto detalle hace falta. Quien estima antes de calcular se da cuenta enseguida de un resultado que no puede ser.",
+      "va": "Arrodonir és triar quant detall fa falta. Qui estima abans de calcular veu de seguida un resultat que no pot ser.",
+      "en": "Rounding means choosing how much detail is useful. Someone who estimates before calculating soon spots an answer that cannot be right.",
+      "fr": "Arrondir, c'est choisir le niveau de détail utile. Quand on estime avant de calculer, on repère vite un résultat impossible.",
+      "ar": "التقريب هو اختيار مقدار التفصيل الذي نحتاجه. ومن يقدّر قبل أن يحسب ينتبه بسرعة إلى ناتج غير معقول."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para un concierto se han vendido 18 900 entradas y para otro, 21 200. Redondeando al millar, ¿cuántas más se han vendido para el segundo, más o menos?",
+        "va": "Per a un concert s'han venut 18 900 entrades i per a un altre, 21 200. Arrodonint al miler (millar), quantes més se n'han venut per al segon, més o menys?",
+        "en": "For one concert 18 900 tickets were sold and for another, 21 200. Rounding to the nearest thousand (millar), about how many more were sold for the second?",
+        "fr": "Pour un concert, on a vendu 18 900 billets et pour un autre, 21 200. En arrondissant au millier (millar), combien de plus en a-t-on vendu pour le second, à peu près ?",
+        "ar": "بيعت لحفل موسيقي 18 900 تذكرة ولحفل آخر 21 200. بالتقريب إلى أقرب ألف (millar)، كم تذكرة تقريبًا زادت مبيعات الحفل الثاني؟"
+      },
+      "pista": {
+        "es": "¿Entre qué dos millares está cada número? Quédate con el que tenga más cerca.",
+        "va": "Entre quins dos milers està cada nombre? Queda't amb el que tinga més prop.",
+        "en": "Which two thousands does each number lie between? Keep the nearer one.",
+        "fr": "Entre quels milliers se trouve chaque nombre ? Garde le plus proche.",
+        "ar": "بين أي ألفين يقع كل عدد؟ لنأخذ الأقرب إليه."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "21000 - 19000",
+        "resultado": 2000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Unas 2000 entradas más.",
+          "va": "Unes 2000 entrades més.",
+          "en": "About 2000 more tickets.",
+          "fr": "Environ 2000 billets de plus.",
+          "ar": "نحو 2000 تذكرة أكثر."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con las entradas de dos partidos o dos conciertos.",
+        "va": "Inventa'n tu una amb les entrades de dos partits o dos concerts.",
+        "en": "Make one up with the tickets for two matches or two concerts.",
+        "fr": "Invente une question avec les billets de deux matchs ou de deux concerts.",
+        "ar": "لنخترع مسألة عن تذاكر مباراتين أو حفلين."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "En un estadio caben 40 000 personas y ya han entrado 31 800. Redondea al millar: ¿cuántas caben todavía, más o menos?",
+        "va": "En un estadi caben 40 000 persones i ja n'han entrat 31 800. Arrodonix al miler (millar): quantes en caben encara, més o menys?",
+        "en": "A stadium holds 40 000 people and 31 800 are already inside. Round to the nearest thousand (millar): about how many more can get in?",
+        "fr": "Un stade peut accueillir 40 000 personnes et 31 800 sont déjà entrées. Arrondis au millier (millar) : combien peut-il encore en entrer, à peu près ?",
+        "ar": "يتسع ملعب لـ 40 000 شخص وقد دخله 31 800. لنقرّب إلى أقرب ألف (millar): كم شخصًا يتسع له بعدُ تقريبًا؟"
+      },
+      "pista": {
+        "es": "Redondea primero 31 800. Después cuenta de ese número hasta 40 mil.",
+        "va": "Arrodonix primer 31 800. Després compta des d'eixe nombre fins a 40 mil.",
+        "en": "Round 31 800 first. Then count from that number up to 40 thousand.",
+        "fr": "Arrondis d'abord 31 800. Puis compte de ce nombre jusqu'à 40 mille.",
+        "ar": "لنقرّب 31 800 أولًا، ثم نعدّ من ذلك العدد إلى 40 ألفًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "40000 - 32000",
+        "resultado": 8000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Caben unas 8000 personas más.",
+          "va": "En caben unes 8000 més.",
+          "en": "About 8000 more people.",
+          "fr": "Environ 8000 personnes de plus.",
+          "ar": "يتسع لنحو 8000 شخص إضافي."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de «¿cuánto queda para llenarse?» con un teatro, un tren o un pabellón.",
+        "va": "Inventa'n tu una de «quant queda per a omplir-se?» amb un teatre, un tren o un pavelló.",
+        "en": "Make up a “how much room is left?” one with a theatre, a train or a sports hall.",
+        "fr": "Invente une question « combien de places reste-t-il ? » avec un théâtre, un train ou un gymnase.",
+        "ar": "لنخترع مسألة «كم بقي ليمتلئ؟» عن مسرح أو قطار أو قاعة رياضية."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Tres canciones tienen 45 200, 54 100 y 49 800 escuchas. ¿Cuál está más cerca de 50 000? ¿Cuánto le falta o le sobra?",
+        "va": "Tres cançons tenen 45 200, 54 100 i 49 800 escoltes. Quina està més prop de 50 000? Quant li falta o li sobra?",
+        "en": "Three songs have 45 200, 54 100 and 49 800 plays. Which is closest to 50 000? How far under or over is it?",
+        "fr": "Trois chansons ont 45 200, 54 100 et 49 800 écoutes. Laquelle est la plus proche de 50 000 ? Combien lui manque-t-il ou a-t-elle de trop ?",
+        "ar": "لثلاث أغانٍ 45 200 و54 100 و49 800 استماع. أيها أقرب إلى 50 000؟ وكم ينقصها أو يزيد عليه؟"
+      },
+      "pista": {
+        "es": "Para cada canción, cuenta los saltos hasta 50 000, subiendo o bajando. Luego compara los tres saltos.",
+        "va": "Per a cada cançó, compta els bots fins a 50 000, pujant o baixant. Després compara els tres bots.",
+        "en": "For each song, count the jump to 50 000, going up or down. Then compare the three jumps.",
+        "fr": "Pour chaque chanson, compte le saut jusqu'à 50 000, en montant ou en descendant. Puis compare les trois sauts.",
+        "ar": "لكل أغنية، لنحسب القفزة إلى 50 000 صعودًا أو نزولًا، ثم نقارن القفزات الثلاث."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "50000 - 49800",
+        "resultado": 200,
+        "unidad": "unidades",
+        "texto": {
+          "es": "La de 49 800: le faltan 200.",
+          "va": "La de 49 800: li'n falten 200.",
+          "en": "The one with 49 800: it is 200 short.",
+          "fr": "Celle à 49 800 : il lui en manque 200.",
+          "ar": "الأغنية ذات 49 800: ينقصها 200."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú tres números que estén cerca de 100 000 y pregunta cuál se acerca más.",
+        "va": "Inventa tres nombres que estiguen prop de 100 000 i pregunta quin s'hi acosta més.",
+        "en": "Make up three numbers close to 100 000 and ask which one is nearest.",
+        "fr": "Invente trois nombres proches de 100 000 et demande lequel s'en approche le plus.",
+        "ar": "لنخترع ثلاثة أعداد قريبة من 100 000 ونسأل أيها أقرب."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 1,
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Para recordar los números grandes: Nuria escribe 362 418. ¿Cuánto vale la cifra 6?",
+        "va": "Per a recordar els nombres grans: Núria escriu 362 418. Quant val la xifra (cifra) 6?",
+        "en": "Let's remember large numbers: Nuria writes 362 418. What is the digit (cifra) 6 worth?",
+        "fr": "Pour se souvenir des grands nombres : Nuria écrit 362 418. Combien vaut le chiffre (cifra) 6 ?",
+        "ar": "لنتذكّر الأعداد الكبيرة: تكتب نوريا 362 418. ما قيمة الرقم (cifra) 6؟"
+      },
+      "pista": {
+        "es": "Imagina las seis casillas. ¿En cuál ha quedado el 6?",
+        "va": "Imagina les sis caselles. En quina ha quedat el 6?",
+        "en": "Picture the six boxes. Which one is the 6 in?",
+        "fr": "Imagine les six cases. Dans laquelle est le 6 ?",
+        "ar": "لنتخيّل الخانات الست. في أي خانة يقع الرقم 6؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 × 10000",
+        "resultado": 60000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "El 6 vale 60 000.",
+          "va": "El 6 val 60 000.",
+          "en": "The 6 is worth 60 000.",
+          "fr": "Le 6 vaut 60 000.",
+          "ar": "قيمة الرقم 6 هي 60 000."
+        }
+      },
+      "inventala": {
+        "es": "Escribe tú un número de seis cifras y pregunta cuánto vale una de ellas.",
+        "va": "Escriu un nombre de sis xifres i pregunta quant val una d'elles.",
+        "en": "Write a six-digit number and ask what one of its digits is worth.",
+        "fr": "Écris un nombre de six chiffres et demande ce que vaut l'un d'eux.",
+        "ar": "لنكتب عددًا من ستة أرقام ونسأل عن قيمة أحد أرقامه."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Una noticia dice «20 000 personas» y se han contado 19 874. ¿Está bien contarlo así? ¿Cuándo no valdría redondear? Explícamelo.",
+        "va": "Una notícia diu «20 000 persones» i se n'han comptat 19 874. Està bé contar-ho així? Quan no valdria arrodonir? Explica-m'ho.",
+        "en": "A news story says “20 000 people” and 19 874 were counted. Is it all right to say it like that? When would rounding not do? Explain it to me.",
+        "fr": "Un article dit « 20 000 personnes » alors qu'on en a compté 19 874. Peut-on le dire ainsi ? Quand ne pourrait-on pas arrondir ? Explique-le-moi.",
+        "ar": "يقول خبر: «20 000 شخص» بينما أُحصي 19 874. هل يصح قول ذلك هكذا؟ ومتى لا يصلح التقريب؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si no se le ocurre cuándo no, pensad en el dinero de la vuelta, en la hora a la que sale un tren o en los platos para poner la mesa.",
+        "va": "Si no se li ocorre quan no, penseu en els diners del canvi, en l'hora a què ix un tren o en els plats per a parar la taula.",
+        "en": "If they can't think of when not to, consider the change from a purchase, the time a train leaves or the plates for laying the table.",
+        "fr": "Si aucune idée ne vient, pensez à la monnaie qu'on vous rend, à l'heure de départ d'un train ou aux assiettes pour mettre la table.",
+        "ar": "إذا لم تخطر حالة لا يصلح فيها، فكّروا في الباقي من المال بعد الشراء أو في موعد انطلاق قطار أو في عدد الصحون لإعداد المائدة."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale cualquier razón que hable de cuánto detalle importa en cada caso. Podéis preguntar: «¿Y si fueran 19 874 euros que alguien te debe?».",
+          "va": "Val qualsevol raó que parle de quant detall importa en cada cas. Podeu preguntar: «I si foren 19 874 euros que algú et deu?».",
+          "en": "Any reason about how much detail matters in each case is fine. You can ask: “What if it were 19 874 euros that someone owed you?”.",
+          "fr": "Toute raison qui parle du niveau de détail utile dans chaque cas convient. Vous pouvez demander : « Et si c'étaient 19 874 euros qu'on te doit ? ».",
+          "ar": "يُقبل أي تعليل يتحدّث عن مقدار التفصيل المهم في كل حالة. ويمكنكم أن تسألوا: «ماذا لو كانت 19 874 يورو يدين لكم بها شخص ما؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "eb1b73d5b70e"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "eb1b73d5b70e"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "eb1b73d5b70e"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "eb1b73d5b70e"
+      }
+    }
+  }
+}

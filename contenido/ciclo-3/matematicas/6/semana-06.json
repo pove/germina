@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s06",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 6,
+  "tipo": "recordar",
+  "titulo": {
+    "es": "Semana de recordar: números y operaciones",
+    "va": "Setmana de recordar: nombres i operacions",
+    "en": "Remembering week: numbers and operations",
+    "fr": "Semaine de rappel : nombres et opérations",
+    "ar": "أسبوع التذكّر: الأعداد والعمليات"
+  },
+  "objetivo": {
+    "es": "Esta semana vuelven a lo de las semanas pasadas: números grandes, orden de las operaciones, división, potencias y divisores.",
+    "va": "Aquesta setmana tornen al que han vist les setmanes passades: nombres grans, orde de les operacions (operaciones), divisió, potències i divisors.",
+    "en": "This week they go back over the past weeks: large numbers, the order of operations (operaciones), division, powers and factors.",
+    "fr": "Cette semaine, on revient sur les semaines passées : grands nombres, ordre des opérations (operaciones), division, puissances et diviseurs.",
+    "ar": "هذا الأسبوع يعودون إلى ما سبق: الأعداد الكبيرة وترتيب العمليات (operaciones) والقسمة والقوى والقواسم."
+  },
+  "comoAyudar": {
+    "es": "Elegid juntos por dónde empezar. Preguntad «¿de qué te acuerdas?» y dejad que lo explique con un ejemplo propio.",
+    "va": "Trieu junts per on començar. Pregunteu «de què et recordes?» i deixeu que ho explique amb un exemple propi.",
+    "en": "Choose together where to start. Ask “What do you remember?” and let them explain it with an example of their own.",
+    "fr": "Choisissez ensemble par où commencer. Demandez « de quoi te souviens-tu ? » et laissez votre enfant l'expliquer avec son propre exemple.",
+    "ar": "اختاروا معًا من أين تبدؤون. اسألوا: «ماذا تتذكّرون؟» ودعوهم يشرحون بمثال من عندهم."
+  },
+  "saberes": [
+    "matematicas.numeros.millar",
+    "matematicas.operaciones.producto-cociente",
+    "matematicas.operaciones.potencias"
+  ],
+  "criterios": [
+    "matematicas.c3.2.4",
+    "matematicas.c3.8.2"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La máquina misteriosa",
+      "va": "La màquina misteriosa",
+      "en": "The mystery machine",
+      "fr": "La machine mystérieuse",
+      "ar": "الآلة الغامضة"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "caja",
+        "texto": {
+          "es": "Una persona es la máquina y piensa una regla en secreto, como «el triple más 2» o «el cuadrado más 1».",
+          "va": "Una persona és la màquina i pensa una regla en secret, com «el triple més 2» o «el quadrat més 1».",
+          "en": "One person is the machine and secretly thinks of a rule, such as “three times it plus 2” or “its square plus 1”.",
+          "fr": "Une personne fait la machine et choisit une règle en secret, comme « le triple plus 2 » ou « le carré plus 1 ».",
+          "ar": "يؤدّي شخص دور الآلة ويختار قاعدة سرًّا، مثل «ثلاثة أمثال العدد زائد 2» أو «مربّع العدد زائد 1»."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Las demás dicen un número y la máquina contesta con el que sale. Apuntadlos en una tabla: lo que entra y lo que sale.",
+          "va": "Les altres diuen un nombre i la màquina respon amb el que ix. Apunteu-los en una taula: el que entra i el que ix.",
+          "en": "The others say a number and the machine answers with what comes out. Note them in a table: in and out.",
+          "fr": "Les autres disent un nombre et la machine répond avec le nombre qui sort. Notez-les dans un tableau : entrée et sortie.",
+          "ar": "يقول الآخرون عددًا وتجيب الآلة بالعدد الخارج. سجّلوها في جدول: ما يدخل وما يخرج."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Cuando creáis saber la regla, no la digáis: anunciad qué saldrá con un número nuevo y ved si acertáis.",
+          "va": "Quan cregueu saber la regla, no la digueu: anuncieu què eixirà amb un nombre nou i mireu si encerteu.",
+          "en": "When you think you know the rule, don't say it: announce what will come out for a new number and see if you are right.",
+          "fr": "Quand vous croyez connaître la règle, ne la dites pas : annoncez ce qui sortira avec un nouveau nombre et voyez si c'est juste.",
+          "ar": "عندما تظنون أنكم عرفتم القاعدة، لا تقولوها: أعلنوا ما سيخرج مع عدد جديد وانظروا هل أصبتم."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Decid la regla y escribidla con signos. ¿Qué número de entrada ha dado la mejor pista? Cambiad de papel.",
+          "va": "Digueu la regla i escriviu-la amb signes. Quin nombre d'entrada ha donat la millor pista? Canvieu de paper.",
+          "en": "Say the rule and write it with symbols. Which input gave the best clue? Swap roles.",
+          "fr": "Dites la règle et écrivez-la avec des signes. Quel nombre d'entrée a donné le meilleur indice ? Échangez les rôles.",
+          "ar": "قولوا القاعدة واكتبوها بالرموز. أي عدد داخل أعطى أفضل دليل؟ تبادلوا الأدوار."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Usad reglas de un solo paso: sumar un número o multiplicar por él.",
+      "va": "Useu regles d'un sol pas: sumar un nombre o multiplicar per ell.",
+      "en": "Use one-step rules: adding a number or multiplying by it.",
+      "fr": "Prenez des règles à une seule étape : ajouter un nombre ou multiplier par lui.",
+      "ar": "استعملوا قواعد من خطوة واحدة: إضافة عدد أو الضرب فيه."
+    },
+    "masDificil": {
+      "es": "Jugad al revés: la máquina dice el número que sale y las demás buscan el que ha entrado.",
+      "va": "Jugueu al revés: la màquina diu el nombre que ix i les altres busquen el que ha entrat.",
+      "en": "Play it backwards: the machine says what came out and the others find what went in.",
+      "fr": "Jouez à l'envers : la machine dit le nombre sorti et les autres cherchent le nombre entré.",
+      "ar": "العبوا بالعكس: تقول الآلة العدد الخارج ويبحث الآخرون عن العدد الداخل."
+    },
+    "paraQueSirve": {
+      "es": "Buscar una regla obliga a mirar varios casos, proponer una idea y probarla con un número nuevo. Es una forma de pensar muy de matemáticas.",
+      "va": "Buscar una regla fa mirar diversos casos, proposar una idea i provar-la amb un nombre nou. És una manera de pensar molt de matemàtiques.",
+      "en": "Finding a rule means looking at several cases, suggesting an idea and trying it with a new number. That is a very mathematical way to think.",
+      "fr": "Chercher une règle oblige à regarder plusieurs cas, à proposer une idée et à l'essayer sur un nouveau nombre. C'est une façon de penser très mathématique.",
+      "ar": "البحث عن قاعدة يقتضي النظر في عدة حالات واقتراح فكرة ثم تجريبها على عدد جديد. وهذه طريقة تفكير رياضية بامتياز."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Una fábrica ha hecho 2 400 000 clips y los guarda en cajas de 1000. ¿Cuántas cajas llena?",
+        "va": "Una fàbrica ha fet 2 400 000 clips i els guarda en caixes de 1000. Quantes caixes ompli?",
+        "en": "A factory has made 2 400 000 paper clips and packs them in boxes of 1000. How many boxes does it fill?",
+        "fr": "Une usine a fabriqué 2 400 000 trombones et les range par boîtes de 1000. Combien de boîtes remplit-elle ?",
+        "ar": "صنع مصنع 2 400 000 مشبك ورق ويضعها في علب من 1000. كم علبة يملأ؟"
+      },
+      "pista": {
+        "es": "¿Cuántos miles hay en dos millones? Después añade los otros 400 000.",
+        "va": "Quants milers (millares) hi ha en dos milions? Després afig els altres 400 000.",
+        "en": "How many thousands (millares) are there in two million? Then add the other 400 000.",
+        "fr": "Combien de milliers (millares) y a-t-il dans deux millions ? Ajoute ensuite les 400 000 autres.",
+        "ar": "كم ألفًا (millares) في مليونين؟ ثم لنضف الـ 400 000 الباقية."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "2400000 : 1000",
+        "resultado": 2400,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Llena 2400 cajas.",
+          "va": "Ompli 2400 caixes.",
+          "en": "It fills 2400 boxes.",
+          "fr": "Elle remplit 2400 boîtes.",
+          "ar": "يملأ 2400 علبة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con millones de algo muy pequeño.",
+        "va": "Inventa'n tu una amb milions d'alguna cosa molt menuda.",
+        "en": "Make one up with millions of something very small.",
+        "fr": "Invente une question avec des millions de choses très petites.",
+        "ar": "لنخترع مسألة عن ملايين من شيء صغير جدًا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "La máquina misteriosa hace «el triple y después suma 4». Si entra 25, ¿qué número sale?",
+        "va": "La màquina misteriosa fa «el triple i després suma 4». Si entra 25, quin nombre ix?",
+        "en": "The mystery machine does “three times it, then add 4”. If 25 goes in, what comes out?",
+        "fr": "La machine mystérieuse fait « le triple, puis ajoute 4 ». Si 25 entre, quel nombre sort ?",
+        "ar": "تعمل الآلة الغامضة هكذا: «ثلاثة أمثال العدد ثم تضيف 4». إذا دخل 25، ما العدد الخارج؟"
+      },
+      "pista": {
+        "es": "Sigue el orden de la máquina: primero un paso y después el otro.",
+        "va": "Seguix l'orde de la màquina: primer un pas i després l'altre.",
+        "en": "Follow the machine's order: one step first and then the other.",
+        "fr": "Suis l'ordre de la machine : une étape, puis l'autre.",
+        "ar": "لنتّبع ترتيب الآلة: خطوة أولًا ثم الأخرى."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "25 × 3 + 4",
+        "resultado": 79,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Sale 79: {{25 × 3 + 4 = 79}}.",
+          "va": "Ix 79: {{25 × 3 + 4 = 79}}.",
+          "en": "79 comes out: {{25 × 3 + 4 = 79}}.",
+          "fr": "Il sort 79 : {{25 × 3 + 4 = 79}}.",
+          "ar": "يخرج 79: {{25 × 3 + 4 = 79}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una regla de dos pasos y úsala con un número.",
+        "va": "Inventa una regla de dos passos i usa-la amb un nombre.",
+        "en": "Make up a two-step rule and try it with a number.",
+        "fr": "Invente une règle à deux étapes et essaie-la avec un nombre.",
+        "ar": "لنخترع قاعدة من خطوتين ونجرّبها على عدد."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Otra máquina hace «el cuadrado más 1». Si entra 9, ¿qué sale? ¿Y es lo mismo que «el doble más 1»?",
+        "va": "Una altra màquina fa «el quadrat més 1». Si entra 9, què ix? I és el mateix que «el doble més 1»?",
+        "en": "Another machine does “its square plus 1”. If 9 goes in, what comes out? Is that the same as “double it plus 1”?",
+        "fr": "Une autre machine fait « le carré plus 1 ». Si 9 entre, que sort-il ? Est-ce la même chose que « le double plus 1 » ?",
+        "ar": "آلة أخرى تعمل «مربّع العدد زائد 1». إذا دخل 9، ماذا يخرج؟ وهل هو مثل «ضعف العدد زائد 1»؟"
+      },
+      "pista": {
+        "es": "El cuadrado de un número es ese número multiplicado por sí mismo.",
+        "va": "El quadrat d'un nombre (cuadrado de un número) és eixe nombre multiplicat per si mateix.",
+        "en": "The square of a number (cuadrado de un número) is that number multiplied by itself.",
+        "fr": "Le carré d'un nombre (cuadrado de un número), c'est ce nombre multiplié par lui-même.",
+        "ar": "مربّع العدد (cuadrado de un número) هو العدد مضروبًا في نفسه."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "9² + 1",
+        "resultado": 82,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Sale 82. Con «el doble más 1» saldría 19: no es lo mismo.",
+          "va": "Ix 82. Amb «el doble més 1» eixiria 19: no és el mateix.",
+          "en": "82 comes out. “Double it plus 1” would give 19: not the same.",
+          "fr": "Il sort 82. « Le double plus 1 » donnerait 19 : ce n'est pas pareil.",
+          "ar": "يخرج 82. أما «ضعف العدد زائد 1» فيعطي 19: ليسا سواء."
+        }
+      },
+      "inventala": {
+        "es": "Busca tú un número con el que las dos máquinas den resultados muy parecidos.",
+        "va": "Busca un nombre amb què les dos màquines donen resultats molt pareguts.",
+        "en": "Find a number for which both machines give very similar results.",
+        "fr": "Cherche un nombre pour lequel les deux machines donnent des résultats très proches.",
+        "ar": "لنبحث عن عدد تعطي فيه الآلتان ناتجين متقاربين جدًا."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 5,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar los divisores: con 40 naranjas y 56 manzanas quieres hacer cestas iguales sin que sobre fruta. ¿Cuántas cestas, como mucho?",
+        "va": "Per a recordar els divisors (divisores): amb 40 taronges i 56 pomes vols fer cistelles iguals sense que sobre fruita. Quantes cistelles, com a màxim?",
+        "en": "Let's remember factors (divisores): with 40 oranges and 56 apples you want identical baskets with no fruit left over. What is the greatest number of baskets?",
+        "fr": "Pour se souvenir des diviseurs (divisores) : avec 40 oranges et 56 pommes, tu veux faire des paniers identiques sans fruit de reste. Combien de paniers au maximum ?",
+        "ar": "لنتذكّر القواسم (divisores): بـ 40 برتقالة و56 تفاحة نريد سلالًا متماثلة دون فاكهة زائدة. ما أكبر عدد من السلال؟"
+      },
+      "pista": {
+        "es": "Escribe los números de cestas que sirven para 40 y los que sirven para 56. ¿Cuál es el mayor de los que se repiten?",
+        "va": "Escriu els nombres de cistelles que servixen per a 40 i els que servixen per a 56. Quin és el major dels que es repetixen?",
+        "en": "Write the basket numbers that work for 40 and those that work for 56. Which is the biggest in both lists?",
+        "fr": "Écris les nombres de paniers qui vont pour 40 et ceux qui vont pour 56. Quel est le plus grand commun ?",
+        "ar": "لنكتب أعداد السلال التي تصلح لـ 40 والتي تصلح لـ 56. ما أكبر عدد مشترك؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "40 : 5",
+        "resultado": 8,
+        "unidad": "unidades",
+        "texto": {
+          "es": "8 cestas, con 5 naranjas y 7 manzanas cada una.",
+          "va": "8 cistelles, amb 5 taronges i 7 pomes cada una.",
+          "en": "8 baskets, each with 5 oranges and 7 apples.",
+          "fr": "8 paniers, avec chacun 5 oranges et 7 pommes.",
+          "ar": "8 سلال، في كل منها 5 برتقالات و7 تفاحات."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de cestas o bolsas con dos cosas distintas.",
+        "va": "Inventa'n tu una de cistelles o bosses amb dos coses diferents.",
+        "en": "Make one up about baskets or bags with two different things.",
+        "fr": "Invente une question de paniers ou de sachets avec deux choses différentes.",
+        "ar": "لنخترع مسألة عن سلال أو أكياس فيها شيئان مختلفان."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "En una máquina entra 2 y sale 4. ¿Ya puedes saber cuál es su regla? Explícamelo.",
+        "va": "En una màquina entra 2 i ix 4. Ja pots saber quina és la seua regla? Explica-m'ho.",
+        "en": "A 2 goes into a machine and a 4 comes out. Can you tell what its rule is yet? Explain it to me.",
+        "fr": "Dans une machine entre 2 et il sort 4. Peux-tu déjà connaître sa règle ? Explique-le-moi.",
+        "ar": "دخل العدد 2 إلى آلة وخرج 4. هل يمكننا معرفة قاعدتها الآن؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Pensad en familia en más de una regla que convierta el 2 en 4.",
+        "va": "Penseu en família en més d'una regla que convertisca el 2 en 4.",
+        "en": "Think together of more than one rule that turns 2 into 4.",
+        "fr": "Cherchez ensemble plusieurs règles qui transforment 2 en 4.",
+        "ar": "فكّروا معًا في أكثر من قاعدة تحوّل 2 إلى 4."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si propone varias: sumar 2, el doble o el cuadrado. Podéis preguntar: «¿Qué número meterías para distinguirlas?».",
+          "va": "Val si en proposa diverses: sumar 2, el doble o el quadrat. Podeu preguntar: «Quin nombre hi ficaries per a distingir-les?».",
+          "en": "It works if they suggest several: add 2, double, or square. You can ask: “Which number would you put in to tell them apart?”.",
+          "fr": "L'idée y est si votre enfant en propose plusieurs : ajouter 2, le double ou le carré. Vous pouvez demander : « Quel nombre mettrais-tu pour les distinguer ? ».",
+          "ar": "يكفي أن يقترحوا عدة قواعد: إضافة 2 أو الضعف أو المربّع. ويمكنكم أن تسألوا: «أي عدد ندخله للتمييز بينها؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "bf06031154b9"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "bf06031154b9"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "bf06031154b9"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "bf06031154b9"
+      }
+    }
+  }
+}

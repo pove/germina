@@ -1,0 +1,331 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s02",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 2,
+  "tipo": "tema",
+  "titulo": {
+    "es": "El orden sí importa",
+    "va": "L'orde sí que importa",
+    "en": "Order does matter",
+    "fr": "L'ordre compte",
+    "ar": "الترتيب مهم"
+  },
+  "objetivo": {
+    "es": "Esta semana juegan con el orden de las operaciones y los paréntesis, y aprovechan las propiedades para calcular de cabeza por el camino más cómodo.",
+    "va": "Aquesta setmana juguen amb l'orde de les operacions (operaciones) i els parèntesis (paréntesis), i aprofiten les propietats per a calcular de cap pel camí més còmode.",
+    "en": "This week they play with the order of operations (operaciones) and brackets (paréntesis), and use number properties to take the easiest route in their heads.",
+    "fr": "Cette semaine, on joue avec l'ordre des opérations (operaciones) et les parenthèses (paréntesis), et on utilise leurs propriétés pour calculer de tête par le chemin le plus simple.",
+    "ar": "هذا الأسبوع يلعبون بترتيب العمليات (operaciones) والأقواس (paréntesis)، ويستفيدون من خواص العمليات ليحسبوا ذهنيًا بأسهل طريق."
+  },
+  "comoAyudar": {
+    "es": "No hace falta que encontréis las expresiones. Preguntad «¿qué has calculado primero?» y «¿hay otra manera?».",
+    "va": "No cal que trobeu les expressions. Pregunteu «què has calculat primer?» i «hi ha una altra manera?».",
+    "en": "There is no need for you to find the expressions. Ask “What did you work out first?” and “Is there another way?”.",
+    "fr": "Vous n'avez pas besoin de trouver les expressions. Demandez « qu'as-tu calculé d'abord ? » et « y a-t-il une autre façon ? ».",
+    "ar": "لا يلزم أن تجدوا أنتم العبارات. اسألوا: «ماذا حسبتم أولًا؟» و«هل توجد طريقة أخرى؟»."
+  },
+  "saberes": [
+    "matematicas.operaciones.igualdad",
+    "matematicas.operaciones.propiedades"
+  ],
+  "criterios": [
+    "matematicas.c3.5.3",
+    "matematicas.c3.2.4"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Cuatro cuatros",
+      "va": "Quatre quatres",
+      "en": "Four fours",
+      "fr": "Les quatre 4",
+      "ar": "أربع أربعات"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz para cada persona",
+        "va": "Paper i llapis per a cada persona",
+        "en": "Paper and a pencil for each person",
+        "fr": "Du papier et un crayon par personne",
+        "ar": "ورقة وقلم رصاص لكل شخص"
+      }
+    ],
+    "minutos": 15,
+    "pasos": [
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Escribid en columna los números del 0 al 9. La idea es conseguir cada uno con cuatro cuatros, ni más ni menos, usando {{+ − × :}} y paréntesis.",
+          "va": "Escriviu en columna els nombres del 0 al 9. La idea és aconseguir cada un amb quatre quatres, ni més ni menys, usant {{+ − × :}} i parèntesis.",
+          "en": "Write the numbers 0 to 9 in a column. The idea is to make each one with exactly four fours, using {{+ − × :}} and brackets.",
+          "fr": "Écrivez les nombres de 0 à 9 en colonne. Le but est d'obtenir chacun avec exactement quatre 4, avec {{+ − × :}} et des parenthèses.",
+          "ar": "اكتبوا الأعداد من 0 إلى 9 في عمود. الفكرة أن نحصل على كل منها بأربع أربعات بالضبط، مع {{+ − × :}} والأقواس."
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Mirad juntos este: {{4 − 4 + 4 − 4 = 0}}. Ahora buscad el 1. ¿Sale de más de una manera?",
+          "va": "Mireu junts este: {{4 − 4 + 4 − 4 = 0}}. Ara busqueu l'1. Ix de més d'una manera?",
+          "en": "Look at this one together: {{4 − 4 + 4 − 4 = 0}}. Now look for 1. Is there more than one way?",
+          "fr": "Regardez celui-ci ensemble : {{4 − 4 + 4 − 4 = 0}}. Cherchez maintenant le 1. Y a-t-il plusieurs façons ?",
+          "ar": "انظروا معًا إلى هذا: {{4 − 4 + 4 − 4 = 0}}. والآن ابحثوا عن 1. هل له أكثر من طريقة؟"
+        }
+      },
+      {
+        "pictograma": "lupa",
+        "texto": {
+          "es": "Por turnos, alguien propone una expresión y otra persona la calcula: primero los paréntesis, después {{× :}} y al final {{+ −}}.",
+          "va": "Per torns, algú proposa una expressió i una altra persona la calcula: primer els parèntesis, després {{× :}} i al final {{+ −}}.",
+          "en": "Take turns: one suggests an expression and another works it out: brackets first, then {{× :}} and last {{+ −}}.",
+          "fr": "À tour de rôle, l'un propose une expression et l'autre la calcule : d'abord les parenthèses, puis {{× :}} et enfin {{+ −}}.",
+          "ar": "بالتناوب، يقترح شخص عبارة ويحسبها آخر: الأقواس أولًا، ثم {{× :}} وأخيرًا {{+ −}}."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Elegid una expresión con paréntesis y quitadlos. ¿Sigue dando lo mismo? Buscad un paréntesis que se pueda quitar y otro que no.",
+          "va": "Trieu una expressió amb parèntesis i lleveu-los. Continua donant el mateix? Busqueu un parèntesi que es puga llevar i un altre que no.",
+          "en": "Pick an expression with brackets and take them away. Is the result the same? Find one pair you can remove and one you can't.",
+          "fr": "Choisissez une expression avec des parenthèses et enlevez-les. Le résultat est-il le même ? Trouvez des parenthèses inutiles et d'autres indispensables.",
+          "ar": "اختاروا عبارة فيها أقواس واحذفوها. هل يبقى الناتج نفسه؟ ابحثوا عن قوسين يمكن حذفهما وعن قوسين لا يمكن."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Escribid cuatro cuatros con los signos que queráis, calculad qué sale y tachad ese número de la columna.",
+      "va": "Escriviu quatre quatres amb els signes que vulgueu, calculeu què ix i ratlleu eixe nombre de la columna.",
+      "en": "Write four fours with any signs you like, work out the result and cross that number off the column.",
+      "fr": "Écrivez quatre 4 avec les signes de votre choix, calculez et barrez ce nombre dans la colonne.",
+      "ar": "اكتبوا أربع أربعات مع الإشارات التي تريدونها، واحسبوا الناتج واشطبوا ذلك العدد من العمود."
+    },
+    "masDificil": {
+      "es": "Ahora buscad 16, 17, 24 y 32, también con cuatro cuatros.",
+      "va": "Ara busqueu 16, 17, 24 i 32, també amb quatre quatres.",
+      "en": "Now look for 16, 17, 24 and 32, again with four fours.",
+      "fr": "Cherchez maintenant 16, 17, 24 et 32, toujours avec quatre 4.",
+      "ar": "والآن ابحثوا عن 16 و17 و24 و32 بأربع أربعات أيضًا."
+    },
+    "paraQueSirve": {
+      "es": "Con los mismos números salen resultados muy distintos según el orden. Probar, calcular y ajustar es una buena manera de entender qué hace cada paréntesis.",
+      "va": "Amb els mateixos nombres ixen resultats molt diferents segons l'orde. Intentar, calcular i ajustar és una bona manera d'entendre què fa cada parèntesi.",
+      "en": "The same numbers give very different results depending on the order. Trying, calculating and adjusting shows what each pair of brackets does.",
+      "fr": "Avec les mêmes nombres, on obtient des résultats très différents selon l'ordre. Essayer, calculer et ajuster aide à comprendre le rôle de chaque parenthèse.",
+      "ar": "بالأعداد نفسها تخرج نواتج مختلفة جدًا حسب الترتيب. والتجريب ثم الحساب ثم التعديل يبيّن ما يفعله كل قوس."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Ahmed compra 6 packs de 4 yogures y regala 5 yogures a su vecina. Escríbelo en una sola operación: ¿cuántos le quedan?",
+        "va": "Ahmed compra 6 paquets de 4 iogurts i en regala 5 a la seua veïna. Escriu-ho en una sola operació (operación): quants li'n queden?",
+        "en": "Ahmed buys 6 packs of 4 yoghurts and gives 5 yoghurts to his neighbour. Write it as one operation (operación): how many are left?",
+        "fr": "Ahmed achète 6 lots de 4 yaourts et en offre 5 à sa voisine. Écris-le en une seule opération (operación) : combien lui en reste-t-il ?",
+        "ar": "يشتري أحمد 6 رزم في كل منها 4 علب زبادي، ويهدي جارته 5 علب. لنكتب ذلك في عملية (operación) واحدة: كم علبة تبقى له؟"
+      },
+      "pista": {
+        "es": "¿Cuántos yogures trae a casa? Eso va antes de regalar.",
+        "va": "Quants iogurts porta a casa? Això va abans de regalar.",
+        "en": "How many yoghurts does he bring home? That comes before giving any away.",
+        "fr": "Combien de yaourts rapporte-t-il ? Cela vient avant le cadeau.",
+        "ar": "كم علبة أحضر إلى البيت؟ هذا يأتي قبل الإهداء."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 × 4 - 5",
+        "resultado": 19,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Le quedan 19: {{6 × 4 − 5 = 19}}.",
+          "va": "Li'n queden 19: {{6 × 4 − 5 = 19}}.",
+          "en": "He has 19 left: {{6 × 4 − 5 = 19}}.",
+          "fr": "Il lui en reste 19 : {{6 × 4 − 5 = 19}}.",
+          "ar": "تبقى له 19: {{6 × 4 − 5 = 19}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con paquetes en la que también se quite algo.",
+        "va": "Inventa'n tu una amb paquets en què també es lleve alguna cosa.",
+        "en": "Make one up with packs where something is also taken away.",
+        "fr": "Invente une question avec des lots où l'on enlève aussi quelque chose.",
+        "ar": "لنخترع مسألة عن رزم يُنقص منها شيء أيضًا."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Calcula {{25 × 17 × 4}} de cabeza. ¿En qué orden te resulta más fácil?",
+        "va": "Calcula {{25 × 17 × 4}} de cap. En quin orde et resulta més fàcil?",
+        "en": "Work out {{25 × 17 × 4}} in your head. Which order is easiest?",
+        "fr": "Calcule {{25 × 17 × 4}} de tête. Dans quel ordre est-ce le plus facile ?",
+        "ar": "لنحسب {{25 × 17 × 4}} ذهنيًا. بأي ترتيب يكون أسهل؟"
+      },
+      "pista": {
+        "es": "En una multiplicación puedes cambiar el orden. ¿Hay dos números que juntos den uno redondo?",
+        "va": "En una multiplicació pots canviar l'orde. Hi ha dos nombres que junts en donen un de redó?",
+        "en": "In a multiplication you can change the order. Is there a pair that makes a round number?",
+        "fr": "Dans une multiplication, on peut changer l'ordre. Deux nombres donnent-ils ensemble un nombre rond ?",
+        "ar": "في الضرب يمكننا تغيير الترتيب. هل يوجد عددان يعطيان معًا عددًا سهلًا ومدوّرًا؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "25 × 17 × 4",
+        "resultado": 1700,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Da 1700: {{25 × 4 = 100}} y {{100 × 17 = 1700}}.",
+          "va": "Dona 1700: {{25 × 4 = 100}} i {{100 × 17 = 1700}}.",
+          "en": "It makes 1700: {{25 × 4 = 100}} and {{100 × 17 = 1700}}.",
+          "fr": "Cela fait 1700 : {{25 × 4 = 100}} et {{100 × 17 = 1700}}.",
+          "ar": "الناتج 1700: {{25 × 4 = 100}} و{{100 × 17 = 1700}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una multiplicación de tres números que sea fácil si cambias el orden.",
+        "va": "Inventa una multiplicació de tres nombres que siga fàcil si canvies l'orde.",
+        "en": "Make up a multiplication of three numbers that gets easy if you change the order.",
+        "fr": "Invente une multiplication de trois nombres qui devient facile si on change l'ordre.",
+        "ar": "لنخترع عملية ضرب لثلاثة أعداد تصير سهلة إذا غيّرنا الترتيب."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Irene calcula {{7 × 98}} así: {{7 × 100 − 7 × 2}}. Antes de calcular, di si dará más o menos de 700. ¿Cuánto le da? ¿Por qué resta 14?",
+        "va": "Irene calcula {{7 × 98}} així: {{7 × 100 − 7 × 2}}. Abans de calcular, digues si donarà més o menys de 700. Quant li dona? Per què resta 14?",
+        "en": "Irene works out {{7 × 98}} like this: {{7 × 100 − 7 × 2}}. Before working it out, say if it will be more or less than 700. What does she get? Why does she subtract 14?",
+        "fr": "Irene calcule {{7 × 98}} ainsi : {{7 × 100 − 7 × 2}}. Avant de calculer, dis si cela fera plus ou moins de 700. Que trouve-t-elle ? Pourquoi soustrait-elle 14 ?",
+        "ar": "تحسب إيرين {{7 × 98}} هكذا: {{7 × 100 − 7 × 2}}. قبل الحساب، لنقُل هل سيكون أكثر من 700 أم أقل. كم الناتج؟ ولماذا تطرح 14؟"
+      },
+      "pista": {
+        "es": "Compara 7 veces 100 con 7 veces 98. ¿Cuánto sobra en cada una de las 7 veces?",
+        "va": "Compara 7 vegades 100 amb 7 vegades 98. Quant sobra en cada una de les 7 vegades?",
+        "en": "Compare 7 lots of 100 with 7 lots of 98. How much extra is there in each of the 7 lots?",
+        "fr": "Compare 7 fois 100 et 7 fois 98. Qu'y a-t-il en trop à chacune des 7 fois ?",
+        "ar": "لنقارن 7 مرات 100 بـ 7 مرات 98. ما الزائد في كل مرة من المرات السبع؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "7 × 100 - 7 × 2",
+        "resultado": 686,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Le da 686, menos de 700. Resta 14 porque con 100 ha contado 2 de más, 7 veces.",
+          "va": "Li dona 686, menys de 700. Resta 14 perquè amb 100 ha comptat 2 de més, 7 vegades.",
+          "en": "She gets 686, less than 700. She subtracts 14 because using 100 counted 2 extra, 7 times.",
+          "fr": "Elle trouve 686, moins de 700. Elle enlève 14 car avec 100 elle a compté 2 de trop, 7 fois.",
+          "ar": "الناتج 686، أقل من 700. تطرح 14 لأنها بحساب 100 عدّت 2 زيادة، 7 مرات."
+        }
+      },
+      "inventala": {
+        "es": "Elige tú un número cercano a 100 y calcula por el mismo camino.",
+        "va": "Tria un nombre pròxim a 100 i calcula pel mateix camí.",
+        "en": "Choose a number close to 100 and work it out the same way.",
+        "fr": "Choisis un nombre proche de 100 et calcule de la même façon.",
+        "ar": "لنختر عددًا قريبًا من 100 ونحسب بالطريقة نفسها."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 1,
+      "tipoProblema": "comparar",
+      "texto": {
+        "es": "Para recordar los millones: un vídeo tiene 3 500 000 visitas. ¿Cuántas le faltan para llegar a 5 000 000?",
+        "va": "Per a recordar els milions (millones): un vídeo té 3 500 000 visites. Quantes li'n falten per a arribar a 5 000 000?",
+        "en": "Let's remember millions (millones): a video has 3 500 000 views. How many more does it take to reach 5 000 000?",
+        "fr": "Pour se souvenir des millions (millones) : une vidéo a 3 500 000 vues. Combien lui en manque-t-il pour arriver à 5 000 000 ?",
+        "ar": "لنتذكّر الملايين (millones): لفيديو 3 500 000 مشاهدة. كم ينقصه ليصل إلى 5 000 000؟"
+      },
+      "pista": {
+        "es": "Sube primero hasta 4 millones y luego hasta 5.",
+        "va": "Puja primer fins a 4 milions i després fins a 5.",
+        "en": "Go up to 4 million first and then to 5.",
+        "fr": "Monte d'abord jusqu'à 4 millions, puis jusqu'à 5.",
+        "ar": "لنصعد أولًا إلى 4 ملايين ثم إلى 5."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "5000000 - 3500000",
+        "resultado": 1500000,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Le faltan 1 500 000 visitas.",
+          "va": "Li'n falten 1 500 000.",
+          "en": "It is 1 500 000 views short.",
+          "fr": "Il lui manque 1 500 000 vues.",
+          "ar": "ينقصه 1 500 000 مشاهدة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con un número de millones y una meta redonda.",
+        "va": "Inventa'n tu una amb un nombre de milions i una meta redona.",
+        "en": "Make one up with a number in the millions and a round target.",
+        "fr": "Invente une question avec un nombre en millions et un objectif rond.",
+        "ar": "لنخترع مسألة بعدد من الملايين وهدف مدوّر."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "¿Por qué {{12 − 4 − 2}} no da lo mismo que {{12 − (4 − 2)}}? Explícamelo como quieras.",
+        "va": "Per què {{12 − 4 − 2}} no dona el mateix que {{12 − (4 − 2)}}? Explica-m'ho com vulgues.",
+        "en": "Why doesn't {{12 − 4 − 2}} make the same as {{12 − (4 − 2)}}? Explain it to me any way you like.",
+        "fr": "Pourquoi {{12 − 4 − 2}} ne donne-t-il pas la même chose que {{12 − (4 − 2)}} ? Explique-le-moi comme tu veux.",
+        "ar": "لماذا لا يساوي {{12 − 4 − 2}} ما يساويه {{12 − (4 − 2)}}؟ اشرحوا لي كما تشاؤون."
+      },
+      "pista": {
+        "es": "Si no arranca, imaginad que tenéis 12 monedas: ¿qué se quita en cada caso?",
+        "va": "Si no arranca, imagineu que teniu 12 monedes: què es lleva en cada cas?",
+        "en": "If they are stuck, imagine you have 12 coins: what gets taken away each time?",
+        "fr": "En cas de blocage, imaginez que vous avez 12 pièces : qu'enlève-t-on dans chaque cas ?",
+        "ar": "إذا تعثّروا، تخيّلوا أن معكم 12 قطعة نقدية: ماذا نأخذ في كل حالة؟"
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si cuenta que en la primera se quitan 4 y 2, y en la segunda solo la diferencia entre 4 y 2. Podéis preguntar: «¿Qué pasa con ese 2?».",
+          "va": "Val si conta que en la primera es lleven 4 i 2, i en la segona només la diferència entre 4 i 2. Podeu preguntar: «Què passa amb eixe 2?».",
+          "en": "It works if they say the first takes away 4 and 2, and the second only the difference between 4 and 2. You can ask: “What happens to that 2?”.",
+          "fr": "L'idée y est si votre enfant dit que la première enlève 4 et 2, et la seconde seulement la différence entre 4 et 2. Vous pouvez demander : « Que devient ce 2 ? ».",
+          "ar": "يكفي أن يقال إن الأولى تطرح 4 و2، والثانية تطرح الفرق بين 4 و2 فقط. ويمكنكم أن تسألوا: «ماذا يحدث لذلك العدد 2؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "e0cf030e446c"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "e0cf030e446c"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "e0cf030e446c"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "e0cf030e446c"
+      }
+    }
+  }
+}

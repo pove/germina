@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "id": "3.matematicas.5.s08",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 5,
+  "semana": 8,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Cuando coinciden",
+    "va": "Quan coincidixen",
+    "en": "When they coincide",
+    "fr": "Quand ça tombe ensemble",
+    "ar": "عندما تتوافق"
+  },
+  "objetivo": {
+    "es": "Esta semana buscan los múltiplos de un número y descubren en cuáles coinciden dos ritmos distintos.",
+    "va": "Aquesta setmana busquen els múltiples (múltiplos) d'un nombre i descobrixen en quins coincidixen dos ritmes diferents.",
+    "en": "This week they look for the multiples (múltiplos) of a number and find out where two different rhythms meet.",
+    "fr": "Cette semaine, on cherche les multiples (múltiplos) d'un nombre et on découvre où deux rythmes différents se rejoignent.",
+    "ar": "هذا الأسبوع يبحثون عن مضاعفات (múltiplos) العدد ويكتشفون أين يلتقي إيقاعان مختلفان."
+  },
+  "comoAyudar": {
+    "es": "Jugad despacio y dejad que anticipe: «¿en qué número sonarán juntas?». Si falla, contad otra vez y preguntad qué ha visto.",
+    "va": "Jugueu a poc a poc i deixeu que s'avance: «en quin nombre sonaran juntes?». Si falla, compteu una altra vegada i pregunteu què ha vist.",
+    "en": "Play slowly and let them predict: “On which number will both sound together?”. If it doesn't come out, count again and ask what they noticed.",
+    "fr": "Jouez lentement et laissez votre enfant prévoir : « à quel nombre les deux sons tomberont-ils ensemble ? ». Si ça ne marche pas, recomptez et demandez ce qu'il ou elle a vu.",
+    "ar": "العبوا ببطء ودعوهم يتوقّعون: «عند أي عدد سيُسمع الصوتان معًا؟». وإذا لم يصحّ التوقّع، عدّوا من جديد واسألوا ماذا لاحظوا."
+  },
+  "saberes": [
+    "matematicas.numeros.multiplos-divisores",
+    "matematicas.numeros.cooperativo"
+  ],
+  "criterios": [
+    "matematicas.c3.2.1",
+    "matematicas.c3.2.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "Palmadas y golpes",
+      "va": "Palmades i colps",
+      "en": "Claps and taps",
+      "fr": "Claps et petits coups",
+      "ar": "تصفيق ونقرات"
+    },
+    "material": [
+      {
+        "es": "Una mesa",
+        "va": "Una taula",
+        "en": "A table",
+        "fr": "Une table",
+        "ar": "طاولة"
+      },
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 10,
+    "pasos": [
+      {
+        "pictograma": "manos",
+        "texto": {
+          "es": "Una persona cuenta despacio del 1 al 36. Otra da una palmada cada 3 números y otra un golpe suave en la mesa cada 4. Si sois dos, quien cuenta hace también un sonido.",
+          "va": "Una persona compta a poc a poc de l'1 al 36. Una altra fa una palmada cada 3 nombres i una altra un colp suau en la taula cada 4. Si sou dos, qui compta fa també un so.",
+          "en": "One person counts slowly from 1 to 36. Another claps every 3 numbers and another taps the table every 4. With two players, the counter makes one of the sounds too.",
+          "fr": "Une personne compte lentement de 1 à 36. Une autre tape dans ses mains tous les 3 nombres et une autre tapote la table tous les 4. À deux, la personne qui compte fait aussi un son.",
+          "ar": "يعدّ شخص ببطء من 1 إلى 36. ويصفّق آخر كل 3 أعداد، وينقر ثالث على الطاولة كل 4. وإذا كنتم اثنين، فمن يعدّ يُصدر أحد الصوتين أيضًا."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Antes de empezar, decid en qué números creéis que sonarán las dos cosas a la vez. Al contar, apuntadlos.",
+          "va": "Abans de començar, digueu en quins nombres creieu que sonaran les dos coses alhora. Mentre compteu, apunteu-los.",
+          "en": "Before starting, guess on which numbers both will sound at once. Write them down as you count.",
+          "fr": "Avant de commencer, devinez à quels nombres les deux sons tomberont ensemble. Notez-les en comptant.",
+          "ar": "قبل البدء، خمّنوا عند أي أعداد سيُسمع الصوتان معًا، واكتبوها أثناء العدّ."
+        }
+      },
+      {
+        "pictograma": "cuadricula",
+        "texto": {
+          "es": "Escribid los números del 1 al 36 en filas. Rodead los de las palmadas y subrayad los de los golpes. ¿Cada cuánto coinciden?",
+          "va": "Escriviu els nombres de l'1 al 36 en files. Encercleu els de les palmades i subratlleu els dels colps. Cada quant coincidixen?",
+          "en": "Write the numbers 1 to 36 in rows. Circle the clap numbers and underline the tap numbers. How often do they meet?",
+          "fr": "Écrivez les nombres de 1 à 36 en rangées. Entourez ceux des claps et soulignez ceux des coups. Tous les combien tombent-ils ensemble ?",
+          "ar": "اكتبوا الأعداد من 1 إلى 36 في صفوف. ضعوا دائرة حول أعداد التصفيق وخطًا تحت أعداد النقر. كل كم يلتقيان؟"
+        }
+      },
+      {
+        "pictograma": "conversacion",
+        "texto": {
+          "es": "Cambiad a cada 2 y cada 5. Antes de contar, decid cuándo sonarán juntos. Después, comprobadlo.",
+          "va": "Canvieu a cada 2 i cada 5. Abans de comptar, digueu quan sonaran junts. Després, comproveu-ho.",
+          "en": "Change to every 2 and every 5. Before counting, say when they will sound together. Then check.",
+          "fr": "Passez à tous les 2 et tous les 5. Avant de compter, dites quand les sons tomberont ensemble. Puis vérifiez.",
+          "ar": "غيّروا إلى كل 2 وكل 5. قبل العدّ، قولوا متى سيُسمعان معًا، ثم تأكّدوا."
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Probad con cada 2 y cada 3, contando hasta 18.",
+      "va": "Feu-ho amb cada 2 i cada 3, comptant fins a 18.",
+      "en": "Try every 2 and every 3, counting up to 18.",
+      "fr": "Essayez avec tous les 2 et tous les 3, en comptant jusqu'à 18.",
+      "ar": "جرّبوا كل 2 وكل 3 مع العدّ إلى 18."
+    },
+    "masDificil": {
+      "es": "Con cada 4 y cada 6, ¿la primera vez que coinciden es en el 24? Explicad lo que pasa antes de llegar ahí.",
+      "va": "Amb cada 4 i cada 6, la primera vegada que coincidixen és en el 24? Expliqueu què passa abans d'arribar-hi.",
+      "en": "With every 4 and every 6, is 24 the first time they meet? Explain what happens before you get there.",
+      "fr": "Avec tous les 4 et tous les 6, est-ce à 24 qu'ils se rejoignent la première fois ? Expliquez ce qui se passe avant.",
+      "ar": "مع كل 4 وكل 6، هل أول التقاء يكون عند 24؟ اشرحوا ما يحدث قبل الوصول إليه."
+    },
+    "paraQueSirve": {
+      "es": "Los múltiplos comunes aparecen cuando dos cosas se repiten a ritmos distintos: autobuses, turnos o luces. Oírlos ayuda a imaginarlos.",
+      "va": "Els múltiples comuns apareixen quan dos coses es repetixen a ritmes diferents: autobusos, torns o llums. Sentir-los ajuda a imaginar-los.",
+      "en": "Common multiples turn up when two things repeat at different rhythms: buses, turns or lights. Hearing them helps to picture them.",
+      "fr": "Les multiples communs apparaissent quand deux choses se répètent à des rythmes différents : bus, tours de rôle ou lumières. Les entendre aide à les imaginer.",
+      "ar": "تظهر المضاعفات المشتركة عندما يتكرّر أمران بإيقاعين مختلفين: الحافلات أو الأدوار أو الأضواء. وسماعها يساعد على تخيّلها."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Un autobús pasa cada 6 minutos y otro, cada 8. Acaban de pasar juntos. ¿Dentro de cuántos minutos volverán a coincidir por primera vez?",
+        "va": "Un autobús passa cada 6 minuts i un altre, cada 8. Acaben de passar junts. D'ací a quants minuts tornaran a coincidir per primera vegada?",
+        "en": "One bus comes every 6 minutes and another every 8. They have just come together. In how many minutes will they next arrive together?",
+        "fr": "Un bus passe toutes les 6 minutes et un autre toutes les 8 minutes. Ils viennent de passer ensemble. Dans combien de minutes se retrouveront-ils pour la première fois ?",
+        "ar": "تمرّ حافلة كل 6 دقائق وأخرى كل 8. مرّتا للتوّ معًا. بعد كم دقيقة تلتقيان من جديد لأول مرة؟"
+      },
+      "pista": {
+        "es": "Escribe en dos filas los minutos en que pasa cada autobús y busca el primero que esté en las dos.",
+        "va": "Escriu en dos files els minuts en què passa cada autobús i busca el primer que estiga en les dos.",
+        "en": "Write two rows with the minutes when each bus comes and find the first one in both.",
+        "fr": "Écris sur deux lignes les minutes de passage de chaque bus et cherche la première présente dans les deux.",
+        "ar": "لنكتب في صفين الدقائق التي تمرّ فيها كل حافلة ونبحث عن أول دقيقة في الصفين."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "6 × 4",
+        "resultado": 24,
+        "unidad": "min",
+        "texto": {
+          "es": "Dentro de 24 minutos.",
+          "va": "D'ací a 24 minuts.",
+          "en": "In 24 minutes.",
+          "fr": "Dans 24 minutes.",
+          "ar": "بعد 24 دقيقة."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos luces que parpadean a ritmos distintos.",
+        "va": "Inventa'n tu una amb dos llums que parpellegen a ritmes diferents.",
+        "en": "Make one up with two lights that blink at different rhythms.",
+        "fr": "Invente une question avec deux lumières qui clignotent à des rythmes différents.",
+        "ar": "لنخترع مسألة عن ضوأين يومضان بإيقاعين مختلفين."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Samira riega el cactus cada 10 días y el helecho, cada 4. Hoy ha regado las dos plantas. ¿Dentro de cuántos días volverá a regarlas el mismo día?",
+        "va": "Samira rega el cactus cada 10 dies i la falaguera, cada 4. Hui ha regat les dos plantes. D'ací a quants dies tornarà a regar-les el mateix dia?",
+        "en": "Samira waters her cactus every 10 days and her fern every 4. Today she watered both. In how many days will she next water them on the same day?",
+        "fr": "Samira arrose son cactus tous les 10 jours et sa fougère tous les 4 jours. Aujourd'hui, elle a arrosé les deux. Dans combien de jours les arrosera-t-elle le même jour ?",
+        "ar": "تسقي سميرة الصبّار كل 10 أيام والسرخس كل 4 أيام. سقت النبتتين اليوم. بعد كم يومًا تسقيهما من جديد في اليوم نفسه؟"
+      },
+      "pista": {
+        "es": "Ve diciendo los múltiplos de 10 y pregúntate de cada uno si también es múltiplo de 4.",
+        "va": "Ves dient els múltiples de 10 i pregunta't de cada un si també és múltiple de 4.",
+        "en": "Say the multiples of 10 one by one and ask of each if it is also a multiple of 4.",
+        "fr": "Énonce les multiples de 10 et demande-toi pour chacun s'il est aussi un multiple de 4.",
+        "ar": "لنذكر مضاعفات 10 واحدًا تلو الآخر ونسأل عن كل منها هل هو من مضاعفات 4 أيضًا."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "10 × 2",
+        "resultado": 20,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Dentro de 20 días.",
+          "va": "D'ací a 20 dies.",
+          "en": "In 20 days.",
+          "fr": "Dans 20 jours.",
+          "ar": "بعد 20 يومًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos cosas que hagas cada cierto número de días.",
+        "va": "Inventa'n tu una amb dos coses que faces cada cert nombre de dies.",
+        "en": "Make one up about two things you do every so many days.",
+        "fr": "Invente une question sur deux choses que tu fais tous les quelques jours.",
+        "ar": "لنخترع مسألة عن أمرين نقوم بهما كل عدد معيّن من الأيام."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "suma-repetida",
+      "texto": {
+        "es": "Para una merienda, los vasos vienen en paquetes de 8 y los platos, de 6. Queréis los mismos vasos que platos, y los menos posibles. ¿Cuántos de cada?",
+        "va": "Per a un berenar, els gots venen en paquets de 8 i els plats, de 6. Voleu els mateixos gots que plats, i els menys possibles. Quants de cada?",
+        "en": "For a snack party, cups come in packs of 8 and plates in packs of 6. You want as many cups as plates, and as few as possible. How many of each?",
+        "fr": "Pour un goûter, les gobelets se vendent par 8 et les assiettes par 6. Vous voulez autant de gobelets que d'assiettes, le moins possible. Combien de chaque ?",
+        "ar": "لوجبة خفيفة، تُباع الأكواب في رزم من 8 والصحون في رزم من 6. تريدون عددًا متساويًا من الأكواب والصحون، وأقل ما يمكن. كم من كل نوع؟"
+      },
+      "pista": {
+        "es": "Con 1, 2, 3 paquetes de vasos, ¿cuántos vasos tienes? ¿Alguna de esas cantidades sale con paquetes de platos?",
+        "va": "Amb 1, 2, 3 paquets de gots, quants gots tens? Alguna d'eixes quantitats ix amb paquets de plats?",
+        "en": "With 1, 2, 3 packs of cups, how many cups do you have? Can any of those amounts be made with packs of plates?",
+        "fr": "Avec 1, 2, 3 paquets de gobelets, combien en as-tu ? Une de ces quantités peut-elle se faire avec des paquets d'assiettes ?",
+        "ar": "مع رزمة أو رزمتين أو 3 من الأكواب، كم كوبًا يكون عندنا؟ هل يمكن تكوين أحد هذه الأعداد برزم الصحون؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "8 × 3",
+        "resultado": 24,
+        "unidad": "unidades",
+        "texto": {
+          "es": "24 vasos y 24 platos: 3 paquetes de vasos y 4 de platos.",
+          "va": "24 gots i 24 plats: 3 paquets de gots i 4 de plats.",
+          "en": "24 cups and 24 plates: 3 packs of cups and 4 of plates.",
+          "fr": "24 gobelets et 24 assiettes : 3 paquets de gobelets et 4 d'assiettes.",
+          "ar": "24 كوبًا و24 صحنًا: 3 رزم أكواب و4 رزم صحون."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una con dos cosas que se vendan en paquetes distintos.",
+        "va": "Inventa'n tu una amb dos coses que es venguen en paquets diferents.",
+        "en": "Make one up with two things sold in packs of different sizes.",
+        "fr": "Invente une question avec deux choses vendues en paquets différents.",
+        "ar": "لنخترع مسألة عن شيئين يُباعان في رزم مختلفة."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 5,
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Para recordar cómo dividir: en una carrera popular hay 216 botellas de agua en cajas de 18. ¿Cuántas cajas son?",
+        "va": "Per a recordar com dividir: en una carrera popular hi ha 216 botelles d'aigua en caixes de 18. Quantes caixes són?",
+        "en": "Let's remember dividing: a fun run has 216 bottles of water in boxes of 18. How many boxes is that?",
+        "fr": "Pour se souvenir de la division : pour une course populaire, il y a 216 bouteilles d'eau en caisses de 18. Combien de caisses cela fait-il ?",
+        "ar": "لنتذكّر القسمة: لسباق شعبي 216 قارورة ماء في صناديق، في كل صندوق 18. كم عدد الصناديق؟"
+      },
+      "pista": {
+        "es": "¿Cuántas botellas hay en 10 cajas? Mira después cuántas quedan.",
+        "va": "Quantes botelles hi ha en 10 caixes? Mira després quantes en queden.",
+        "en": "How many bottles are there in 10 boxes? Then see how many are left.",
+        "fr": "Combien de bouteilles y a-t-il dans 10 caisses ? Regarde ensuite combien il en reste.",
+        "ar": "كم قارورة في 10 صناديق؟ ثم لننظر كم يبقى."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "216 : 18",
+        "resultado": 12,
+        "unidad": "unidades",
+        "texto": {
+          "es": "Son 12 cajas.",
+          "va": "Són 12 caixes.",
+          "en": "It is 12 boxes.",
+          "fr": "Cela fait 12 caisses.",
+          "ar": "عددها 12 صندوقًا."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de guardar botellas, latas o pelotas en cajas.",
+        "va": "Inventa'n tu una de guardar botelles, llandes o pilotes en caixes.",
+        "en": "Make one up about packing bottles, tins or balls into boxes.",
+        "fr": "Invente une question où l'on range des bouteilles, des conserves ou des balles dans des caisses.",
+        "ar": "لنخترع مسألة عن وضع قوارير أو علب أو كرات في صناديق."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Alguien dice que dos ritmos, cada 2 y cada 4, coinciden cada 8. ¿Qué le dirías? Explícamelo.",
+        "va": "Algú diu que dos ritmes, cada 2 i cada 4, coincidixen cada 8. Què li diries? Explica-m'ho.",
+        "en": "Someone says that two rhythms, every 2 and every 4, meet every 8. What would you tell them? Explain it to me.",
+        "fr": "Quelqu'un dit que deux rythmes, tous les 2 et tous les 4, se rejoignent tous les 8. Que lui dirais-tu ? Explique-le-moi.",
+        "ar": "يقول شخص إن إيقاعين، كل 2 وكل 4، يلتقيان كل 8. ماذا تقولون له؟ اشرحوا لي."
+      },
+      "pista": {
+        "es": "Si no lo ve, haced los dos ritmos hasta el 12 y marcad cuándo suenan juntos.",
+        "va": "Si no ho veu, feu els dos ritmes fins al 12 i marqueu quan sonen junts.",
+        "en": "If they don't see it, play both rhythms up to 12 and mark when they sound together.",
+        "fr": "Si votre enfant ne le voit pas, jouez les deux rythmes jusqu'à 12 et marquez quand ils sonnent ensemble.",
+        "ar": "إذا لم يتضح الأمر، نفّذوا الإيقاعين حتى 12 وسجّلوا متى يُسمعان معًا."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si descubre que coinciden ya en el 4: 2 es divisor de 4, así que todo múltiplo de 4 lo es de 2. Podéis seguir: «¿Qué dos ritmos coinciden justo en lo que sale al multiplicarlos?».",
+          "va": "Val si descobrix que coincidixen ja en el 4: 2 és divisor de 4, així que tot múltiple de 4 ho és de 2. Podeu continuar: «Quins dos ritmes coincidixen just en el que ix en multiplicar-los?».",
+          "en": "It works if they find that they already meet at 4: 2 is a factor (divisor) of 4, so every multiple of 4 is a multiple of 2. You can go on: “Which two rhythms first meet exactly at their product?”.",
+          "fr": "L'idée y est si votre enfant voit qu'ils se rejoignent dès 4 : 2 est un diviseur (divisor) de 4, donc tout multiple de 4 est un multiple de 2. Vous pouvez continuer : « Quels rythmes se rejoignent pour la première fois au produit des deux ? ».",
+          "ar": "يكفي أن يكتشفوا أنهما يلتقيان عند العدد 4: 2 قاسم (divisor) للعدد 4، فكل مضاعف لـ 4 مضاعف لـ 2. ويمكنكم المتابعة: «أي إيقاعين يلتقيان أول مرة عند حاصل ضربهما؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "3e9760cd2ea6"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "3e9760cd2ea6"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "3e9760cd2ea6"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "3e9760cd2ea6"
+      }
+    }
+  }
+}

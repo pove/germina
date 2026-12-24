@@ -1,0 +1,331 @@
+{
+  "version": 1,
+  "id": "3.matematicas.6.s03",
+  "ciclo": 3,
+  "area": "matematicas",
+  "curso": 6,
+  "semana": 3,
+  "tipo": "tema",
+  "titulo": {
+    "es": "Cuando la división no acaba",
+    "va": "Quan la divisió no acaba",
+    "en": "When the division goes on",
+    "fr": "Quand la division ne s'arrête pas",
+    "ar": "عندما لا تنتهي القسمة"
+  },
+  "objetivo": {
+    "es": "Esta semana dividen entre números de dos cifras y siguen con decimales cuando sobra, pensando hasta dónde tiene sentido seguir, como con los céntimos.",
+    "va": "Aquesta setmana dividixen entre nombres de dos xifres i continuen amb decimals (decimales) quan sobra, pensant fins on té sentit continuar, com amb els cèntims.",
+    "en": "This week they divide by two-digit numbers and carry on into decimals (decimales) when something is left over, thinking about where it makes sense to stop, as with cents.",
+    "fr": "Cette semaine, on divise par des nombres à deux chiffres et on continue avec des décimales (decimales) quand il reste quelque chose, en se demandant où s'arrêter, comme avec les centimes.",
+    "ar": "هذا الأسبوع يقسمون على أعداد من رقمين ويتابعون بالأعداد العشرية (decimales) عندما يبقى باقٍ، ويفكّرون أين يُستحسن التوقّف، كما في السنتات."
+  },
+  "comoAyudar": {
+    "es": "Preguntad «¿cuánto crees que saldrá?» antes de dividir y «¿se puede pagar esa cantidad con monedas?» al terminar.",
+    "va": "Pregunteu «quant creus que eixirà?» abans de dividir i «es pot pagar eixa quantitat amb monedes?» en acabar.",
+    "en": "Ask “What do you think it will come to?” before dividing and “Can that amount be paid in coins?” at the end.",
+    "fr": "Demandez « combien crois-tu que cela fera ? » avant de diviser et « peut-on payer cette somme avec des pièces ? » à la fin.",
+    "ar": "اسألوا قبل القسمة: «كم تظنون أن يخرج؟» وفي النهاية: «هل يمكن دفع هذا المبلغ بالقطع النقدية؟»."
+  },
+  "saberes": [
+    "matematicas.operaciones.producto-cociente",
+    "matematicas.fracciones.decimales"
+  ],
+  "criterios": [
+    "matematicas.c3.1.2",
+    "matematicas.c3.1.3"
+  ],
+  "reto": {
+    "titulo": {
+      "es": "La cuenta entre todos",
+      "va": "El compte entre tots",
+      "en": "Splitting the bill",
+      "fr": "L'addition à partager",
+      "ar": "الحساب نتقاسمه"
+    },
+    "material": [
+      {
+        "es": "Papel y lápiz",
+        "va": "Paper i llapis",
+        "en": "Paper and a pencil",
+        "fr": "Du papier et un crayon",
+        "ar": "ورقة وقلم رصاص"
+      }
+    ],
+    "minutos": 12,
+    "pasos": [
+      {
+        "pictograma": "ticket",
+        "texto": {
+          "es": "Inventad tres gastos de un viaje en grupo, en euros. Por ejemplo: autobús, 186 €; entradas, 135 €; comida, 210 €.",
+          "va": "Inventeu tres despeses d'un viatge en grup, en euros. Per exemple: autobús, 186 €; entrades, 135 €; menjar, 210 €.",
+          "en": "Make up three costs for a group trip, in euros. For example: bus, 186 €; tickets, 135 €; food, 210 €.",
+          "fr": "Inventez trois dépenses d'un voyage en groupe, en euros. Par exemple : bus, 186 € ; entrées, 135 € ; repas, 210 €.",
+          "ar": "اخترعوا ثلاثة مصاريف لرحلة جماعية باليورو. مثلًا: الحافلة 186 €، التذاكر 135 €، الطعام 210 €."
+        }
+      },
+      {
+        "pictograma": "ojo",
+        "texto": {
+          "es": "Elegid un gasto y entre cuántas personas se paga: 12, 15 o 25. Antes de dividir, decid a ojo cuánto tocará a cada una.",
+          "va": "Trieu una despesa i entre quantes persones es paga: 12, 15 o 25. Abans de dividir, digueu a ull quant tocarà a cada una.",
+          "en": "Choose a cost and how many people share it: 12, 15 or 25. Before dividing, guess how much each will pay.",
+          "fr": "Choisissez une dépense et le nombre de personnes qui paient : 12, 15 ou 25. Avant de diviser, dites à vue de nez la part de chacune.",
+          "ar": "اختاروا مصروفًا وعدد من يدفعونه: 12 أو 15 أو 25. قبل القسمة، قدّروا كم يدفع كل شخص."
+        }
+      },
+      {
+        "pictograma": "lapiz",
+        "texto": {
+          "es": "Haced la división y, si sobra, seguid con decimales. Por ejemplo, {{186 : 12 = 15,5}}, que son 15,50 €.",
+          "va": "Feu la divisió i, si sobra, continueu amb decimals. Per exemple, {{186 : 12 = 15,5}}, que són 15,50 €.",
+          "en": "Do the division and, if something is left, carry on with decimals. For example, {{186 : 12 = 15,5}}, which is 15,50 €.",
+          "fr": "Faites la division et, s'il reste quelque chose, continuez avec des décimales. Par exemple, {{186 : 12 = 15,5}}, soit 15,50 €.",
+          "ar": "أجروا القسمة، وإذا بقي شيء فتابعوا بالأعداد العشرية. مثلًا: {{186 : 12 = 15,5}}، أي 15,50 €."
+        }
+      },
+      {
+        "pictograma": "monedas",
+        "texto": {
+          "es": "¿En qué decimal paráis? Multiplicad lo que pone cada persona por el número de personas: ¿llega justo, falta o sobra?",
+          "va": "En quin decimal pareu? Multipliqueu el que posa cada persona pel nombre de persones: arriba just, falta o sobra?",
+          "en": "At which decimal place do you stop? Multiply each share by the number of people: is it exact, short or over?",
+          "fr": "À quelle décimale vous arrêtez-vous ? Multipliez la part de chacune par le nombre de personnes : est-ce juste, trop peu ou trop ?",
+          "ar": "عند أي منزلة عشرية تتوقّفون؟ اضربوا حصة الشخص في عدد الأشخاص: هل المبلغ مضبوط أم ناقص أم زائد؟"
+        }
+      }
+    ],
+    "masFacil": {
+      "es": "Elegid gastos acabados en 0 y repartidlos entre 10 personas.",
+      "va": "Trieu despeses acabades en 0 i repartiu-les entre 10 persones.",
+      "en": "Choose costs ending in 0 and share them between 10 people.",
+      "fr": "Choisissez des dépenses qui finissent par 0 et partagez-les entre 10 personnes.",
+      "ar": "اختاروا مصاريف تنتهي بصفر ووزّعوها على 10 أشخاص."
+    },
+    "masDificil": {
+      "es": "Repartid 100 € entre 15 personas. ¿Qué pasa si seguís dividiendo? ¿Cuánto pondríais cada una para que no falte dinero?",
+      "va": "Repartiu 100 € entre 15 persones. Què passa si continueu dividint? Quant posaríeu cada una perquè no falten diners?",
+      "en": "Split 100 € between 15 people. What happens if you keep dividing? How much would each put in so there is enough?",
+      "fr": "Partagez 100 € entre 15 personnes. Que se passe-t-il si vous continuez à diviser ? Combien chacune mettrait-elle pour qu'il ne manque rien ?",
+      "ar": "وزّعوا 100 € على 15 شخصًا. ماذا يحدث إذا واصلتم القسمة؟ وكم يدفع كل شخص حتى لا ينقص المال؟"
+    },
+    "paraQueSirve": {
+      "es": "En un reparto de dinero, los decimales son monedas de verdad. Decidir dónde parar y qué hacer con lo que falta es usar la división en la vida.",
+      "va": "En un repartiment de diners, els decimals són monedes de veritat. Decidir on parar i què fer amb el que falta és usar la divisió en la vida.",
+      "en": "When sharing money, the decimals are real coins. Deciding where to stop and what to do about any shortfall is division in real life.",
+      "fr": "Quand on partage de l'argent, les décimales sont de vraies pièces. Décider où s'arrêter et que faire de ce qui manque, c'est la division dans la vie.",
+      "ar": "عند تقاسم المال تكون المنازل العشرية قطعًا نقدية حقيقية. وتحديد أين نتوقّف وماذا نفعل بالناقص هو استعمال القسمة في الحياة."
+    }
+  },
+  "preguntas": [
+    {
+      "id": "p1",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "El autobús de una excursión cuesta 315 € y lo pagan 25 personas a partes iguales. ¿Cuánto pone cada una?",
+        "va": "L'autobús d'una excursió costa 315 € i el paguen 25 persones a parts iguals. Quant posa cada una?",
+        "en": "A bus for a trip costs 315 € and 25 people share it equally. How much does each one pay?",
+        "fr": "Le bus d'une sortie coûte 315 € et 25 personnes le paient à parts égales. Combien chacune met-elle ?",
+        "ar": "أجرة حافلة الرحلة 315 € ويدفعها 25 شخصًا بالتساوي. كم يدفع كل شخص؟"
+      },
+      "pista": {
+        "es": "Si cada persona pone 12 €, ¿cuánto se junta? ¿Cómo repartes lo que falta?",
+        "va": "Si cada persona posa 12 €, quant s'ajunta? Com repartixes el que falta?",
+        "en": "If each person puts in 12 €, how much do you get? How will you share the rest?",
+        "fr": "Si chaque personne met 12 €, combien réunit-on ? Comment partager ce qui manque ?",
+        "ar": "إذا دفع كل شخص 12 €، كم نجمع؟ وكيف نوزّع الناقص؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "315 : 25",
+        "resultado": "12,6",
+        "unidad": "euros",
+        "texto": {
+          "es": "Cada persona pone 12,60 €.",
+          "va": "Cada persona posa 12,60 €.",
+          "en": "Each person pays 12,60 €.",
+          "fr": "Chaque personne met 12,60 €.",
+          "ar": "يدفع كل شخص 12,60 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un gasto que, al repartirlo, deje céntimos.",
+        "va": "Inventa una despesa que, en repartir-la, deixe cèntims.",
+        "en": "Make up a cost that leaves cents when it is shared.",
+        "fr": "Invente une dépense qui donne des centimes quand on la partage.",
+        "ar": "لنخترع مصروفًا يعطي سنتات عند تقاسمه."
+      }
+    },
+    {
+      "id": "p2",
+      "rol": "tema",
+      "tipoProblema": "particion",
+      "texto": {
+        "es": "Una cuerda de 30 metros se corta en 12 trozos iguales. ¿Cuánto mide cada trozo?",
+        "va": "Una corda de 30 metres es talla en 12 trossos iguals. Quant mesura cada tros?",
+        "en": "A 30-metre rope is cut into 12 equal pieces. How long is each piece?",
+        "fr": "Une corde de 30 mètres est coupée en 12 morceaux égaux. Combien mesure chaque morceau ?",
+        "ar": "يُقطع حبل طوله 30 مترًا إلى 12 قطعة متساوية. ما طول كل قطعة؟"
+      },
+      "pista": {
+        "es": "Después de dar 2 metros a cada trozo, ¿cuántos metros quedan por repartir entre los 12?",
+        "va": "Després de donar 2 metres a cada tros, quants metres queden per repartir entre els 12?",
+        "en": "After giving each piece 2 metres, how many metres are still to be shared among the 12?",
+        "fr": "Après avoir donné 2 mètres à chaque morceau, combien de mètres reste-t-il à partager entre les 12 ?",
+        "ar": "بعد إعطاء كل قطعة مترين، كم مترًا يبقى لتوزيعه على القطع الـ 12؟"
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "30 : 12",
+        "resultado": "2,5",
+        "unidad": "m",
+        "texto": {
+          "es": "Cada trozo mide 2,5 m.",
+          "va": "Cada tros mesura 2,5 m.",
+          "en": "Each piece is 2,5 m long.",
+          "fr": "Chaque morceau mesure 2,5 m.",
+          "ar": "طول كل قطعة 2,5 م."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una de cortar una cinta en partes iguales y que no salga un número entero.",
+        "va": "Inventa'n tu una de tallar una cinta en parts iguals i que no isca un nombre enter.",
+        "en": "Make one up about cutting a ribbon into equal parts that does not give a whole number.",
+        "fr": "Invente une question où l'on coupe un ruban en parts égales sans tomber sur un nombre entier.",
+        "ar": "لنخترع مسألة عن قص شريط إلى أجزاء متساوية لا يكون ناتجها عددًا صحيحًا."
+      }
+    },
+    {
+      "id": "p3",
+      "rol": "tema",
+      "tipoProblema": "dinero",
+      "texto": {
+        "es": "Una merienda cuesta 40 € y la pagan 15 personas. Si cada una pone 2,67 €, ¿cuánto dinero sobra?",
+        "va": "Un berenar costa 40 € i el paguen 15 persones. Si cada una posa 2,67 €, quants diners sobren?",
+        "en": "A snack costs 40 € and 15 people share it. If each puts in 2,67 €, how much money is left over?",
+        "fr": "Un goûter coûte 40 € et 15 personnes le paient. Si chacune met 2,67 €, combien d'argent reste-t-il en trop ?",
+        "ar": "ثمن وجبة خفيفة 40 € ويدفعها 15 شخصًا. إذا دفع كل شخص 2,67 €، كم يزيد من المال؟"
+      },
+      "pista": {
+        "es": "Calcula cuánto juntan las 15 personas: primero 10 y después 5.",
+        "va": "Calcula quant ajunten les 15 persones: primer 10 i després 5.",
+        "en": "Work out how much the 15 people collect: 10 of them first and then 5.",
+        "fr": "Calcule ce que réunissent les 15 personnes : d'abord 10, puis 5.",
+        "ar": "لنحسب ما يجمعه 15 شخصًا: 10 أولًا ثم 5."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "15 × 2,67 - 40",
+        "resultado": "0,05",
+        "unidad": "euros",
+        "texto": {
+          "es": "Sobran 0,05 €, o sea, 5 céntimos: juntan 40,05 €.",
+          "va": "Sobren 0,05 €, és a dir, 5 cèntims: ajunten 40,05 €.",
+          "en": "0,05 € is left over, that is, 5 cents: they collect 40,05 €.",
+          "fr": "Il reste 0,05 €, soit 5 centimes : on réunit 40,05 €.",
+          "ar": "يزيد 0,05 €، أي 5 سنتات: يجمعون 40,05 €."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú un reparto en el que sobren unos céntimos y di qué harías con ellos.",
+        "va": "Inventa un repartiment en què sobren uns cèntims i digues què en faries.",
+        "en": "Make up a sharing where a few cents are left over and say what you would do with them.",
+        "fr": "Invente un partage où il reste quelques centimes et dis ce que tu en ferais.",
+        "ar": "لنخترع توزيعًا يزيد فيه بضعة سنتات ونقول ماذا نفعل بها."
+      }
+    },
+    {
+      "id": "p4",
+      "rol": "recordar",
+      "recupera": 2,
+      "tipoProblema": "combinar",
+      "texto": {
+        "es": "Para recordar el orden de las operaciones: compras 3 lotes, cada uno con un libro de 8 € y un marcapáginas de 4 €. Pagas con 50 €. ¿Cuánto te devuelven?",
+        "va": "Per a recordar l'orde de les operacions (operaciones): compres 3 lots, cada un amb un llibre de 8 € i un punt de llibre de 4 €. Pagues amb 50 €. Quant et tornen?",
+        "en": "Let's remember the order of operations (operaciones): you buy 3 sets, each with an 8 € book and a 4 € bookmark. You pay with 50 €. How much change do you get?",
+        "fr": "Pour se souvenir de l'ordre des opérations (operaciones) : tu achètes 3 lots, chacun avec un livre à 8 € et un marque-page à 4 €. Tu paies avec 50 €. Combien te rend-on ?",
+        "ar": "لنتذكّر ترتيب العمليات (operaciones): تشتري 3 مجموعات، في كل منها كتاب بـ 8 € وفاصل كتب بـ 4 €. تدفع 50 €. كم يُعاد إليك؟"
+      },
+      "pista": {
+        "es": "¿Cuánto cuesta un lote? Un paréntesis te ayuda a escribirlo.",
+        "va": "Quant costa un lot? Un parèntesi t'ajuda a escriure-ho.",
+        "en": "How much is one set? Brackets help you write it.",
+        "fr": "Combien coûte un lot ? Des parenthèses aident à l'écrire.",
+        "ar": "كم ثمن المجموعة الواحدة؟ الأقواس تساعد على كتابتها."
+      },
+      "respuesta": {
+        "tipo": "calculo",
+        "operacion": "50 - 3 × (8 + 4)",
+        "resultado": 14,
+        "unidad": "euros",
+        "texto": {
+          "es": "Te devuelven 14 €: {{50 − 3 × (8 + 4) = 14}}.",
+          "va": "Et tornen 14 €: {{50 − 3 × (8 + 4) = 14}}.",
+          "en": "You get 14 € back: {{50 − 3 × (8 + 4) = 14}}.",
+          "fr": "On te rend 14 € : {{50 − 3 × (8 + 4) = 14}}.",
+          "ar": "يُعاد إليك 14 €: {{50 − 3 × (8 + 4) = 14}}."
+        }
+      },
+      "inventala": {
+        "es": "Inventa tú una compra de lotes iguales y calcula el cambio.",
+        "va": "Inventa una compra de lots iguals i calcula el canvi.",
+        "en": "Make up a purchase of identical sets and work out the change.",
+        "fr": "Invente un achat de lots identiques et calcule la monnaie.",
+        "ar": "لنخترع عملية شراء مجموعات متماثلة ونحسب الباقي من المال."
+      }
+    },
+    {
+      "id": "p5",
+      "rol": "explicamelo",
+      "tipoProblema": "abierta",
+      "texto": {
+        "es": "Al dividir {{10 : 3}} los decimales no se acaban nunca. ¿Por qué? Explícamelo y di qué harías con 10 € entre 3 personas.",
+        "va": "En dividir {{10 : 3}} els decimals no s'acaben mai. Per què? Explica-m'ho i digues què faries amb 10 € entre 3 persones.",
+        "en": "When you divide {{10 : 3}} the decimals never end. Why? Explain it to me and say what you would do with 10 € for 3 people.",
+        "fr": "Quand on divise {{10 : 3}}, les décimales ne s'arrêtent jamais. Pourquoi ? Explique-le-moi et dis ce que tu ferais avec 10 € pour 3 personnes.",
+        "ar": "عند قسمة {{10 : 3}} لا تنتهي المنازل العشرية أبدًا. لماذا؟ اشرحوا لي وقولوا ماذا تفعلون بـ 10 € لثلاثة أشخاص."
+      },
+      "pista": {
+        "es": "Si cuesta verlo, haced la división paso a paso y mirad qué sobra cada vez.",
+        "va": "Si costa veure-ho, feu la divisió pas a pas i mireu què sobra cada vegada.",
+        "en": "If it is hard to see, do the division step by step and look at what is left each time.",
+        "fr": "Si c'est difficile à voir, faites la division pas à pas et regardez ce qui reste à chaque fois.",
+        "ar": "إذا صعُب فهم ذلك، أجروا القسمة خطوة خطوة وانظروا ما يبقى في كل مرة."
+      },
+      "respuesta": {
+        "tipo": "abierta",
+        "orientacion": {
+          "es": "Vale si ve que siempre sobra 1 y vuelve a empezar lo mismo. Con el dinero, alguien pone un céntimo más. Podéis preguntar: «¿Te parece justo?».",
+          "va": "Val si veu que sempre sobra 1 i torna a començar el mateix. Amb els diners, algú posa un cèntim més. Podeu preguntar: «Et pareix just?».",
+          "en": "It works if they see that 1 is always left and the same thing starts again. With money, someone pays one cent more. You can ask: “Do you think that is fair?”.",
+          "fr": "L'idée y est si votre enfant voit qu'il reste toujours 1 et que tout recommence. Avec l'argent, quelqu'un met un centime de plus. Vous pouvez demander : « Trouves-tu cela juste ? ».",
+          "ar": "يكفي أن يلاحظوا أنه يبقى دائمًا 1 فيتكرّر الأمر نفسه. ومع المال يدفع أحدهم سنتًا إضافيًا. ويمكنكم أن تسألوا: «هل ترون هذا عادلًا؟»."
+        }
+      }
+    }
+  ],
+  "revision": {
+    "docente": {
+      "revisada": false
+    },
+    "traducciones": {
+      "va": {
+        "estado": "automatica",
+        "huella": "a5f31b529d58"
+      },
+      "en": {
+        "estado": "automatica",
+        "huella": "a5f31b529d58"
+      },
+      "fr": {
+        "estado": "automatica",
+        "huella": "a5f31b529d58"
+      },
+      "ar": {
+        "estado": "automatica",
+        "huella": "a5f31b529d58"
+      }
+    }
+  }
+}
