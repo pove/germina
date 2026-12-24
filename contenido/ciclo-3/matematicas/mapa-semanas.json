@@ -3,7 +3,7 @@
   "ciclo": 3,
   "area": "matematicas",
   "estado": "propuesta",
-  "nota": "Propuesta de Claude, pendiente de validar por el equipo de ciclo. El decreto asigna los saberes por ciclo; el reparto entre 5.º y 6.º es del centro. Sigue las reglas del 3.er ciclo de la especificación (4.5): en 5.º, números hasta el millón, fracciones con el mismo denominador, decimales por un número natural y porcentajes sencillos; en 6.º, hasta los cientos de millones, fracciones con distinto denominador, operaciones entre decimales, porcentajes de cualquier cantidad, círculo, volumen y regla de Laplace. Las semanas 16 y 17 suelen coincidir con Navidad y llevan propuestas ligeras de juego; Pascua cambia de semana cada año y no se tiene en cuenta.",
+  "nota": "Propuesta de Claude, pendiente de validar por el equipo de ciclo. El decreto asigna los saberes por ciclo; el reparto entre 5.º y 6.º es del centro. Sigue las reglas del 3.er ciclo de la especificación (4.5): en 5.º, números hasta el millón, fracciones con el mismo denominador, decimales por un número natural y porcentajes sencillos; en 6.º, hasta mil millones, fracciones con distinto denominador, operaciones entre decimales, porcentajes de cualquier cantidad, círculo, volumen y regla de Laplace. Las semanas 16 y 17 suelen coincidir con Navidad y llevan propuestas ligeras de juego; Pascua cambia de semana cada año y no se tiene en cuenta.",
   "cursos": {
     "5": [
       {
@@ -361,6 +361,7 @@
         ],
         "tiposProblema": [
           "suma-repetida",
+          "comparar",
           "fraccion"
         ],
         "recupera": [
@@ -899,7 +900,7 @@
         "semana": 1,
         "trimestre": 1,
         "tipo": "tema",
-        "tema": "Números hasta los cientos de millones: leer, escribir, comparar y redondear",
+        "tema": "Números hasta mil millones: leer, escribir, comparar y redondear",
         "titulo": "¡Un millón de granos!",
         "saberes": [
           "matematicas.numeros.millar",
@@ -1256,6 +1257,7 @@
         ],
         "tiposProblema": [
           "suma-repetida",
+          "comparar",
           "fraccion"
         ],
         "recupera": [
@@ -1537,7 +1539,7 @@
           "particion",
           "comparar"
         ],
-        "reto": "El dato raro: escribir las edades de la familia en una reunión, calcular media y mediana, y ver qué cambia cuando llega un bebé o la bisabuela."
+        "reto": "El dato raro: escribir cinco edades parecidas, de la familia o inventadas, calcular media y mediana, y ver qué cambia cuando llega un bebé o la bisabuela."
       },
       {
         "semana": 31,

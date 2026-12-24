@@ -126,7 +126,7 @@
     },
     "paraQueSirve": {
       "es": "Enteros, fracciones y decimales comparten la misma recta: verlo ayuda a comparar números escritos de maneras distintas.",
-      "va": "Enters, fraccions i decimals compartixen la mateixa recta: vore-ho ajuda a comparar nombres escrits de maneres diferents.",
+      "va": "Enters, fraccions i decimals compartixen la mateixa recta: veure-ho ajuda a comparar nombres escrits de maneres diferents.",
       "en": "Whole numbers, fractions and decimals share the same line: seeing this helps to compare numbers written in different ways.",
       "fr": "Entiers, fractions et décimaux partagent la même droite : le voir aide à comparer des nombres écrits différemment.",
       "ar": "الأعداد الصحيحة والكسور والأعداد العشرية تشترك في الخط نفسه، ورؤية ذلك تساعد على مقارنة أعداد مكتوبة بطرق مختلفة."
@@ -138,38 +138,38 @@
       "rol": "tema",
       "tipoProblema": "comparar",
       "texto": {
-        "es": "En una cámara de helados hay {{−18}} grados y en la calle, 6 grados. ¿Cuántos grados más hace en la calle?",
-        "va": "En una cambra de gelats hi ha {{−18}} graus i al carrer, 6 graus. Quants graus més fa al carrer?",
-        "en": "Inside an ice cream storeroom it is {{−18}} degrees and outside it is 6 degrees. How many degrees warmer is it outside?",
-        "fr": "Dans une chambre froide à glaces, il fait {{−18}} degrés, et dehors, 6 degrés. Combien de degrés de plus fait-il dehors ?",
-        "ar": "في غرفة تجميد المثلجات {{−18}} درجة، وفي الشارع 6 درجات. بكم درجة الشارع أدفأ؟"
+        "es": "En un mapa con ejes, un cofre está en {{(−4, −3)}} y otro, en {{(2, −6)}}. Sales de {{(0, 0)}} y solo avanzas por las líneas de la cuadrícula. ¿Qué cofre queda más lejos? ¿Por cuántos pasos?",
+        "va": "En un mapa amb eixos (ejes), un cofre està en {{(−4, −3)}} i un altre, en {{(2, −6)}}. Ixes de {{(0, 0)}} i només avances per les línies de la quadrícula. Quin cofre queda més lluny? Per quants passos?",
+        "en": "On a map with axes (ejes), one chest is at {{(−4, −3)}} and another at {{(2, −6)}}. You start at {{(0, 0)}} and only move along the grid lines. Which chest is further away? By how many steps?",
+        "fr": "Sur une carte avec des axes (ejes), un coffre est en {{(−4, −3)}} et un autre en {{(2, −6)}}. Tu pars de {{(0, 0)}} et tu avances seulement sur les lignes du quadrillage. Quel coffre est le plus loin ? De combien de pas ?",
+        "ar": "على خريطة فيها محوران (ejes)، صندوق كنز عند {{(−4, −3)}} وآخر عند {{(2, −6)}}. ننطلق من {{(0, 0)}} ولا نسير إلا على خطوط الشبكة. أي الصندوقين أبعد؟ وبكم خطوة؟"
       },
       "pista": {
-        "es": "Marca los dos números en una recta y mira cuánto hay de cada uno al cero.",
-        "va": "Marca els dos nombres en una recta i mira a quina distància està cada un del zero.",
-        "en": "Mark both numbers on a line and see how far each one is from zero.",
-        "fr": "Place les deux nombres sur une droite et regarde la distance de chacun à zéro.",
-        "ar": "لنضع العددين على خط وننظر إلى بُعد كل منهما عن الصفر."
+        "es": "El primer número dice cuánto vas a la izquierda o a la derecha; el segundo, cuánto subes o bajas. Dibújalo y cuenta los pasos hasta cada cofre.",
+        "va": "El primer nombre diu quant vas a l'esquerra o a la dreta; el segon, quant puges o baixes. Dibuixa-ho i compta els passos fins a cada cofre.",
+        "en": "The first number tells you how far to go left or right; the second, how far up or down. Draw it and count the steps to each chest.",
+        "fr": "Le premier nombre dit de combien tu vas à gauche ou à droite ; le second, de combien tu montes ou descends. Dessine et compte les pas jusqu'à chaque coffre.",
+        "ar": "العدد الأول يدل على مقدار السير يسارًا أو يمينًا، والثاني على مقدار الصعود أو النزول. لنرسم ذلك ونعدّ الخطوات إلى كل صندوق."
       },
       "respuesta": {
         "tipo": "calculo",
-        "operacion": "18 + 6",
-        "resultado": 24,
-        "unidad": "grados",
+        "operacion": "(2 + 6) - (4 + 3)",
+        "resultado": 1,
+        "unidad": "unidades",
         "texto": {
-          "es": "Hace 24 grados más.",
-          "va": "Fa 24 graus més.",
-          "en": "It is 24 degrees warmer.",
-          "fr": "Il fait 24 degrés de plus.",
-          "ar": "الشارع أدفأ بـ 24 درجة."
+          "es": "El segundo, por 1 paso: está a 8 pasos y el primero, a 7.",
+          "va": "El segon, per 1 pas: està a 8 passos i el primer, a 7.",
+          "en": "The second one, by 1 step: it is 8 steps away and the first is 7.",
+          "fr": "Le second, d'un pas : il est à 8 pas et le premier à 7.",
+          "ar": "الثاني أبعد بخطوة واحدة: يبعد 8 خطوات والأول 7 خطوات."
         }
       },
       "inventala": {
-        "es": "Inventa tú una con la temperatura de dos lugares, uno bajo cero.",
-        "va": "Inventa'n tu una amb la temperatura de dos llocs, un sota zero.",
-        "en": "Make one up with the temperature in two places, one below zero.",
-        "fr": "Invente une question avec les températures de deux endroits, l'un en dessous de zéro.",
-        "ar": "لنخترع مسألة عن درجة الحرارة في مكانين أحدهما تحت الصفر."
+        "es": "Esconde tú dos cofres en otras coordenadas y pregunta cuál queda más cerca.",
+        "va": "Amaga tu dos cofres en altres coordenades i pregunta quin queda més prop.",
+        "en": "Hide two chests at other coordinates and ask which one is nearer.",
+        "fr": "Cache deux coffres à d'autres coordonnées et demande lequel est le plus près.",
+        "ar": "لنخبّئ صندوقين عند إحداثيات أخرى ونسأل أيهما أقرب."
       }
     },
     {
@@ -242,7 +242,7 @@
       },
       "inventala": {
         "es": "Inventa tú una con dos carreras o dos descargas y fracciones parecidas.",
-        "va": "Inventa'n tu una amb dos curses o dos descàrregues i fraccions paregudes.",
+        "va": "Inventa'n tu una amb dues curses o dues descàrregues i fraccions paregudes.",
         "en": "Make one up with two races or two downloads and similar fractions.",
         "fr": "Invente une question avec deux courses ou deux téléchargements et des fractions proches.",
         "ar": "لنخترع مسألة عن سباقين أو تنزيلين بكسرين متقاربين."
@@ -262,7 +262,7 @@
       },
       "pista": {
         "es": "¿Qué fracción es {{0,25}}? Puedes hacer dos mitades seguidas.",
-        "va": "Quina fracció és {{0,25}}? Pots fer dos meitats seguides.",
+        "va": "Quina fracció és {{0,25}}? Pots fer dues meitats seguides.",
         "en": "What fraction is {{0,25}}? You can halve twice.",
         "fr": "Quelle fraction est {{0,25}} ? Tu peux prendre deux fois la moitié.",
         "ar": "ما الكسر الذي يساوي {{0,25}}؟ يمكننا أخذ النصف مرتين."
@@ -325,19 +325,19 @@
     "traducciones": {
       "va": {
         "estado": "automatica",
-        "huella": "c5e0af7097aa"
+        "huella": "dec259ba26e5"
       },
       "en": {
         "estado": "automatica",
-        "huella": "c5e0af7097aa"
+        "huella": "dec259ba26e5"
       },
       "fr": {
         "estado": "automatica",
-        "huella": "c5e0af7097aa"
+        "huella": "dec259ba26e5"
       },
       "ar": {
         "estado": "automatica",
-        "huella": "c5e0af7097aa"
+        "huella": "dec259ba26e5"
       }
     }
   }

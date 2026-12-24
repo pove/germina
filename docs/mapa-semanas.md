@@ -410,13 +410,13 @@ Son sobre todo saberes de actitud, historia o herramientas digitales, que encaja
 
 Fuente: `contenido/ciclo-3/matematicas/mapa-semanas.json`.
 
-**Estado:** propuesta. Propuesta de Claude, pendiente de validar por el equipo de ciclo. El decreto asigna los saberes por ciclo; el reparto entre 5.º y 6.º es del centro. Sigue las reglas del 3.er ciclo de la especificación (4.5): en 5.º, números hasta el millón, fracciones con el mismo denominador, decimales por un número natural y porcentajes sencillos; en 6.º, hasta los cientos de millones, fracciones con distinto denominador, operaciones entre decimales, porcentajes de cualquier cantidad, círculo, volumen y regla de Laplace. Las semanas 16 y 17 suelen coincidir con Navidad y llevan propuestas ligeras de juego; Pascua cambia de semana cada año y no se tiene en cuenta.
+**Estado:** propuesta. Propuesta de Claude, pendiente de validar por el equipo de ciclo. El decreto asigna los saberes por ciclo; el reparto entre 5.º y 6.º es del centro. Sigue las reglas del 3.er ciclo de la especificación (4.5): en 5.º, números hasta el millón, fracciones con el mismo denominador, decimales por un número natural y porcentajes sencillos; en 6.º, hasta mil millones, fracciones con distinto denominador, operaciones entre decimales, porcentajes de cualquier cantidad, círculo, volumen y regla de Laplace. Las semanas 16 y 17 suelen coincidir con Navidad y llevan propuestas ligeras de juego; Pascua cambia de semana cada año y no se tiene en cuenta.
 
 ### 1.º trimestre (semanas 1–15)
 
 | Sem. | 5.º | 6.º |
 | :-: | --- | --- |
-| 1 | **Hasta el millón**<br>Números de seis cifras y el millón: leer, escribir y saber cuánto vale cada cifra | **¡Un millón de granos!**<br>Números hasta los cientos de millones: leer, escribir, comparar y redondear |
+| 1 | **Hasta el millón**<br>Números de seis cifras y el millón: leer, escribir y saber cuánto vale cada cifra | **¡Un millón de granos!**<br>Números hasta mil millones: leer, escribir, comparar y redondear |
 | 2 | **¿Más o menos cuánto?**<br>Comparar, ordenar y redondear números grandes; estimar antes de calcular | **El orden sí importa**<br>Orden de las operaciones con paréntesis; propiedades para calcular mejor |
 | 3 | **Cada operación, a su turno**<br>Paréntesis y orden de las operaciones: ( ), después × y :, después + y − | **Cuando la división no acaba**<br>Dividir entre dos cifras con decimales en el cociente |
 | 4 | **Multiplicar a lo grande**<br>Multiplicar por dos y tres cifras: descomponer, estimar y comprobar | **Ceros que vuelan**<br>Cuadrados, cubos y potencias de 10 |
@@ -503,7 +503,7 @@ Fuente: `contenido/ciclo-3/matematicas/mapa-semanas.json`.
 | 14 | fracciones.equivalentes, fracciones.fraccion | 2.2, 5.2 | fraccion | Doblar y descubrir: doblar tiras de papel iguales en 2, 4, 8, 3 y 6 partes y buscar los dobleces que caen en el mismo sitio. |
 | 15 | fracciones.fraccion, fracciones.utilidad | 1.2, 5.3 | fraccion | El botín repartido: con 24 legumbres, separar 1/2, 1/3, 3/4 o 5/8 y contar cuántas son cada vez. |
 | 16 | numeros.millar, operaciones.calculo-mental, fracciones.fraccion | 4.4, 8.2 | combinar, comparar, fraccion<br>Recupera: 1, 3, 7, 8, 13, 15 | Juegos de mesa de casa con un cambio: las casillas múltiplo de 3 valen el doble, o los puntos se multiplican por lo que sale en el dado. |
-| 17 | operaciones.calculo-mental, operaciones.potencias, fracciones.equivalentes | 2.4, 8.2 | suma-repetida, fraccion<br>Recupera: 10, 11, 14 | Cartas rápidas: se saca una carta y se dice su cuadrado, su doble o su múltiplo de 25, con calma y en equipo. |
+| 17 | operaciones.calculo-mental, operaciones.potencias, fracciones.equivalentes | 2.4, 8.2 | suma-repetida, comparar, fraccion<br>Recupera: 10, 11, 14 | Cartas rápidas: se saca una carta y se dice su cuadrado, su doble o su múltiplo de 25, con calma y en equipo. |
 | 18 | fracciones.suma-resta-fracciones, fracciones.fraccion | 1.2, 5.1 | fraccion | La pizza de octavos: con un círculo de papel cortado en 8 partes, sumar y restar trozos con un dado y completar enteros. |
 | 19 | fracciones.decimales, fracciones.comparar | 5.2, 6.1 | comparar | El decimal más grande: con cartas de cifras, formar números con tres cifras después de la coma y ordenarlos; ¿es mayor 0,5 o 0,125? |
 | 20 | fracciones.decimales, fracciones.utilidad | 1.2, 1.3 | dinero, medida | El ticket tapado: tapar el total de un ticket de la compra, estimarlo, sumarlo y destaparlo. |
@@ -559,7 +559,7 @@ Fuente: `contenido/ciclo-3/matematicas/mapa-semanas.json`.
 | 14 | fracciones.decimales, fracciones.por-10-100-1000, operaciones.producto-cociente | 1.2, 1.3 | particion, medida | Botellas y vasos: adivinar cuántos vasos de 0,2 litros llena una botella de 1,5 litros, comprobarlo con agua y escribir la división. |
 | 15 | fracciones.redondeo, operaciones.calculo-mental | 1.3, 3.4 | dinero, medida | Detectives de comas: la persona adulta escribe cuatro cuentas con la coma perdida y se coloca a ojo, sin volver a hacer la cuenta. |
 | 16 | fracciones.decimales, fracciones.comparar, numeros.negativos | 4.4, 8.2 | combinar, comparar, fraccion<br>Recupera: 2, 5, 7, 9, 13, 15 | Juegos de mesa de casa con un cambio: hay casillas que quitan y los puntos pueden bajar de cero. |
-| 17 | operaciones.calculo-mental, operaciones.potencias, fracciones.decimales | 2.4, 8.2 | suma-repetida, fraccion<br>Recupera: 4, 11, 14 | Cartas rápidas: cada carta se convierte en su cuadrado, su mitad o su décima parte, con calma y en equipo. |
+| 17 | operaciones.calculo-mental, operaciones.potencias, fracciones.decimales | 2.4, 8.2 | suma-repetida, comparar, fraccion<br>Recupera: 4, 11, 14 | Cartas rápidas: cada carta se convierte en su cuadrado, su mitad o su décima parte, con calma y en equipo. |
 | 18 | fracciones.porcentajes, fracciones.decimales | 1.2, 2.4 | porcentaje | Porcentajes por piezas: calcular el 35 % o el 15 % de una cantidad juntando trozos de 10 %, 5 % y 25 % en una tira de papel. |
 | 19 | fracciones.porcentajes, fracciones.utilidad | 3.1, 1.3 | porcentaje, dinero | La tienda de las rebajas: poner precio y descuento a objetos de casa y averiguar cuál es la mejor oferta. ¿Qué pasa si sube un 10 % y después baja un 10 %? |
 | 20 | fracciones.proporcionalidad, operaciones.producto-cociente | 3.2, 3.3 | proporcionalidad | La mezcla perfecta: mezclar zumo y agua en la misma proporción para un vaso, para tres y para una jarra, y comprobar que saben igual. |
@@ -572,7 +572,7 @@ Fuente: `contenido/ciclo-3/matematicas/mapa-semanas.json`.
 | 27 | medida.unidades, medida.magnitudes | 3.1, 5.2 | medida | El litro con forma de cubo: construir con cartón un cubo de 10 cm de lado y comprobar, llenándolo de arroz, que cabe un litro. |
 | 28 | geometria.angulos, geometria.vertices-lados | 2.1, 6.4 | medida | Tres esquinas en línea: recortar un triángulo cualquiera, romper sus tres esquinas y juntarlas. ¿Pasa con todos? |
 | 29 | geometria.perimetros-areas, geometria.pi, medida.unidades | 1.4, 8.2 | medida<br>Recupera: 23, 24, 25, 26, 27, 28 | La caja de los retos: cada persona elige un objeto de casa y prepara una pregunta sobre su perímetro, su área o lo que cabe dentro. |
-| 30 | datos.medidas-centrales, datos.rango | 3.3, 6.3 | particion, comparar | El dato raro: escribir las edades de la familia en una reunión, calcular media y mediana, y ver qué cambia cuando llega un bebé o la bisabuela. |
+| 30 | datos.medidas-centrales, datos.rango | 3.3, 6.3 | particion, comparar | El dato raro: escribir cinco edades parecidas, de la familia o inventadas, calcular media y mediana, y ver qué cambia cuando llega un bebé o la bisabuela. |
 | 31 | datos.poblacion-muestra, datos.respeto | 3.4, 6.4 | proporcionalidad, porcentaje | La muestra de legumbres: mezclar dos clases en una bolsa, sacar cucharadas y estimar, sin vaciarla, qué parte hay de cada una. |
 | 32 | datos.histogramas, datos.frecuencias, datos.representaciones | 5.2, 3.2 | comparar | Quince palmos de recorrido: lanzar un tapón 20 veces, medir hasta dónde llega y agrupar las distancias en tramos de 20 cm. |
 | 33 | probabilidad.laplace, probabilidad.concepto, probabilidad.espacio-muestral | 1.2, 5.3 | probabilidad | La bolsa a vuestra medida: preparar una bolsa en la que la probabilidad de sacar un botón rojo sea 1/2, 1/3 o 3/4. |
